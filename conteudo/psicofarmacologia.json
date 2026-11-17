@@ -1,0 +1,465 @@
+{
+  "id": "psicofarmacologia",
+  "nome": "Psicofarmacologia",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "bases",
+      "nome": "Bases da psicofarmacologia",
+      "resumo": "### O que estuda\nEfeitos dos fármacos sobre o **sistema nervoso central**, o humor, a cognição e o comportamento. Interessa ao psicólogo para entender o tratamento combinado, reconhecer efeitos adversos e trabalhar em equipe com o **psiquiatra** (que prescreve; o psicólogo **não prescreve**).\n\n### Neurotransmissão\n- O impulso chega ao terminal, libera o **neurotransmissor** na **fenda sináptica**; ele se liga a **receptores** pós-sinápticos.\n- Fim do sinal: **recaptação** (transportadores), **degradação enzimática** (ex.: **MAO**, acetilcolinesterase) ou difusão.\n\n| Neurotransmissor | Funções principais |\n|---|---|\n| **Serotonina (5-HT)** | humor, ansiedade, sono, apetite, impulsividade |\n| **Noradrenalina** | alerta, atenção, resposta ao estresse |\n| **Dopamina** | recompensa, motivação, movimento (via nigroestriatal), prolactina |\n| **GABA** | principal **inibitório** |\n| **Glutamato** | principal **excitatório**; memória e aprendizagem |\n| **Acetilcolina** | memória, atenção, contração muscular |\n\n### Conceitos farmacológicos\n- **Agonista**: ativa o receptor; **antagonista**: bloqueia; **agonista parcial**: ativa parcialmente.\n- **Farmacocinética**: o que o corpo faz com o fármaco (absorção, distribuição, **metabolismo** hepático — enzimas **CYP450** — e excreção). **Meia-vida**: tempo para a concentração cair à metade.\n- **Farmacodinâmica**: o que o fármaco faz no corpo (mecanismo de ação).\n- **Índice terapêutico**: margem entre dose eficaz e dose tóxica (estreito no **lítio**).\n- **Tolerância** (precisa de mais para o mesmo efeito), **dependência** e **síndrome de abstinência/descontinuação**.\n- **Barreira hematoencefálica**: só fármacos capazes de atravessá-la agem diretamente no cérebro.",
+      "revisao": "**Lembre:** psicólogo não prescreve, mas precisa entender o tratamento combinado. Serotonina (humor), dopamina (recompensa e movimento), GABA inibe, glutamato excita. Agonista ativa, antagonista bloqueia. Farmacocinética = corpo sobre o fármaco; farmacodinâmica = fármaco sobre o corpo."
+    },
+    {
+      "id": "antidepressivos",
+      "nome": "Antidepressivos",
+      "resumo": "### Classes\n| Classe | Exemplos | Mecanismo / observações |\n|---|---|---|\n| **ISRS** (inibidores seletivos da recaptação de serotonina) | fluoxetina, sertralina, escitalopram, paroxetina | **1ª linha** em depressão e ansiedade; efeitos: náusea, alterações **sexuais**, insônia ou sonolência |\n| **IRSN** (serotonina e noradrenalina) | venlafaxina, duloxetina, desvenlafaxina | úteis também em **dor crônica** |\n| **Tricíclicos** | amitriptilina, imipramina, nortriptilina, clomipramina | eficazes, mas mais efeitos **anticolinérgicos** (boca seca, constipação), sedação, hipotensão; **perigosos em superdosagem** (cardiotoxicidade) |\n| **IMAO** | tranilcipromina | exigem dieta pobre em **tiramina** (queijos curados, embutidos) pelo risco de **crise hipertensiva** |\n| **Atípicos** | bupropiona (dopamina e noradrenalina; menos efeito sexual; usada no **tabagismo**), mirtazapina (sono e apetite), trazodona, vortioxetina, agomelatina | perfis variados |\n\n### Pontos clínicos\n- **Latência**: o efeito antidepressivo costuma aparecer em **2 a 6 semanas**; efeitos colaterais vêm antes.\n- **Ativação inicial** e alerta para **ideação suicida em jovens** (aviso para menores de 25 anos): acompanhamento próximo no início.\n- **Virada maníaca**: em pessoas com transtorno **bipolar**, antidepressivo isolado pode induzir mania.\n- **Síndrome serotoninérgica**: excesso de serotonina por combinações (ex.: ISRS + IMAO, tramadol) — agitação, tremor, febre, rigidez, diarreia. **Emergência**.\n- **Síndrome de descontinuação**: tontura, irritabilidade, sensações de \"choque\" ao parar de repente (paroxetina e venlafaxina) — retirada **gradual**.\n- **Escetamina** (spray nasal) para depressão resistente, em ambiente supervisionado.\n- **Indicações além da depressão**: transtornos de ansiedade, **TOC** (doses mais altas; clomipramina), TEPT, bulimia, dor.",
+      "revisao": "**Lembre:** ISRS são primeira linha; efeito leva 2 a 6 semanas. Tricíclicos são perigosos em superdosagem; IMAO exigem dieta sem tiramina. Bupropiona tem menos efeito sexual. Cuidados: risco de virada maníaca no bipolar, síndrome serotoninérgica e descontinuação gradual."
+    },
+    {
+      "id": "ansioliticos",
+      "nome": "Ansiolíticos e hipnóticos",
+      "resumo": "### Benzodiazepínicos (BZD)\n- Ex.: **diazepam**, **clonazepam**, **alprazolam**, **lorazepam**, bromazepam, midazolam.\n- Mecanismo: **moduladores positivos do receptor GABA-A** (aumentam o efeito do GABA).\n- Efeitos: **ansiolítico**, **hipnótico**, **anticonvulsivante**, **relaxante muscular**, amnésia anterógrada.\n- Riscos: **tolerância**, **dependência**, **abstinência** (pode incluir convulsões — retirada sempre **gradual**), sedação, prejuízo cognitivo e motor, **quedas em idosos**, acidentes.\n- **Combinação com álcool ou opioides**: depressão respiratória perigosa.\n- Uso recomendado por **tempo curto**; não são primeira linha a longo prazo nos transtornos de ansiedade (preferem-se ISRS/IRSN + psicoterapia).\n- Antídoto na intoxicação: **flumazenil**.\n- No Brasil, receita de controle especial (**notificação de receita B**, azul).\n\n### Outros\n- **Buspirona**: agonista parcial 5-HT1A; para ansiedade generalizada; **sem** dependência, efeito lento.\n- **Drogas Z** (zolpidem, zopiclona): hipnóticos que agem no receptor GABA-A; também podem gerar dependência e comportamentos complexos durante o sono.\n- **Melatonina** e agonistas de melatonina; **antagonistas de orexina** (suvorexante) para insônia.\n- **Betabloqueadores** (propranolol): reduzem sintomas físicos da ansiedade de **desempenho** (tremor, taquicardia).\n- **Pregabalina**: usada em ansiedade generalizada em alguns países.\n\n### Insônia\nO tratamento de primeira linha da insônia crônica é a **TCC para insônia (TCC-I)**; hipnóticos são complemento por curto prazo.",
+      "revisao": "**Lembre:** benzodiazepínicos potencializam o GABA-A; aliviam rápido, mas causam tolerância, dependência e abstinência; retirada gradual; perigo com álcool; quedas em idosos; antídoto flumazenil. Buspirona não causa dependência. Insônia crônica: TCC-I primeiro."
+    },
+    {
+      "id": "antipsicoticos",
+      "nome": "Antipsicóticos",
+      "resumo": "### Mecanismo e classes\n- Ação principal: **antagonismo dos receptores dopaminérgicos D2** na via **mesolímbica**, reduzindo sintomas **positivos** (delírios, alucinações).\n- **Típicos (1ª geração)**: **haloperidol**, clorpromazina, levomepromazina, flufenazina. Mais **efeitos extrapiramidais**.\n- **Atípicos (2ª geração)**: **risperidona**, **olanzapina**, **quetiapina**, aripiprazol (agonista parcial D2), ziprasidona, paliperidona, **clozapina**. Bloqueio também de **5-HT2A**; menos efeitos motores, mais efeitos **metabólicos** (ganho de peso, diabetes, dislipidemia), sobretudo olanzapina e clozapina.\n\n### Vias dopaminérgicas e efeitos\n| Via | Efeito do bloqueio |\n|---|---|\n| Mesolímbica | melhora dos sintomas positivos |\n| Mesocortical | pode piorar sintomas negativos e cognitivos |\n| **Nigroestriatal** | **efeitos extrapiramidais** |\n| **Tuberoinfundibular** | aumento da **prolactina** (galactorreia, alterações menstruais) |\n\n### Efeitos extrapiramidais\n- **Distonia aguda** (contrações musculares), **acatisia** (inquietação motora), **parkinsonismo** (tremor, rigidez, bradicinesia), **discinesia tardia** (movimentos involuntários, muitas vezes de boca e língua, após uso prolongado; pode ser irreversível).\n- **Síndrome neuroléptica maligna**: febre alta, rigidez, alteração de consciência, instabilidade autonômica, CPK elevada — **emergência**.\n\n### Clozapina\nIndicada na **esquizofrenia resistente** e reduz risco de suicídio; exige **hemograma** periódico pelo risco de **agranulocitose**.\n\n### Usos\nEsquizofrenia, mania, **depressão bipolar** (quetiapina, lurasidona), potencialização de antidepressivos, agitação. **Antipsicóticos de depósito** (injetáveis de longa ação) ajudam na **adesão**.",
+      "revisao": "**Lembre:** antipsicóticos bloqueiam D2. Típicos (haloperidol) causam mais efeitos extrapiramidais; atípicos causam mais efeitos metabólicos. Vias: nigroestriatal = motor; tuberoinfundibular = prolactina. Clozapina para esquizofrenia resistente, com hemograma. Síndrome neuroléptica maligna é emergência."
+    },
+    {
+      "id": "estabilizadores",
+      "nome": "Estabilizadores de humor e outros fármacos",
+      "resumo": "### Estabilizadores de humor (transtorno bipolar)\n- **Lítio**: padrão-ouro na manutenção; **reduz o risco de suicídio**. Índice terapêutico **estreito** → dosar **litemia**. Efeitos: tremor, sede e poliúria, ganho de peso, **hipotireoidismo**, alterações renais. **Intoxicação** (vômitos, diarreia, tremor grosseiro, ataxia, confusão) favorecida por desidratação, diuréticos e anti-inflamatórios. Teratogênico (anomalia de Ebstein).\n- **Anticonvulsivantes**: **ácido valproico/divalproato** (mania; hepatotóxico; muito **teratogênico** — evitar em mulheres em idade fértil sem contracepção), **carbamazepina** (indutor enzimático; risco de reações cutâneas graves), **lamotrigina** (útil na **depressão bipolar**; titulação lenta pelo risco de **síndrome de Stevens-Johnson**).\n- **Antipsicóticos atípicos** também estabilizam o humor.\n\n### TDAH\n- **Psicoestimulantes**: **metilfenidato** e **lisdexanfetamina** (aumentam dopamina e noradrenalina). Efeitos: perda de apetite, insônia, aumento de frequência cardíaca. Receita de controle especial (A3).\n- **Não estimulantes**: atomoxetina, guanfacina, clonidina.\n\n### Demências (Alzheimer)\n- **Inibidores da acetilcolinesterase**: donepezila, rivastigmina, galantamina (fases leve a moderada).\n- **Memantina**: antagonista NMDA (glutamato), fases moderada a grave.\n- Benefício **sintomático**; não revertem a doença.\n\n### Dependência química\n- Álcool: **naltrexona**, **acamprosato**, **dissulfiram** (reação aversiva com álcool; exige consentimento). Abstinência alcoólica: benzodiazepínicos + **tiamina** (prevenção da encefalopatia de **Wernicke**).\n- Tabaco: **reposição de nicotina**, **bupropiona**, vareniclina.\n- Opioides: **metadona**, **buprenorfina**; **naloxona** reverte a overdose.\n\n### Placebo e nocebo\nExpectativas influenciam resultados: **placebo** (melhora sem princípio ativo) e **nocebo** (efeitos adversos pela expectativa negativa). Por isso os ensaios clínicos são **duplo-cegos** e controlados.",
+      "revisao": "**Lembre:** lítio é padrão-ouro no bipolar, reduz suicídio, mas tem índice estreito (litemia, risco com desidratação e anti-inflamatórios). Valproato é muito teratogênico; lamotrigina ajuda na depressão bipolar. TDAH: metilfenidato. Alzheimer: inibidores da acetilcolinesterase e memantina. Álcool: tiamina previne Wernicke."
+    },
+    {
+      "id": "drogas",
+      "nome": "Substâncias psicoativas e cuidado integrado",
+      "resumo": "### Classificação das drogas psicoativas\n| Grupo | Exemplos | Efeitos |\n|---|---|---|\n| **Depressoras** | álcool, benzodiazepínicos, opioides, inalantes | reduzem a atividade do SNC; risco de depressão respiratória |\n| **Estimulantes** | cocaína/crack, anfetaminas, nicotina, cafeína | aumentam alerta e atividade; risco cardiovascular, paranoia |\n| **Perturbadoras (alucinógenas)** | LSD, psilocibina, maconha (THC), MDMA (estimulante e perturbadora), cetamina | alteram percepção e pensamento |\n\n### Mecanismos da dependência\n- **Sistema de recompensa**: via **mesolímbica** (área tegmentar ventral → **núcleo accumbens**), com liberação de **dopamina**.\n- **Tolerância**, **abstinência**, **fissura** (*craving*), perda de controle, persistência apesar de prejuízos.\n- O **DSM-5-TR** usa \"**transtorno por uso de substância**\" (leve, moderado, grave conforme número de critérios).\n\n### Redução de danos\nEstratégia de saúde pública que busca **diminuir prejuízos** do uso sem exigir abstinência imediata (ex.: troca de seringas, testagem, orientação). Adotada no SUS (CAPS AD). Convive com abordagens voltadas à abstinência.\n\n### Intervenções psicológicas\n**Entrevista motivacional** (Miller e Rollnick: trabalhar a **ambivalência**, evocar motivação para mudança), **modelo transteórico de mudança** (Prochaska e DiClemente: **pré-contemplação**, **contemplação**, **preparação**, **ação**, **manutenção** e possível **recaída**), prevenção de recaída (Marlatt), TCC, grupos de mútua ajuda.\n\n### Psicoterapia e medicação\n- Em depressão moderada a grave, **combinação** costuma superar cada tratamento isolado; em quadros leves, psicoterapia pode ser suficiente.\n- Psicoterapia reduz **recaída** após o fim da medicação (efeito mais duradouro).\n- Papel do psicólogo: **adesão**, psicoeducação, monitorar efeitos e sinais de risco, comunicação com o prescritor (respeitando o sigilo e o consentimento).\n- **Terapias assistidas por psicodélicos** (psilocibina, MDMA) estão em pesquisa; não são prática estabelecida no Brasil.",
+      "revisao": "**Lembre:** depressoras (álcool, BZD, opioides), estimulantes (cocaína, anfetaminas) e perturbadoras (LSD, THC). Dependência envolve dopamina no núcleo accumbens. Redução de danos não exige abstinência. Entrevista motivacional trabalha a ambivalência; estágios de Prochaska. Combinação de psicoterapia e medicação é melhor nos quadros graves."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "psicofarmacologia-1",
+      "topico": "bases",
+      "nivel": "conceitual",
+      "pergunta": "O principal neurotransmissor inibitório do sistema nervoso central é o:",
+      "opcoes": [
+        "GABA",
+        "Glutamato",
+        "Dopamina",
+        "Noradrenalina"
+      ],
+      "correta": 0,
+      "explicacao": "O GABA reduz a excitabilidade neuronal e é o alvo dos benzodiazepínicos."
+    },
+    {
+      "id": "psicofarmacologia-2",
+      "topico": "bases",
+      "nivel": "conceitual",
+      "pergunta": "Uma substância que se liga ao receptor e o bloqueia, impedindo a ação do neurotransmissor, é chamada de:",
+      "opcoes": [
+        "Agonista pleno",
+        "Antagonista",
+        "Precursor",
+        "Enzima de recaptação"
+      ],
+      "correta": 1,
+      "explicacao": "Antagonistas ocupam o receptor sem ativá-lo, como fazem os antipsicóticos nos receptores D2."
+    },
+    {
+      "id": "psicofarmacologia-3",
+      "topico": "bases",
+      "nivel": "conceitual",
+      "pergunta": "A farmacocinética estuda:",
+      "opcoes": [
+        "Apenas o mecanismo de ação no receptor",
+        "A história da descoberta dos medicamentos",
+        "O que o organismo faz com o fármaco: absorção, distribuição, metabolismo e excreção",
+        "Somente os efeitos psicológicos do placebo"
+      ],
+      "correta": 2,
+      "explicacao": "A farmacodinâmica, por sua vez, estuda o que o fármaco faz no organismo."
+    },
+    {
+      "id": "psicofarmacologia-4",
+      "topico": "bases",
+      "nivel": "aplicacao",
+      "pergunta": "Um paciente em psicoterapia pergunta à psicóloga se pode parar o antidepressivo porque está melhor. Qual é a conduta adequada?",
+      "opcoes": [
+        "Autorizar a suspensão imediata",
+        "Prescrever outro medicamento mais leve",
+        "Dobrar a dose para acelerar a melhora",
+        "Orientar que a decisão seja tomada com o psiquiatra que prescreveu, sem interromper por conta própria"
+      ],
+      "correta": 3,
+      "explicacao": "A prescrição e a retirada são atos médicos; o psicólogo apoia a adesão e a comunicação com a equipe."
+    },
+    {
+      "id": "psicofarmacologia-5",
+      "topico": "bases",
+      "nivel": "analise",
+      "pergunta": "Por que fármacos com índice terapêutico estreito, como o lítio, exigem monitoramento de níveis no sangue?",
+      "opcoes": [
+        "Porque a diferença entre a dose eficaz e a tóxica é pequena, e pequenas variações podem causar intoxicação",
+        "Porque não têm nenhum efeito terapêutico",
+        "Porque não atravessam a barreira hematoencefálica",
+        "Porque só funcionam em crianças"
+      ],
+      "correta": 0,
+      "explicacao": "Desidratação e interações podem elevar o nível sérico do lítio até a faixa tóxica."
+    },
+    {
+      "id": "psicofarmacologia-6",
+      "topico": "antidepressivos",
+      "nivel": "conceitual",
+      "pergunta": "Fluoxetina, sertralina e escitalopram pertencem à classe dos:",
+      "opcoes": [
+        "Inibidores da monoamina oxidase (IMAO)",
+        "Inibidores seletivos da recaptação de serotonina (ISRS)",
+        "Benzodiazepínicos",
+        "Antipsicóticos típicos"
+      ],
+      "correta": 1,
+      "explicacao": "Os ISRS são a primeira linha no tratamento da depressão e de vários transtornos ansiosos."
+    },
+    {
+      "id": "psicofarmacologia-7",
+      "topico": "antidepressivos",
+      "nivel": "conceitual",
+      "pergunta": "Pacientes que usam IMAO devem evitar alimentos ricos em tiramina porque há risco de:",
+      "opcoes": [
+        "Hipoglicemia grave",
+        "Perda de memória permanente",
+        "Crise hipertensiva",
+        "Síndrome extrapiramidal"
+      ],
+      "correta": 2,
+      "explicacao": "Sem a MAO para degradá-la, a tiramina libera noradrenalina e eleva bruscamente a pressão."
+    },
+    {
+      "id": "psicofarmacologia-8",
+      "topico": "antidepressivos",
+      "nivel": "conceitual",
+      "pergunta": "Em geral, o efeito antidepressivo dos ISRS começa a ser percebido após cerca de:",
+      "opcoes": [
+        "Trinta minutos",
+        "Um dia",
+        "Um ano",
+        "Duas a seis semanas de uso regular"
+      ],
+      "correta": 3,
+      "explicacao": "Os efeitos colaterais aparecem antes da melhora, o que exige psicoeducação para manter a adesão."
+    },
+    {
+      "id": "psicofarmacologia-9",
+      "topico": "antidepressivos",
+      "nivel": "aplicacao",
+      "pergunta": "Um paciente com transtorno bipolar, tratado só com antidepressivo, passa a dormir pouco, falar muito e gastar sem controle. O que provavelmente ocorreu?",
+      "opcoes": [
+        "Virada maníaca induzida pelo antidepressivo",
+        "Síndrome de abstinência de benzodiazepínico",
+        "Efeito extrapiramidal",
+        "Melhora esperada da depressão"
+      ],
+      "correta": 0,
+      "explicacao": "No bipolar, antidepressivos costumam ser associados a estabilizadores de humor para evitar a virada."
+    },
+    {
+      "id": "psicofarmacologia-10",
+      "topico": "antidepressivos",
+      "nivel": "analise",
+      "pergunta": "Por que os tricíclicos são usados com mais cautela em pacientes com risco de suicídio?",
+      "opcoes": [
+        "Porque não têm eficácia antidepressiva",
+        "Porque em superdosagem causam toxicidade cardíaca grave e potencialmente fatal",
+        "Porque causam dependência como os opioides",
+        "Porque são proibidos no Brasil"
+      ],
+      "correta": 1,
+      "explicacao": "Os ISRS têm margem de segurança muito maior em caso de ingestão excessiva."
+    },
+    {
+      "id": "psicofarmacologia-11",
+      "topico": "ansioliticos",
+      "nivel": "conceitual",
+      "pergunta": "Os benzodiazepínicos exercem seu efeito principalmente:",
+      "opcoes": [
+        "Bloqueando receptores de dopamina D2",
+        "Inibindo a recaptação de serotonina",
+        "Potencializando a ação do GABA no receptor GABA-A",
+        "Estimulando a liberação de glutamato"
+      ],
+      "correta": 2,
+      "explicacao": "O aumento da inibição GABAérgica explica os efeitos ansiolítico, sedativo e anticonvulsivante."
+    },
+    {
+      "id": "psicofarmacologia-12",
+      "topico": "ansioliticos",
+      "nivel": "conceitual",
+      "pergunta": "Um ansiolítico usado na ansiedade generalizada que não causa dependência e tem efeito lento é a:",
+      "opcoes": [
+        "Diazepam",
+        "Alprazolam",
+        "Zolpidem",
+        "Buspirona"
+      ],
+      "correta": 3,
+      "explicacao": "A buspirona age como agonista parcial do receptor 5-HT1A, sem ação no GABA-A."
+    },
+    {
+      "id": "psicofarmacologia-13",
+      "topico": "ansioliticos",
+      "nivel": "conceitual",
+      "pergunta": "O fármaco usado para reverter a intoxicação por benzodiazepínicos é o:",
+      "opcoes": [
+        "Flumazenil",
+        "Naloxona",
+        "Lítio",
+        "Haloperidol"
+      ],
+      "correta": 0,
+      "explicacao": "O flumazenil é antagonista do sítio benzodiazepínico; a naloxona reverte opioides."
+    },
+    {
+      "id": "psicofarmacologia-14",
+      "topico": "ansioliticos",
+      "nivel": "aplicacao",
+      "pergunta": "Uma senhora de 78 anos usa clonazepam há anos para dormir e sofreu duas quedas recentes. Qual cuidado é mais adequado?",
+      "opcoes": [
+        "Suspender o remédio de uma vez",
+        "Discutir com o médico a redução gradual do benzodiazepínico e a TCC para insônia",
+        "Acrescentar bebida alcoólica para relaxar",
+        "Dobrar a dose para melhorar o sono"
+      ],
+      "correta": 1,
+      "explicacao": "Em idosos, benzodiazepínicos aumentam o risco de quedas e déficits cognitivos; a retirada deve ser gradual."
+    },
+    {
+      "id": "psicofarmacologia-15",
+      "topico": "ansioliticos",
+      "nivel": "analise",
+      "pergunta": "Por que a suspensão abrupta de benzodiazepínicos usados por muito tempo é perigosa?",
+      "opcoes": [
+        "Porque o medicamento continua agindo por anos",
+        "Porque provoca imediatamente um quadro psicótico permanente",
+        "Porque o cérebro se adaptou ao efeito GABAérgico e a retirada súbita pode causar abstinência intensa, inclusive convulsões",
+        "Porque não há qualquer adaptação do organismo"
+      ],
+      "correta": 2,
+      "explicacao": "Com a neuroadaptação, a falta repentina do fármaco gera hiperexcitabilidade do sistema nervoso."
+    },
+    {
+      "id": "psicofarmacologia-16",
+      "topico": "antipsicoticos",
+      "nivel": "conceitual",
+      "pergunta": "O principal mecanismo dos antipsicóticos é:",
+      "opcoes": [
+        "Inibição da recaptação de serotonina",
+        "Potencialização do receptor GABA-A",
+        "Inibição da acetilcolinesterase",
+        "Bloqueio dos receptores dopaminérgicos D2"
+      ],
+      "correta": 3,
+      "explicacao": "Bloquear D2 na via mesolímbica reduz delírios e alucinações."
+    },
+    {
+      "id": "psicofarmacologia-17",
+      "topico": "antipsicoticos",
+      "nivel": "conceitual",
+      "pergunta": "Movimentos involuntários de boca e língua após uso prolongado de antipsicóticos, que podem ser irreversíveis, caracterizam a:",
+      "opcoes": [
+        "Discinesia tardia",
+        "Distonia aguda",
+        "Acatisia",
+        "Síndrome serotoninérgica"
+      ],
+      "correta": 0,
+      "explicacao": "A discinesia tardia é efeito de longo prazo, mais comum com antipsicóticos típicos."
+    },
+    {
+      "id": "psicofarmacologia-18",
+      "topico": "antipsicoticos",
+      "nivel": "conceitual",
+      "pergunta": "O antipsicótico indicado na esquizofrenia resistente, que exige controle periódico do hemograma, é a:",
+      "opcoes": [
+        "Risperidona",
+        "Clozapina",
+        "Haloperidol",
+        "Clorpromazina"
+      ],
+      "correta": 1,
+      "explicacao": "A clozapina pode causar agranulocitose, por isso o acompanhamento laboratorial é obrigatório."
+    },
+    {
+      "id": "psicofarmacologia-19",
+      "topico": "antipsicoticos",
+      "nivel": "aplicacao",
+      "pergunta": "Dias após iniciar haloperidol, um paciente fica muito inquieto, não consegue ficar sentado e anda de um lado para outro. Esse quadro corresponde a:",
+      "opcoes": [
+        "Piora dos delírios",
+        "Síndrome de abstinência alcoólica",
+        "Acatisia, um efeito extrapiramidal",
+        "Efeito terapêutico esperado"
+      ],
+      "correta": 2,
+      "explicacao": "A acatisia é frequentemente confundida com agitação psicótica e deve ser comunicada ao médico."
+    },
+    {
+      "id": "psicofarmacologia-20",
+      "topico": "antipsicoticos",
+      "nivel": "analise",
+      "pergunta": "Por que os antipsicóticos atípicos, apesar de causarem menos efeitos motores, exigem atenção ao peso e aos exames de sangue?",
+      "opcoes": [
+        "Porque não têm nenhum efeito adverso",
+        "Porque só atuam nos rins",
+        "Porque aumentam a dopamina em todas as vias",
+        "Porque vários deles causam ganho de peso, alterações de glicose e de colesterol, aumentando o risco cardiovascular"
+      ],
+      "correta": 3,
+      "explicacao": "Monitorar peso, glicemia e lipídios é parte do cuidado com olanzapina, clozapina e outros."
+    },
+    {
+      "id": "psicofarmacologia-21",
+      "topico": "estabilizadores",
+      "nivel": "conceitual",
+      "pergunta": "O estabilizador de humor considerado padrão-ouro no transtorno bipolar e associado à redução do risco de suicídio é o:",
+      "opcoes": [
+        "Lítio",
+        "Diazepam",
+        "Metilfenidato",
+        "Haloperidol"
+      ],
+      "correta": 0,
+      "explicacao": "O lítio exige dosagem do nível sanguíneo por ter índice terapêutico estreito."
+    },
+    {
+      "id": "psicofarmacologia-22",
+      "topico": "estabilizadores",
+      "nivel": "conceitual",
+      "pergunta": "Donepezila, rivastigmina e galantamina, usadas na doença de Alzheimer, são:",
+      "opcoes": [
+        "Antagonistas dopaminérgicos",
+        "Inibidores da acetilcolinesterase",
+        "Benzodiazepínicos",
+        "Inibidores da MAO"
+      ],
+      "correta": 1,
+      "explicacao": "Ao reduzir a degradação da acetilcolina, melhoram sintomas cognitivos de forma modesta e temporária."
+    },
+    {
+      "id": "psicofarmacologia-23",
+      "topico": "estabilizadores",
+      "nivel": "conceitual",
+      "pergunta": "Na síndrome de abstinência alcoólica, a reposição de tiamina tem como objetivo prevenir:",
+      "opcoes": [
+        "A síndrome serotoninérgica",
+        "A discinesia tardia",
+        "A encefalopatia de Wernicke",
+        "A agranulocitose"
+      ],
+      "correta": 2,
+      "explicacao": "A deficiência de tiamina, comum no alcoolismo, pode causar confusão, ataxia e alterações oculares."
+    },
+    {
+      "id": "psicofarmacologia-24",
+      "topico": "estabilizadores",
+      "nivel": "aplicacao",
+      "pergunta": "Um paciente em uso de lítio começa a tomar anti-inflamatório por conta própria e apresenta vômitos, tremor grosseiro e confusão. Qual é a hipótese mais provável?",
+      "opcoes": [
+        "Melhora do humor",
+        "Efeito colateral comum dos ISRS",
+        "Abstinência de benzodiazepínico",
+        "Intoxicação por lítio, pois anti-inflamatórios elevam o nível sanguíneo do fármaco"
+      ],
+      "correta": 3,
+      "explicacao": "Anti-inflamatórios, diuréticos e desidratação reduzem a excreção renal do lítio."
+    },
+    {
+      "id": "psicofarmacologia-25",
+      "topico": "estabilizadores",
+      "nivel": "analise",
+      "pergunta": "Por que ensaios clínicos de psicofármacos usam grupos placebo e desenho duplo-cego?",
+      "opcoes": [
+        "Porque as expectativas de pacientes e pesquisadores influenciam os resultados, e o controle separa o efeito do fármaco do efeito placebo",
+        "Porque o placebo é sempre mais eficaz",
+        "Porque é proibido informar o diagnóstico",
+        "Porque assim os efeitos colaterais desaparecem"
+      ],
+      "correta": 0,
+      "explicacao": "Sem esse controle, melhoras por expectativa poderiam ser atribuídas erroneamente ao medicamento."
+    },
+    {
+      "id": "psicofarmacologia-26",
+      "topico": "drogas",
+      "nivel": "conceitual",
+      "pergunta": "O sistema de recompensa envolvido na dependência química tem como neurotransmissor central:",
+      "opcoes": [
+        "O GABA no cerebelo",
+        "A dopamina, na via mesolímbica até o núcleo accumbens",
+        "A acetilcolina na junção neuromuscular",
+        "A melatonina na glândula pineal"
+      ],
+      "correta": 1,
+      "explicacao": "Drogas de abuso aumentam a dopamina no núcleo accumbens, reforçando o uso."
+    },
+    {
+      "id": "psicofarmacologia-27",
+      "topico": "drogas",
+      "nivel": "conceitual",
+      "pergunta": "No modelo transteórico de Prochaska e DiClemente, a pessoa que ainda não considera mudar seu comportamento está no estágio de:",
+      "opcoes": [
+        "Ação",
+        "Manutenção",
+        "Pré-contemplação",
+        "Preparação"
+      ],
+      "correta": 2,
+      "explicacao": "Identificar o estágio orienta intervenções diferentes para cada momento."
+    },
+    {
+      "id": "psicofarmacologia-28",
+      "topico": "drogas",
+      "nivel": "conceitual",
+      "pergunta": "A política de redução de danos caracteriza-se por:",
+      "opcoes": [
+        "Proibir o atendimento de quem continua usando",
+        "Indicar internação compulsória em todos os casos",
+        "Distribuir medicamentos sem prescrição",
+        "Buscar diminuir os prejuízos do uso de drogas sem exigir abstinência imediata"
+      ],
+      "correta": 3,
+      "explicacao": "A redução de danos amplia o acesso ao cuidado e convive com propostas de abstinência."
+    },
+    {
+      "id": "psicofarmacologia-29",
+      "topico": "drogas",
+      "nivel": "aplicacao",
+      "pergunta": "Um usuário diz: 'Sei que a bebida me prejudica, mas ela me ajuda a relaxar.' Qual abordagem trabalha diretamente essa ambivalência?",
+      "opcoes": [
+        "Entrevista motivacional",
+        "Associação livre",
+        "Dessensibilização sistemática",
+        "Psicodrama"
+      ],
+      "correta": 0,
+      "explicacao": "A entrevista motivacional explora os prós e contras e evoca as próprias razões da pessoa para mudar."
+    },
+    {
+      "id": "psicofarmacologia-30",
+      "topico": "drogas",
+      "nivel": "analise",
+      "pergunta": "Por que se recomenda combinar psicoterapia e medicação em quadros depressivos moderados a graves?",
+      "opcoes": [
+        "Porque a psicoterapia anula os efeitos da medicação",
+        "Porque os tratamentos agem de formas complementares e a psicoterapia ajuda a reduzir recaídas após a retirada do medicamento",
+        "Porque a medicação sozinha nunca funciona",
+        "Porque a combinação dispensa acompanhamento"
+      ],
+      "correta": 1,
+      "explicacao": "A medicação alivia sintomas, enquanto a psicoterapia desenvolve habilidades que mantêm os ganhos."
+    }
+  ]
+}

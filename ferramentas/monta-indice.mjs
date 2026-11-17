@@ -2063,6 +2063,34 @@ export const EXTRA = {
       "Fundamentos de Físico-Química",
       "Eletroquímica"
     ]
+  },
+  "psicologia-clinica": {
+    "area": "Psicologia",
+    "apelidos": [
+      "Psicologia Clínica",
+      "Psicologia Clínica I",
+      "Psicologia Clínica II",
+      "Psicoterapias",
+      "Teorias e Técnicas Psicoterápicas",
+      "Técnicas Psicoterápicas",
+      "Teorias e Sistemas Psicoterápicos",
+      "Abordagens Psicoterápicas",
+      "Clínica Psicológica",
+      "Psicoterapia",
+      "Fundamentos da Clínica Psicológica"
+    ]
+  },
+  "psicofarmacologia": {
+    "area": "Psicologia",
+    "apelidos": [
+      "Psicofarmacologia",
+      "Psicofarmacologia I",
+      "Psicofarmacologia Clínica",
+      "Neuropsicofarmacologia",
+      "Psicofármacos",
+      "Farmacologia dos Psicofármacos",
+      "Psicofarmacologia e Dependência Química"
+    ]
   }
 };
 

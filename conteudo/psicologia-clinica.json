@@ -1,0 +1,465 @@
+{
+  "id": "psicologia-clinica",
+  "nome": "Psicologia Clínica e Psicoterapias",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "fundamentos",
+      "nome": "Psicologia clínica: campo e processo",
+      "resumo": "### O campo\n- Área que trata do **sofrimento psíquico** e da promoção de **saúde mental**, por meio de avaliação, psicodiagnóstico, psicoterapia, orientação e intervenções em crise.\n- Origem atribuída a **Lightner Witmer**, que abriu a primeira clínica psicológica na Universidade da Pensilvânia (**1896**).\n- Hoje vai além do consultório: **clínica ampliada**, atuação em CAPS, hospitais, escolas, comunidades, atendimento **on-line** (regulamentado pela **Resolução CFP 11/2018**).\n\n### Etapas do processo clínico\n1. **Acolhimento** e **entrevista inicial** (queixa, motivo da busca, história).\n2. **Contrato terapêutico** (*setting*): frequência, duração, honorários, sigilo, faltas, objetivos.\n3. **Avaliação / formulação de caso** (compreensão do problema segundo a abordagem).\n4. **Intervenção** (processo terapêutico).\n5. **Avaliação de resultados** e **encerramento** (alta), com possível encaminhamento.\n\n### Aliança terapêutica\nVínculo colaborativo entre paciente e terapeuta (**Bordin**: acordo sobre **objetivos**, **tarefas** e o **vínculo**). Pesquisas mostram que é um dos **melhores preditores** de bons resultados, em todas as abordagens (**fatores comuns**).\n\n### Habilidades do terapeuta\n**Escuta ativa**, **empatia**, acolhimento sem julgamento, perguntas abertas, **paráfrase**, **reflexo** de sentimentos, **clarificação**, **confrontação** cuidadosa, **interpretação** (em abordagens psicodinâmicas), **silêncio** terapêutico.\n\n### Modalidades\nIndividual, **casal**, **família**, **grupo**, breve ou focal, **plantão psicológico** (atendimento emergencial sem agendamento), psicoterapia infantil (com recursos **lúdicos**).\n\n### Ética (Código de Ética do Psicólogo, Resolução CFP 10/2005)\n- **Sigilo** profissional, quebrado apenas em situações previstas (risco grave, decisão pelo menor prejuízo).\n- **Não** estabelecer relação **pessoal, comercial ou amorosa** com o paciente.\n- Não usar práticas **sem fundamentação** científica; vedado induzir convicções religiosas ou políticas.\n- Encaminhar quando não houver competência para o caso.\n- **Documentos** psicológicos seguem a **Resolução CFP 06/2019**; prontuário deve ser guardado por no mínimo **5 anos**.",
+      "revisao": "**Lembre:** Witmer (1896) abriu a primeira clínica psicológica. Processo: acolhimento, contrato, formulação, intervenção e encerramento. A aliança terapêutica (objetivos, tarefas e vínculo) prediz bons resultados em todas as abordagens. Sigilo e proibição de relações duplas."
+    },
+    {
+      "id": "psicanalise",
+      "nome": "Abordagem psicanalítica e psicodinâmica",
+      "resumo": "### Freud e a psicanálise\n- **Inconsciente**: conteúdos reprimidos que influenciam pensamento e comportamento.\n- **Primeira tópica**: consciente, pré-consciente e inconsciente.\n- **Segunda tópica**: **id** (pulsões, princípio do prazer), **ego** (mediador, princípio da realidade) e **superego** (normas e ideais internalizados).\n- **Mecanismos de defesa**: **recalque** (repressão), **projeção**, **negação**, **formação reativa**, **deslocamento**, **racionalização**, **regressão**, **sublimação** (desvio da pulsão para fins socialmente valorizados).\n- **Desenvolvimento psicossexual**: fases **oral**, **anal**, **fálica** (complexo de **Édipo**), **latência** e **genital**.\n\n### Técnica psicanalítica\n- **Associação livre** (regra fundamental: dizer tudo o que vier à mente) e **atenção flutuante** do analista.\n- **Transferência**: o paciente revive, na relação com o analista, afetos de relações passadas. **Contratransferência**: reações do analista ao paciente.\n- **Resistência**: forças que se opõem ao acesso ao inconsciente.\n- **Interpretação** de sonhos (\"**via régia** para o inconsciente\"), atos falhos, sintomas.\n- **Neutralidade** e **abstinência**.\n\n### Desdobramentos\n- **Melanie Klein**: posições **esquizoparanoide** e **depressiva**; análise de crianças pelo **brincar**.\n- **Donald Winnicott**: **mãe suficientemente boa**, **objeto transicional**, *holding*, verdadeiro e falso *self*.\n- **Jacques Lacan**: \"o inconsciente é estruturado como uma **linguagem**\"; registros **real, simbólico e imaginário**; **estádio do espelho**.\n- **Carl Jung** (psicologia analítica): **inconsciente coletivo**, **arquétipos**, persona, sombra, **individuação**.\n- **Alfred Adler** (psicologia individual): sentimento de **inferioridade** e busca de superação.\n\n### Psicoterapias psicodinâmicas breves\nFoco num **conflito central**, tempo limitado e postura mais ativa do terapeuta (Malan, Sifneos, Davanloo).",
+      "revisao": "**Lembre:** id, ego e superego; mecanismos de defesa (recalque, projeção, sublimação). Técnica: associação livre, atenção flutuante, transferência, resistência e interpretação. Klein (brincar), Winnicott (mãe suficientemente boa, objeto transicional), Lacan (linguagem), Jung (inconsciente coletivo)."
+    },
+    {
+      "id": "tcc",
+      "nome": "Abordagem comportamental e cognitivo-comportamental",
+      "resumo": "### Análise do comportamento (Skinner)\n- Comportamento é função das **consequências** (**condicionamento operante**).\n- **Reforço positivo** (acrescenta algo agradável) e **negativo** (retira algo aversivo) **aumentam** a frequência; **punição** a diminui; **extinção** (fim do reforço) também.\n- **Análise funcional**: identificar **antecedentes**, **resposta** e **consequências** (tríplice contingência).\n- **Condicionamento respondente** (Pavlov): associação de estímulos; base para entender fobias.\n\n### Terapia cognitiva (Aaron Beck)\n- Não são os eventos, mas a **interpretação** deles que gera emoções e comportamentos.\n- Níveis de cognição: **pensamentos automáticos** → **crenças intermediárias** (regras, pressupostos) → **crenças centrais** (sobre si, os outros e o mundo: desamparo, desamor, desvalor).\n- **Tríade cognitiva da depressão**: visão negativa de **si**, do **mundo** e do **futuro**.\n- **Distorções cognitivas**: catastrofização, pensamento **dicotômico** (tudo ou nada), leitura mental, supergeneralização, personalização, filtro mental, \"deveria\".\n- Técnicas: **registro de pensamentos disfuncionais**, **questionamento socrático**, **descoberta guiada**, **experimentos comportamentais**, **reestruturação cognitiva**, tarefas de casa.\n- Características: **estruturada**, **colaborativa** (empirismo colaborativo), focada no **presente**, **breve**, **psicoeducação**, metas claras.\n\n### Albert Ellis — TREC\nModelo **ABC**: **A** (evento ativador) → **B** (crença, *belief*) → **C** (consequência emocional); acrescentam-se **D** (disputa/questionamento) e **E** (efeito novo). Crenças **irracionais** (exigências absolutas).\n\n### Técnicas comportamentais\n- **Exposição** (gradual ou intensa) e **prevenção de resposta** (padrão-ouro para **TOC** e fobias).\n- **Dessensibilização sistemática** (Wolpe): relaxamento + hierarquia de ansiedade.\n- **Ativação comportamental** (depressão), **treino de habilidades sociais**, **economia de fichas**, **modelação**.\n\n### Terceira onda\n**Terapia de Aceitação e Compromisso** (ACT, Hayes: aceitação, desfusão, valores, ação comprometida), **Terapia Comportamental Dialética** (DBT, Linehan, para transtorno de personalidade *borderline*), **mindfulness** (MBCT), **terapia dos esquemas** (Young), **FAP**.",
+      "revisao": "**Lembre:** Skinner: reforço aumenta, punição e extinção diminuem; análise funcional A-R-C. Beck: pensamentos automáticos, crenças intermediárias e centrais; tríade cognitiva da depressão; questionamento socrático. Ellis: ABC. Exposição com prevenção de resposta para TOC. Terceira onda: ACT, DBT, mindfulness."
+    },
+    {
+      "id": "humanistas",
+      "nome": "Abordagens humanistas, existenciais e sistêmicas",
+      "resumo": "### Abordagem Centrada na Pessoa (Carl Rogers)\n- Confiança na **tendência atualizante**: todo organismo tende ao crescimento.\n- **Condições facilitadoras** (necessárias e suficientes) da mudança:\n  1. **Congruência** (autenticidade) do terapeuta;\n  2. **Consideração positiva incondicional** (aceitação sem julgamento);\n  3. **Compreensão empática**.\n- Terapia **não diretiva**: o cliente conduz; o terapeuta acompanha e reflete.\n- **Incongruência** entre o **eu** (autoconceito) e a **experiência** gera sofrimento.\n- Rogers usa o termo **cliente**, e não paciente.\n\n### Gestalt-terapia (Fritz e Laura Perls)\n- Foco no **aqui e agora**, na **awareness** (consciência) e no **contato**.\n- **Figura e fundo**; **ciclo do contato**; **situações inacabadas** (gestalts abertas).\n- Mecanismos de interrupção do contato: introjeção, projeção, retroflexão, confluência, deflexão.\n- Técnicas: **cadeira vazia**, experimentos, dramatização.\n\n### Abordagens existenciais\n- **Logoterapia** (Viktor **Frankl**): busca de **sentido** como motivação central; vazio existencial; experiência nos campos de concentração (*Em busca de sentido*).\n- **Psicoterapia existencial** (Rollo May, Yalom): temas de **liberdade**, **responsabilidade**, **morte**, **isolamento** e **falta de sentido**.\n- **Fenomenologia** (Husserl): descrever a experiência como vivida, suspendendo pressupostos (**epoché**).\n\n### Psicodrama (Jacob Moreno)\n**Espontaneidade** e **criatividade**; dramatização com **protagonista**, **diretor**, **egos auxiliares**, **plateia** e **cenário**; técnicas de **inversão de papéis**, **duplo** e **espelho**.\n\n### Terapia sistêmica (familiar e de casal)\n- O sintoma tem **função** no **sistema** familiar; o \"**paciente identificado**\" expressa a disfunção do grupo.\n- Conceitos: **homeostase**, **circularidade** (causalidade circular, não linear), **fronteiras**, **subsistemas**, **triangulação**.\n- Escolas: **estrutural** (Minuchin), **estratégica** (Haley), Milão, **narrativa** (White e Epston), **Bowen** (diferenciação do *self*, genograma).\n- **Genograma**: representação gráfica da família em várias gerações.",
+      "revisao": "**Lembre:** Rogers: tendência atualizante e três condições (congruência, consideração positiva incondicional e empatia), não diretiva. Gestalt: aqui e agora, awareness, cadeira vazia. Frankl: sentido. Moreno: psicodrama. Sistêmica: sintoma com função no sistema, causalidade circular, genograma."
+    },
+    {
+      "id": "demandas",
+      "nome": "Demandas clínicas frequentes e intervenção em crise",
+      "resumo": "### Transtornos frequentes e tratamentos com evidência\n| Quadro | Intervenções psicológicas com evidência |\n|---|---|\n| **Depressão** | TCC, **ativação comportamental**, terapia interpessoal, psicodinâmica breve |\n| **Transtorno de ansiedade generalizada** | TCC, relaxamento, manejo da preocupação |\n| **Transtorno de pânico** | TCC com **exposição interoceptiva** (às sensações corporais) e psicoeducação |\n| **Fobias específicas** | **Exposição** |\n| **TOC** | **Exposição com prevenção de resposta** |\n| **TEPT** | TCC focada no trauma, **terapia de processamento cognitivo**, **exposição prolongada**, **EMDR** |\n| **Borderline** | **DBT**, mentalização, terapia dos esquemas |\n| **Insônia** | **TCC para insônia** (TCC-I): higiene e restrição do sono |\n| **Transtornos alimentares** | TCC aprimorada (TCC-E), terapia familiar (anorexia em adolescentes) |\nEm quadros moderados a graves, a combinação com **acompanhamento psiquiátrico** costuma ser indicada.\n\n### Risco de suicídio\n- Perguntar **diretamente** sobre ideação suicida **não aumenta** o risco; ajuda a avaliá-lo.\n- Avaliar: **ideação**, **plano**, **meios**, **intenção**, tentativas anteriores, fatores de **risco** (depressão, uso de álcool e drogas, isolamento, perdas) e de **proteção** (vínculos, tratamento, religiosidade, projetos).\n- **Plano de segurança**: sinais de alerta, estratégias de enfrentamento, contatos de apoio, **restrição de acesso a meios letais**, serviços de emergência.\n- Recursos no Brasil: **CVV (188)**, **SAMU (192)**, **CAPS**, UPA. A **Lei 13.819/2019** criou a Política Nacional de Prevenção da Automutilação e do Suicídio.\n- Em risco grave e iminente, o sigilo pode ser **quebrado** para proteger a vida.\n\n### Intervenção em crise\n- **Crise**: desequilíbrio diante de um evento que supera os recursos habituais de enfrentamento; é **limitada no tempo**.\n- **Primeiros cuidados psicológicos** (OMS): **observar**, **escutar** e **conectar** (às redes de apoio e serviços); não forçar o relato do trauma.\n- **Luto**: reação normal à perda; luto **prolongado** é diagnóstico quando o sofrimento intenso persiste por longo período (DSM-5-TR: 12 meses em adultos).\n\n### Psicoterapia com crianças\nUso do **brincar**, desenhos e jogos; participação dos **pais** (orientação parental); atenção ao desenvolvimento; ECA garante proteção e notificação de violência.",
+      "revisao": "**Lembre:** exposição para fobias, EPR para TOC, exposição interoceptiva para pânico, DBT para borderline, TCC-I para insônia. Perguntar sobre suicídio não aumenta o risco; avaliar ideação, plano, meios e intenção; plano de segurança e CVV 188. Primeiros cuidados: observar, escutar, conectar."
+    },
+    {
+      "id": "pesquisa",
+      "nome": "Eficácia, diagnóstico e práticas baseadas em evidências",
+      "resumo": "### Diagnóstico em saúde mental\n- **DSM-5-TR** (Associação Americana de Psiquiatria, 2022) e **CID-11** (OMS, em vigor desde 2022).\n- Diagnóstico **descritivo** por critérios; útil para comunicação e pesquisa, mas não substitui a **formulação de caso**, que explica **como** o problema se desenvolve e se mantém em cada pessoa.\n- Críticas: **medicalização** do sofrimento, rótulos, fronteiras arbitrárias.\n\n### Práticas baseadas em evidências (APA, 2006)\nIntegração de:\n1. Melhor **evidência de pesquisa** disponível;\n2. **Expertise clínica** do profissional;\n3. **Características, cultura e preferências** do paciente.\n\n### Pesquisa em psicoterapia\n- **Eficácia** (estudos controlados, ensaios clínicos randomizados) x **efetividade** (resultados na prática real).\n- **Veredito do pássaro Dodô** (Rosenzweig; Luborsky): diferentes psicoterapias **bona fide** tendem a ter resultados **semelhantes** em média, o que reforça os **fatores comuns** (aliança, empatia, expectativa, explicação plausível). O tema é debatido; para alguns transtornos há tratamentos com vantagem clara (exposição para fobias e TOC).\n- **Psicoterapia é eficaz**: tamanhos de efeito médios a grandes em comparação com ausência de tratamento.\n- **Monitoramento de resultados** sessão a sessão melhora os desfechos (escalas breves).\n\n### Avaliação no contexto clínico\n- **Entrevista clínica** (estruturada, semiestruturada, aberta), **exame do estado mental** (aparência, atenção, consciência, orientação, memória, pensamento, sensopercepção, humor e afeto, juízo crítico).\n- Escalas e inventários (Beck: BDI-II, BAI) — só testes com parecer **favorável** no **SATEPSI** podem ser usados como testes psicológicos.\n\n### Rede de atenção psicossocial (RAPS)\n- **Reforma psiquiátrica** (Lei **10.216/2001**): cuidado em liberdade, base **comunitária**, internação apenas quando os recursos extra-hospitalares forem insuficientes.\n- Serviços: **CAPS** (I, II, III, infantojuvenil, álcool e drogas), atenção básica, residências terapêuticas, leitos em hospital geral.\n- Psicólogo atua em **equipe multiprofissional**, com **projeto terapêutico singular** (PTS).",
+      "revisao": "**Lembre:** DSM-5-TR e CID-11 descrevem; a formulação de caso explica. Prática baseada em evidências = pesquisa + expertise + preferências do paciente. Pássaro Dodô: terapias com resultados semelhantes, reforçando fatores comuns. Lei 10.216/2001: cuidado em liberdade, CAPS, PTS."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "psicologia-clinica-1",
+      "topico": "fundamentos",
+      "nivel": "conceitual",
+      "pergunta": "Segundo Bordin, a aliança terapêutica é formada por:",
+      "opcoes": [
+        "Acordo sobre objetivos, concordância sobre tarefas e vínculo entre paciente e terapeuta",
+        "Diagnóstico, prescrição e alta",
+        "Teste, reteste e laudo",
+        "Interpretação, transferência e sublimação"
+      ],
+      "correta": 0,
+      "explicacao": "A aliança colaborativa é um dos fatores comuns mais associados ao sucesso terapêutico."
+    },
+    {
+      "id": "psicologia-clinica-2",
+      "topico": "fundamentos",
+      "nivel": "conceitual",
+      "pergunta": "O plantão psicológico caracteriza-se por:",
+      "opcoes": [
+        "Psicoterapia de longa duração com sessões diárias",
+        "Atendimento emergencial, sem agendamento, no momento em que a pessoa procura ajuda",
+        "Avaliação psicológica para concursos",
+        "Internação psiquiátrica breve"
+      ],
+      "correta": 1,
+      "explicacao": "O plantão acolhe a demanda imediata e pode encaminhar para outros serviços."
+    },
+    {
+      "id": "psicologia-clinica-3",
+      "topico": "fundamentos",
+      "nivel": "conceitual",
+      "pergunta": "Segundo o Código de Ética do Psicólogo, é vedado ao psicólogo:",
+      "opcoes": [
+        "Encaminhar o paciente a outro profissional",
+        "Manter sigilo sobre o que é dito na sessão",
+        "Estabelecer com o paciente relação que possa interferir negativamente nos objetivos do serviço, como vínculo amoroso",
+        "Fazer contrato terapêutico"
+      ],
+      "correta": 2,
+      "explicacao": "Relações duplas comprometem a neutralidade e podem prejudicar o paciente."
+    },
+    {
+      "id": "psicologia-clinica-4",
+      "topico": "fundamentos",
+      "nivel": "aplicacao",
+      "pergunta": "Na primeira sessão, a psicóloga combina com o paciente horário, frequência, valor, regras sobre faltas e sigilo. Esse momento corresponde ao:",
+      "opcoes": [
+        "Encerramento do processo",
+        "Psicodiagnóstico",
+        "Laudo psicológico",
+        "Contrato terapêutico"
+      ],
+      "correta": 3,
+      "explicacao": "O contrato organiza o setting e dá segurança ao processo terapêutico."
+    },
+    {
+      "id": "psicologia-clinica-5",
+      "topico": "fundamentos",
+      "nivel": "analise",
+      "pergunta": "Por que pesquisas sobre fatores comuns indicam que a relação terapêutica é tão importante quanto a técnica?",
+      "opcoes": [
+        "Porque a qualidade do vínculo prediz os resultados em diferentes abordagens, independentemente das técnicas específicas",
+        "Porque as técnicas não têm nenhuma eficácia",
+        "Porque só a psicanálise usa a relação terapêutica",
+        "Porque a relação substitui a formação do terapeuta"
+      ],
+      "correta": 0,
+      "explicacao": "Empatia, aliança e expectativas positivas aparecem como ingredientes ativos em várias terapias."
+    },
+    {
+      "id": "psicologia-clinica-6",
+      "topico": "psicanalise",
+      "nivel": "conceitual",
+      "pergunta": "Na psicanálise, a transferência é:",
+      "opcoes": [
+        "A troca de paciente entre dois terapeutas",
+        "O deslocamento para o analista de afetos e padrões vividos em relações passadas",
+        "O encaminhamento a um psiquiatra",
+        "O registro do prontuário"
+      ],
+      "correta": 1,
+      "explicacao": "A transferência é instrumento central do trabalho analítico, permitindo reviver e elaborar conflitos."
+    },
+    {
+      "id": "psicologia-clinica-7",
+      "topico": "psicanalise",
+      "nivel": "conceitual",
+      "pergunta": "O mecanismo de defesa que desvia a energia pulsional para atividades socialmente valorizadas, como a arte, é a:",
+      "opcoes": [
+        "Projeção",
+        "Regressão",
+        "Sublimação",
+        "Negação"
+      ],
+      "correta": 2,
+      "explicacao": "Freud via na sublimação um destino socialmente aceito para as pulsões."
+    },
+    {
+      "id": "psicologia-clinica-8",
+      "topico": "psicanalise",
+      "nivel": "conceitual",
+      "pergunta": "Os conceitos de objeto transicional e de mãe suficientemente boa foram propostos por:",
+      "opcoes": [
+        "Jacques Lacan",
+        "Carl Rogers",
+        "Aaron Beck",
+        "Donald Winnicott"
+      ],
+      "correta": 3,
+      "explicacao": "Winnicott estudou o ambiente facilitador e a transição entre o mundo interno e o externo."
+    },
+    {
+      "id": "psicologia-clinica-9",
+      "topico": "psicanalise",
+      "nivel": "aplicacao",
+      "pergunta": "Um paciente furioso com o chefe chega em casa e briga com o cachorro. Qual mecanismo de defesa ele usa?",
+      "opcoes": [
+        "Deslocamento",
+        "Sublimação",
+        "Formação reativa",
+        "Racionalização"
+      ],
+      "correta": 0,
+      "explicacao": "No deslocamento, o afeto é redirecionado de um alvo ameaçador para outro mais seguro."
+    },
+    {
+      "id": "psicologia-clinica-10",
+      "topico": "psicanalise",
+      "nivel": "analise",
+      "pergunta": "Por que a associação livre é considerada a regra fundamental da psicanálise?",
+      "opcoes": [
+        "Porque permite ao analista dar conselhos diretos",
+        "Porque, sem censura consciente, emergem conexões que dão acesso a conteúdos inconscientes",
+        "Porque substitui a escuta do analista",
+        "Porque elimina a transferência"
+      ],
+      "correta": 1,
+      "explicacao": "Falar sem selecionar permite que o material recalcado apareça em lapsos, associações e lacunas."
+    },
+    {
+      "id": "psicologia-clinica-11",
+      "topico": "tcc",
+      "nivel": "conceitual",
+      "pergunta": "Na terapia cognitiva de Beck, a tríade cognitiva da depressão envolve uma visão negativa:",
+      "opcoes": [
+        "Do pai, da mãe e dos irmãos",
+        "Do id, do ego e do superego",
+        "De si mesmo, do mundo e do futuro",
+        "Do passado, da infância e dos sonhos"
+      ],
+      "correta": 2,
+      "explicacao": "Esses três focos negativos mantêm os sintomas depressivos e são alvo da reestruturação cognitiva."
+    },
+    {
+      "id": "psicologia-clinica-12",
+      "topico": "tcc",
+      "nivel": "conceitual",
+      "pergunta": "Na análise do comportamento, retirar um estímulo aversivo após uma resposta, aumentando sua frequência, é:",
+      "opcoes": [
+        "Punição positiva",
+        "Extinção",
+        "Reforço positivo",
+        "Reforço negativo"
+      ],
+      "correta": 3,
+      "explicacao": "Reforço negativo aumenta a resposta pela remoção de algo desagradável, e não é punição."
+    },
+    {
+      "id": "psicologia-clinica-13",
+      "topico": "tcc",
+      "nivel": "conceitual",
+      "pergunta": "A Terapia Comportamental Dialética (DBT), criada por Marsha Linehan, foi desenvolvida especialmente para:",
+      "opcoes": [
+        "Transtorno de personalidade borderline e comportamentos autolesivos",
+        "Fobias simples em crianças",
+        "Avaliação neuropsicológica",
+        "Seleção de pessoal"
+      ],
+      "correta": 0,
+      "explicacao": "A DBT combina aceitação e mudança, com treino de habilidades de regulação emocional."
+    },
+    {
+      "id": "psicologia-clinica-14",
+      "topico": "tcc",
+      "nivel": "aplicacao",
+      "pergunta": "Um paciente com TOC lava as mãos dezenas de vezes por dia. Qual técnica tem a melhor evidência para esse caso?",
+      "opcoes": [
+        "Associação livre",
+        "Exposição com prevenção de resposta",
+        "Interpretação dos sonhos",
+        "Hipnose regressiva"
+      ],
+      "correta": 1,
+      "explicacao": "Expor-se ao gatilho sem realizar o ritual reduz a ansiedade e quebra o ciclo do TOC."
+    },
+    {
+      "id": "psicologia-clinica-15",
+      "topico": "tcc",
+      "nivel": "analise",
+      "pergunta": "Por que a TCC usa o questionamento socrático em vez de simplesmente dizer ao paciente que seu pensamento está errado?",
+      "opcoes": [
+        "Porque o terapeuta não pode opinar em nenhuma hipótese",
+        "Porque os pensamentos automáticos são sempre verdadeiros",
+        "Porque, ao examinar as evidências por si mesmo, o paciente chega a conclusões mais duradouras e aprende a fazer isso sozinho",
+        "Porque o objetivo é aumentar a dependência do terapeuta"
+      ],
+      "correta": 2,
+      "explicacao": "A descoberta guiada fortalece a autonomia e o empirismo colaborativo da terapia."
+    },
+    {
+      "id": "psicologia-clinica-16",
+      "topico": "humanistas",
+      "nivel": "conceitual",
+      "pergunta": "Segundo Carl Rogers, as condições facilitadoras da mudança terapêutica são:",
+      "opcoes": [
+        "Interpretação, transferência e resistência",
+        "Reforço, punição e extinção",
+        "Diagnóstico, prescrição e alta",
+        "Congruência, consideração positiva incondicional e compreensão empática"
+      ],
+      "correta": 3,
+      "explicacao": "Para Rogers, essas atitudes do terapeuta liberam a tendência atualizante do cliente."
+    },
+    {
+      "id": "psicologia-clinica-17",
+      "topico": "humanistas",
+      "nivel": "conceitual",
+      "pergunta": "A logoterapia, criada por Viktor Frankl, tem como foco principal:",
+      "opcoes": [
+        "A busca de sentido na vida",
+        "O condicionamento operante",
+        "As fases psicossexuais",
+        "As distorções cognitivas"
+      ],
+      "correta": 0,
+      "explicacao": "Frankl via a vontade de sentido como a motivação humana fundamental."
+    },
+    {
+      "id": "psicologia-clinica-18",
+      "topico": "humanistas",
+      "nivel": "conceitual",
+      "pergunta": "Na terapia sistêmica familiar, o membro que apresenta o sintoma é muitas vezes chamado de:",
+      "opcoes": [
+        "Protagonista do psicodrama",
+        "Paciente identificado, que expressa uma disfunção do sistema",
+        "Ego auxiliar",
+        "Objeto transicional"
+      ],
+      "correta": 1,
+      "explicacao": "O sintoma é compreendido em sua função dentro das relações familiares."
+    },
+    {
+      "id": "psicologia-clinica-19",
+      "topico": "humanistas",
+      "nivel": "aplicacao",
+      "pergunta": "Um terapeuta pede que a paciente fale com a mãe falecida imaginando-a sentada numa cadeira à sua frente. A técnica e a abordagem são:",
+      "opcoes": [
+        "Registro de pensamentos, da TCC",
+        "Associação livre, da psicanálise",
+        "Cadeira vazia, da Gestalt-terapia",
+        "Economia de fichas, da análise do comportamento"
+      ],
+      "correta": 2,
+      "explicacao": "A cadeira vazia ajuda a fechar situações inacabadas no aqui e agora."
+    },
+    {
+      "id": "psicologia-clinica-20",
+      "topico": "humanistas",
+      "nivel": "analise",
+      "pergunta": "Por que a terapia sistêmica fala em causalidade circular, e não linear?",
+      "opcoes": [
+        "Porque sempre há um único culpado pelo problema",
+        "Porque os sintomas surgem sem relação com a família",
+        "Porque o terapeuta atende só um membro",
+        "Porque os comportamentos dos membros se influenciam mutuamente, mantendo padrões em que cada um é causa e efeito"
+      ],
+      "correta": 3,
+      "explicacao": "Mudar a interação, e não apenas o indivíduo, pode alterar o padrão que mantém o sintoma."
+    },
+    {
+      "id": "psicologia-clinica-21",
+      "topico": "demandas",
+      "nivel": "conceitual",
+      "pergunta": "Sobre perguntar diretamente a um paciente se ele pensa em suicídio, é correto afirmar:",
+      "opcoes": [
+        "Não aumenta o risco e é essencial para avaliá-lo",
+        "Sempre induz a ideia suicida",
+        "É proibido pelo Código de Ética",
+        "Só pode ser feito por psiquiatras"
+      ],
+      "correta": 0,
+      "explicacao": "A pergunta direta e acolhedora permite avaliar o risco e muitas vezes traz alívio ao paciente."
+    },
+    {
+      "id": "psicologia-clinica-22",
+      "topico": "demandas",
+      "nivel": "conceitual",
+      "pergunta": "A exposição interoceptiva, usada no tratamento do transtorno de pânico, consiste em:",
+      "opcoes": [
+        "Interpretar os sonhos do paciente",
+        "Provocar de forma controlada as sensações corporais temidas, como taquicardia e falta de ar",
+        "Evitar qualquer sensação física",
+        "Usar apenas medicamentos"
+      ],
+      "correta": 1,
+      "explicacao": "Ao perceber que as sensações não são perigosas, o paciente reduz o medo do próprio corpo."
+    },
+    {
+      "id": "psicologia-clinica-23",
+      "topico": "demandas",
+      "nivel": "conceitual",
+      "pergunta": "Os primeiros cuidados psicológicos recomendados pela OMS baseiam-se nos princípios de:",
+      "opcoes": [
+        "Diagnosticar, medicar e internar",
+        "Interpretar, confrontar e encerrar",
+        "Observar, escutar e conectar",
+        "Testar, pontuar e laudar"
+      ],
+      "correta": 2,
+      "explicacao": "O foco é segurança, acolhimento e ligação da pessoa às redes de apoio."
+    },
+    {
+      "id": "psicologia-clinica-24",
+      "topico": "demandas",
+      "nivel": "aplicacao",
+      "pergunta": "Um paciente relata ideação suicida com plano definido e acesso a um meio letal em casa. Qual conduta é a mais adequada?",
+      "opcoes": [
+        "Manter sigilo absoluto e aguardar a próxima sessão",
+        "Encerrar o atendimento por falta de competência",
+        "Ignorar, pois quem fala não faz",
+        "Avaliar o risco como alto, construir um plano de segurança, restringir o acesso ao meio e acionar a rede de apoio e emergência"
+      ],
+      "correta": 3,
+      "explicacao": "Plano e acesso a meios indicam risco elevado, exigindo ação imediata de proteção."
+    },
+    {
+      "id": "psicologia-clinica-25",
+      "topico": "demandas",
+      "nivel": "analise",
+      "pergunta": "Por que a crise é vista como momento de risco e também de oportunidade?",
+      "opcoes": [
+        "Porque desorganiza os recursos habituais, mas abre espaço para novas formas de enfrentamento e mudança",
+        "Porque sempre leva a um transtorno crônico",
+        "Porque não exige intervenção",
+        "Porque dura a vida inteira"
+      ],
+      "correta": 0,
+      "explicacao": "Intervenções rápidas na crise podem fortalecer a pessoa e prevenir agravamentos."
+    },
+    {
+      "id": "psicologia-clinica-26",
+      "topico": "pesquisa",
+      "nivel": "conceitual",
+      "pergunta": "Segundo a APA, a prática psicológica baseada em evidências integra:",
+      "opcoes": [
+        "Apenas os resultados de ensaios clínicos",
+        "A melhor evidência de pesquisa, a expertise clínica e as características e preferências do paciente",
+        "Somente a intuição do terapeuta",
+        "As normas do plano de saúde"
+      ],
+      "correta": 1,
+      "explicacao": "A definição evita tanto a aplicação mecânica de manuais quanto a prática sem base científica."
+    },
+    {
+      "id": "psicologia-clinica-27",
+      "topico": "pesquisa",
+      "nivel": "conceitual",
+      "pergunta": "O chamado veredito do pássaro Dodô refere-se à constatação de que:",
+      "opcoes": [
+        "Apenas a psicanálise é eficaz",
+        "Nenhuma psicoterapia funciona",
+        "Diferentes psicoterapias legítimas tendem a apresentar resultados médios semelhantes",
+        "Medicamentos são sempre superiores à psicoterapia"
+      ],
+      "correta": 2,
+      "explicacao": "O achado reforça a importância dos fatores comuns, embora haja exceções para alguns transtornos."
+    },
+    {
+      "id": "psicologia-clinica-28",
+      "topico": "pesquisa",
+      "nivel": "conceitual",
+      "pergunta": "A Lei 10.216/2001, marco da reforma psiquiátrica, estabelece que a internação:",
+      "opcoes": [
+        "Deve ser a primeira opção de tratamento",
+        "É obrigatória para todo diagnóstico psiquiátrico",
+        "Deve ocorrer apenas em manicômios",
+        "Só é indicada quando os recursos extra-hospitalares se mostrarem insuficientes"
+      ],
+      "correta": 3,
+      "explicacao": "A lei prioriza o cuidado em liberdade e em serviços comunitários, como os CAPS."
+    },
+    {
+      "id": "psicologia-clinica-29",
+      "topico": "pesquisa",
+      "nivel": "aplicacao",
+      "pergunta": "Um psicólogo quer usar um inventário de depressão como teste psicológico na avaliação. O que ele deve verificar antes?",
+      "opcoes": [
+        "Se o instrumento tem parecer favorável no SATEPSI",
+        "Se o instrumento está disponível na internet",
+        "Se o paciente gosta de questionários",
+        "Se o teste foi criado no Brasil, exclusivamente"
+      ],
+      "correta": 0,
+      "explicacao": "O Conselho Federal de Psicologia só permite o uso de testes com parecer favorável no sistema."
+    },
+    {
+      "id": "psicologia-clinica-30",
+      "topico": "pesquisa",
+      "nivel": "analise",
+      "pergunta": "Por que o diagnóstico pelo DSM não substitui a formulação de caso na clínica?",
+      "opcoes": [
+        "Porque o DSM é proibido para psicólogos",
+        "Porque o diagnóstico descreve sintomas, enquanto a formulação explica como o problema surgiu e se mantém naquela pessoa, orientando a intervenção",
+        "Porque a formulação dispensa qualquer avaliação",
+        "Porque todos os pacientes com o mesmo diagnóstico são iguais"
+      ],
+      "correta": 1,
+      "explicacao": "Duas pessoas com o mesmo diagnóstico podem ter histórias e mecanismos de manutenção muito diferentes."
+    }
+  ]
+}

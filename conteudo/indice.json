@@ -4651,6 +4651,89 @@
       ]
     },
     {
+      "id": "psicofarmacologia",
+      "nome": "Psicofarmacologia",
+      "apelidos": [
+        "Psicofarmacologia I",
+        "Psicofarmacologia Clínica",
+        "Neuropsicofarmacologia",
+        "Psicofármacos",
+        "Farmacologia dos Psicofármacos",
+        "Psicofarmacologia e Dependência Química"
+      ],
+      "area": "Psicologia",
+      "topicos": [
+        {
+          "id": "bases",
+          "nome": "Bases da psicofarmacologia"
+        },
+        {
+          "id": "antidepressivos",
+          "nome": "Antidepressivos"
+        },
+        {
+          "id": "ansioliticos",
+          "nome": "Ansiolíticos e hipnóticos"
+        },
+        {
+          "id": "antipsicoticos",
+          "nome": "Antipsicóticos"
+        },
+        {
+          "id": "estabilizadores",
+          "nome": "Estabilizadores de humor e outros fármacos"
+        },
+        {
+          "id": "drogas",
+          "nome": "Substâncias psicoativas e cuidado integrado"
+        }
+      ]
+    },
+    {
+      "id": "psicologia-clinica",
+      "nome": "Psicologia Clínica e Psicoterapias",
+      "apelidos": [
+        "Psicologia Clínica",
+        "Psicologia Clínica I",
+        "Psicologia Clínica II",
+        "Psicoterapias",
+        "Teorias e Técnicas Psicoterápicas",
+        "Técnicas Psicoterápicas",
+        "Teorias e Sistemas Psicoterápicos",
+        "Abordagens Psicoterápicas",
+        "Clínica Psicológica",
+        "Psicoterapia",
+        "Fundamentos da Clínica Psicológica"
+      ],
+      "area": "Psicologia",
+      "topicos": [
+        {
+          "id": "fundamentos",
+          "nome": "Psicologia clínica: campo e processo"
+        },
+        {
+          "id": "psicanalise",
+          "nome": "Abordagem psicanalítica e psicodinâmica"
+        },
+        {
+          "id": "tcc",
+          "nome": "Abordagem comportamental e cognitivo-comportamental"
+        },
+        {
+          "id": "humanistas",
+          "nome": "Abordagens humanistas, existenciais e sistêmicas"
+        },
+        {
+          "id": "demandas",
+          "nome": "Demandas clínicas frequentes e intervenção em crise"
+        },
+        {
+          "id": "pesquisa",
+          "nome": "Eficácia, diagnóstico e práticas baseadas em evidências"
+        }
+      ]
+    },
+    {
       "id": "psicologia-desenvolvimento",
       "nome": "Psicologia do Desenvolvimento",
       "apelidos": [
