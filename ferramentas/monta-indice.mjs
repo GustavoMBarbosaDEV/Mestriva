@@ -1991,6 +1991,35 @@ export const EXTRA = {
       "Produção Enxuta",
       "Administração da Produção e Logística"
     ]
+  },
+  "contabilidade-societaria": {
+    "area": "Negócios",
+    "apelidos": [
+      "Contabilidade Societária",
+      "Contabilidade Societária I",
+      "Contabilidade Societária II",
+      "Contabilidade Avançada",
+      "Contabilidade Avançada I",
+      "Contabilidade Avançada II",
+      "Contabilidade Financeira Avançada",
+      "Consolidação das Demonstrações Contábeis",
+      "Combinação de Negócios",
+      "Contabilidade Societária e Avançada",
+      "Tópicos Avançados de Contabilidade"
+    ]
+  },
+  "teoria-contabilidade": {
+    "area": "Negócios",
+    "apelidos": [
+      "Teoria da Contabilidade",
+      "Teoria Contábil",
+      "Teoria da Contabilidade I",
+      "Teoria da Contabilidade II",
+      "Teoria Avançada da Contabilidade",
+      "Estrutura Conceitual da Contabilidade",
+      "Teoria e Estrutura Conceitual Contábil",
+      "Fundamentos da Teoria Contábil"
+    ]
   }
 };
 

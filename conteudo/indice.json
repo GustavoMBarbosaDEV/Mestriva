@@ -1286,6 +1286,49 @@
       ]
     },
     {
+      "id": "contabilidade-societaria",
+      "nome": "Contabilidade Societária e Avançada",
+      "apelidos": [
+        "Contabilidade Societária",
+        "Contabilidade Societária I",
+        "Contabilidade Societária II",
+        "Contabilidade Avançada",
+        "Contabilidade Avançada I",
+        "Contabilidade Avançada II",
+        "Contabilidade Financeira Avançada",
+        "Consolidação das Demonstrações Contábeis",
+        "Combinação de Negócios",
+        "Tópicos Avançados de Contabilidade"
+      ],
+      "area": "Negócios",
+      "topicos": [
+        {
+          "id": "investimentos",
+          "nome": "Investimentos em outras sociedades"
+        },
+        {
+          "id": "consolidacao",
+          "nome": "Demonstrações consolidadas"
+        },
+        {
+          "id": "combinacao",
+          "nome": "Combinação de negócios"
+        },
+        {
+          "id": "reorganizacoes",
+          "nome": "Reorganizações societárias"
+        },
+        {
+          "id": "demonstracoes",
+          "nome": "DFC, DVA e outras demonstrações"
+        },
+        {
+          "id": "normas",
+          "nome": "Arrendamentos, impairment e tributos diferidos"
+        }
+      ]
+    },
+    {
       "id": "contabilidade-tributaria",
       "nome": "Contabilidade Tributária",
       "apelidos": [
@@ -5327,6 +5370,46 @@
         {
           "id": "contemporanea",
           "nome": "Temas contemporâneos e pensamento social brasileiro"
+        }
+      ]
+    },
+    {
+      "id": "teoria-contabilidade",
+      "nome": "Teoria da Contabilidade",
+      "apelidos": [
+        "Teoria Contábil",
+        "Teoria da Contabilidade I",
+        "Teoria da Contabilidade II",
+        "Teoria Avançada da Contabilidade",
+        "Estrutura Conceitual da Contabilidade",
+        "Teoria e Estrutura Conceitual Contábil",
+        "Fundamentos da Teoria Contábil"
+      ],
+      "area": "Negócios",
+      "topicos": [
+        {
+          "id": "evolucao",
+          "nome": "Evolução e escolas do pensamento contábil"
+        },
+        {
+          "id": "estrutura",
+          "nome": "Estrutura conceitual: objetivo e características"
+        },
+        {
+          "id": "elementos",
+          "nome": "Elementos das demonstrações"
+        },
+        {
+          "id": "mensuracao",
+          "nome": "Bases de mensuração"
+        },
+        {
+          "id": "receitas",
+          "nome": "Reconhecimento de receita e resultado"
+        },
+        {
+          "id": "normatizacao",
+          "nome": "Normatização e convergência"
         }
       ]
     },

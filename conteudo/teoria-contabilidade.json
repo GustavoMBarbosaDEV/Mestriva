@@ -1,0 +1,465 @@
+{
+  "id": "teoria-contabilidade",
+  "nome": "Teoria da Contabilidade",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "evolucao",
+      "nome": "Evolução e escolas do pensamento contábil",
+      "resumo": "### Origens\n- Registros contábeis existem há milhares de anos (inventários na Mesopotâmia).\n- **Luca Pacioli** publicou em **1494** (Veneza) a *Summa de Arithmetica*, com o tratado que divulgou o **método das partidas dobradas**: a todo débito corresponde um crédito de igual valor.\n\n### Escola europeia (italiana)\n- Predominou até o início do século XX.\n- **Contismo** (teoria das contas), **personalismo** (contas como pessoas com direitos e obrigações), **controlismo** (contabilidade como controle) e **patrimonialismo** (Vincenzo **Masi**: o **patrimônio** é o objeto da contabilidade).\n- Forte ênfase **teórica**, jurídica e de controle.\n\n### Escola norte-americana\n- Ganha força após a crise de **1929** e a criação da **SEC** (1934).\n- Foco no **usuário** da informação, especialmente o **investidor**; ênfase **prática**, no mercado de capitais e na **auditoria**.\n- Instituições: **AICPA**, **FASB** (1973), normas **US GAAP**.\n\n### Brasil\n- Influência italiana até os anos 1960; depois norte-americana (Lei **6.404/1976**, influência da **FEA-USP**).\n- **Convergência** às normas internacionais (**IFRS** do **IASB**): criação do **CPC** (Comitê de Pronunciamentos Contábeis) em **2005** e **Lei 11.638/2007**.\n\n### Abordagens da teoria\n- **Normativa**: diz **como a contabilidade deveria ser** (prescreve práticas ideais).\n- **Positiva** (Watts e Zimmerman, Escola de Rochester): busca **explicar e prever** a prática contábil observada, com base empírica; usa a **teoria da agência** e incentivos dos gestores.\n- **Hipótese dos mercados eficientes** (Fama): preços refletem a informação disponível; estudos de Ball e Brown (1968) mostraram que lucros contábeis têm **conteúdo informacional**.\n\n### Teoria da agência\nConflito entre **principal** (acionista) e **agente** (gestor), com **assimetria informacional**. A contabilidade e a auditoria reduzem os **custos de agência** (monitoramento).",
+      "revisao": "**Lembre:** Pacioli (1494) divulgou as partidas dobradas. Escola italiana: patrimônio como objeto, foco teórico; norte-americana: usuário e investidor, foco prático. Brasil converge ao IFRS (CPC 2005, Lei 11.638/2007). Teoria positiva explica e prevê; normativa prescreve."
+    },
+    {
+      "id": "estrutura",
+      "nome": "Estrutura conceitual: objetivo e características",
+      "resumo": "### Estrutura Conceitual (CPC 00 R2)\n- **Não é norma**: não se sobrepõe aos pronunciamentos; orienta o desenvolvimento de normas e ajuda a resolver casos sem norma específica.\n- **Objetivo** do relatório financeiro de propósito geral: fornecer informações **úteis** a **investidores, credores por empréstimo e outros credores**, existentes e potenciais, para tomarem **decisões** sobre fornecer recursos à entidade (inclui avaliar a **gestão**, a *stewardship*).\n- **Premissa subjacente**: **continuidade operacional** (a entidade vai continuar operando no futuro previsível).\n- Base no **regime de competência**.\n\n### Características qualitativas\n**Fundamentais** (sem elas, a informação não é útil):\n- **Relevância**: capaz de fazer **diferença nas decisões**; tem **valor preditivo** e/ou **confirmatório**. Inclui a **materialidade** (omissão ou distorção que influenciaria as decisões).\n- **Representação fidedigna**: retrata a **essência** do fenômeno; deve ser **completa**, **neutra** e **livre de erro**. A **prudência** (cautela em julgamentos sob incerteza) apoia a neutralidade.\n\n**De melhoria** (aumentam a utilidade):\n- **Comparabilidade** (entre entidades e ao longo do tempo);\n- **Verificabilidade** (observadores independentes chegariam a consenso);\n- **Tempestividade** (disponível a tempo de influenciar decisões);\n- **Compreensibilidade** (classificada e apresentada com clareza, para usuários com conhecimento razoável).\n\n### Restrição\n**Custo**: o benefício da informação deve justificar o custo de produzi-la.\n\n### Essência sobre a forma\nA representação fidedigna exige mostrar a **substância econômica**, não só a forma jurídica (por exemplo, o arrendamento que transfere o direito de uso).\n\n### Entidade que reporta\nPode ser uma entidade, parte dela ou mais de uma (demonstrações **consolidadas**, **combinadas**).",
+      "revisao": "**Lembre:** objetivo: informação útil a investidores e credores para decidir. Fundamentais: relevância (com materialidade) e representação fidedigna (completa, neutra, livre de erro). Melhoria: comparabilidade, verificabilidade, tempestividade e compreensibilidade. Restrição: custo."
+    },
+    {
+      "id": "elementos",
+      "nome": "Elementos das demonstrações",
+      "resumo": "### Definições (CPC 00 R2)\n- **Ativo**: **recurso econômico presente** **controlado** pela entidade como resultado de **eventos passados**.\n- **Recurso econômico**: **direito** que tem o **potencial de produzir benefícios econômicos** (não precisa ser certo nem provável).\n- **Passivo**: **obrigação presente** da entidade de **transferir um recurso econômico** como resultado de **eventos passados**. A entidade **não tem capacidade prática de evitar** a transferência.\n- **Patrimônio líquido**: **participação residual** nos ativos após deduzir todos os passivos.\n- **Receitas**: **aumentos** nos ativos ou **reduções** nos passivos que resultam em **aumento do PL**, exceto os referentes a **contribuições dos sócios**.\n- **Despesas**: **reduções** nos ativos ou **aumentos** nos passivos que resultam em **redução do PL**, exceto as **distribuições aos sócios**.\n\n### Reconhecimento\nIncluir um item que atenda à definição de elemento no balanço ou no resultado quando isso fornecer informação **relevante** e **representação fidedigna**. Incertezas de existência ou baixa probabilidade de fluxos podem impedir o reconhecimento.\n\n### Desreconhecimento (baixa)\nRetirada do item quando deixa de atender à definição (perda do controle do ativo; extinção da obrigação).\n\n### Teorias do patrimônio líquido\n| Teoria | Ideia |\n|---|---|\n| **Do proprietário** | A entidade pertence aos donos: Ativo − Passivo = PL; lucro é aumento da riqueza do proprietário |\n| **Da entidade** | A entidade é separada dos donos: Ativo = Passivo + PL (todos são fontes de recursos); juros e dividendos são distribuições |\n| **Dos fundos** | Foco em grupos de ativos com finalidade específica (setor público, fundações) |\n| Outras | Do comandante, do empreendimento, residual |\n\n### Princípio da entidade\nO patrimônio da entidade **não se confunde** com o dos sócios (Resolução CFC 750/1993, hoje revogada, mas o conceito permanece na Estrutura Conceitual).",
+      "revisao": "**Lembre:** ativo = recurso econômico presente controlado, de evento passado (recurso = direito com potencial de benefícios). Passivo = obrigação presente de transferir recurso, sem capacidade prática de evitar. Receita e despesa excluem transações com sócios. Teorias: proprietário, entidade e fundos."
+    },
+    {
+      "id": "mensuracao",
+      "nome": "Bases de mensuração",
+      "resumo": "### Custo histórico\n- Valor da **transação** que originou o ativo ou passivo (preço pago mais custos de transação).\n- Atualizado por depreciação, amortização, impairment, juros.\n- Vantagens: **objetividade** e **verificabilidade**. Limite: pode perder **relevância** com o tempo (inflação, mudanças de preços).\n\n### Valor atual\n1. **Valor justo** (CPC 46): preço que seria **recebido pela venda** de um ativo ou **pago pela transferência** de um passivo em transação **não forçada** entre **participantes do mercado** na data de mensuração. É um valor de **saída**, baseado no mercado.\n2. **Valor em uso** (ativos) e **valor de cumprimento** (passivos): valor presente dos fluxos de caixa **específicos da entidade**.\n3. **Custo corrente**: custo de um ativo **equivalente** na data de mensuração (valor de **entrada**).\n\n### Hierarquia do valor justo (CPC 46)\n| Nível | Dados |\n|---|---|\n| **Nível 1** | Preços **cotados** em mercados **ativos** para ativos idênticos |\n| **Nível 2** | Dados **observáveis**, direta ou indiretamente (preços de ativos semelhantes, taxas de juros) |\n| **Nível 3** | Dados **não observáveis** (premissas da própria entidade) |\nTécnicas: abordagem de **mercado**, de **custo** e de **receita** (fluxo de caixa descontado).\n\n### Valores de entrada x de saída\n- **Entrada**: custo histórico, custo corrente (reposição).\n- **Saída**: valor de realização, valor justo, valor presente dos fluxos futuros, valor de liquidação.\n\n### Capital e manutenção do capital\n- **Capital financeiro**: lucro existe se o capital monetário (nominal ou em poder de compra constante) aumentar.\n- **Capital físico**: lucro só existe se a **capacidade produtiva** aumentar.\n\n### Correção monetária\nNo Brasil, a correção monetária do balanço foi extinta em **1995** (Lei 9.249). Em economias **hiperinflacionárias** (inflação acumulada de cerca de 100% em três anos), aplica-se o **CPC 42**.",
+      "revisao": "**Lembre:** custo histórico é objetivo, mas pode perder relevância. Valor justo = preço de saída em transação não forçada entre participantes de mercado. Hierarquia: nível 1 (cotado, ativo), nível 2 (observável), nível 3 (não observável). Correção monetária extinta em 1995."
+    },
+    {
+      "id": "receitas",
+      "nome": "Reconhecimento de receita e resultado",
+      "resumo": "### CPC 47 (IFRS 15) — receita de contrato com cliente\nModelo de **cinco etapas**:\n1. **Identificar o contrato** com o cliente.\n2. **Identificar as obrigações de desempenho** (promessas de entregar bens ou serviços distintos).\n3. **Determinar o preço** da transação (inclusive contraprestação variável, componente de financiamento).\n4. **Alocar o preço** às obrigações de desempenho (com base no preço de venda individual).\n5. **Reconhecer a receita** quando (ou à medida que) a obrigação for **satisfeita**, isto é, quando o **controle** do bem ou serviço é **transferido** ao cliente.\n- Reconhecimento **em um momento** (venda de mercadoria) ou **ao longo do tempo** (serviços contínuos, contratos de construção com critérios atendidos).\n\n### Regime de competência\nReceitas e despesas são reconhecidas no período em que **ocorrem** (fato gerador econômico), **independentemente** do recebimento ou pagamento.\n\n### Confrontação (*matching*)\nDespesas são reconhecidas no mesmo período das receitas a que se relacionam (custo da mercadoria vendida junto com a venda). Na Estrutura Conceitual atual, a confrontação é **consequência** da definição de ativos e passivos, e não um princípio que autorize ativar gastos sem benefício futuro.\n\n### Conceitos de lucro\n- **Lucro contábil** (abordagem de **transações**): receitas − despesas.\n- **Lucro econômico** (Hicks): quanto se pode consumir mantendo a **riqueza** do início; abordagem de **variação patrimonial**.\n- **Resultado abrangente**: lucro líquido + **outros resultados abrangentes** (ganhos e perdas que vão ao PL sem passar pelo resultado, como ajustes de conversão e certos ajustes a valor justo).\n\n### Ganhos e perdas\nGanhos e perdas são aumentos ou reduções do PL fora da atividade principal (venda de imobilizado, perdas com desastres). Também são receitas e despesas pela definição ampla.\n\n### Gerenciamento de resultados\nUso de escolhas contábeis e de decisões operacionais para atingir metas de lucro (alisamento, *big bath*). A teoria positiva estuda seus incentivos; normas e auditoria buscam limitar distorções.",
+      "revisao": "**Lembre:** CPC 47: contrato, obrigações de desempenho, preço, alocação e reconhecimento quando o controle passa ao cliente. Competência independe de caixa. Lucro contábil (transações) x econômico (variação de riqueza). Resultado abrangente = lucro + outros resultados abrangentes."
+    },
+    {
+      "id": "normatizacao",
+      "nome": "Normatização e convergência",
+      "resumo": "### Órgãos internacionais\n- **IASB** (*International Accounting Standards Board*), sucessor do IASC desde 2001: emite as **IFRS**; sediado em Londres, sob a **IFRS Foundation**.\n- **ISSB** (2021): normas de divulgação de **sustentabilidade** (IFRS S1 e S2).\n- **FASB**: normas dos EUA (**US GAAP**).\n- **IFAC**: normas de auditoria (ISA), ética e setor público (**IPSAS**).\n\n### Brasil\n- **CPC** (2005): emite pronunciamentos convergentes com as IFRS; não tem poder de impor, por isso os pronunciamentos são **aprovados** por órgãos reguladores: **CVM** (companhias abertas), **CFC** (via NBC TG, para todas as entidades), **Bacen** (parcialmente), **Susep**, **ANS**, **Aneel**.\n- **Lei 11.638/2007** e **Lei 11.941/2009**: alteraram a Lei 6.404 para permitir a convergência (fim da DOAR, criação da DFC e da DVA, intangível, ajuste a valor presente, ajustes de avaliação patrimonial).\n- **CPC PME** (NBC TG 1000): versão simplificada para **pequenas e médias empresas**; **ITG 1000** para micro e pequenas.\n- **Normas para o setor público**: NBC TSP (convergentes com as IPSAS).\n\n### Características da convergência\n- Normas **baseadas em princípios** (mais julgamento) x **baseadas em regras** (mais detalhadas, modelo americano tradicional).\n- **Primazia da essência sobre a forma**.\n- Separação entre **contabilidade societária** e **fiscal** (neutralidade tributária: Lei 12.973/2014 extinguiu o RTT).\n\n### Ética e profissão\n- **Código de Ética Profissional do Contador** (NBC PG 01).\n- **CFC** e **CRCs**: registro e fiscalização da profissão; **Exame de Suficiência** obrigatório para registro.\n- **Educação profissional continuada** para auditores e outros profissionais.\n\n### Contabilidade e sustentabilidade\nRelatórios integrados (**<IR>**), **GRI** e, no Brasil, a **Resolução CVM 193/2023**, que trata dos relatórios de sustentabilidade das companhias abertas com base nas normas do ISSB.",
+      "revisao": "**Lembre:** IASB emite as IFRS; o CPC (2005) emite pronunciamentos convergentes, que valem quando aprovados por CVM, CFC e outros reguladores. Leis 11.638/2007 e 11.941/2009 abriram a convergência. Normas baseadas em princípios exigem julgamento. ISSB: sustentabilidade."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "teoria-contabilidade-1",
+      "topico": "evolucao",
+      "nivel": "conceitual",
+      "pergunta": "Luca Pacioli é reconhecido por ter divulgado, em 1494:",
+      "opcoes": [
+        "O método das partidas dobradas",
+        "As normas internacionais IFRS",
+        "A Demonstração de Fluxos de Caixa",
+        "A teoria da agência"
+      ],
+      "correta": 0,
+      "explicacao": "A Summa de Pacioli sistematizou o registro em que todo débito tem um crédito correspondente."
+    },
+    {
+      "id": "teoria-contabilidade-2",
+      "topico": "evolucao",
+      "nivel": "conceitual",
+      "pergunta": "A abordagem positiva da teoria contábil, associada a Watts e Zimmerman, busca:",
+      "opcoes": [
+        "Prescrever como a contabilidade deveria ser",
+        "Explicar e prever a prática contábil com base em evidências empíricas",
+        "Eliminar as partidas dobradas",
+        "Substituir a auditoria pela fiscalização"
+      ],
+      "correta": 1,
+      "explicacao": "A teoria positiva estuda por que gestores escolhem determinadas práticas, a partir de incentivos."
+    },
+    {
+      "id": "teoria-contabilidade-3",
+      "topico": "evolucao",
+      "nivel": "conceitual",
+      "pergunta": "Na escola norte-americana, o foco principal da contabilidade está:",
+      "opcoes": [
+        "Na contabilidade como ramo do direito",
+        "Apenas no controle fiscal do Estado",
+        "No usuário da informação, especialmente o investidor",
+        "Na escrituração manual dos livros"
+      ],
+      "correta": 2,
+      "explicacao": "Após 1929, a ênfase passou a ser informação útil para o mercado de capitais."
+    },
+    {
+      "id": "teoria-contabilidade-4",
+      "topico": "evolucao",
+      "nivel": "aplicacao",
+      "pergunta": "Um estudo investiga se empresas próximas de violar cláusulas de empréstimos escolhem métodos contábeis que aumentam o lucro. Essa pesquisa segue a abordagem:",
+      "opcoes": [
+        "Normativa",
+        "Personalista",
+        "Contista",
+        "Positiva"
+      ],
+      "correta": 3,
+      "explicacao": "Explicar escolhas contábeis por incentivos contratuais é típico da teoria positiva."
+    },
+    {
+      "id": "teoria-contabilidade-5",
+      "topico": "evolucao",
+      "nivel": "analise",
+      "pergunta": "Por que a teoria da agência ajuda a explicar a demanda por demonstrações auditadas?",
+      "opcoes": [
+        "Porque os acionistas não observam diretamente os gestores e precisam de informação confiável para monitorá-los",
+        "Porque gestores e acionistas sempre têm os mesmos interesses",
+        "Porque a auditoria aumenta a assimetria de informação",
+        "Porque a lei proíbe que acionistas leiam relatórios"
+      ],
+      "correta": 0,
+      "explicacao": "A informação contábil auditada reduz a assimetria e os custos de monitoramento entre principal e agente."
+    },
+    {
+      "id": "teoria-contabilidade-6",
+      "topico": "estrutura",
+      "nivel": "conceitual",
+      "pergunta": "Segundo o CPC 00 (R2), as características qualitativas fundamentais são:",
+      "opcoes": [
+        "Comparabilidade e tempestividade",
+        "Relevância e representação fidedigna",
+        "Verificabilidade e compreensibilidade",
+        "Prudência e conservadorismo"
+      ],
+      "correta": 1,
+      "explicacao": "Sem relevância e fidedignidade a informação não é útil; as demais apenas a melhoram."
+    },
+    {
+      "id": "teoria-contabilidade-7",
+      "topico": "estrutura",
+      "nivel": "conceitual",
+      "pergunta": "A informação que permite a observadores independentes chegarem a um consenso sobre sua representação possui a característica de:",
+      "opcoes": [
+        "Tempestividade",
+        "Materialidade",
+        "Verificabilidade",
+        "Continuidade"
+      ],
+      "correta": 2,
+      "explicacao": "A verificabilidade ajuda a assegurar que a informação representa fielmente o fenômeno."
+    },
+    {
+      "id": "teoria-contabilidade-8",
+      "topico": "estrutura",
+      "nivel": "conceitual",
+      "pergunta": "A premissa subjacente das demonstrações contábeis, segundo a Estrutura Conceitual, é a:",
+      "opcoes": [
+        "Liquidação imediata da entidade",
+        "Moeda constante",
+        "Mensuração pelo valor de saída",
+        "Continuidade operacional"
+      ],
+      "correta": 3,
+      "explicacao": "Supõe-se que a entidade continuará operando no futuro previsível, salvo intenção ou necessidade de liquidar."
+    },
+    {
+      "id": "teoria-contabilidade-9",
+      "topico": "estrutura",
+      "nivel": "aplicacao",
+      "pergunta": "Uma empresa publica as demonstrações um ano e meio após o fim do exercício. Qual característica foi mais prejudicada?",
+      "opcoes": [
+        "Tempestividade",
+        "Verificabilidade",
+        "Neutralidade",
+        "Comparabilidade entre empresas"
+      ],
+      "correta": 0,
+      "explicacao": "Informação atrasada perde capacidade de influenciar decisões, mesmo que correta."
+    },
+    {
+      "id": "teoria-contabilidade-10",
+      "topico": "estrutura",
+      "nivel": "analise",
+      "pergunta": "Por que a materialidade é tratada como aspecto da relevância e não como limite numérico fixo?",
+      "opcoes": [
+        "Porque a norma fixa 5% do lucro para todas as empresas",
+        "Porque depende da natureza e da magnitude do item no contexto de cada entidade",
+        "Porque só se aplica a empresas pequenas",
+        "Porque elimina a necessidade de julgamento"
+      ],
+      "correta": 1,
+      "explicacao": "O que é material para uma entidade pode não ser para outra, por isso exige julgamento."
+    },
+    {
+      "id": "teoria-contabilidade-11",
+      "topico": "elementos",
+      "nivel": "conceitual",
+      "pergunta": "Na Estrutura Conceitual revisada, ativo é definido como:",
+      "opcoes": [
+        "Bem de propriedade jurídica que certamente gerará caixa",
+        "Qualquer gasto realizado pela empresa",
+        "Recurso econômico presente controlado pela entidade como resultado de eventos passados",
+        "Direito garantido em contrato de longo prazo apenas"
+      ],
+      "correta": 2,
+      "explicacao": "A definição revisada foca o direito com potencial de gerar benefícios, sem exigir probabilidade."
+    },
+    {
+      "id": "teoria-contabilidade-12",
+      "topico": "elementos",
+      "nivel": "conceitual",
+      "pergunta": "Aumentos no patrimônio líquido decorrentes de aportes de capital dos sócios são:",
+      "opcoes": [
+        "Classificados como receita operacional",
+        "Registrados como passivo",
+        "Tratados como ganho no resultado",
+        "Excluídos da definição de receita"
+      ],
+      "correta": 3,
+      "explicacao": "Receitas excluem contribuições dos detentores de direitos sobre o patrimônio."
+    },
+    {
+      "id": "teoria-contabilidade-13",
+      "topico": "elementos",
+      "nivel": "conceitual",
+      "pergunta": "A teoria que considera a entidade separada dos donos e vê passivos e PL como fontes de recursos é a teoria:",
+      "opcoes": [
+        "Da entidade",
+        "Do proprietário",
+        "Dos fundos",
+        "Personalista"
+      ],
+      "correta": 0,
+      "explicacao": "Na teoria da entidade a equação é Ativo = Passivo + PL, todos financiadores da entidade."
+    },
+    {
+      "id": "teoria-contabilidade-14",
+      "topico": "elementos",
+      "nivel": "aplicacao",
+      "pergunta": "Uma empresa assinou contrato para comprar uma máquina que só será entregue e paga no próximo ano. Hoje, ela deve reconhecer um passivo pelo preço total?",
+      "opcoes": [
+        "Sim, porque todo contrato gera passivo imediato",
+        "Não, porque ainda não há obrigação presente decorrente de evento passado, apenas um contrato a executar",
+        "Sim, e também um ativo pelo dobro do valor",
+        "Não, porque passivos só surgem com pagamento"
+      ],
+      "correta": 1,
+      "explicacao": "Contratos ainda não executados por nenhuma das partes, em regra, não geram reconhecimento."
+    },
+    {
+      "id": "teoria-contabilidade-15",
+      "topico": "elementos",
+      "nivel": "analise",
+      "pergunta": "Por que a definição de ativo enfatiza controle e não propriedade jurídica?",
+      "opcoes": [
+        "Porque a propriedade jurídica é irrelevante para qualquer bem",
+        "Porque bens próprios não são ativos",
+        "Porque a essência econômica importa: a entidade pode controlar benefícios de um recurso sem ser a dona legal",
+        "Porque o controle só existe em empresas públicas"
+      ],
+      "correta": 2,
+      "explicacao": "O direito de uso de um bem arrendado é ativo do arrendatário, embora o bem pertença ao arrendador."
+    },
+    {
+      "id": "teoria-contabilidade-16",
+      "topico": "mensuracao",
+      "nivel": "conceitual",
+      "pergunta": "Segundo o CPC 46, valor justo é:",
+      "opcoes": [
+        "O custo pago na aquisição do ativo",
+        "O valor presente dos fluxos específicos da entidade",
+        "O valor de liquidação forçada",
+        "O preço que seria recebido pela venda de um ativo em transação não forçada entre participantes do mercado"
+      ],
+      "correta": 3,
+      "explicacao": "O valor justo é um preço de saída baseado no mercado, e não específico da entidade."
+    },
+    {
+      "id": "teoria-contabilidade-17",
+      "topico": "mensuracao",
+      "nivel": "conceitual",
+      "pergunta": "Na hierarquia do valor justo, dados não observáveis, baseados em premissas da própria entidade, pertencem ao:",
+      "opcoes": [
+        "Nível 3",
+        "Nível 1",
+        "Nível 2",
+        "Nível 0"
+      ],
+      "correta": 0,
+      "explicacao": "O nível 3 tem menor objetividade e exige mais divulgações sobre as premissas."
+    },
+    {
+      "id": "teoria-contabilidade-18",
+      "topico": "mensuracao",
+      "nivel": "conceitual",
+      "pergunta": "A principal vantagem do custo histórico como base de mensuração é:",
+      "opcoes": [
+        "Refletir sempre o valor atual de mercado",
+        "Objetividade e verificabilidade, por se basear em transações efetivas",
+        "Dispensar documentação",
+        "Eliminar a depreciação"
+      ],
+      "correta": 1,
+      "explicacao": "Por partir de documentos da transação, o custo histórico é fácil de verificar."
+    },
+    {
+      "id": "teoria-contabilidade-19",
+      "topico": "mensuracao",
+      "nivel": "aplicacao",
+      "pergunta": "Uma empresa possui ações de uma companhia negociadas diariamente na bolsa. A mensuração dessas ações a valor justo usa dados de qual nível?",
+      "opcoes": [
+        "Nível 2",
+        "Nível 3",
+        "Nível 1",
+        "Não podem ser mensuradas a valor justo"
+      ],
+      "correta": 2,
+      "explicacao": "Preços cotados em mercado ativo para ativos idênticos são a melhor evidência: nível 1."
+    },
+    {
+      "id": "teoria-contabilidade-20",
+      "topico": "mensuracao",
+      "nivel": "analise",
+      "pergunta": "Por que o custo histórico pode perder relevância em períodos de inflação alta?",
+      "opcoes": [
+        "Porque deixa de ser verificável",
+        "Porque se torna um valor de saída",
+        "Porque a inflação elimina os ativos",
+        "Porque os valores registrados em datas diferentes deixam de ser comparáveis e se afastam dos valores atuais"
+      ],
+      "correta": 3,
+      "explicacao": "Somar moedas de poder de compra diferente distorce a posição patrimonial e o resultado."
+    },
+    {
+      "id": "teoria-contabilidade-21",
+      "topico": "receitas",
+      "nivel": "conceitual",
+      "pergunta": "Pelo CPC 47, a receita é reconhecida quando:",
+      "opcoes": [
+        "A obrigação de desempenho é satisfeita, com a transferência do controle do bem ou serviço ao cliente",
+        "O contrato é assinado, mesmo sem entrega",
+        "O dinheiro é recebido, sempre",
+        "A nota fiscal é cancelada"
+      ],
+      "correta": 0,
+      "explicacao": "O critério central é a transferência do controle, em um momento ou ao longo do tempo."
+    },
+    {
+      "id": "teoria-contabilidade-22",
+      "topico": "receitas",
+      "nivel": "conceitual",
+      "pergunta": "Pelo regime de competência, uma despesa de salário de dezembro, paga em janeiro, pertence ao resultado de:",
+      "opcoes": [
+        "Janeiro",
+        "Dezembro",
+        "Metade em cada mês",
+        "Do mês da contratação do funcionário"
+      ],
+      "correta": 1,
+      "explicacao": "A despesa é reconhecida no período em que o serviço foi prestado, independentemente do pagamento."
+    },
+    {
+      "id": "teoria-contabilidade-23",
+      "topico": "receitas",
+      "nivel": "conceitual",
+      "pergunta": "O resultado abrangente total corresponde ao:",
+      "opcoes": [
+        "Lucro operacional antes dos juros",
+        "Caixa gerado nas operações",
+        "Lucro líquido somado aos outros resultados abrangentes do período",
+        "Capital social mais reservas"
+      ],
+      "correta": 2,
+      "explicacao": "Itens como ajustes de conversão vão direto ao PL, mas compõem o resultado abrangente."
+    },
+    {
+      "id": "teoria-contabilidade-24",
+      "topico": "receitas",
+      "nivel": "aplicacao",
+      "pergunta": "Uma empresa vende um celular com dois anos de assistência técnica incluída no preço. Pelo CPC 47, ela deve:",
+      "opcoes": [
+        "Reconhecer toda a receita no dia da venda",
+        "Reconhecer a receita só ao fim dos dois anos",
+        "Não reconhecer receita alguma",
+        "Separar o preço entre o aparelho e o serviço, reconhecendo a receita do serviço ao longo dos dois anos"
+      ],
+      "correta": 3,
+      "explicacao": "São duas obrigações de desempenho distintas, cada uma reconhecida conforme é satisfeita."
+    },
+    {
+      "id": "teoria-contabilidade-25",
+      "topico": "receitas",
+      "nivel": "analise",
+      "pergunta": "Qual é a diferença entre lucro contábil e lucro econômico?",
+      "opcoes": [
+        "O contábil resulta das transações realizadas; o econômico mede a variação da riqueza, incluindo mudanças de valor ainda não realizadas",
+        "São idênticos em qualquer situação",
+        "O econômico ignora a riqueza da entidade",
+        "O contábil considera apenas o caixa"
+      ],
+      "correta": 0,
+      "explicacao": "O lucro econômico de Hicks considera quanto se pode consumir mantendo a riqueza inicial."
+    },
+    {
+      "id": "teoria-contabilidade-26",
+      "topico": "normatizacao",
+      "nivel": "conceitual",
+      "pergunta": "O órgão internacional que emite as normas IFRS é o:",
+      "opcoes": [
+        "FASB",
+        "IASB",
+        "CPC",
+        "CVM"
+      ],
+      "correta": 1,
+      "explicacao": "O IASB, ligado à IFRS Foundation, emite as normas internacionais de relatório financeiro."
+    },
+    {
+      "id": "teoria-contabilidade-27",
+      "topico": "normatizacao",
+      "nivel": "conceitual",
+      "pergunta": "Os pronunciamentos do CPC passam a ser obrigatórios quando:",
+      "opcoes": [
+        "São publicados no site do CPC, sem mais nada",
+        "São traduzidos para o inglês",
+        "São aprovados por órgãos reguladores, como CVM e CFC",
+        "O Congresso aprova uma lei para cada pronunciamento"
+      ],
+      "correta": 2,
+      "explicacao": "O CPC não tem poder normativo próprio; os reguladores transformam os pronunciamentos em normas."
+    },
+    {
+      "id": "teoria-contabilidade-28",
+      "topico": "normatizacao",
+      "nivel": "conceitual",
+      "pergunta": "A lei que iniciou a convergência das normas brasileiras às internacionais, alterando a Lei 6.404/1976, foi a:",
+      "opcoes": [
+        "Lei 4.320/1964",
+        "Lei 9.249/1995",
+        "Lei 8.212/1991",
+        "Lei 11.638/2007"
+      ],
+      "correta": 3,
+      "explicacao": "A Lei 11.638/2007 criou a base legal para adotar as IFRS no Brasil."
+    },
+    {
+      "id": "teoria-contabilidade-29",
+      "topico": "normatizacao",
+      "nivel": "aplicacao",
+      "pergunta": "Uma pequena empresa sem obrigação de prestar contas ao público quer usar normas mais simples. Qual conjunto ela pode adotar?",
+      "opcoes": [
+        "O CPC PME (NBC TG 1000)",
+        "As normas da SEC americana",
+        "As IPSAS do setor público",
+        "As normas do Banco Central para bancos"
+      ],
+      "correta": 0,
+      "explicacao": "O pronunciamento para PMEs simplifica reconhecimento, mensuração e divulgações."
+    },
+    {
+      "id": "teoria-contabilidade-30",
+      "topico": "normatizacao",
+      "nivel": "analise",
+      "pergunta": "Por que normas baseadas em princípios exigem mais julgamento profissional?",
+      "opcoes": [
+        "Porque proíbem qualquer estimativa",
+        "Porque definem objetivos e conceitos gerais, sem regras detalhadas para cada situação",
+        "Porque trazem tabelas fixas para todos os casos",
+        "Porque dispensam a essência econômica"
+      ],
+      "correta": 1,
+      "explicacao": "Essa abordagem favorece a essência sobre a forma, mas exige preparo e ética do profissional."
+    }
+  ]
+}

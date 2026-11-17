@@ -1,0 +1,465 @@
+{
+  "id": "contabilidade-societaria",
+  "nome": "Contabilidade Societária e Avançada",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "investimentos",
+      "nome": "Investimentos em outras sociedades",
+      "resumo": "### Classificação dos investimentos societários\n| Relação | Critério | Método |\n|---|---|---|\n| **Controlada** | Investidor tem **controle** (poder sobre a investida, exposição a retornos variáveis e capacidade de usar o poder para afetá-los — CPC 36) | **Equivalência patrimonial** no balanço individual + **consolidação** |\n| **Coligada** | **Influência significativa** (poder de participar das decisões, sem controlar). Presume-se com **20% ou mais** do capital votante | **Equivalência patrimonial** (CPC 18) |\n| **Empreendimento controlado em conjunto** (*joint venture*) | Controle **compartilhado** por acordo | **Equivalência patrimonial** (CPC 19) |\n| Demais participações | Sem influência | **Valor justo** (CPC 48) ou custo, em casos específicos |\n\nIndícios de influência significativa: representação no conselho, participação nas políticas, operações relevantes, intercâmbio de diretores, fornecimento de informação técnica essencial.\n\n### Método da equivalência patrimonial (MEP)\n- O investimento é reconhecido pelo **custo** e depois **ajustado** pela participação do investidor no **resultado** e nas demais variações do **PL** da investida.\n- Lucro da investida → **aumenta** o investimento e gera **receita de equivalência** (resultado).\n- **Dividendos** recebidos → **reduzem** o investimento (não são receita, pois o lucro já foi reconhecido pela equivalência).\n- **Outros resultados abrangentes** da investida → ajuste reflexo no PL do investidor.\n- **Lucros não realizados** em operações entre investidor e coligada são eliminados.\n\n### Custo de aquisição: desdobramento\nNa compra de participação em coligada ou controlada, o valor pago é separado em:\n1. **Valor patrimonial** (participação no PL contábil);\n2. **Mais-valia** (diferença entre valor justo e contábil dos ativos líquidos);\n3. **Ágio por expectativa de rentabilidade futura** (*goodwill*) — ou **ganho por compra vantajosa**, se pagar menos que o valor justo.",
+      "revisao": "**Lembre:** controlada = controle; coligada = influência significativa (presumida a partir de 20% do votante). Ambas e as joint ventures usam equivalência patrimonial. Lucro da investida aumenta o investimento; dividendo recebido reduz o investimento, não é receita."
+    },
+    {
+      "id": "consolidacao",
+      "nome": "Demonstrações consolidadas",
+      "resumo": "### Objetivo (CPC 36)\nApresentar a **controladora e suas controladas** como se fossem **uma única entidade econômica**. As demonstrações individuais continuam existindo; a consolidação é uma visão do **grupo**.\n\n### Procedimentos de consolidação\n1. **Somar** linha a linha ativos, passivos, receitas e despesas da controladora e das controladas.\n2. **Eliminar** o investimento da controladora contra o **PL** das controladas.\n3. **Eliminar saldos intercompanhia**: contas a receber e a pagar entre empresas do grupo, mútuos, dividendos a receber/a pagar.\n4. **Eliminar transações intercompanhia**: vendas e compras entre as empresas do grupo (receitas e custos).\n5. **Eliminar lucros não realizados**: lucro em estoques ou ativos ainda não vendidos a terceiros fora do grupo.\n6. Destacar a **participação dos não controladores** (minoritários) dentro do **patrimônio líquido** consolidado e no resultado.\n\n### Participação dos não controladores\n- Parte do PL da controlada que **não pertence** à controladora.\n- Apresentada **no patrimônio líquido**, separada do PL dos controladores.\n- O lucro consolidado é dividido entre **controladores** e **não controladores**.\n\n### Lucro não realizado\nQuando a controladora vende mercadorias à controlada com lucro e elas ainda estão no estoque da controlada, esse lucro **não existe** para o grupo: só se realiza quando o grupo vende a terceiros. Elimina-se do resultado e do estoque.\n\n### Quem consolida\nToda controladora apresenta consolidadas, com exceções (por exemplo, controladora que é ela própria controlada e cujos sócios concordam, desde que haja consolidação no nível superior). Entidades de investimento mensuram controladas a valor justo.",
+      "revisao": "**Lembre:** consolidar = somar linha a linha e eliminar o investimento contra o PL, os saldos e as transações entre empresas do grupo e os lucros não realizados. Não controladores ficam dentro do PL consolidado."
+    },
+    {
+      "id": "combinacao",
+      "nome": "Combinação de negócios",
+      "resumo": "### Conceito (CPC 15)\nOperação em que o adquirente obtém o **controle** de um ou mais **negócios**, seja por compra de ações ou quotas, de ativos líquidos, por fusão ou incorporação.\n\n### Método de aquisição — etapas\n1. **Identificar o adquirente** (quem obtém o controle).\n2. Determinar a **data de aquisição** (quando o controle é obtido).\n3. **Reconhecer e mensurar** os ativos identificáveis adquiridos e os passivos assumidos a **valor justo**, além da participação de não controladores.\n4. Reconhecer e mensurar o **ágio por expectativa de rentabilidade futura** (*goodwill*) ou o **ganho por compra vantajosa**.\n\n### Cálculo\n**Goodwill = contraprestação transferida + participação de não controladores + valor justo de participação anterior − valor justo dos ativos líquidos identificáveis.**\n- Resultado **positivo**: *goodwill* (ativo intangível).\n- Resultado **negativo**: **compra vantajosa**, reconhecida como **ganho no resultado**, após revisar todos os valores.\n\n### Goodwill\n- **Não é amortizado**: é testado anualmente para **redução ao valor recuperável** (impairment, CPC 01).\n- A perda por impairment do goodwill **não pode ser revertida**.\n- Fiscalmente, há regras específicas de dedutibilidade (Lei 12.973/2014).\n\n### Ativos intangíveis identificáveis\nMarcas, carteira de clientes, contratos, tecnologia, patentes são reconhecidos **separadamente** do goodwill quando identificáveis.\n\n### Custos da operação\nHonorários de advogados, consultores e avaliadores são **despesas** do período (não entram no custo da aquisição).\n\n### Contraprestação contingente\nPagamentos adicionais que dependem de eventos futuros (metas) entram a **valor justo** na data de aquisição.",
+      "revisao": "**Lembre:** combinação de negócios = obter controle de um negócio; método de aquisição com ativos e passivos a valor justo. Goodwill não se amortiza, só se testa por impairment (sem reversão). Compra vantajosa vira ganho no resultado. Custos da operação são despesa."
+    },
+    {
+      "id": "reorganizacoes",
+      "nome": "Reorganizações societárias",
+      "resumo": "### Lei 6.404/1976 (arts. 223 a 234)\n| Operação | Conceito |\n|---|---|\n| **Incorporação** (art. 227) | Uma ou mais sociedades são **absorvidas** por outra, que lhes **sucede** em todos os direitos e obrigações. As incorporadas **se extinguem**; a incorporadora continua |\n| **Fusão** (art. 228) | Duas ou mais sociedades se unem para formar **sociedade nova**; todas as antigas **se extinguem** |\n| **Cisão** (art. 229) | A companhia **transfere parcelas** do patrimônio para uma ou mais sociedades (novas ou existentes). **Total**: a cindida se extingue; **parcial**: ela continua com o capital reduzido |\n| **Transformação** (art. 220) | Mudança de **tipo societário** (Ltda. para S.A.), **sem dissolução** nem liquidação |\n\n### Aspectos contábeis\n- **Laudo de avaliação** do patrimônio líquido por **peritos** ou empresa especializada (valor contábil, valor justo ou outro critério do protocolo).\n- **Protocolo** (condições da operação) e **justificação** (motivos e interesses) aprovados em assembleia.\n- **Relação de troca** de ações entre sócios.\n- **Direito de recesso** (retirada) dos acionistas dissidentes, nos casos da lei.\n- Operações **sob controle comum** (entre empresas do mesmo grupo) ficam fora do CPC 15; tratadas em geral pelo valor contábil.\n- **Incorporação reversa**: a controlada incorpora a controladora.\n\n### Responsabilidade\n- Na cisão com extinção, as sociedades que absorverem parcelas respondem **solidariamente** pelas obrigações da extinta.\n- Na cisão parcial, a sociedade que absorve e a cindida respondem solidariamente pelas obrigações **anteriores** à cisão (podendo o protocolo limitar, com direito de oposição dos credores em 90 dias).\n\n### Efeitos tributários\nA sucessora responde pelos tributos da sucedida (CTN, art. 132). Há regras sobre aproveitamento de prejuízos fiscais (vedado na sucessora) e dedução de ágio.",
+      "revisao": "**Lembre:** incorporação = uma absorve outra e continua; fusão = todas se extinguem e nasce uma nova; cisão = transfere parte do patrimônio (total extingue a cindida, parcial não); transformação = muda o tipo sem dissolver. Laudo, protocolo e justificação."
+    },
+    {
+      "id": "demonstracoes",
+      "nome": "DFC, DVA e outras demonstrações",
+      "resumo": "### Demonstrações obrigatórias (Lei 6.404, art. 176, e CPC 26)\nBalanço patrimonial, DRE, **DRA** (resultado abrangente), **DMPL** (mutações do PL; a lei cita a DLPA, que é absorvida pela DMPL), **DFC** (fluxos de caixa) e, para **companhias abertas**, **DVA** (valor adicionado), além das **notas explicativas**.\n- A companhia **fechada** com PL inferior a **R$ 2 milhões** na data do balanço não é obrigada a elaborar a DFC.\n\n### DFC (CPC 03)\nMostra entradas e saídas de **caixa e equivalentes** em três atividades:\n| Atividade | Exemplos |\n|---|---|\n| **Operacionais** | Recebimento de clientes, pagamento a fornecedores, salários, tributos |\n| **De investimento** | Compra e venda de imobilizado, intangível, participações; empréstimos concedidos |\n| **De financiamento** | Captação e pagamento de empréstimos, emissão de ações, pagamento de dividendos, recompra de ações |\n- **Método direto**: mostra os recebimentos e pagamentos brutos.\n- **Método indireto**: parte do **lucro líquido** e ajusta itens que não afetam caixa (depreciação, equivalência, provisões) e as variações do capital de giro.\n- No Brasil, quem usa o método direto deve apresentar a **conciliação** do lucro com o caixa operacional.\n- **Juros e dividendos** pagos ou recebidos: o CPC permite classificar como operacionais ou de financiamento/investimento, com **consistência** (estímulo: juros pagos como operacionais e dividendos pagos como financiamento).\n- **Equivalentes de caixa**: aplicações de **curto prazo** (em geral até 3 meses), alta liquidez e risco insignificante de mudança de valor.\n\n### DVA (CPC 09)\n- Mostra a **riqueza gerada** pela empresa e como foi **distribuída**.\n- **Valor adicionado** = receitas − insumos adquiridos de terceiros − depreciação + valor recebido em transferência (equivalência, receitas financeiras).\n- **Distribuição**: **pessoal**, **impostos, taxas e contribuições**, **remuneração de capitais de terceiros** (juros, aluguéis) e **remuneração de capitais próprios** (dividendos, lucros retidos).\n- Tem forte ligação com o conceito de **PIB** (macroeconomia).\n\n### DMPL\nMostra as mudanças em cada conta do PL: capital, reservas, ajustes de avaliação patrimonial, lucros acumulados, ações em tesouraria, dividendos.",
+      "revisao": "**Lembre:** DFC (CPC 03) separa operacionais, investimento e financiamento; método direto ou indireto. Fechada com PL menor que R$ 2 milhões dispensa a DFC. DVA (CPC 09), obrigatória para abertas, distribui a riqueza entre pessoal, governo, terceiros e sócios."
+    },
+    {
+      "id": "normas",
+      "nome": "Arrendamentos, impairment e tributos diferidos",
+      "resumo": "### Arrendamentos (CPC 06 R2 / IFRS 16)\n- Para o **arrendatário**, acabou a distinção entre arrendamento operacional e financeiro: reconhece-se um **ativo de direito de uso** e um **passivo de arrendamento** (valor presente dos pagamentos).\n- Depois: **depreciação** do direito de uso + **despesa de juros** sobre o passivo.\n- **Isenções**: arrendamentos de **curto prazo** (até 12 meses) e de ativos de **baixo valor** podem ir direto para despesa.\n- Para o **arrendador**, mantém-se a classificação entre **financeiro** e **operacional**.\n\n### Redução ao valor recuperável (CPC 01 — impairment)\n- Um ativo não pode estar registrado acima do seu **valor recuperável**.\n- **Valor recuperável** = o **maior** entre o **valor justo líquido de despesas de venda** e o **valor em uso** (valor presente dos fluxos de caixa futuros).\n- Se o valor contábil for maior → **perda por impairment** no resultado.\n- Teste **anual obrigatório** para goodwill, intangíveis de vida útil indefinida e intangíveis ainda não disponíveis para uso; para os demais, quando houver **indícios**.\n- **Unidade geradora de caixa** (UGC): menor grupo de ativos que gera entradas de caixa independentes.\n- A perda pode ser **revertida** (exceto a do goodwill).\n\n### Tributos sobre o lucro (CPC 32)\n- **Diferenças temporárias** entre a base contábil e a fiscal geram tributos **diferidos**.\n- **Ativo fiscal diferido**: tributo a recuperar no futuro (provisões indedutíveis agora, prejuízo fiscal), reconhecido se for **provável** haver lucro tributável futuro.\n- **Passivo fiscal diferido**: tributo a pagar no futuro (depreciação acelerada fiscal, ganhos ainda não tributados).\n- Diferenças **permanentes** (multas indedutíveis) não geram diferido.\n\n### Provisões (CPC 25)\n- **Provisão**: passivo de prazo ou valor **incerto**, reconhecido quando a saída de recursos é **provável** e estimável.\n- **Passivo contingente**: saída **possível** → só **divulga** em nota; **remota** → nada.\n- **Ativo contingente**: não se reconhece; divulga se provável.",
+      "revisao": "**Lembre:** CPC 06 R2: arrendatário reconhece direito de uso e passivo (exceto curto prazo e baixo valor). Impairment: valor recuperável = maior entre valor justo líquido e valor em uso. Diferenças temporárias geram diferidos. Provisão se provável; contingência possível só em nota."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "contabilidade-societaria-1",
+      "topico": "investimentos",
+      "nivel": "conceitual",
+      "pergunta": "Presume-se influência significativa quando o investidor detém, direta ou indiretamente:",
+      "opcoes": [
+        "20% ou mais do capital votante da investida",
+        "Mais de 50% do capital total",
+        "Qualquer ação da investida",
+        "Exatamente 10% das ações preferenciais"
+      ],
+      "correta": 0,
+      "explicacao": "O CPC 18 presume influência significativa a partir de 20% do capital votante, salvo prova em contrário."
+    },
+    {
+      "id": "contabilidade-societaria-2",
+      "topico": "investimentos",
+      "nivel": "conceitual",
+      "pergunta": "Pelo método da equivalência patrimonial, os dividendos recebidos de uma coligada são registrados como:",
+      "opcoes": [
+        "Receita financeira do período",
+        "Redução do valor do investimento",
+        "Aumento do capital social",
+        "Despesa operacional"
+      ],
+      "correta": 1,
+      "explicacao": "O lucro já foi reconhecido pela equivalência; o dividendo apenas transforma parte do investimento em caixa."
+    },
+    {
+      "id": "contabilidade-societaria-3",
+      "topico": "investimentos",
+      "nivel": "conceitual",
+      "pergunta": "Participações em empreendimentos controlados em conjunto (joint ventures) são avaliadas, no balanço do investidor, pelo:",
+      "opcoes": [
+        "Custo histórico sem ajustes",
+        "Valor de liquidação",
+        "Método da equivalência patrimonial",
+        "Consolidação proporcional obrigatória"
+      ],
+      "correta": 2,
+      "explicacao": "O CPC 19 exige a equivalência patrimonial para as joint ventures, sem consolidação proporcional."
+    },
+    {
+      "id": "contabilidade-societaria-4",
+      "topico": "investimentos",
+      "nivel": "aplicacao",
+      "pergunta": "A empresa A tem 30% de B, coligada. B lucrou R$ 500 mil e distribuiu R$ 200 mil de dividendos. Qual é o efeito líquido no investimento de A?",
+      "opcoes": [
+        "Aumento de R$ 150 mil",
+        "Redução de R$ 60 mil",
+        "Aumento de R$ 500 mil",
+        "Aumento de R$ 90 mil"
+      ],
+      "correta": 3,
+      "explicacao": "A equivalência soma 30% de 500 mil (150 mil) e os dividendos tiram 30% de 200 mil (60 mil): saldo de 90 mil."
+    },
+    {
+      "id": "contabilidade-societaria-5",
+      "topico": "investimentos",
+      "nivel": "analise",
+      "pergunta": "Por que o pagamento acima do valor justo dos ativos líquidos na compra de uma participação gera goodwill?",
+      "opcoes": [
+        "Porque representa benefícios econômicos futuros esperados que não são ativos identificáveis separadamente",
+        "Porque é um erro contábil que deve ir para despesa",
+        "Porque corresponde aos dividendos futuros já recebidos",
+        "Porque é a mais-valia de estoques"
+      ],
+      "correta": 0,
+      "explicacao": "O ágio por rentabilidade futura reflete sinergias, clientela e outros fatores não reconhecidos isoladamente."
+    },
+    {
+      "id": "contabilidade-societaria-6",
+      "topico": "consolidacao",
+      "nivel": "conceitual",
+      "pergunta": "Nas demonstrações consolidadas, a participação dos acionistas não controladores é apresentada:",
+      "opcoes": [
+        "No passivo circulante",
+        "No patrimônio líquido, separada da parte dos controladores",
+        "Como despesa do período",
+        "Fora do balanço, em nota explicativa apenas"
+      ],
+      "correta": 1,
+      "explicacao": "O CPC 36 exige que os não controladores sejam mostrados no PL consolidado, de forma destacada."
+    },
+    {
+      "id": "contabilidade-societaria-7",
+      "topico": "consolidacao",
+      "nivel": "conceitual",
+      "pergunta": "Na consolidação, o saldo de contas a receber da controladora contra a controlada deve ser:",
+      "opcoes": [
+        "Mantido e somado normalmente",
+        "Transferido para o resultado",
+        "Eliminado contra o saldo de contas a pagar correspondente",
+        "Reclassificado como investimento"
+      ],
+      "correta": 2,
+      "explicacao": "Para o grupo não existe crédito consigo mesmo, então saldos intercompanhia são eliminados."
+    },
+    {
+      "id": "contabilidade-societaria-8",
+      "topico": "consolidacao",
+      "nivel": "conceitual",
+      "pergunta": "O objetivo das demonstrações consolidadas é apresentar:",
+      "opcoes": [
+        "Apenas a controladora isoladamente",
+        "Somente as controladas sem a controladora",
+        "Os dados fiscais de cada empresa",
+        "O grupo econômico como se fosse uma única entidade"
+      ],
+      "correta": 3,
+      "explicacao": "A consolidação mostra a posição e o desempenho do conjunto sob controle comum."
+    },
+    {
+      "id": "contabilidade-societaria-9",
+      "topico": "consolidacao",
+      "nivel": "aplicacao",
+      "pergunta": "A controladora vendeu à controlada, por R$ 100 mil, mercadorias que custaram R$ 70 mil; tudo ainda está no estoque da controlada. Na consolidação, qual lucro não realizado deve ser eliminado?",
+      "opcoes": [
+        "R$ 30 mil",
+        "R$ 100 mil",
+        "R$ 70 mil",
+        "Nenhum valor"
+      ],
+      "correta": 0,
+      "explicacao": "Os R$ 30 mil de lucro só se realizam para o grupo quando a mercadoria for vendida a terceiros."
+    },
+    {
+      "id": "contabilidade-societaria-10",
+      "topico": "consolidacao",
+      "nivel": "analise",
+      "pergunta": "Por que as vendas entre empresas do mesmo grupo são eliminadas da receita consolidada?",
+      "opcoes": [
+        "Porque são proibidas por lei",
+        "Porque não representam vendas a terceiros e inflariam artificialmente a receita do grupo",
+        "Porque não pagam tributos",
+        "Porque já aparecem como investimento"
+      ],
+      "correta": 1,
+      "explicacao": "Transações internas apenas movem recursos dentro da mesma entidade econômica."
+    },
+    {
+      "id": "contabilidade-societaria-11",
+      "topico": "combinacao",
+      "nivel": "conceitual",
+      "pergunta": "Segundo o CPC 15, o goodwill gerado em uma combinação de negócios:",
+      "opcoes": [
+        "É amortizado linearmente em 10 anos",
+        "É lançado diretamente como despesa",
+        "Não é amortizado e deve ser testado anualmente para redução ao valor recuperável",
+        "É reconhecido como passivo"
+      ],
+      "correta": 2,
+      "explicacao": "O ágio por rentabilidade futura tem vida indefinida e só sofre perdas por impairment."
+    },
+    {
+      "id": "contabilidade-societaria-12",
+      "topico": "combinacao",
+      "nivel": "conceitual",
+      "pergunta": "Quando o valor justo dos ativos líquidos adquiridos supera a contraprestação paga, há:",
+      "opcoes": [
+        "Goodwill positivo no ativo",
+        "Perda a ser diferida no passivo",
+        "Reserva de capital obrigatória",
+        "Ganho por compra vantajosa, reconhecido no resultado"
+      ],
+      "correta": 3,
+      "explicacao": "Após revisar as mensurações, o excesso é reconhecido como ganho na data da aquisição."
+    },
+    {
+      "id": "contabilidade-societaria-13",
+      "topico": "combinacao",
+      "nivel": "conceitual",
+      "pergunta": "Os honorários de consultores pagos para realizar uma aquisição devem ser:",
+      "opcoes": [
+        "Reconhecidos como despesa no período",
+        "Somados ao goodwill",
+        "Ativados como intangível separado",
+        "Lançados contra o capital social"
+      ],
+      "correta": 0,
+      "explicacao": "O CPC 15 trata os custos relacionados à aquisição como despesas quando incorridos."
+    },
+    {
+      "id": "contabilidade-societaria-14",
+      "topico": "combinacao",
+      "nivel": "aplicacao",
+      "pergunta": "Uma empresa paga R$ 900 mil por 100% de outra cujos ativos líquidos identificáveis valem R$ 700 mil a valor justo. O goodwill é de:",
+      "opcoes": [
+        "R$ 900 mil",
+        "R$ 200 mil",
+        "R$ 700 mil",
+        "R$ 1,6 milhão"
+      ],
+      "correta": 1,
+      "explicacao": "O goodwill é a diferença entre o valor pago e o valor justo dos ativos líquidos: 900 mil menos 700 mil."
+    },
+    {
+      "id": "contabilidade-societaria-15",
+      "topico": "combinacao",
+      "nivel": "analise",
+      "pergunta": "Por que a carteira de clientes adquirida é reconhecida separadamente do goodwill quando identificável?",
+      "opcoes": [
+        "Porque o goodwill não pode ser reconhecido em nenhuma hipótese",
+        "Porque clientes são sempre passivos",
+        "Porque é um ativo intangível que pode ser mensurado de forma confiável, dando mais informação ao usuário",
+        "Porque reduz o lucro tributável automaticamente"
+      ],
+      "correta": 2,
+      "explicacao": "Separar intangíveis identificáveis torna o goodwill um valor residual e melhora a transparência."
+    },
+    {
+      "id": "contabilidade-societaria-16",
+      "topico": "reorganizacoes",
+      "nivel": "conceitual",
+      "pergunta": "A operação em que duas sociedades se unem para formar uma terceira, extinguindo-se as duas, é a:",
+      "opcoes": [
+        "Incorporação",
+        "Cisão parcial",
+        "Transformação",
+        "Fusão"
+      ],
+      "correta": 3,
+      "explicacao": "Na fusão todas as sociedades antigas desaparecem e surge uma nova, que lhes sucede."
+    },
+    {
+      "id": "contabilidade-societaria-17",
+      "topico": "reorganizacoes",
+      "nivel": "conceitual",
+      "pergunta": "Na incorporação, a sociedade incorporadora:",
+      "opcoes": [
+        "Continua existindo e sucede a incorporada em todos os direitos e obrigações",
+        "Extingue-se juntamente com a incorporada",
+        "Passa a ser controlada pela incorporada",
+        "Transforma-se obrigatoriamente em limitada"
+      ],
+      "correta": 0,
+      "explicacao": "A incorporada se extingue e a incorporadora absorve seu patrimônio e suas obrigações."
+    },
+    {
+      "id": "contabilidade-societaria-18",
+      "topico": "reorganizacoes",
+      "nivel": "conceitual",
+      "pergunta": "A mudança de uma sociedade limitada para sociedade anônima, sem dissolução, chama-se:",
+      "opcoes": [
+        "Fusão",
+        "Transformação",
+        "Cisão",
+        "Incorporação"
+      ],
+      "correta": 1,
+      "explicacao": "A transformação altera apenas o tipo societário, sem liquidar a sociedade."
+    },
+    {
+      "id": "contabilidade-societaria-19",
+      "topico": "reorganizacoes",
+      "nivel": "aplicacao",
+      "pergunta": "Uma companhia transfere metade do seu patrimônio para uma nova empresa e continua funcionando com o restante. Trata-se de:",
+      "opcoes": [
+        "Cisão total",
+        "Fusão",
+        "Cisão parcial",
+        "Incorporação reversa"
+      ],
+      "correta": 2,
+      "explicacao": "Na cisão parcial a cindida permanece, com capital reduzido pela parcela transferida."
+    },
+    {
+      "id": "contabilidade-societaria-20",
+      "topico": "reorganizacoes",
+      "nivel": "analise",
+      "pergunta": "Por que operações entre empresas sob controle comum não seguem o CPC 15?",
+      "opcoes": [
+        "Porque são proibidas pela Lei das S.A.",
+        "Porque sempre geram goodwill obrigatório",
+        "Porque não precisam de laudo de avaliação",
+        "Porque não há troca de controle; o grupo apenas reorganiza internamente seus negócios"
+      ],
+      "correta": 3,
+      "explicacao": "Sem aquisição de controle por terceiro, não se justifica remensurar tudo a valor justo."
+    },
+    {
+      "id": "contabilidade-societaria-21",
+      "topico": "demonstracoes",
+      "nivel": "conceitual",
+      "pergunta": "Na DFC, a compra de uma máquina para a fábrica é classificada como atividade:",
+      "opcoes": [
+        "De investimento",
+        "Operacional",
+        "De financiamento",
+        "Não monetária sem efeito"
+      ],
+      "correta": 0,
+      "explicacao": "Aquisições de imobilizado envolvem recursos de longo prazo e pertencem às atividades de investimento."
+    },
+    {
+      "id": "contabilidade-societaria-22",
+      "topico": "demonstracoes",
+      "nivel": "conceitual",
+      "pergunta": "A Demonstração do Valor Adicionado é obrigatória, pela Lei 6.404/1976, para:",
+      "opcoes": [
+        "Todas as microempresas",
+        "Companhias abertas",
+        "Apenas companhias fechadas",
+        "Somente entidades sem fins lucrativos"
+      ],
+      "correta": 1,
+      "explicacao": "A Lei 11.638/2007 incluiu a DVA como demonstração obrigatória das companhias abertas."
+    },
+    {
+      "id": "contabilidade-societaria-23",
+      "topico": "demonstracoes",
+      "nivel": "conceitual",
+      "pergunta": "O método indireto da DFC parte:",
+      "opcoes": [
+        "Dos recebimentos brutos de clientes",
+        "Do saldo final de caixa",
+        "Do lucro líquido, ajustado por itens que não afetam o caixa e pelas variações do capital de giro",
+        "Do capital social"
+      ],
+      "correta": 2,
+      "explicacao": "O método indireto reconcilia o lucro contábil com o caixa gerado pelas operações."
+    },
+    {
+      "id": "contabilidade-societaria-24",
+      "topico": "demonstracoes",
+      "nivel": "aplicacao",
+      "pergunta": "Uma empresa paga dividendos aos acionistas e amortiza um empréstimo bancário. Pelo entendimento mais comum no CPC 03, essas saídas aparecem em atividades:",
+      "opcoes": [
+        "Operacionais",
+        "De investimento",
+        "Não aparecem na DFC",
+        "De financiamento"
+      ],
+      "correta": 3,
+      "explicacao": "Pagamentos a quem financia a empresa, como sócios e credores, são atividades de financiamento."
+    },
+    {
+      "id": "contabilidade-societaria-25",
+      "topico": "demonstracoes",
+      "nivel": "analise",
+      "pergunta": "Por que a depreciação é somada ao lucro no método indireto da DFC?",
+      "opcoes": [
+        "Porque reduziu o lucro, mas não representou saída de caixa no período",
+        "Porque é uma entrada de dinheiro",
+        "Porque representa compra de imobilizado",
+        "Porque é um tributo pago"
+      ],
+      "correta": 0,
+      "explicacao": "A despesa de depreciação é contábil; o caixa saiu na compra do bem, registrada em investimento."
+    },
+    {
+      "id": "contabilidade-societaria-26",
+      "topico": "normas",
+      "nivel": "conceitual",
+      "pergunta": "Pelo CPC 01, o valor recuperável de um ativo é:",
+      "opcoes": [
+        "O menor entre o custo e o valor de mercado",
+        "O maior entre o valor justo líquido de despesas de venda e o valor em uso",
+        "Sempre o valor de custo histórico",
+        "A soma do valor em uso com o valor justo"
+      ],
+      "correta": 1,
+      "explicacao": "A perda por impairment ocorre quando o valor contábil supera esse valor recuperável."
+    },
+    {
+      "id": "contabilidade-societaria-27",
+      "topico": "normas",
+      "nivel": "conceitual",
+      "pergunta": "Pelo CPC 06 (R2), o arrendatário deve reconhecer, em regra:",
+      "opcoes": [
+        "Somente despesa de aluguel no resultado",
+        "Apenas nota explicativa",
+        "Um ativo de direito de uso e um passivo de arrendamento",
+        "Receita de arrendamento"
+      ],
+      "correta": 2,
+      "explicacao": "A norma levou quase todos os arrendamentos para o balanço do arrendatário."
+    },
+    {
+      "id": "contabilidade-societaria-28",
+      "topico": "normas",
+      "nivel": "conceitual",
+      "pergunta": "Uma ação judicial com perda considerada possível, mas não provável, deve ser:",
+      "opcoes": [
+        "Provisionada integralmente",
+        "Ignorada por completo",
+        "Registrada como ativo contingente",
+        "Divulgada em nota explicativa, sem constituir provisão"
+      ],
+      "correta": 3,
+      "explicacao": "O CPC 25 exige provisão só para saídas prováveis; as possíveis são apenas divulgadas."
+    },
+    {
+      "id": "contabilidade-societaria-29",
+      "topico": "normas",
+      "nivel": "aplicacao",
+      "pergunta": "Uma máquina tem valor contábil de R$ 500 mil, valor justo líquido de despesas de venda de R$ 380 mil e valor em uso de R$ 420 mil. A perda por impairment é de:",
+      "opcoes": [
+        "R$ 80 mil",
+        "R$ 120 mil",
+        "R$ 40 mil",
+        "Não há perda"
+      ],
+      "correta": 0,
+      "explicacao": "O valor recuperável é o maior entre 380 e 420 mil, ou seja, 420 mil; a perda é 500 menos 420."
+    },
+    {
+      "id": "contabilidade-societaria-30",
+      "topico": "normas",
+      "nivel": "analise",
+      "pergunta": "Por que uma provisão contábil indedutível hoje pode gerar ativo fiscal diferido?",
+      "opcoes": [
+        "Porque é uma diferença permanente",
+        "Porque será dedutível no futuro, reduzindo os tributos a pagar quando a despesa se tornar dedutível",
+        "Porque aumenta o lucro tributável futuro",
+        "Porque o fisco devolve o valor imediatamente"
+      ],
+      "correta": 1,
+      "explicacao": "A diferença temporária gera um benefício fiscal futuro, reconhecido se houver lucro tributável provável."
+    }
+  ]
+}
