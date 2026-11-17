@@ -1,0 +1,465 @@
+{
+  "id": "calculo-numerico",
+  "nome": "Cálculo Numérico",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "erros",
+      "nome": "Erros e representação numérica",
+      "resumo": "### Por que métodos numéricos\nMuitos problemas (raízes de equações, integrais, equações diferenciais) **não têm solução analítica** simples. Métodos numéricos dão **aproximações** com erro controlado, executadas por computador.\n\n### Tipos de erro\n- **Erro absoluto**: |valor exato − aproximação|.\n- **Erro relativo**: erro absoluto ÷ |valor exato| (muitas vezes em %).\n- **Erro de arredondamento**: vem da representação finita dos números no computador.\n- **Erro de truncamento**: vem de interromper um processo infinito (série de Taylor, iterações).\n- **Erro de modelagem** e nos **dados** de entrada.\n\n### Ponto flutuante\n- Número representado como **± mantissa × base^expoente**.\n- Padrão **IEEE 754**: precisão **simples** (32 bits, cerca de 7 dígitos decimais) e **dupla** (64 bits, cerca de 15 a 16 dígitos).\n- **Épsilon da máquina**: menor número que, somado a 1, produz resultado diferente de 1.\n- **Overflow** (número grande demais) e **underflow** (pequeno demais).\n- Muitos decimais exatos, como **0,1**, **não têm representação binária finita**.\n\n### Fenômenos\n- **Cancelamento catastrófico**: subtrair números muito próximos perde dígitos significativos.\n- **Propagação de erros** em operações sucessivas.\n- **Condicionamento**: problema **mal condicionado** é muito sensível a pequenas variações nos dados (independe do método).\n- **Estabilidade**: método **estável** não amplifica erros ao longo dos cálculos.\n\n### Conversão de bases\n- Inteiro decimal para binário: **divisões sucessivas por 2** (restos lidos de baixo para cima).\n- Fração decimal para binário: **multiplicações sucessivas por 2** (partes inteiras lidas de cima para baixo).",
+      "revisao": "**Lembre:** erro absoluto = |exato − aproximado|; relativo = absoluto ÷ |exato|. Arredondamento vem da representação finita; truncamento, de cortar processos infinitos. 0,1 não é exato em binário. Mal condicionado = sensível aos dados; estável = não amplifica erros."
+    },
+    {
+      "id": "raizes",
+      "nome": "Zeros de funções",
+      "resumo": "### Isolamento\n**Teorema de Bolzano**: se f é **contínua** em [a, b] e **f(a) · f(b) < 0**, existe pelo menos uma raiz no intervalo. Gráficos e tabelas ajudam a isolar as raízes.\n\n### Bisseção\n- Divide o intervalo ao meio: x = (a + b) ÷ 2; mantém a metade em que há **troca de sinal**.\n- **Sempre converge** (se houver troca de sinal), mas é **lenta** (convergência **linear**).\n- Número de iterações para precisão ε: n ≥ log₂((b − a) ÷ ε).\n\n### Falsa posição (*regula falsi*)\nUsa a **reta secante** entre (a, f(a)) e (b, f(b)) em vez do ponto médio; mantém a troca de sinal.\n\n### Ponto fixo\nReescreve f(x) = 0 como **x = φ(x)** e itera x_{k+1} = φ(x_k). Converge se **|φ'(x)| < 1** perto da raiz.\n\n### Newton-Raphson\n- **x_{k+1} = x_k − f(x_k) ÷ f'(x_k)** (usa a **reta tangente**).\n- Convergência **quadrática** perto da raiz (o número de dígitos corretos tende a dobrar a cada passo).\n- Exige a **derivada** e um **bom chute inicial**; falha se f'(x) ≈ 0 ou se o chute estiver longe.\n\n### Secante\nComo Newton, mas aproxima a derivada pela inclinação entre dois pontos anteriores: não precisa de f'(x). Convergência **superlinear** (ordem ≈ 1,618).\n\n### Critérios de parada\n|x_{k+1} − x_k| < ε, |f(x_k)| < ε, erro relativo ou número máximo de iterações.\n\n### Comparação\n| Método | Garantia | Velocidade | Exige |\n|---|---|---|---|\n| Bisseção | Alta | Lenta (linear) | Troca de sinal |\n| Newton | Local | Rápida (quadrática) | Derivada e bom chute |\n| Secante | Local | Superlinear | Dois pontos iniciais |",
+      "revisao": "**Lembre:** Bolzano: f contínua e f(a)·f(b) < 0 garante raiz. Bisseção sempre converge, mas devagar. Newton: x − f/f', convergência quadrática, precisa da derivada e de bom chute. Secante dispensa a derivada. Ponto fixo converge se |φ'| < 1."
+    },
+    {
+      "id": "sistemas",
+      "nome": "Sistemas lineares",
+      "resumo": "### Métodos diretos\nChegam à solução em **número finito** de operações (sem considerar arredondamentos).\n- **Eliminação de Gauss**: transforma o sistema em **triangular superior** por operações elementares e resolve por **substituição retroativa**. Custo da ordem de **n³/3** operações.\n- **Pivoteamento parcial**: escolher como pivô o **maior elemento em módulo** da coluna, reduzindo erros de arredondamento e evitando divisão por zero.\n- **Gauss-Jordan**: leva à forma diagonal (ou identidade); útil para inversão de matrizes.\n- **Fatoração LU**: A = **L** (triangular inferior) × **U** (triangular superior). Vantagem: resolver vários sistemas com a **mesma matriz** e vetores b diferentes.\n- **Cholesky**: A = L·Lᵀ, para matrizes **simétricas definidas positivas** (metade do custo da LU).\n\n### Métodos iterativos\nPartem de um chute e refinam a solução.\n- **Jacobi**: cada nova componente usa só valores da iteração **anterior**.\n- **Gauss-Seidel**: usa os valores **já atualizados** na mesma iteração; em geral converge **mais rápido** que Jacobi.\n- **Critério das linhas** (convergência suficiente): matriz **estritamente diagonalmente dominante** (em cada linha, |a_ii| > soma dos outros |a_ij|).\n- Vantagem: bons para sistemas **grandes e esparsos** (muitos zeros).\n\n### Classificação dos sistemas\n- **Possível e determinado** (solução única; det(A) ≠ 0).\n- **Possível e indeterminado** (infinitas soluções).\n- **Impossível** (sem solução).\n\n### Condicionamento\n**Número de condição** cond(A) = ‖A‖·‖A⁻¹‖. Valor alto indica sistema **mal condicionado** (pequenas mudanças em b geram grandes mudanças em x). Exemplo clássico: **matriz de Hilbert**.",
+      "revisao": "**Lembre:** diretos: Gauss (com pivoteamento parcial), LU (vários b com a mesma A), Cholesky (simétrica definida positiva). Iterativos: Jacobi e Gauss-Seidel (mais rápido), convergem com diagonal estritamente dominante. Número de condição alto = mal condicionado."
+    },
+    {
+      "id": "interpolacao",
+      "nome": "Interpolação e ajuste de curvas",
+      "resumo": "### Interpolação polinomial\nEncontrar um polinômio que **passa exatamente** pelos n + 1 pontos dados. Existe **um único** polinômio de grau ≤ n que faz isso.\n- **Lagrange**: P(x) = Σ yᵢ·Lᵢ(x), com Lᵢ(x) = Π (x − xⱼ)/(xᵢ − xⱼ), j ≠ i.\n- **Newton (diferenças divididas)**: permite **acrescentar pontos** sem refazer tudo.\n- **Diferenças finitas** (Gregory-Newton) para pontos **igualmente espaçados**.\n- **Fenômeno de Runge**: polinômios de grau alto com pontos igualmente espaçados **oscilam** muito nas bordas. Soluções: **splines** ou nós de **Chebyshev**.\n- **Extrapolação** (fora do intervalo dos dados) é arriscada.\n\n### Splines\nPolinômios de **baixo grau por partes**, unidos com suavidade. A **spline cúbica** tem continuidade da função e das **duas primeiras derivadas**.\n\n### Ajuste de curvas (quadrados mínimos)\n- Quando os dados têm **ruído** (medições), não se exige passar pelos pontos: busca-se a curva que **minimiza a soma dos quadrados dos resíduos** (desvios).\n- **Regressão linear**: y = a + bx; resolve-se o sistema das **equações normais**.\n- Modelos não lineares podem ser **linearizados** (por exemplo, y = a·e^{bx} → ln y = ln a + bx).\n- Qualidade do ajuste: **coeficiente de determinação R²** (próximo de 1 = bom ajuste).\n\n### Interpolação x ajuste\n| | Interpolação | Quadrados mínimos |\n|---|---|---|\n| Passa pelos pontos? | **Sim**, exatamente | Não necessariamente |\n| Uso | Dados precisos, tabelas | Dados experimentais com erro |",
+      "revisao": "**Lembre:** interpolação passa exatamente pelos pontos (polinômio único de grau ≤ n; Lagrange e Newton). Grau alto oscila (Runge): use splines. Quadrados mínimos minimizam a soma dos quadrados dos resíduos e servem para dados com ruído."
+    },
+    {
+      "id": "integracao",
+      "nome": "Integração e derivação numérica",
+      "resumo": "### Regra dos trapézios\n- Aproxima a área por **trapézios** (interpola a função por retas).\n- Simples: ∫ₐᵇ f(x)dx ≈ (h/2)·[f(a) + f(b)], com h = b − a.\n- **Composta** (n subintervalos): (h/2)·[f₀ + 2f₁ + 2f₂ + … + 2f_{n−1} + f_n].\n- Erro proporcional a **h²** (na composta); exata para polinômios de grau ≤ 1.\n\n### Regra 1/3 de Simpson\n- Interpola por **parábolas** (grau 2), usando 3 pontos.\n- Simples: (h/3)·[f₀ + 4f₁ + f₂], com h = (b − a)/2.\n- Composta: exige **número par** de subintervalos; pesos **1, 4, 2, 4, …, 2, 4, 1**.\n- Erro proporcional a **h⁴**; exata para polinômios de até grau **3**.\n\n### Regra 3/8 de Simpson\nUsa cúbicas com 4 pontos: (3h/8)·[f₀ + 3f₁ + 3f₂ + f₃]; número de subintervalos múltiplo de 3.\n\n### Quadratura de Gauss\nEscolhe **pontos e pesos ótimos** (não igualmente espaçados): com n pontos, integra exatamente polinômios de grau até **2n − 1**.\n\n### Derivação numérica (diferenças finitas)\n- **Progressiva**: f'(x) ≈ [f(x + h) − f(x)]/h (erro de ordem h).\n- **Regressiva**: [f(x) − f(x − h)]/h.\n- **Central**: [f(x + h) − f(x − h)]/(2h) (erro de ordem **h²**, mais precisa).\n- **Cuidado**: h muito pequeno aumenta o erro de **arredondamento** (cancelamento); há um h ótimo.",
+      "revisao": "**Lembre:** trapézios: (h/2)[f₀ + 2f₁ + … + f_n], erro ~h². Simpson 1/3: (h/3)[1, 4, 2, 4, …, 1], número par de intervalos, exato até grau 3. Gauss com n pontos é exato até grau 2n − 1. Diferença central tem erro ~h²."
+    },
+    {
+      "id": "edo",
+      "nome": "Equações diferenciais ordinárias",
+      "resumo": "### Problema de valor inicial (PVI)\ny' = f(x, y), com y(x₀) = y₀. Os métodos calculam aproximações yₙ nos pontos xₙ = x₀ + n·h.\n\n### Método de Euler\n- **yₙ₊₁ = yₙ + h·f(xₙ, yₙ)**.\n- Segue a **tangente** no ponto atual.\n- **Primeira ordem**: erro global proporcional a **h**; simples, mas pouco preciso e pode ser **instável** com h grande.\n\n### Euler melhorado (Heun)\nMédia das inclinações no início e numa previsão do fim do passo; **segunda ordem**.\n\n### Runge-Kutta de 4ª ordem (RK4)\n- Combina **quatro inclinações** por passo:\n  k₁ = f(xₙ, yₙ); k₂ = f(xₙ + h/2, yₙ + h·k₁/2); k₃ = f(xₙ + h/2, yₙ + h·k₂/2); k₄ = f(xₙ + h, yₙ + h·k₃).\n  yₙ₊₁ = yₙ + (h/6)·(k₁ + 2k₂ + 2k₃ + k₄).\n- Erro global proporcional a **h⁴**; muito usado por equilibrar precisão e custo; não exige derivadas de f.\n\n### Outros conceitos\n- Métodos de **passo simples** (Euler, RK) x de **passo múltiplo** (Adams-Bashforth, Adams-Moulton), que usam vários pontos anteriores.\n- Métodos **explícitos** x **implícitos** (estes exigem resolver equação a cada passo, mas são mais **estáveis** para problemas **rígidos**, *stiff*).\n- **Passo adaptativo**: ajusta h conforme o erro estimado (por exemplo, Runge-Kutta-Fehlberg).\n- **Sistemas e EDOs de ordem superior**: transformam-se em sistemas de primeira ordem.\n- **Problemas de valor de contorno**: método do tiro e diferenças finitas.",
+      "revisao": "**Lembre:** Euler: yₙ₊₁ = yₙ + h·f(xₙ, yₙ), primeira ordem. Heun: segunda ordem. RK4: quatro inclinações com pesos 1, 2, 2, 1 e divisão por 6, erro ~h⁴. Implícitos são mais estáveis para problemas rígidos."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "calculo-numerico-1",
+      "topico": "erros",
+      "nivel": "conceitual",
+      "pergunta": "O erro que surge ao interromper uma série infinita, como a série de Taylor, após alguns termos é o erro de:",
+      "opcoes": [
+        "Truncamento",
+        "Arredondamento",
+        "Overflow",
+        "Modelagem dos dados"
+      ],
+      "correta": 0,
+      "explicacao": "Cortar um processo infinito deixa de fora termos e gera o erro de truncamento."
+    },
+    {
+      "id": "calculo-numerico-2",
+      "topico": "erros",
+      "nivel": "conceitual",
+      "pergunta": "O épsilon da máquina é:",
+      "opcoes": [
+        "O maior número representável",
+        "O menor número que, somado a 1, produz resultado diferente de 1 no computador",
+        "O erro de truncamento da série de Taylor",
+        "O número de bits do expoente"
+      ],
+      "correta": 1,
+      "explicacao": "Ele mede a precisão relativa da aritmética de ponto flutuante."
+    },
+    {
+      "id": "calculo-numerico-3",
+      "topico": "erros",
+      "nivel": "conceitual",
+      "pergunta": "Um problema é mal condicionado quando:",
+      "opcoes": [
+        "O método numérico usado é instável",
+        "Não existe solução analítica",
+        "Pequenas variações nos dados causam grandes variações na solução",
+        "O computador está sem memória"
+      ],
+      "correta": 2,
+      "explicacao": "O condicionamento é propriedade do problema, não do algoritmo escolhido."
+    },
+    {
+      "id": "calculo-numerico-4",
+      "topico": "erros",
+      "nivel": "aplicacao",
+      "pergunta": "O valor exato é 2,0 e a aproximação obtida é 1,9. Qual é o erro relativo?",
+      "opcoes": [
+        "0,1%",
+        "10%",
+        "1,9%",
+        "5%"
+      ],
+      "correta": 3,
+      "explicacao": "O erro absoluto é 0,1; dividido por 2,0 resulta em 0,05, ou seja, 5%."
+    },
+    {
+      "id": "calculo-numerico-5",
+      "topico": "erros",
+      "nivel": "analise",
+      "pergunta": "Por que subtrair dois números muito próximos pode gerar resultados pouco confiáveis no computador?",
+      "opcoes": [
+        "Porque os dígitos iguais se cancelam e restam poucos dígitos significativos, ampliando o erro relativo",
+        "Porque o computador não sabe subtrair",
+        "Porque sempre ocorre overflow",
+        "Porque números próximos são sempre inteiros"
+      ],
+      "correta": 0,
+      "explicacao": "O cancelamento catastrófico destrói a precisão que os números originais tinham."
+    },
+    {
+      "id": "calculo-numerico-6",
+      "topico": "raizes",
+      "nivel": "conceitual",
+      "pergunta": "A fórmula iterativa do método de Newton-Raphson é:",
+      "opcoes": [
+        "x_{k+1} = (a + b) ÷ 2",
+        "x_{k+1} = x_k − f(x_k) ÷ f'(x_k)",
+        "x_{k+1} = f(x_k) · f'(x_k)",
+        "x_{k+1} = x_k + f'(x_k)"
+      ],
+      "correta": 1,
+      "explicacao": "Newton usa a reta tangente no ponto atual para estimar onde a função cruza o zero."
+    },
+    {
+      "id": "calculo-numerico-7",
+      "topico": "raizes",
+      "nivel": "conceitual",
+      "pergunta": "O método que sempre converge quando há troca de sinal no intervalo, mas tem convergência lenta, é o:",
+      "opcoes": [
+        "Método de Newton-Raphson",
+        "Método da secante",
+        "Método da bisseção",
+        "Método de Euler"
+      ],
+      "correta": 2,
+      "explicacao": "A bisseção reduz o intervalo pela metade a cada passo, com convergência linear garantida."
+    },
+    {
+      "id": "calculo-numerico-8",
+      "topico": "raizes",
+      "nivel": "conceitual",
+      "pergunta": "O teorema de Bolzano garante a existência de uma raiz em [a, b] quando a função é contínua e:",
+      "opcoes": [
+        "f(a) e f(b) são iguais",
+        "f'(x) é zero em todo o intervalo",
+        "f(a) é maior que zero",
+        "f(a) e f(b) têm sinais opostos"
+      ],
+      "correta": 3,
+      "explicacao": "A troca de sinal de uma função contínua obriga a função a cruzar o zero."
+    },
+    {
+      "id": "calculo-numerico-9",
+      "topico": "raizes",
+      "nivel": "aplicacao",
+      "pergunta": "Para f(x) = x² − 2, partindo de x₀ = 1, qual é a primeira iteração de Newton-Raphson?",
+      "opcoes": [
+        "1,5",
+        "2",
+        "1,25",
+        "1,414"
+      ],
+      "correta": 0,
+      "explicacao": "f(1) = −1 e f'(1) = 2; logo x₁ = 1 − (−1 ÷ 2) = 1,5."
+    },
+    {
+      "id": "calculo-numerico-10",
+      "topico": "raizes",
+      "nivel": "analise",
+      "pergunta": "Por que o método de Newton pode falhar quando a derivada é próxima de zero?",
+      "opcoes": [
+        "Porque a derivada zero garante a raiz exata",
+        "Porque a divisão por um número muito pequeno lança a próxima aproximação para longe da raiz",
+        "Porque o método passa a ser a bisseção",
+        "Porque a função deixa de ser contínua"
+      ],
+      "correta": 1,
+      "explicacao": "Com tangente quase horizontal, o cruzamento com o eixo x fica muito distante."
+    },
+    {
+      "id": "calculo-numerico-11",
+      "topico": "sistemas",
+      "nivel": "conceitual",
+      "pergunta": "A grande vantagem da fatoração LU é:",
+      "opcoes": [
+        "Dispensar qualquer operação aritmética",
+        "Funcionar apenas com matrizes diagonais",
+        "Resolver vários sistemas com a mesma matriz A e vetores b diferentes, reaproveitando a fatoração",
+        "Garantir convergência iterativa"
+      ],
+      "correta": 2,
+      "explicacao": "Fatorada A uma vez, cada novo b exige só duas substituições triangulares."
+    },
+    {
+      "id": "calculo-numerico-12",
+      "topico": "sistemas",
+      "nivel": "conceitual",
+      "pergunta": "Uma condição suficiente para a convergência dos métodos de Jacobi e Gauss-Seidel é a matriz ser:",
+      "opcoes": [
+        "Singular",
+        "Triangular superior com zeros na diagonal",
+        "De Hilbert",
+        "Estritamente diagonalmente dominante"
+      ],
+      "correta": 3,
+      "explicacao": "Quando a diagonal domina cada linha, as iterações convergem para a solução."
+    },
+    {
+      "id": "calculo-numerico-13",
+      "topico": "sistemas",
+      "nivel": "conceitual",
+      "pergunta": "No pivoteamento parcial da eliminação de Gauss, escolhe-se como pivô:",
+      "opcoes": [
+        "O elemento de maior módulo da coluna",
+        "O menor elemento da linha",
+        "Sempre o primeiro elemento",
+        "O elemento zero da coluna"
+      ],
+      "correta": 0,
+      "explicacao": "Pivôs grandes reduzem a propagação dos erros de arredondamento."
+    },
+    {
+      "id": "calculo-numerico-14",
+      "topico": "sistemas",
+      "nivel": "aplicacao",
+      "pergunta": "Um engenheiro precisa resolver um sistema com um milhão de incógnitas e matriz quase toda de zeros. Que tipo de método tende a ser mais adequado?",
+      "opcoes": [
+        "A regra de Cramer",
+        "Um método iterativo, como Gauss-Seidel",
+        "O cálculo manual do determinante",
+        "A inversão direta da matriz"
+      ],
+      "correta": 1,
+      "explicacao": "Métodos iterativos exploram a esparsidade e evitam o alto custo dos diretos."
+    },
+    {
+      "id": "calculo-numerico-15",
+      "topico": "sistemas",
+      "nivel": "analise",
+      "pergunta": "Por que Gauss-Seidel costuma convergir mais rápido que Jacobi?",
+      "opcoes": [
+        "Porque não precisa de chute inicial",
+        "Porque é um método direto",
+        "Porque usa imediatamente os valores já atualizados na mesma iteração",
+        "Porque ignora a diagonal da matriz"
+      ],
+      "correta": 2,
+      "explicacao": "Aproveitar a informação mais recente acelera a aproximação da solução."
+    },
+    {
+      "id": "calculo-numerico-16",
+      "topico": "interpolacao",
+      "nivel": "conceitual",
+      "pergunta": "Por n + 1 pontos distintos passa um único polinômio interpolador de grau:",
+      "opcoes": [
+        "Exatamente 2n",
+        "Maior que n + 1",
+        "Igual a zero",
+        "Menor ou igual a n"
+      ],
+      "correta": 3,
+      "explicacao": "O teorema da unicidade garante um só polinômio de grau no máximo n."
+    },
+    {
+      "id": "calculo-numerico-17",
+      "topico": "interpolacao",
+      "nivel": "conceitual",
+      "pergunta": "O método dos quadrados mínimos busca:",
+      "opcoes": [
+        "Minimizar a soma dos quadrados dos desvios entre os dados e a curva",
+        "Passar exatamente por todos os pontos",
+        "Maximizar o erro de truncamento",
+        "Encontrar a raiz de uma equação"
+      ],
+      "correta": 0,
+      "explicacao": "Ele é usado para dados experimentais com ruído, em que não faz sentido passar por todos os pontos."
+    },
+    {
+      "id": "calculo-numerico-18",
+      "topico": "interpolacao",
+      "nivel": "conceitual",
+      "pergunta": "O fenômeno de Runge refere-se:",
+      "opcoes": [
+        "À convergência quadrática de Newton",
+        "Às oscilações de polinômios interpoladores de grau alto perto das extremidades do intervalo",
+        "À divisão por zero na bisseção",
+        "Ao erro do épsilon da máquina"
+      ],
+      "correta": 1,
+      "explicacao": "Com muitos pontos igualmente espaçados, o polinômio de grau alto oscila nas bordas."
+    },
+    {
+      "id": "calculo-numerico-19",
+      "topico": "interpolacao",
+      "nivel": "aplicacao",
+      "pergunta": "Pela interpolação linear entre os pontos (1, 3) e (3, 7), qual é o valor estimado em x = 2?",
+      "opcoes": [
+        "4",
+        "6",
+        "5",
+        "10"
+      ],
+      "correta": 2,
+      "explicacao": "A reta passa por (1, 3) com inclinação 2; em x = 2, y = 3 + 2 × 1 = 5."
+    },
+    {
+      "id": "calculo-numerico-20",
+      "topico": "interpolacao",
+      "nivel": "analise",
+      "pergunta": "Por que não é adequado interpolar exatamente dados experimentais com muito ruído?",
+      "opcoes": [
+        "Porque a interpolação só funciona com números inteiros",
+        "Porque dados experimentais não têm erro",
+        "Porque o polinômio não existe nesses casos",
+        "Porque a curva passaria a reproduzir o ruído, gerando oscilações sem significado físico"
+      ],
+      "correta": 3,
+      "explicacao": "O ajuste por quadrados mínimos captura a tendência e suaviza os erros de medição."
+    },
+    {
+      "id": "calculo-numerico-21",
+      "topico": "integracao",
+      "nivel": "conceitual",
+      "pergunta": "A regra 1/3 de Simpson composta exige:",
+      "opcoes": [
+        "Número par de subintervalos",
+        "Número ímpar de subintervalos",
+        "Apenas um subintervalo",
+        "Pontos não igualmente espaçados"
+      ],
+      "correta": 0,
+      "explicacao": "Cada parábola usa dois subintervalos, por isso o total precisa ser par."
+    },
+    {
+      "id": "calculo-numerico-22",
+      "topico": "integracao",
+      "nivel": "conceitual",
+      "pergunta": "Em relação à fórmula progressiva, a diferença central para a derivada primeira é:",
+      "opcoes": [
+        "Menos precisa, com erro de ordem h³",
+        "Mais precisa, com erro de ordem h²",
+        "Igual em precisão",
+        "Inútil para funções suaves"
+      ],
+      "correta": 1,
+      "explicacao": "Os termos de erro de primeira ordem se cancelam na diferença central."
+    },
+    {
+      "id": "calculo-numerico-23",
+      "topico": "integracao",
+      "nivel": "conceitual",
+      "pergunta": "A regra dos trapézios simples é exata para polinômios de grau até:",
+      "opcoes": [
+        "3",
+        "5",
+        "1",
+        "0 apenas"
+      ],
+      "correta": 2,
+      "explicacao": "Como interpola a função por uma reta, ela integra exatamente funções lineares."
+    },
+    {
+      "id": "calculo-numerico-24",
+      "topico": "integracao",
+      "nivel": "aplicacao",
+      "pergunta": "Pela regra dos trapézios simples, qual é a aproximação de ∫₀² x² dx?",
+      "opcoes": [
+        "2,667",
+        "8",
+        "2",
+        "4"
+      ],
+      "correta": 3,
+      "explicacao": "Com h = 2, a fórmula dá (2/2) × (0 + 4) = 4, enquanto o valor exato é 8/3."
+    },
+    {
+      "id": "calculo-numerico-25",
+      "topico": "integracao",
+      "nivel": "analise",
+      "pergunta": "Por que diminuir demais o passo h na derivação numérica pode piorar o resultado?",
+      "opcoes": [
+        "Porque o erro de arredondamento cresce ao subtrair valores muito próximos e dividir por h pequeno",
+        "Porque o erro de truncamento aumenta quando h diminui",
+        "Porque a função deixa de ser derivável",
+        "Porque o computador ignora valores pequenos"
+      ],
+      "correta": 0,
+      "explicacao": "Existe um passo ótimo que equilibra o erro de truncamento e o de arredondamento."
+    },
+    {
+      "id": "calculo-numerico-26",
+      "topico": "edo",
+      "nivel": "conceitual",
+      "pergunta": "A fórmula do método de Euler para y' = f(x, y) é:",
+      "opcoes": [
+        "yₙ₊₁ = yₙ − f(xₙ)/f'(xₙ)",
+        "yₙ₊₁ = yₙ + h·f(xₙ, yₙ)",
+        "yₙ₊₁ = (yₙ + yₙ₋₁)/2",
+        "yₙ₊₁ = h·yₙ"
+      ],
+      "correta": 1,
+      "explicacao": "Euler avança na direção da tangente calculada no ponto atual."
+    },
+    {
+      "id": "calculo-numerico-27",
+      "topico": "edo",
+      "nivel": "conceitual",
+      "pergunta": "O método de Runge-Kutta clássico de quarta ordem calcula, a cada passo:",
+      "opcoes": [
+        "Apenas a inclinação no ponto inicial",
+        "A derivada segunda da função",
+        "Quatro inclinações combinadas com pesos 1, 2, 2 e 1",
+        "A raiz da equação por bisseção"
+      ],
+      "correta": 2,
+      "explicacao": "A média ponderada das quatro inclinações dá erro global da ordem de h⁴."
+    },
+    {
+      "id": "calculo-numerico-28",
+      "topico": "edo",
+      "nivel": "conceitual",
+      "pergunta": "Para problemas rígidos (stiff), costumam ser mais indicados os métodos:",
+      "opcoes": [
+        "Explícitos com passo grande",
+        "De bisseção",
+        "De interpolação de Lagrange",
+        "Implícitos, por sua maior estabilidade"
+      ],
+      "correta": 3,
+      "explicacao": "Métodos implícitos permitem passos maiores sem instabilidade em problemas rígidos."
+    },
+    {
+      "id": "calculo-numerico-29",
+      "topico": "edo",
+      "nivel": "aplicacao",
+      "pergunta": "Para y' = y, com y(0) = 1 e h = 0,1, qual é o valor de y₁ pelo método de Euler?",
+      "opcoes": [
+        "1,1",
+        "1,0",
+        "1,105",
+        "0,9"
+      ],
+      "correta": 0,
+      "explicacao": "y₁ = 1 + 0,1 × f(0, 1) = 1 + 0,1 × 1 = 1,1; o valor exato seria cerca de 1,105."
+    },
+    {
+      "id": "calculo-numerico-30",
+      "topico": "edo",
+      "nivel": "analise",
+      "pergunta": "Por que o RK4 é tão usado na prática, mesmo exigindo quatro cálculos de f por passo?",
+      "opcoes": [
+        "Porque é o único método que funciona",
+        "Porque sua alta precisão permite passos maiores, reduzindo o custo total para a mesma exatidão",
+        "Porque não tem nenhum erro",
+        "Porque dispensa a condição inicial"
+      ],
+      "correta": 1,
+      "explicacao": "Com erro da ordem de h⁴, o RK4 alcança boa exatidão com menos passos que Euler."
+    }
+  ]
+}

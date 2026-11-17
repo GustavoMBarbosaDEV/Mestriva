@@ -899,6 +899,47 @@
       ]
     },
     {
+      "id": "calculo-numerico",
+      "nome": "Cálculo Numérico",
+      "apelidos": [
+        "Cálculo Numérico I",
+        "Métodos Numéricos",
+        "Métodos Numéricos para Engenharia",
+        "Análise Numérica",
+        "Cálculo Numérico Computacional",
+        "Métodos Computacionais",
+        "Cálculo Numérico e Computacional",
+        "Introdução aos Métodos Numéricos"
+      ],
+      "area": "Exatas",
+      "topicos": [
+        {
+          "id": "erros",
+          "nome": "Erros e representação numérica"
+        },
+        {
+          "id": "raizes",
+          "nome": "Zeros de funções"
+        },
+        {
+          "id": "sistemas",
+          "nome": "Sistemas lineares"
+        },
+        {
+          "id": "interpolacao",
+          "nome": "Interpolação e ajuste de curvas"
+        },
+        {
+          "id": "integracao",
+          "nome": "Integração e derivação numérica"
+        },
+        {
+          "id": "edo",
+          "nome": "Equações diferenciais ordinárias"
+        }
+      ]
+    },
+    {
       "id": "ciencia-materiais",
       "nome": "Ciência e Tecnologia dos Materiais",
       "apelidos": [
@@ -2781,6 +2822,87 @@
         {
           "id": "maxwell",
           "nome": "Equações de Maxwell e ondas eletromagnéticas"
+        }
+      ]
+    },
+    {
+      "id": "fisica-moderna",
+      "nome": "Física Moderna",
+      "apelidos": [
+        "Física Moderna I",
+        "Introdução à Física Moderna",
+        "Física IV",
+        "Física Quântica",
+        "Física Moderna e Contemporânea",
+        "Estrutura da Matéria",
+        "Introdução à Mecânica Quântica",
+        "Física Atômica e Nuclear"
+      ],
+      "area": "Exatas",
+      "topicos": [
+        {
+          "id": "relatividade",
+          "nome": "Relatividade restrita"
+        },
+        {
+          "id": "quantica-origem",
+          "nome": "Origens da física quântica"
+        },
+        {
+          "id": "atomo",
+          "nome": "Modelos atômicos e espectros"
+        },
+        {
+          "id": "nuclear",
+          "nome": "Física nuclear e radioatividade"
+        },
+        {
+          "id": "solidos",
+          "nome": "Física do estado sólido e partículas"
+        },
+        {
+          "id": "mecanica-quantica",
+          "nome": "Mecânica quântica"
+        }
+      ]
+    },
+    {
+      "id": "fisico-quimica",
+      "nome": "Físico-Química",
+      "apelidos": [
+        "Físico-Química I",
+        "Físico-Química II",
+        "Termodinâmica Química",
+        "Cinética Química",
+        "Físico-Química Experimental",
+        "Fundamentos de Físico-Química",
+        "Eletroquímica"
+      ],
+      "area": "Exatas",
+      "topicos": [
+        {
+          "id": "gases",
+          "nome": "Gases ideais e reais"
+        },
+        {
+          "id": "termo1",
+          "nome": "Primeira lei e termoquímica"
+        },
+        {
+          "id": "termo2",
+          "nome": "Entropia, energia livre e espontaneidade"
+        },
+        {
+          "id": "equilibrio",
+          "nome": "Equilíbrio químico e de fases"
+        },
+        {
+          "id": "cinetica",
+          "nome": "Cinética química"
+        },
+        {
+          "id": "solucoes",
+          "nome": "Soluções, eletroquímica e superfícies"
         }
       ]
     },

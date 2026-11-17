@@ -2020,6 +2020,49 @@ export const EXTRA = {
       "Teoria e Estrutura Conceitual Contábil",
       "Fundamentos da Teoria Contábil"
     ]
+  },
+  "calculo-numerico": {
+    "area": "Exatas",
+    "apelidos": [
+      "Cálculo Numérico",
+      "Cálculo Numérico I",
+      "Métodos Numéricos",
+      "Métodos Numéricos para Engenharia",
+      "Análise Numérica",
+      "Cálculo Numérico Computacional",
+      "Métodos Computacionais",
+      "Cálculo Numérico e Computacional",
+      "Introdução aos Métodos Numéricos"
+    ]
+  },
+  "fisica-moderna": {
+    "area": "Exatas",
+    "apelidos": [
+      "Física Moderna",
+      "Física Moderna I",
+      "Introdução à Física Moderna",
+      "Física IV",
+      "Física Quântica",
+      "Física Moderna e Contemporânea",
+      "Estrutura da Matéria",
+      "Introdução à Mecânica Quântica",
+      "Física Atômica e Nuclear"
+    ]
+  },
+  "fisico-quimica": {
+    "area": "Exatas",
+    "apelidos": [
+      "Físico-Química",
+      "Físico-Química I",
+      "Físico-Química II",
+      "Fisico-Química",
+      "Físico Química",
+      "Termodinâmica Química",
+      "Cinética Química",
+      "Físico-Química Experimental",
+      "Fundamentos de Físico-Química",
+      "Eletroquímica"
+    ]
   }
 };
 

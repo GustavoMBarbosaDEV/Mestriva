@@ -1,0 +1,465 @@
+{
+  "id": "fisica-moderna",
+  "nome": "Física Moderna",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "relatividade",
+      "nome": "Relatividade restrita",
+      "resumo": "### Contexto\nNo fim do século XIX, o **experimento de Michelson-Morley** (1887) não detectou o \"éter\" pelo qual a luz se propagaria. Em **1905**, **Einstein** propôs a relatividade restrita.\n\n### Postulados\n1. As leis da física são as **mesmas em todos os referenciais inerciais**.\n2. A **velocidade da luz no vácuo** (c ≈ 3,0 × 10⁸ m/s) é a **mesma** para todos os observadores inerciais, independentemente do movimento da fonte.\n\n### Fator de Lorentz\n**γ = 1 / √(1 − v²/c²)** (sempre ≥ 1; cresce muito quando v se aproxima de c).\n\n### Consequências\n- **Dilatação do tempo**: Δt = γ·Δt₀. O **tempo próprio** (Δt₀) é medido no referencial em que os eventos ocorrem no mesmo lugar; relógios em movimento **atrasam**. Evidência: **múons** de raios cósmicos chegam ao solo; correção nos satélites do **GPS**.\n- **Contração do comprimento**: L = L₀/γ, apenas na **direção do movimento**. L₀ é o **comprimento próprio** (medido em repouso em relação ao objeto).\n- **Relatividade da simultaneidade**: eventos simultâneos para um observador podem não ser para outro.\n- **Transformações de Lorentz** substituem as de Galileu.\n- **Composição de velocidades**: u = (u' + v)/(1 + u'v/c²); nunca se ultrapassa c.\n\n### Massa e energia\n- **E = mc²**: massa é uma forma de energia (energia de repouso).\n- **Energia total**: E = γmc²; **energia cinética**: K = (γ − 1)mc².\n- **Momento linear**: p = γmv; relação E² = (pc)² + (mc²)².\n- Partículas com massa **não podem atingir** c (exigiria energia infinita).\n- **Fóton**: massa nula, E = pc.\n\n### Relatividade geral (1915)\nGravidade como **curvatura do espaço-tempo**. Previsões: desvio da luz, **dilatação gravitacional do tempo**, ondas gravitacionais (detectadas em 2015 pelo LIGO), buracos negros.",
+      "revisao": "**Lembre:** postulados: mesmas leis em referenciais inerciais e c constante. γ = 1/√(1 − v²/c²). Tempo dilata (Δt = γΔt₀); comprimento contrai (L = L₀/γ) na direção do movimento. E = mc²; nada com massa atinge c."
+    },
+    {
+      "id": "quantica-origem",
+      "nome": "Origens da física quântica",
+      "resumo": "### Radiação do corpo negro\n- A física clássica previa energia infinita em altas frequências (**catástrofe do ultravioleta**).\n- **Max Planck** (1900): a energia é emitida em **pacotes** (quanta): **E = h·f**, com **h ≈ 6,63 × 10⁻³⁴ J·s** (constante de Planck).\n- **Lei de Wien**: λ_máx·T = constante (quanto mais quente, menor o comprimento de onda do pico; estrelas azuis são mais quentes que as vermelhas).\n- **Lei de Stefan-Boltzmann**: potência irradiada ∝ **T⁴**.\n\n### Efeito fotoelétrico (Einstein, 1905; Nobel de 1921)\n- Luz arranca **elétrons** de um metal.\n- Observações: só ocorre acima de uma **frequência de corte**; a **energia cinética** dos elétrons depende da **frequência**, não da intensidade; a **intensidade** só altera o **número** de elétrons; não há atraso.\n- Explicação: a luz é formada por **fótons** de energia hf. **K_máx = h·f − φ**, sendo φ a **função trabalho** do metal.\n- Aplicações: células fotoelétricas, sensores, painéis solares (efeito fotovoltaico, relacionado).\n\n### Efeito Compton (1923)\nRaios X espalhados por elétrons têm **comprimento de onda maior**: o fóton se comporta como partícula com **momento** (p = h/λ) e transfere energia ao elétron.\n\n### Dualidade onda-partícula\n- **Louis de Broglie** (1924): toda partícula tem uma onda associada: **λ = h/p = h/(mv)**.\n- Confirmada pela **difração de elétrons** (Davisson e Germer, 1927). Base do **microscópio eletrônico**.\n- Princípio da **complementaridade** (Bohr): aspectos ondulatório e corpuscular são complementares; um experimento revela um ou outro.\n\n### Espectro eletromagnético\nOndas de rádio → micro-ondas → infravermelho → **visível** (vermelho ~700 nm a violeta ~400 nm) → ultravioleta → raios X → raios gama. Maior frequência = maior energia por fóton.",
+      "revisao": "**Lembre:** Planck: E = hf (quanta). Efeito fotoelétrico: K_máx = hf − φ; a energia depende da frequência, a intensidade muda só o número de elétrons. Compton mostra o momento do fóton. De Broglie: λ = h/p; elétrons sofrem difração."
+    },
+    {
+      "id": "atomo",
+      "nome": "Modelos atômicos e espectros",
+      "resumo": "### Evolução dos modelos\n- **Dalton** (1808): átomo **indivisível**, esfera maciça.\n- **Thomson** (1897): descobre o **elétron**; modelo do \"pudim de passas\".\n- **Rutherford** (1911): experimento da **folha de ouro** com partículas alfa; átomo com **núcleo** pequeno, denso e positivo, e eletrosfera; maior parte do átomo é **vazio**. Problema: pela física clássica, o elétron acelerado irradiaria energia e cairia no núcleo.\n- **Bohr** (1913): elétrons em **órbitas estacionárias** com energia **quantizada**; não irradiam nessas órbitas; emitem ou absorvem fótons ao **saltar** entre níveis: **ΔE = hf**.\n\n### Átomo de hidrogênio (Bohr)\n- **Eₙ = −13,6 eV / n²** (n = 1, 2, 3…). Estado fundamental: −13,6 eV; **energia de ionização**: 13,6 eV.\n- Raio das órbitas ∝ n².\n- **Séries espectrais**: **Lyman** (transições para n = 1, ultravioleta), **Balmer** (para n = 2, **visível**), **Paschen** (para n = 3, infravermelho).\n\n### Espectros\n- **Contínuo**: sólidos e gases densos quentes.\n- **De emissão** (linhas brilhantes) e **de absorção** (linhas escuras): **impressão digital** de cada elemento. Base da **espectroscopia** (composição das estrelas).\n\n### Modelo quântico atual\n- **Schrödinger** (1926): equação de onda; **orbitais** são regiões de **probabilidade** de encontrar o elétron.\n- **Números quânticos**: principal (n), secundário ou azimutal (ℓ), magnético (mℓ) e de spin (ms).\n- **Princípio de exclusão de Pauli**: dois elétrons de um átomo não podem ter os quatro números quânticos iguais.\n- **Princípio da incerteza de Heisenberg**: Δx·Δp ≥ ħ/2. Não é possível conhecer com precisão arbitrária, **ao mesmo tempo**, a posição e o momento.\n\n### Laser\n**L**ight **A**mplification by **S**timulated **E**mission of **R**adiation: emissão **estimulada** (Einstein, 1917) com **inversão de população**; luz **monocromática**, **coerente** e colimada.",
+      "revisao": "**Lembre:** Rutherford: núcleo pequeno e positivo, átomo quase vazio. Bohr: órbitas quantizadas, salto emite ou absorve fóton (ΔE = hf); hidrogênio Eₙ = −13,6/n² eV. Balmer cai no visível. Heisenberg: Δx·Δp ≥ ħ/2. Pauli: exclusão."
+    },
+    {
+      "id": "nuclear",
+      "nome": "Física nuclear e radioatividade",
+      "resumo": "### Núcleo\n- **Prótons** (Z, número atômico) + **nêutrons** (N); **número de massa A = Z + N**.\n- **Isótopos**: mesmo Z, A diferente.\n- **Força nuclear forte**: atrai núcleons, de **curto alcance**, vence a repulsão elétrica entre prótons.\n- **Defeito de massa**: a massa do núcleo é **menor** que a soma das massas dos núcleons; a diferença é a **energia de ligação** (E = Δm·c²). Ferro-56 está entre os núcleos mais estáveis.\n\n### Decaimentos radioativos\n| Tipo | O que sai | Efeito no núcleo | Penetração |\n|---|---|---|---|\n| **Alfa (α)** | Núcleo de hélio (2p + 2n) | A − 4, Z − 2 | **Baixa** (barrada por papel) |\n| **Beta menos (β⁻)** | Elétron (+ antineutrino) | Nêutron → próton; A igual, **Z + 1** | Média (barrada por alumínio) |\n| **Beta mais (β⁺)** | Pósitron (+ neutrino) | Próton → nêutron; Z − 1 | Média |\n| **Gama (γ)** | Fóton de alta energia | Sem mudança de A e Z | **Alta** (chumbo, concreto) |\n\n### Meia-vida\nTempo para **metade** dos núcleos de uma amostra decair. Após n meias-vidas, resta **(1/2)ⁿ** da amostra.\n- **Carbono-14**: meia-vida de cerca de **5.730 anos**; datação de material orgânico.\n- Atividade medida em **becquerel** (Bq, 1 decaimento por segundo).\n- Dose absorvida em **gray** (Gy); dose equivalente/efetiva em **sievert** (Sv).\n\n### Fissão e fusão\n- **Fissão**: núcleo pesado (urânio-235) se divide após absorver nêutron, liberando energia e nêutrons → **reação em cadeia**. Usada em **usinas nucleares** (Angra) e bombas. Exige **massa crítica**; moderadores e barras de controle regulam a reação.\n- **Fusão**: núcleos leves (hidrogênio) se unem formando núcleos mais pesados (hélio), liberando enorme energia. Ocorre no **Sol** e nas estrelas; exige temperaturas altíssimas. Pesquisas com tokamaks (ITER).\n\n### Aplicações\nMedicina nuclear (diagnóstico, radioterapia, PET com pósitrons), esterilização, datação, geração de energia. O acidente de **Goiânia** (1987, césio-137) é o maior acidente radiológico do Brasil.",
+      "revisao": "**Lembre:** A = Z + N. Alfa: A − 4, Z − 2, pouco penetrante; beta⁻: Z + 1; gama: fóton, muito penetrante. Após n meias-vidas resta (1/2)ⁿ. C-14: ~5.730 anos. Fissão divide núcleos pesados (usinas); fusão une leves (Sol). Energia de ligação vem do defeito de massa."
+    },
+    {
+      "id": "solidos",
+      "nome": "Física do estado sólido e partículas",
+      "resumo": "### Bandas de energia\nEm sólidos, os níveis de energia formam **bandas**: **banda de valência** e **banda de condução**, separadas por um **gap** (banda proibida).\n- **Condutores** (metais): bandas se sobrepõem ou a de condução está parcialmente cheia.\n- **Isolantes**: gap **grande** (vários eV).\n- **Semicondutores** (silício, germânio): gap **pequeno** (~1 eV); a condutividade **aumenta com a temperatura**.\n\n### Dopagem\n- **Tipo n**: impurezas com 5 elétrons de valência (fósforo, arsênio) → excesso de **elétrons**.\n- **Tipo p**: impurezas com 3 elétrons de valência (boro, gálio) → excesso de **lacunas** (buracos).\n- **Junção p-n**: base do **diodo** (conduz num sentido só), **LED** (emite luz na recombinação), **célula solar** (gera corrente com luz) e **transistor** (amplifica e chaveia; base dos chips).\n\n### Supercondutividade\nResistência elétrica **nula** abaixo de uma temperatura crítica; **efeito Meissner** (expulsão do campo magnético, permite levitação). Aplicações: ressonância magnética, trens de levitação.\n\n### Modelo padrão das partículas\n- **Férmions** (matéria): **quarks** (up, down, charm, strange, top, bottom) e **léptons** (elétron, múon, tau e seus neutrinos).\n- Próton = **uud**; nêutron = **udd**. Quarks têm carga fracionária (+2/3, −1/3).\n- **Bósons** (mediadores das forças): **fóton** (eletromagnética), **glúons** (forte), **W e Z** (fraca); **bóson de Higgs** (confere massa, detectado em **2012** no LHC/CERN).\n- **Antimatéria**: partículas com carga oposta (pósitron); matéria e antimatéria se **aniquilam** gerando fótons.\n- **Quatro interações fundamentais**: gravitacional, eletromagnética, nuclear fraca e nuclear forte (a gravidade ainda não está incluída no modelo padrão).\n\n### Cosmologia\n**Big Bang** (há cerca de 13,8 bilhões de anos), **radiação cósmica de fundo** (micro-ondas, 1965), expansão do universo (lei de **Hubble**: galáxias se afastam com velocidade proporcional à distância), matéria escura e energia escura.",
+      "revisao": "**Lembre:** isolante tem gap grande; semicondutor, pequeno (condutividade sobe com a temperatura). Dopagem n (excesso de elétrons) e p (lacunas); junção p-n = diodo, LED, célula solar. Próton = uud, nêutron = udd. Higgs confirmado em 2012. Hubble: universo em expansão."
+    },
+    {
+      "id": "mecanica-quantica",
+      "nome": "Mecânica quântica",
+      "resumo": "### Função de onda\n- O estado de uma partícula é descrito pela **função de onda ψ**.\n- **Interpretação de Born**: **|ψ|²** é a **densidade de probabilidade** de encontrar a partícula numa posição. A função deve ser **normalizada** (probabilidade total = 1).\n- **Equação de Schrödinger** (1926) descreve como ψ evolui; a versão independente do tempo dá os **níveis de energia** permitidos.\n\n### Partícula em uma caixa (poço infinito)\n- Partícula presa entre paredes rígidas de largura L.\n- Energias **quantizadas**: **Eₙ = n²h² / (8mL²)**, n = 1, 2, 3…\n- A menor energia **não é zero** (**energia de ponto zero**), em acordo com o princípio da incerteza.\n- Quanto **menor** a caixa, **maiores** e mais espaçados os níveis (base dos **pontos quânticos**, cuja cor depende do tamanho).\n\n### Tunelamento quântico\n- Uma partícula pode **atravessar uma barreira** de energia maior do que a sua, com probabilidade que cai exponencialmente com a largura e a altura da barreira.\n- Exemplos: **decaimento alfa**, **microscópio de tunelamento** (STM), diodo túnel, memórias *flash*.\n\n### Oscilador harmônico quântico\nNíveis igualmente espaçados: Eₙ = (n + 1/2)·hf. Modela vibrações moleculares.\n\n### Spin\n- Momento angular **intrínseco** sem análogo clássico; elétron tem spin **1/2** (dois estados: \"para cima\" e \"para baixo\").\n- **Experimento de Stern-Gerlach** (1922): feixe de átomos de prata se divide em dois.\n- Base da **ressonância magnética** e da **spintrônica**.\n\n### Superposição e emaranhamento\n- **Superposição**: um sistema pode estar numa combinação de estados até ser medido; a medição \"colapsa\" o estado (gato de **Schrödinger** como ilustração).\n- **Emaranhamento**: estados de partículas correlacionados, mesmo a grandes distâncias; testado nas **desigualdades de Bell** (Nobel de 2022 para Aspect, Clauser e Zeilinger).\n- Aplicações: **computação quântica** (qubits), **criptografia quântica**, teletransporte quântico de estados.",
+      "revisao": "**Lembre:** |ψ|² dá a probabilidade de achar a partícula. Na caixa, Eₙ = n²h²/(8mL²), e a energia mínima não é zero. Tunelamento atravessa barreiras (decaimento alfa, STM). Spin 1/2 do elétron (Stern-Gerlach). Superposição e emaranhamento sustentam a computação quântica."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "fisica-moderna-1",
+      "topico": "relatividade",
+      "nivel": "conceitual",
+      "pergunta": "Um dos postulados da relatividade restrita afirma que:",
+      "opcoes": [
+        "A velocidade da luz no vácuo é a mesma para todos os observadores inerciais",
+        "O tempo é absoluto e igual para todos",
+        "A massa nunca se converte em energia",
+        "A velocidade da luz depende do movimento da fonte"
+      ],
+      "correta": 0,
+      "explicacao": "A constância de c é a base de todas as consequências da teoria de Einstein."
+    },
+    {
+      "id": "fisica-moderna-2",
+      "topico": "relatividade",
+      "nivel": "conceitual",
+      "pergunta": "Segundo a relatividade restrita, um relógio em movimento em relação a um observador:",
+      "opcoes": [
+        "Marca o tempo mais depressa",
+        "Marca o tempo mais devagar para esse observador (dilatação do tempo)",
+        "Para de funcionar",
+        "Marca o mesmo tempo em qualquer caso"
+      ],
+      "correta": 1,
+      "explicacao": "O intervalo medido é Δt = γΔt₀, maior que o tempo próprio."
+    },
+    {
+      "id": "fisica-moderna-3",
+      "topico": "relatividade",
+      "nivel": "conceitual",
+      "pergunta": "A contração do comprimento ocorre:",
+      "opcoes": [
+        "Em todas as direções igualmente",
+        "Apenas na direção perpendicular ao movimento",
+        "Apenas na direção do movimento relativo",
+        "Somente para objetos em repouso"
+      ],
+      "correta": 2,
+      "explicacao": "As dimensões perpendiculares à velocidade não se alteram."
+    },
+    {
+      "id": "fisica-moderna-4",
+      "topico": "relatividade",
+      "nivel": "aplicacao",
+      "pergunta": "Uma nave viaja a 0,6c, o que dá γ = 1,25. Se um relógio a bordo marca 4 anos, quanto tempo passa para um observador na Terra?",
+      "opcoes": [
+        "3,2 anos",
+        "4 anos",
+        "2,4 anos",
+        "5 anos"
+      ],
+      "correta": 3,
+      "explicacao": "O tempo na Terra é γ vezes o tempo próprio: 1,25 × 4 = 5 anos."
+    },
+    {
+      "id": "fisica-moderna-5",
+      "topico": "relatividade",
+      "nivel": "analise",
+      "pergunta": "Por que um corpo com massa não pode atingir a velocidade da luz?",
+      "opcoes": [
+        "Porque o fator γ tende ao infinito, e a energia necessária também",
+        "Porque a massa desaparece a velocidades altas",
+        "Porque o atrito do ar impede",
+        "Porque a luz empurra o corpo para trás"
+      ],
+      "correta": 0,
+      "explicacao": "A energia cinética (γ − 1)mc² cresce sem limite quando v se aproxima de c."
+    },
+    {
+      "id": "fisica-moderna-6",
+      "topico": "quantica-origem",
+      "nivel": "conceitual",
+      "pergunta": "No efeito fotoelétrico, a energia cinética máxima dos elétrons emitidos depende:",
+      "opcoes": [
+        "Da intensidade da luz incidente",
+        "Da frequência da luz incidente",
+        "Do tempo de exposição",
+        "Da área iluminada"
+      ],
+      "correta": 1,
+      "explicacao": "Cada fóton tem energia hf; a intensidade só altera quantos elétrons saem."
+    },
+    {
+      "id": "fisica-moderna-7",
+      "topico": "quantica-origem",
+      "nivel": "conceitual",
+      "pergunta": "Segundo de Broglie, o comprimento de onda associado a uma partícula é:",
+      "opcoes": [
+        "λ = p/h",
+        "λ = hf",
+        "λ = h/p",
+        "λ = mc²"
+      ],
+      "correta": 2,
+      "explicacao": "Quanto maior o momento linear, menor o comprimento de onda associado."
+    },
+    {
+      "id": "fisica-moderna-8",
+      "topico": "quantica-origem",
+      "nivel": "conceitual",
+      "pergunta": "Max Planck explicou a radiação do corpo negro propondo que a energia:",
+      "opcoes": [
+        "Varia de forma contínua sem limite",
+        "Independe da frequência",
+        "É sempre infinita em altas frequências",
+        "É emitida em pacotes discretos, proporcionais à frequência (E = hf)"
+      ],
+      "correta": 3,
+      "explicacao": "A quantização resolveu a catástrofe do ultravioleta prevista pela física clássica."
+    },
+    {
+      "id": "fisica-moderna-9",
+      "topico": "quantica-origem",
+      "nivel": "aplicacao",
+      "pergunta": "Fótons de 5 eV incidem sobre um metal de função trabalho 2 eV. Qual é a energia cinética máxima dos elétrons emitidos?",
+      "opcoes": [
+        "3 eV",
+        "7 eV",
+        "2 eV",
+        "10 eV"
+      ],
+      "correta": 0,
+      "explicacao": "Pela equação de Einstein, K_máx = hf − φ = 5 − 2 = 3 eV."
+    },
+    {
+      "id": "fisica-moderna-10",
+      "topico": "quantica-origem",
+      "nivel": "analise",
+      "pergunta": "Por que aumentar a intensidade de uma luz vermelha abaixo da frequência de corte não produz efeito fotoelétrico?",
+      "opcoes": [
+        "Porque a luz vermelha não é eletromagnética",
+        "Porque cada fóton continua sem energia suficiente para arrancar um elétron, por mais fótons que haja",
+        "Porque a intensidade sempre reduz a energia",
+        "Porque o metal reflete toda a luz vermelha"
+      ],
+      "correta": 1,
+      "explicacao": "A interação é fóton a fóton; mais fótons fracos não somam energia num único elétron."
+    },
+    {
+      "id": "fisica-moderna-11",
+      "topico": "atomo",
+      "nivel": "conceitual",
+      "pergunta": "O experimento da folha de ouro de Rutherford levou à conclusão de que o átomo:",
+      "opcoes": [
+        "É uma esfera maciça e indivisível",
+        "Tem elétrons espalhados numa massa positiva uniforme",
+        "Possui um núcleo pequeno, denso e positivo, e é em grande parte vazio",
+        "Não tem carga elétrica"
+      ],
+      "correta": 2,
+      "explicacao": "A maioria das partículas alfa atravessava a folha, mas algumas eram desviadas fortemente."
+    },
+    {
+      "id": "fisica-moderna-12",
+      "topico": "atomo",
+      "nivel": "conceitual",
+      "pergunta": "No modelo de Bohr, o átomo emite luz quando:",
+      "opcoes": [
+        "O elétron gira numa órbita estacionária",
+        "O núcleo se divide",
+        "O elétron ganha energia de um fóton",
+        "O elétron salta de um nível de maior energia para outro de menor energia"
+      ],
+      "correta": 3,
+      "explicacao": "A diferença de energia entre os níveis sai como um fóton de energia hf."
+    },
+    {
+      "id": "fisica-moderna-13",
+      "topico": "atomo",
+      "nivel": "conceitual",
+      "pergunta": "O princípio da incerteza de Heisenberg afirma que:",
+      "opcoes": [
+        "Não se pode conhecer com precisão arbitrária, ao mesmo tempo, a posição e o momento de uma partícula",
+        "Os instrumentos de medida sempre têm defeito",
+        "A energia do elétron é sempre zero",
+        "Dois elétrons não podem ocupar o mesmo átomo"
+      ],
+      "correta": 0,
+      "explicacao": "Trata-se de um limite fundamental da natureza, não de falha dos instrumentos."
+    },
+    {
+      "id": "fisica-moderna-14",
+      "topico": "atomo",
+      "nivel": "aplicacao",
+      "pergunta": "No átomo de hidrogênio, qual é a energia do fóton emitido quando o elétron passa de n = 2 para n = 1?",
+      "opcoes": [
+        "13,6 eV",
+        "10,2 eV",
+        "3,4 eV",
+        "6,8 eV"
+      ],
+      "correta": 1,
+      "explicacao": "E₂ = −3,4 eV e E₁ = −13,6 eV; a diferença é 10,2 eV (série de Lyman)."
+    },
+    {
+      "id": "fisica-moderna-15",
+      "topico": "atomo",
+      "nivel": "analise",
+      "pergunta": "Por que cada elemento químico tem um espectro de linhas característico?",
+      "opcoes": [
+        "Porque todos os elementos emitem espectro contínuo igual",
+        "Porque a cor depende só da temperatura",
+        "Porque seus níveis de energia são próprios, e só certas diferenças de energia podem ser emitidas ou absorvidas",
+        "Porque os elétrons não mudam de nível"
+      ],
+      "correta": 2,
+      "explicacao": "As linhas funcionam como impressão digital, base da espectroscopia astronômica e química."
+    },
+    {
+      "id": "fisica-moderna-16",
+      "topico": "nuclear",
+      "nivel": "conceitual",
+      "pergunta": "Na emissão de uma partícula alfa, o núcleo:",
+      "opcoes": [
+        "Ganha 1 unidade de número atômico",
+        "Não sofre alteração de A nem de Z",
+        "Perde 1 nêutron apenas",
+        "Perde 4 unidades de massa e 2 de número atômico"
+      ],
+      "correta": 3,
+      "explicacao": "A partícula alfa é um núcleo de hélio, com 2 prótons e 2 nêutrons."
+    },
+    {
+      "id": "fisica-moderna-17",
+      "topico": "nuclear",
+      "nivel": "conceitual",
+      "pergunta": "A radiação mais penetrante, que exige chumbo ou concreto para ser barrada, é a:",
+      "opcoes": [
+        "Gama",
+        "Alfa",
+        "Beta menos",
+        "Beta mais"
+      ],
+      "correta": 0,
+      "explicacao": "Os raios gama são fótons de alta energia, sem carga e sem massa."
+    },
+    {
+      "id": "fisica-moderna-18",
+      "topico": "nuclear",
+      "nivel": "conceitual",
+      "pergunta": "A energia produzida no Sol vem principalmente da:",
+      "opcoes": [
+        "Fissão do urânio",
+        "Fusão nuclear de núcleos leves de hidrogênio",
+        "Combustão química do carbono",
+        "Decaimento alfa do rádio"
+      ],
+      "correta": 1,
+      "explicacao": "No núcleo solar, hidrogênio se funde em hélio, liberando grande quantidade de energia."
+    },
+    {
+      "id": "fisica-moderna-19",
+      "topico": "nuclear",
+      "nivel": "aplicacao",
+      "pergunta": "Uma amostra de 80 g de um isótopo tem meia-vida de 10 dias. Quanto resta após 30 dias?",
+      "opcoes": [
+        "20 g",
+        "40 g",
+        "10 g",
+        "0 g"
+      ],
+      "correta": 2,
+      "explicacao": "São três meias-vidas: 80 → 40 → 20 → 10 gramas."
+    },
+    {
+      "id": "fisica-moderna-20",
+      "topico": "nuclear",
+      "nivel": "analise",
+      "pergunta": "Por que a massa de um núcleo é menor que a soma das massas de seus prótons e nêutrons separados?",
+      "opcoes": [
+        "Porque os nêutrons perdem massa com o tempo",
+        "Porque os elétrons levam essa massa",
+        "Porque a balança não mede núcleos",
+        "Porque parte da massa se converte na energia de ligação que mantém o núcleo unido (E = Δm·c²)"
+      ],
+      "correta": 3,
+      "explicacao": "O defeito de massa corresponde à energia liberada quando os núcleons se unem."
+    },
+    {
+      "id": "fisica-moderna-21",
+      "topico": "solidos",
+      "nivel": "conceitual",
+      "pergunta": "Em um semicondutor intrínseco, a condutividade elétrica:",
+      "opcoes": [
+        "Aumenta com a temperatura",
+        "Diminui com a temperatura",
+        "É sempre nula",
+        "Independe da temperatura"
+      ],
+      "correta": 0,
+      "explicacao": "O calor leva mais elétrons da banda de valência para a de condução, criando portadores."
+    },
+    {
+      "id": "fisica-moderna-22",
+      "topico": "solidos",
+      "nivel": "conceitual",
+      "pergunta": "Segundo o modelo padrão, o próton é formado por:",
+      "opcoes": [
+        "Dois quarks down e um quark up",
+        "Dois quarks up e um quark down",
+        "Três elétrons",
+        "Um quark up e um elétron"
+      ],
+      "correta": 1,
+      "explicacao": "A carga do próton resulta de +2/3 + 2/3 − 1/3 = +1."
+    },
+    {
+      "id": "fisica-moderna-23",
+      "topico": "solidos",
+      "nivel": "conceitual",
+      "pergunta": "A dopagem do silício com fósforo, que tem cinco elétrons de valência, produz semicondutor do tipo:",
+      "opcoes": [
+        "p, com excesso de lacunas",
+        "Isolante perfeito",
+        "n, com excesso de elétrons",
+        "Supercondutor"
+      ],
+      "correta": 2,
+      "explicacao": "O quinto elétron do fósforo fica livre e aumenta a condução por elétrons."
+    },
+    {
+      "id": "fisica-moderna-24",
+      "topico": "solidos",
+      "nivel": "aplicacao",
+      "pergunta": "Um componente conduz corrente num só sentido e é usado para transformar corrente alternada em contínua. Esse componente é o:",
+      "opcoes": [
+        "Supercondutor",
+        "Resistor comum",
+        "Capacitor eletrolítico",
+        "Diodo de junção p-n"
+      ],
+      "correta": 3,
+      "explicacao": "A junção p-n permite a passagem da corrente apenas quando polarizada diretamente."
+    },
+    {
+      "id": "fisica-moderna-25",
+      "topico": "solidos",
+      "nivel": "analise",
+      "pergunta": "Por que o afastamento das galáxias com velocidade proporcional à distância apoia a teoria do Big Bang?",
+      "opcoes": [
+        "Porque indica que o universo está em expansão, o que sugere que já esteve num estado muito denso e quente",
+        "Porque mostra que o universo é estático",
+        "Porque prova que a Terra é o centro do universo",
+        "Porque elimina a radiação cósmica de fundo"
+      ],
+      "correta": 0,
+      "explicacao": "Voltando a expansão no tempo, chega-se a um início quente e denso, confirmado pela radiação de fundo."
+    },
+    {
+      "id": "fisica-moderna-26",
+      "topico": "mecanica-quantica",
+      "nivel": "conceitual",
+      "pergunta": "Na interpretação de Born, o quadrado do módulo da função de onda, |ψ|², representa:",
+      "opcoes": [
+        "A energia total da partícula",
+        "A densidade de probabilidade de encontrar a partícula numa posição",
+        "A velocidade exata da partícula",
+        "A carga elétrica da partícula"
+      ],
+      "correta": 1,
+      "explicacao": "A função de onda não é observável diretamente; seu módulo ao quadrado dá probabilidades."
+    },
+    {
+      "id": "fisica-moderna-27",
+      "topico": "mecanica-quantica",
+      "nivel": "conceitual",
+      "pergunta": "O fenômeno em que uma partícula atravessa uma barreira de energia maior que a sua é o:",
+      "opcoes": [
+        "Efeito fotoelétrico",
+        "Efeito Compton",
+        "Tunelamento quântico",
+        "Efeito Meissner"
+      ],
+      "correta": 2,
+      "explicacao": "O tunelamento explica o decaimento alfa e o funcionamento do microscópio de tunelamento."
+    },
+    {
+      "id": "fisica-moderna-28",
+      "topico": "mecanica-quantica",
+      "nivel": "conceitual",
+      "pergunta": "Para uma partícula numa caixa unidimensional de paredes infinitas, a menor energia possível:",
+      "opcoes": [
+        "É exatamente zero",
+        "É negativa",
+        "Não existe, pois a energia é contínua",
+        "É maior que zero (energia de ponto zero)"
+      ],
+      "correta": 3,
+      "explicacao": "A energia do estado fundamental é h²/(8mL²), coerente com o princípio da incerteza."
+    },
+    {
+      "id": "fisica-moderna-29",
+      "topico": "mecanica-quantica",
+      "nivel": "aplicacao",
+      "pergunta": "Numa caixa quântica, a energia do nível n = 1 é E. Qual é a energia do nível n = 3?",
+      "opcoes": [
+        "9E",
+        "3E",
+        "6E",
+        "E/3"
+      ],
+      "correta": 0,
+      "explicacao": "Como Eₙ é proporcional a n², o nível 3 tem energia 3² × E = 9E."
+    },
+    {
+      "id": "fisica-moderna-30",
+      "topico": "mecanica-quantica",
+      "nivel": "analise",
+      "pergunta": "Por que pontos quânticos de tamanhos diferentes emitem cores diferentes?",
+      "opcoes": [
+        "Porque são pintados com corantes diferentes",
+        "Porque o confinamento muda o espaçamento dos níveis de energia: quanto menor o ponto, maior a energia e menor o comprimento de onda emitido",
+        "Porque a cor depende só da temperatura ambiente",
+        "Porque o tamanho não influencia a energia"
+      ],
+      "correta": 1,
+      "explicacao": "A energia dos níveis cresce quando L diminui, deslocando a emissão para o azul."
+    }
+  ]
+}

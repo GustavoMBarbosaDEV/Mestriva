@@ -1,0 +1,465 @@
+{
+  "id": "fisico-quimica",
+  "nome": "Físico-Química",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "gases",
+      "nome": "Gases ideais e reais",
+      "resumo": "### Variáveis de estado\nPressão (P), volume (V), temperatura (T, sempre em **kelvin**: T(K) = θ(°C) + 273,15) e quantidade de matéria (n).\n\n### Leis dos gases\n- **Boyle-Mariotte** (T constante, isotérmica): P·V = constante.\n- **Charles / Gay-Lussac** (P constante, isobárica): V/T = constante.\n- **Gay-Lussac / Amontons** (V constante, isocórica): P/T = constante.\n- **Avogadro**: volumes iguais de gases nas mesmas P e T têm o mesmo número de moléculas.\n- **Equação de Clapeyron (gás ideal)**: **PV = nRT**, R = 0,082 atm·L/(mol·K) = 8,314 J/(mol·K).\n- **Volume molar**: cerca de **22,4 L** a 0 °C e 1 atm (CNTP); 22,7 L nas CNTP da IUPAC (1 bar).\n\n### Misturas\n**Lei de Dalton**: a pressão total é a soma das **pressões parciais**; pᵢ = xᵢ·P_total (xᵢ = fração molar).\n\n### Teoria cinética\n- Moléculas em movimento aleatório, choques elásticos, volume próprio e interações desprezíveis (gás ideal).\n- **Energia cinética média** por molécula ∝ **T** (Ec = 3/2·kT).\n- Velocidade quadrática média: v = √(3RT/M): moléculas mais **leves** são mais rápidas.\n- **Lei de Graham** (efusão): velocidade ∝ 1/√M.\n\n### Gases reais\n- Desviam do ideal a **altas pressões** e **baixas temperaturas**.\n- **Equação de van der Waals**: (P + a·n²/V²)(V − n·b) = nRT; **a** corrige as **atrações** entre moléculas, **b** corrige o **volume** das moléculas.\n- **Fator de compressibilidade** Z = PV/(nRT): Z = 1 no gás ideal.\n- **Ponto crítico**: acima da temperatura crítica, o gás não se liquefaz por compressão (fluido supercrítico).",
+      "revisao": "**Lembre:** PV = nRT, com T em kelvin. Boyle (T fixa), Charles (P fixa), Gay-Lussac (V fixo). Dalton: pressões parciais somam. Energia cinética média ∝ T; Graham: velocidade ∝ 1/√M. Van der Waals: a = atrações, b = volume. Gases reais desviam em alta pressão e baixa temperatura."
+    },
+    {
+      "id": "termo1",
+      "nome": "Primeira lei e termoquímica",
+      "resumo": "### Sistemas\n- **Aberto** (troca matéria e energia), **fechado** (só energia), **isolado** (nada).\n- **Funções de estado**: dependem só dos estados inicial e final (U, H, S, G, P, V, T). **Calor (q)** e **trabalho (w)** dependem do caminho.\n\n### Primeira lei da termodinâmica\n**ΔU = q + w** (convenção da química: w é o trabalho **realizado sobre** o sistema). A energia do universo é **conservada**.\n- Trabalho de expansão contra pressão constante: w = −P·ΔV.\n- A volume constante: ΔU = q_v.\n\n### Entalpia\n- **H = U + PV**; a pressão constante, **ΔH = q_p**.\n- **Endotérmico**: ΔH > 0 (absorve calor; fusão, vaporização, fotossíntese).\n- **Exotérmico**: ΔH < 0 (libera calor; combustão, neutralização, condensação).\n\n### Termoquímica\n- **Entalpia padrão de formação** (ΔH°f): formação de 1 mol da substância a partir dos elementos no estado padrão (25 °C, 1 bar); para **substâncias simples** no estado mais estável (O₂, grafite), ΔH°f = **0**.\n- **ΔH°reação = Σ ΔH°f (produtos) − Σ ΔH°f (reagentes)**.\n- **Lei de Hess**: o ΔH de uma reação é o mesmo, qualquer que seja o caminho; equações podem ser **somadas**, **invertidas** (troca o sinal) e **multiplicadas** (multiplica o ΔH).\n- **Energia de ligação**: quebrar ligações **absorve** energia; formar **libera**. ΔH ≈ Σ ligações quebradas − Σ ligações formadas.\n- **Entalpia de combustão** e de neutralização.\n\n### Capacidade calorífica\n- q = m·c·ΔT (c = calor específico; água: 1 cal/g·°C = 4,18 J/g·°C).\n- **Calorimetria**: bomba calorimétrica (volume constante, mede ΔU) e calorímetro a pressão constante (mede ΔH).",
+      "revisao": "**Lembre:** ΔU = q + w; a pressão constante ΔH = q_p. Endotérmico ΔH > 0; exotérmico ΔH < 0. ΔH°f de substância simples estável = 0. Hess: some, inverta (troca sinal) e multiplique equações. Quebrar ligação absorve energia; formar libera."
+    },
+    {
+      "id": "termo2",
+      "nome": "Entropia, energia livre e espontaneidade",
+      "resumo": "### Segunda lei\n- Em um processo **espontâneo**, a **entropia do universo aumenta**: ΔS_universo = ΔS_sistema + ΔS_vizinhança > 0.\n- **Entropia (S)**: medida da **dispersão da energia** / número de microestados (Boltzmann: **S = k·ln W**).\n- S aumenta: sólido → líquido → gás; aumento do número de mols de gás; dissolução (em geral); aumento de temperatura.\n- ΔS de transição de fase: ΔS = ΔH/T (na temperatura de transição).\n\n### Terceira lei\nA entropia de um **cristal perfeito** a **0 K** é **zero**. Permite calcular entropias **absolutas**.\n\n### Energia livre de Gibbs\n**ΔG = ΔH − T·ΔS** (a T e P constantes).\n- **ΔG < 0**: processo **espontâneo**.\n- **ΔG > 0**: não espontâneo (o inverso é espontâneo).\n- **ΔG = 0**: **equilíbrio**.\n\n| ΔH | ΔS | Espontaneidade |\n|---|---|---|\n| − | + | **Sempre** espontâneo |\n| + | − | **Nunca** espontâneo |\n| − | − | Espontâneo a **baixas** temperaturas |\n| + | + | Espontâneo a **altas** temperaturas |\n\n### Relação com o equilíbrio\n- **ΔG° = −RT·ln K**: ΔG° < 0 → K > 1 (produtos favorecidos).\n- ΔG = ΔG° + RT·ln Q.\n\n### Máquinas térmicas\n- **Ciclo de Carnot**: rendimento máximo **η = 1 − T_fria/T_quente** (temperaturas em kelvin).\n- Nenhuma máquina converte todo o calor em trabalho (enunciado de **Kelvin-Planck**); calor não flui espontaneamente do frio para o quente (**Clausius**).\n\n### Espontâneo ≠ rápido\nTermodinâmica diz **se** ocorre; **cinética** diz **com que rapidez** (diamante → grafite é espontâneo, mas lentíssimo).",
+      "revisao": "**Lembre:** espontâneo: entropia do universo aumenta. ΔG = ΔH − TΔS: ΔG < 0 espontâneo, = 0 equilíbrio. ΔH < 0 e ΔS > 0 sempre espontâneo. ΔG° = −RT ln K. Carnot: η = 1 − Tf/Tq. Espontâneo não quer dizer rápido."
+    },
+    {
+      "id": "equilibrio",
+      "nome": "Equilíbrio químico e de fases",
+      "resumo": "### Equilíbrio químico\n- Velocidade da reação direta = velocidade da inversa; concentrações **constantes** (equilíbrio **dinâmico**).\n- **Constante de equilíbrio**: para aA + bB ⇌ cC + dD, **Kc = [C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ**. Sólidos e líquidos puros **não entram**.\n- **Kp** (pressões parciais): Kp = Kc·(RT)^Δn (Δn = mols de gás dos produtos − reagentes).\n- K **depende só da temperatura**.\n- **Quociente Q**: Q < K → reação avança para os **produtos**; Q > K → para os **reagentes**; Q = K → equilíbrio.\n\n### Princípio de Le Chatelier\nUm sistema em equilíbrio perturbado se desloca para **minimizar** a perturbação.\n- Aumentar a concentração de um reagente → desloca para os **produtos**.\n- Aumentar a **pressão** (reduzindo o volume) → desloca para o lado com **menos mols de gás**.\n- Aumentar a **temperatura** → favorece o sentido **endotérmico** (e **muda K**).\n- **Catalisador**: **não desloca** o equilíbrio; só faz chegar mais rápido.\n- Exemplo industrial: **síntese de Haber-Bosch** da amônia (N₂ + 3H₂ ⇌ 2NH₃, exotérmica): alta pressão e temperatura moderada com catalisador.\n\n### Equilíbrio de fases\n- **Diagrama de fases**: regiões de sólido, líquido e gás; curvas de equilíbrio; **ponto triplo** (as três fases coexistem); **ponto crítico**.\n- Água: curva sólido-líquido com inclinação **negativa** (o gelo é menos denso; aumentar a pressão pode fundir o gelo).\n- **Regra das fases de Gibbs**: F = C − P + 2 (graus de liberdade).\n- **Equação de Clausius-Clapeyron**: relaciona pressão de vapor e temperatura: ln(P₂/P₁) = −(ΔH_vap/R)(1/T₂ − 1/T₁).\n- **Ebulição**: quando a pressão de vapor iguala a pressão externa (por isso a água ferve abaixo de 100 °C em altitudes elevadas).",
+      "revisao": "**Lembre:** Kc = produtos sobre reagentes elevados aos coeficientes, sem sólidos e líquidos puros; K só muda com a temperatura. Q < K → vai para produtos. Le Chatelier: pressão maior favorece o lado com menos mols de gás; calor favorece o sentido endotérmico; catalisador não desloca."
+    },
+    {
+      "id": "cinetica",
+      "nome": "Cinética química",
+      "resumo": "### Velocidade de reação\nVariação da concentração por unidade de tempo: v = −Δ[reagente]/Δt.\n\n### Lei de velocidade\n**v = k·[A]ᵐ·[B]ⁿ**. As ordens m e n são determinadas **experimentalmente** (não vêm necessariamente dos coeficientes), exceto em reações **elementares**. Ordem global = m + n.\n\n| Ordem | Lei integrada | Meia-vida |\n|---|---|---|\n| **0** | [A] = [A]₀ − kt | t½ = [A]₀/2k |\n| **1** | ln[A] = ln[A]₀ − kt | **t½ = ln 2/k** (independe da concentração) |\n| **2** | 1/[A] = 1/[A]₀ + kt | t½ = 1/(k[A]₀) |\nO decaimento radioativo é de **primeira ordem**.\n\n### Fatores que afetam a velocidade\n- **Concentração** dos reagentes (mais colisões).\n- **Temperatura**: aumenta a fração de moléculas com energia suficiente (regra prática: +10 °C dobra a velocidade em muitas reações).\n- **Superfície de contato** (sólidos pulverizados reagem mais rápido).\n- **Catalisador**: oferece caminho com **menor energia de ativação**; não é consumido; não altera ΔH nem o equilíbrio. **Enzimas** são catalisadores biológicos.\n- Natureza dos reagentes, luz.\n\n### Teoria das colisões e estado de transição\n- Reação exige colisões com **energia mínima** (**energia de ativação**, Ea) e **orientação** adequada.\n- **Complexo ativado** (estado de transição): ponto de maior energia do caminho.\n\n### Equação de Arrhenius\n**k = A·e^(−Ea/RT)**: k aumenta com a temperatura e diminui com a energia de ativação. Gráfico de ln k × 1/T é uma reta com inclinação −Ea/R.\n\n### Mecanismos\nSequência de **etapas elementares**; a etapa **mais lenta** (determinante) controla a velocidade global. **Intermediários** surgem e são consumidos; catalisadores entram e saem regenerados.",
+      "revisao": "**Lembre:** v = k[A]ᵐ[B]ⁿ, ordens experimentais. Primeira ordem: t½ = ln2/k, independente da concentração. Catalisador baixa a energia de ativação sem mudar ΔH nem o equilíbrio. Arrhenius: k = A·e^(−Ea/RT). A etapa lenta determina a velocidade."
+    },
+    {
+      "id": "solucoes",
+      "nome": "Soluções, eletroquímica e superfícies",
+      "resumo": "### Propriedades coligativas\nDependem do **número de partículas** de soluto, não da natureza:\n- **Tonoscopia**: abaixamento da **pressão de vapor** (lei de **Raoult**: P = x_solvente·P°).\n- **Ebulioscopia**: **aumento** da temperatura de ebulição (ΔT = Kₑ·W·i).\n- **Crioscopia**: **abaixamento** da temperatura de congelamento (sal nas estradas, anticongelante).\n- **Osmose / pressão osmótica**: π = M·R·T·i (equação de van 't Hoff). O solvente passa do meio **menos** concentrado para o **mais** concentrado através de membrana semipermeável. **Osmose reversa** dessaliniza água.\n- **Fator de van 't Hoff (i)**: número de partículas por fórmula (NaCl ≈ 2; CaCl₂ ≈ 3; glicose = 1).\n\n### Eletroquímica\n- **Pilha (célula galvânica)**: reação **espontânea** gera corrente. **Ânodo** = **oxidação** (polo negativo); **cátodo** = **redução** (polo positivo).\n- **Potencial padrão**: ΔE° = E°cátodo − E°ânodo; **ΔE° > 0** → espontânea. Relação: **ΔG° = −n·F·ΔE°** (F ≈ 96.500 C/mol).\n- **Equação de Nernst**: E = E° − (RT/nF)·ln Q.\n- **Eletrólise**: corrente externa força reação **não espontânea** (galvanoplastia, produção de alumínio e cloro). **Leis de Faraday**: massa depositada ∝ carga (Q = i·t).\n- **Corrosão** e **proteção**: metal de sacrifício (zinco na galvanização).\n\n### Fenômenos de superfície e coloides\n- **Tensão superficial**; **adsorção** (física, fraca; química, com ligação); isoterma de **Langmuir** (monocamada).\n- **Coloides**: partículas de 1 a 1.000 nm; **efeito Tyndall** (espalhamento da luz); exemplos: leite, gelatina, neblina, maionese (emulsão).",
+      "revisao": "**Lembre:** coligativas dependem do número de partículas (fator i): tonoscopia, ebulioscopia, crioscopia e osmose (π = MRTi). Pilha: ânodo oxida (−), cátodo reduz (+); ΔE° > 0 é espontânea; ΔG° = −nFΔE°. Eletrólise força reação não espontânea (Faraday). Coloides: efeito Tyndall."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "fisico-quimica-1",
+      "topico": "gases",
+      "nivel": "conceitual",
+      "pergunta": "Na equação de van der Waals, a constante b corrige:",
+      "opcoes": [
+        "O volume ocupado pelas próprias moléculas",
+        "As forças de atração entre as moléculas",
+        "A temperatura do gás",
+        "A massa molar do gás"
+      ],
+      "correta": 0,
+      "explicacao": "O termo V − nb desconta o volume excluído pelas moléculas; a constante a corrige as atrações."
+    },
+    {
+      "id": "fisico-quimica-2",
+      "topico": "gases",
+      "nivel": "conceitual",
+      "pergunta": "Pela teoria cinética dos gases, a energia cinética média das moléculas é proporcional:",
+      "opcoes": [
+        "À pressão do recipiente",
+        "À temperatura absoluta",
+        "Ao volume do gás",
+        "À massa molar"
+      ],
+      "correta": 1,
+      "explicacao": "Gases diferentes na mesma temperatura têm a mesma energia cinética média por molécula."
+    },
+    {
+      "id": "fisico-quimica-3",
+      "topico": "gases",
+      "nivel": "conceitual",
+      "pergunta": "Os gases reais se aproximam do comportamento ideal em condições de:",
+      "opcoes": [
+        "Alta pressão e baixa temperatura",
+        "Pressão e temperatura muito baixas",
+        "Baixa pressão e alta temperatura",
+        "Qualquer condição, sem diferença"
+      ],
+      "correta": 2,
+      "explicacao": "Com moléculas afastadas e rápidas, o volume próprio e as atrações ficam desprezíveis."
+    },
+    {
+      "id": "fisico-quimica-4",
+      "topico": "gases",
+      "nivel": "aplicacao",
+      "pergunta": "Qual volume ocupam 2 mol de um gás ideal a 300 K e 1 atm? (R = 0,082 atm·L/mol·K)",
+      "opcoes": [
+        "24,6 L",
+        "22,4 L",
+        "98,4 L",
+        "49,2 L"
+      ],
+      "correta": 3,
+      "explicacao": "V = nRT/P = 2 × 0,082 × 300 / 1 = 49,2 litros."
+    },
+    {
+      "id": "fisico-quimica-5",
+      "topico": "gases",
+      "nivel": "analise",
+      "pergunta": "Por que o hidrogênio escapa mais rápido que o oxigênio por um pequeno orifício nas mesmas condições?",
+      "opcoes": [
+        "Porque, na mesma temperatura, moléculas de menor massa molar têm maior velocidade média",
+        "Porque o hidrogênio tem mais energia cinética média",
+        "Porque o oxigênio é um gás ideal e o hidrogênio não",
+        "Porque o orifício atrai o hidrogênio"
+      ],
+      "correta": 0,
+      "explicacao": "Pela lei de Graham, a velocidade de efusão é inversamente proporcional à raiz da massa molar."
+    },
+    {
+      "id": "fisico-quimica-6",
+      "topico": "termo1",
+      "nivel": "conceitual",
+      "pergunta": "Uma reação com ΔH negativo é:",
+      "opcoes": [
+        "Endotérmica, pois absorve calor",
+        "Exotérmica, pois libera calor",
+        "Sempre espontânea e instantânea",
+        "Impossível a pressão constante"
+      ],
+      "correta": 1,
+      "explicacao": "ΔH < 0 significa que a entalpia dos produtos é menor e o calor sai do sistema."
+    },
+    {
+      "id": "fisico-quimica-7",
+      "topico": "termo1",
+      "nivel": "conceitual",
+      "pergunta": "A entalpia padrão de formação do oxigênio gasoso (O₂) é:",
+      "opcoes": [
+        "Sempre negativa",
+        "Igual à do ozônio",
+        "Zero, por ser substância simples no estado mais estável",
+        "Igual à energia de ligação O=O"
+      ],
+      "correta": 2,
+      "explicacao": "Por convenção, elementos no estado padrão mais estável têm entalpia de formação nula."
+    },
+    {
+      "id": "fisico-quimica-8",
+      "topico": "termo1",
+      "nivel": "conceitual",
+      "pergunta": "A Lei de Hess afirma que:",
+      "opcoes": [
+        "Toda reação exotérmica é espontânea",
+        "O calor é uma função de estado",
+        "A entropia do universo sempre diminui",
+        "A variação de entalpia de uma reação independe do caminho, dependendo só dos estados inicial e final"
+      ],
+      "correta": 3,
+      "explicacao": "Por ser H função de estado, é possível somar etapas para calcular o ΔH global."
+    },
+    {
+      "id": "fisico-quimica-9",
+      "topico": "termo1",
+      "nivel": "aplicacao",
+      "pergunta": "Dadas ΔH°f: CO₂(g) = −394 kJ/mol e H₂O(l) = −286 kJ/mol, qual é o ΔH de combustão de C(grafite) + O₂ → CO₂?",
+      "opcoes": [
+        "−394 kJ/mol",
+        "−286 kJ/mol",
+        "−680 kJ/mol",
+        "+394 kJ/mol"
+      ],
+      "correta": 0,
+      "explicacao": "Grafite e O₂ têm entalpia de formação zero, então ΔH = −394 − 0 = −394 kJ/mol."
+    },
+    {
+      "id": "fisico-quimica-10",
+      "topico": "termo1",
+      "nivel": "analise",
+      "pergunta": "Por que a vaporização da água é um processo endotérmico?",
+      "opcoes": [
+        "Porque a água libera calor ao virar vapor",
+        "Porque é preciso fornecer energia para romper as interações intermoleculares, como as ligações de hidrogênio",
+        "Porque o vapor tem menos energia que o líquido",
+        "Porque a pressão diminui"
+      ],
+      "correta": 1,
+      "explicacao": "Separar as moléculas exige energia, absorvida do ambiente, o que também explica o resfriamento pelo suor."
+    },
+    {
+      "id": "fisico-quimica-11",
+      "topico": "termo2",
+      "nivel": "conceitual",
+      "pergunta": "A temperatura e pressão constantes, um processo é espontâneo quando:",
+      "opcoes": [
+        "ΔG > 0",
+        "ΔH > 0 sempre",
+        "ΔG < 0",
+        "ΔS = 0"
+      ],
+      "correta": 2,
+      "explicacao": "A energia livre de Gibbs diminui nos processos espontâneos."
+    },
+    {
+      "id": "fisico-quimica-12",
+      "topico": "termo2",
+      "nivel": "conceitual",
+      "pergunta": "Uma reação com ΔH > 0 e ΔS > 0 é espontânea:",
+      "opcoes": [
+        "Em qualquer temperatura",
+        "Em nenhuma temperatura",
+        "Apenas a temperaturas muito baixas",
+        "Apenas a temperaturas suficientemente altas"
+      ],
+      "correta": 3,
+      "explicacao": "O termo −TΔS só supera o ΔH positivo quando T é grande."
+    },
+    {
+      "id": "fisico-quimica-13",
+      "topico": "termo2",
+      "nivel": "conceitual",
+      "pergunta": "Segundo a terceira lei da termodinâmica, a entropia de um cristal perfeito a 0 K é:",
+      "opcoes": [
+        "Zero",
+        "Infinita",
+        "Negativa",
+        "Igual à sua entalpia"
+      ],
+      "correta": 0,
+      "explicacao": "No zero absoluto o cristal perfeito tem um único microestado possível."
+    },
+    {
+      "id": "fisico-quimica-14",
+      "topico": "termo2",
+      "nivel": "aplicacao",
+      "pergunta": "Uma máquina de Carnot opera entre 600 K e 300 K. Qual é o seu rendimento máximo?",
+      "opcoes": [
+        "25%",
+        "50%",
+        "100%",
+        "75%"
+      ],
+      "correta": 1,
+      "explicacao": "Pela fórmula de Carnot, η = 1 − 300/600 = 0,5, ou seja, rendimento máximo de 50%."
+    },
+    {
+      "id": "fisico-quimica-15",
+      "topico": "termo2",
+      "nivel": "analise",
+      "pergunta": "Por que a transformação de diamante em grafite, embora espontânea, não é observada no dia a dia?",
+      "opcoes": [
+        "Porque o ΔG da reação é positivo",
+        "Porque o diamante não tem entropia",
+        "Porque a termodinâmica indica a tendência, mas a velocidade da reação, determinada pela cinética, é extremamente lenta",
+        "Porque o grafite é menos estável"
+      ],
+      "correta": 2,
+      "explicacao": "A alta energia de ativação torna a conversão desprezível à temperatura ambiente."
+    },
+    {
+      "id": "fisico-quimica-16",
+      "topico": "equilibrio",
+      "nivel": "conceitual",
+      "pergunta": "A constante de equilíbrio de uma reação muda quando se altera:",
+      "opcoes": [
+        "A concentração de um reagente",
+        "A pressão por compressão",
+        "A presença de catalisador",
+        "A temperatura"
+      ],
+      "correta": 3,
+      "explicacao": "Concentração e pressão deslocam o equilíbrio, mas só a temperatura altera o valor de K."
+    },
+    {
+      "id": "fisico-quimica-17",
+      "topico": "equilibrio",
+      "nivel": "conceitual",
+      "pergunta": "A adição de um catalisador a um sistema em equilíbrio:",
+      "opcoes": [
+        "Não desloca o equilíbrio, apenas faz com que seja atingido mais rapidamente",
+        "Desloca o equilíbrio para os produtos",
+        "Aumenta o valor de K",
+        "Desloca o equilíbrio para os reagentes"
+      ],
+      "correta": 0,
+      "explicacao": "O catalisador acelera igualmente as reações direta e inversa."
+    },
+    {
+      "id": "fisico-quimica-18",
+      "topico": "equilibrio",
+      "nivel": "conceitual",
+      "pergunta": "Quando o quociente de reação Q é menor que K, a reação:",
+      "opcoes": [
+        "Avança no sentido dos reagentes",
+        "Avança no sentido dos produtos até atingir o equilíbrio",
+        "Já está em equilíbrio",
+        "Para completamente"
+      ],
+      "correta": 1,
+      "explicacao": "Com Q < K há excesso relativo de reagentes, e a reação direta predomina."
+    },
+    {
+      "id": "fisico-quimica-19",
+      "topico": "equilibrio",
+      "nivel": "aplicacao",
+      "pergunta": "Na síntese da amônia, N₂(g) + 3H₂(g) ⇌ 2NH₃(g), o aumento da pressão desloca o equilíbrio:",
+      "opcoes": [
+        "Para os reagentes, lado com mais mols de gás",
+        "Não desloca, pois a pressão não influencia gases",
+        "Para a formação de amônia, lado com menos mols de gás",
+        "Para os dois lados igualmente"
+      ],
+      "correta": 2,
+      "explicacao": "São 4 mols de gás nos reagentes e 2 nos produtos; a compressão favorece o lado menor."
+    },
+    {
+      "id": "fisico-quimica-20",
+      "topico": "equilibrio",
+      "nivel": "analise",
+      "pergunta": "Por que a água ferve a uma temperatura menor no alto de uma montanha?",
+      "opcoes": [
+        "Porque o ar da montanha é mais quente",
+        "Porque a água muda de composição com a altitude",
+        "Porque a gravidade aumenta a ebulição",
+        "Porque a pressão atmosférica é menor, e a pressão de vapor a iguala a uma temperatura mais baixa"
+      ],
+      "correta": 3,
+      "explicacao": "A ebulição ocorre quando a pressão de vapor do líquido iguala a pressão externa."
+    },
+    {
+      "id": "fisico-quimica-21",
+      "topico": "cinetica",
+      "nivel": "conceitual",
+      "pergunta": "Em uma reação de primeira ordem, a meia-vida:",
+      "opcoes": [
+        "Independe da concentração inicial",
+        "Dobra a cada meia-vida",
+        "É proporcional à concentração inicial",
+        "É sempre zero"
+      ],
+      "correta": 0,
+      "explicacao": "Para primeira ordem, t½ = ln 2/k, valor constante ao longo da reação."
+    },
+    {
+      "id": "fisico-quimica-22",
+      "topico": "cinetica",
+      "nivel": "conceitual",
+      "pergunta": "Um catalisador aumenta a velocidade de uma reação porque:",
+      "opcoes": [
+        "Aumenta o ΔH da reação",
+        "Oferece um caminho alternativo com menor energia de ativação",
+        "Desloca o equilíbrio para os produtos",
+        "É consumido totalmente na reação"
+      ],
+      "correta": 1,
+      "explicacao": "Com energia de ativação menor, mais colisões têm energia suficiente para reagir."
+    },
+    {
+      "id": "fisico-quimica-23",
+      "topico": "cinetica",
+      "nivel": "conceitual",
+      "pergunta": "Em um mecanismo com várias etapas, a velocidade global é determinada:",
+      "opcoes": [
+        "Pela etapa mais rápida",
+        "Pela média das etapas",
+        "Pela etapa mais lenta",
+        "Pela última etapa sempre"
+      ],
+      "correta": 2,
+      "explicacao": "A etapa lenta funciona como gargalo e controla a velocidade do processo todo."
+    },
+    {
+      "id": "fisico-quimica-24",
+      "topico": "cinetica",
+      "nivel": "aplicacao",
+      "pergunta": "Para v = k[A]²[B], se a concentração de A dobrar e a de B se mantiver, a velocidade:",
+      "opcoes": [
+        "Dobra",
+        "Fica oito vezes maior",
+        "Não muda",
+        "Fica quatro vezes maior"
+      ],
+      "correta": 3,
+      "explicacao": "A reação é de segunda ordem em A, então dobrar [A] multiplica a velocidade por 2² = 4."
+    },
+    {
+      "id": "fisico-quimica-25",
+      "topico": "cinetica",
+      "nivel": "analise",
+      "pergunta": "Por que a carne se conserva por mais tempo na geladeira?",
+      "opcoes": [
+        "Porque a temperatura mais baixa reduz a velocidade das reações químicas e da ação de microrganismos",
+        "Porque o frio muda o equilíbrio para os reagentes de forma permanente",
+        "Porque o frio aumenta a energia de ativação",
+        "Porque a geladeira elimina todos os microrganismos"
+      ],
+      "correta": 0,
+      "explicacao": "Pela equação de Arrhenius, menor temperatura reduz a constante de velocidade das reações de deterioração."
+    },
+    {
+      "id": "fisico-quimica-26",
+      "topico": "solucoes",
+      "nivel": "conceitual",
+      "pergunta": "As propriedades coligativas dependem:",
+      "opcoes": [
+        "Da cor do soluto",
+        "Do número de partículas de soluto dissolvidas",
+        "Da natureza química específica do soluto",
+        "Apenas do volume do recipiente"
+      ],
+      "correta": 1,
+      "explicacao": "Por isso uma solução de NaCl afeta o dobro de uma de glicose na mesma concentração."
+    },
+    {
+      "id": "fisico-quimica-27",
+      "topico": "solucoes",
+      "nivel": "conceitual",
+      "pergunta": "Em uma pilha, o ânodo é o eletrodo onde ocorre:",
+      "opcoes": [
+        "Redução",
+        "Deposição de metal sempre",
+        "Oxidação",
+        "Nenhuma reação"
+      ],
+      "correta": 2,
+      "explicacao": "No ânodo os elétrons são liberados pela oxidação e seguem pelo circuito até o cátodo."
+    },
+    {
+      "id": "fisico-quimica-28",
+      "topico": "solucoes",
+      "nivel": "conceitual",
+      "pergunta": "Uma reação de oxirredução é espontânea em condições padrão quando:",
+      "opcoes": [
+        "A diferença de potencial padrão é negativa",
+        "Não há transferência de elétrons",
+        "A temperatura é zero",
+        "A diferença de potencial padrão é positiva"
+      ],
+      "correta": 3,
+      "explicacao": "Com ΔE° > 0, a relação ΔG° = −nFΔE° resulta em ΔG° negativo."
+    },
+    {
+      "id": "fisico-quimica-29",
+      "topico": "solucoes",
+      "nivel": "aplicacao",
+      "pergunta": "Por que se joga sal nas estradas cobertas de gelo em países frios?",
+      "opcoes": [
+        "Porque o sal abaixa a temperatura de congelamento da água (crioscopia)",
+        "Porque o sal aumenta a temperatura do ar",
+        "Porque o sal reage com o gelo formando gás",
+        "Porque o sal eleva o ponto de congelamento"
+      ],
+      "correta": 0,
+      "explicacao": "A solução salina só congela abaixo de 0 °C, então o gelo derrete nas temperaturas usuais."
+    },
+    {
+      "id": "fisico-quimica-30",
+      "topico": "solucoes",
+      "nivel": "analise",
+      "pergunta": "Por que a osmose reversa exige aplicar pressão sobre a água salgada?",
+      "opcoes": [
+        "Porque a água pura atravessa a membrana sozinha no sentido do sal",
+        "Porque é preciso superar a pressão osmótica para forçar o solvente a passar do meio mais concentrado para o menos concentrado",
+        "Porque o sal é que atravessa a membrana",
+        "Porque a pressão aquece a água"
+      ],
+      "correta": 1,
+      "explicacao": "Naturalmente a água iria para o lado salgado; a pressão inverte o fluxo e produz água doce."
+    }
+  ]
+}
