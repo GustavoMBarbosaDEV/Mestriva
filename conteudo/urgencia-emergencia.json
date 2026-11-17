@@ -1,0 +1,465 @@
+{
+  "id": "urgencia-emergencia",
+  "nome": "Urgência e Emergência",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "rede",
+      "nome": "Rede de urgência, classificação de risco e avaliação inicial",
+      "resumo": "### Conceitos\n- **Emergência**: risco **iminente** de morte ou sofrimento intenso; exige atendimento **imediato** (ex.: parada cardiorrespiratória, choque).\n- **Urgência**: agravo sem risco iminente de morte, mas que precisa de atendimento **rápido** (Resolução CFM 1.451/1995).\n\n### Rede de Atenção às Urgências (RUE, Portaria 1.600/2011)\n- **Pré-hospitalar fixo**: atenção básica, **UPA 24h**.\n- **Pré-hospitalar móvel**: **SAMU 192** (regulação médica; USB — suporte básico; USA — suporte avançado), Corpo de Bombeiros **193**.\n- **Hospitalar**: prontos-socorros, leitos de retaguarda, UTI; linhas de cuidado prioritárias (**IAM**, **AVC**, **trauma**).\n- **Central de regulação**: define o recurso adequado para cada chamado.\n\n### Acolhimento com classificação de risco (Protocolo de Manchester)\n| Cor | Prioridade | Tempo-alvo |\n|---|---|---|\n| **Vermelho** | emergência | **imediato** |\n| **Laranja** | muito urgente | 10 min |\n| **Amarelo** | urgente | 60 min |\n| **Verde** | pouco urgente | 120 min |\n| **Azul** | não urgente | 240 min |\nClassificação feita pelo **enfermeiro** (Resolução COFEN 661/2021); prioriza pela **gravidade**, não pela ordem de chegada.\n\n### Avaliação primária (XABCDE)\n- **X**: hemorragia **eXsanguinante** (controle imediato).\n- **A**: vias **aéreas** com proteção da **coluna cervical**.\n- **B**: respiração (*breathing*) e ventilação.\n- **C**: circulação, controle de sangramentos, sinais de **choque**.\n- **D**: estado neurológico (*disability*): **Escala de Coma de Glasgow**, pupilas.\n- **E**: exposição e controle do ambiente (prevenir **hipotermia**).\n\n### Escala de Coma de Glasgow\nAbertura ocular (1–4), resposta verbal (1–5), resposta motora (1–6) e, na versão atualizada, **reatividade pupilar** (subtrai 0–2). Total de **3 a 15**; **≤ 8** indica coma grave e, em geral, necessidade de via aérea definitiva.",
+      "revisao": "**Lembre:** emergência = risco iminente de morte; urgência = atendimento rápido. SAMU 192, Bombeiros 193, UPA. Manchester: vermelho imediato, laranja 10, amarelo 60, verde 120, azul 240 min. XABCDE começa pela hemorragia exsanguinante. Glasgow 3 a 15; até 8 é grave."
+    },
+    {
+      "id": "pcr",
+      "nome": "Parada cardiorrespiratória e suporte básico de vida",
+      "resumo": "### Reconhecimento da PCR\nVítima **não responsiva**, **sem respiração** ou com respiração **agônica** (*gasping*), sem pulso central palpável (profissional checa pulso carotídeo por **até 10 segundos**).\n\n### Cadeia de sobrevivência (adulto, extra-hospitalar)\n1. Reconhecer e **acionar** o serviço de emergência (192);\n2. **RCP de alta qualidade** precoce;\n3. **Desfibrilação** rápida (**DEA**);\n4. Suporte avançado;\n5. Cuidados pós-PCR;\n6. Recuperação.\n\n### RCP de alta qualidade (adulto — AHA)\n- Posição: mãos no **centro do tórax** (metade inferior do esterno).\n- **Frequência**: **100 a 120** compressões por minuto.\n- **Profundidade**: **5 a 6 cm**.\n- Permitir o **retorno completo** do tórax; **minimizar interrupções** (fração de compressão > 60%).\n- Relação **30:2** (compressões:ventilações) sem via aérea avançada; com via aérea avançada, compressões contínuas e 1 ventilação a cada **6 segundos**.\n- Leigo não treinado: **RCP só com as mãos** (*hands-only*).\n- Trocar quem comprime a cada **2 minutos**.\n\n### Ritmos\n- **Chocáveis**: **fibrilação ventricular (FV)** e **taquicardia ventricular sem pulso (TVSP)** → desfibrilação.\n- **Não chocáveis**: **assistolia** e **atividade elétrica sem pulso (AESP)** → RCP + **adrenalina** e busca de causas reversíveis.\n- Causas reversíveis (**5H e 5T**): hipovolemia, hipóxia, hidrogênio (acidose), hipo/hipercalemia, hipotermia; tensão no tórax (pneumotórax hipertensivo), tamponamento cardíaco, toxinas, trombose pulmonar, trombose coronária.\n\n### Fármacos no suporte avançado\n- **Adrenalina** 1 mg a cada 3–5 min.\n- **Amiodarona** (300 mg, depois 150 mg) em FV/TV refratárias.\n\n### Engasgo (OVACE)\nObstrução grave em adulto consciente: **manobra de Heimlich** (compressões abdominais). Se perder a consciência: iniciar RCP. Lactentes: **5 golpes nas costas + 5 compressões torácicas**.",
+      "revisao": "**Lembre:** RCP adulto: 100 a 120 por minuto, 5 a 6 cm, retorno total do tórax, 30:2, trocar a cada 2 minutos. FV e TV sem pulso são chocáveis (DEA); assistolia e AESP não, recebem adrenalina. Causas reversíveis: 5H e 5T. Engasgo: Heimlich; lactente: golpes nas costas e compressões torácicas."
+    },
+    {
+      "id": "cardio",
+      "nome": "Emergências cardiovasculares e neurológicas",
+      "resumo": "### Síndrome coronariana aguda (SCA)\n- Dor torácica em **aperto**, que pode irradiar para braço esquerdo, mandíbula ou dorso, com sudorese, náusea, dispneia. Idosos, mulheres e diabéticos podem ter quadros **atípicos**.\n- **ECG em até 10 minutos** da chegada. **IAM com supra de ST** → reperfusão urgente: **angioplastia primária** (ideal em até 90 min) ou **trombolítico** (em até 30 min da chegada, quando a angioplastia não estiver disponível a tempo).\n- Tratamento inicial: **AAS** (ácido acetilsalicílico, se não houver contraindicação), anticoagulação, nitrato (se não houver hipotensão nem uso recente de inibidor de fosfodiesterase), oxigênio **somente se saturação < 90%**, analgesia.\n- **Troponina**: marcador de lesão miocárdica.\n\n### Acidente vascular cerebral (AVC)\n- **Isquêmico** (~85%) ou **hemorrágico**.\n- Reconhecimento: escala **SAMU** (**S**orriso, **A**braço, **M**ensagem/fala, **U**rgência) ou **FAST**: desvio de rima, fraqueza de um lado, alteração da fala.\n- **Tomografia** de crânio sem contraste para diferenciar isquêmico de hemorrágico.\n- **Trombólise** (alteplase/tenecteplase) no isquêmico em janela de até **4,5 h** do início dos sintomas; **trombectomia** mecânica em casos selecionados (até 24 h).\n- \"**Tempo é cérebro**\": anotar a **hora do início** dos sintomas (ou a última vez visto normal).\n\n### Crise hipertensiva\n- **Emergência hipertensiva**: PA muito elevada **com lesão aguda de órgão-alvo** (IAM, AVC, edema agudo de pulmão, dissecção de aorta, eclâmpsia) → redução controlada com medicação intravenosa.\n- **Urgência hipertensiva**: PA elevada **sem** lesão aguda de órgão-alvo → medicação oral e acompanhamento.\n\n### Convulsões\n- Proteger a cabeça, afastar objetos, **não colocar nada na boca**, lateralizar após a crise.\n- **Estado de mal epiléptico**: crise ≥ **5 minutos** ou crises repetidas sem recuperação → **benzodiazepínico** (diazepam ou midazolam) e outras drogas.\n\n### Hipoglicemia\nGlicemia < 70 mg/dL com sintomas (sudorese, tremor, confusão). Consciente: **carboidrato via oral** (15 g). Inconsciente: **glicose intravenosa** ou glucagon. Em alcoolistas, **tiamina**.",
+      "revisao": "**Lembre:** dor torácica: ECG em até 10 minutos; IAM com supra: angioplastia (até 90 min) ou trombolítico. Oxigênio só se saturação abaixo de 90%. AVC: escala SAMU, tomografia, trombólise até 4,5 h. Emergência hipertensiva tem lesão de órgão-alvo; urgência não. Estado de mal: 5 minutos ou mais."
+    },
+    {
+      "id": "choque",
+      "nome": "Choque, trauma e queimaduras",
+      "resumo": "### Choque\nFalha na perfusão e oxigenação dos tecidos. Sinais: **taquicardia**, pele fria e pegajosa, **enchimento capilar > 2 s**, alteração mental, **oligúria**, hipotensão (sinal **tardio**), **lactato** elevado.\n\n| Tipo | Causas | Exemplo |\n|---|---|---|\n| **Hipovolêmico** | perda de volume | **hemorragia**, desidratação, queimaduras |\n| **Cardiogênico** | falha da bomba | infarto extenso |\n| **Distributivo** | vasodilatação | **séptico**, **anafilático**, neurogênico |\n| **Obstrutivo** | obstrução ao fluxo | **pneumotórax hipertensivo**, tamponamento, embolia pulmonar |\n\n- **Sepse**: disfunção orgânica por resposta desregulada à infecção. Pacote da 1ª hora: **lactato**, **hemoculturas**, **antibiótico** precoce, **cristaloide** (30 mL/kg na hipotensão ou lactato ≥ 4), **vasopressor** (**noradrenalina**) se hipotensão persistir.\n- **Anafilaxia**: **adrenalina intramuscular** (face anterolateral da coxa) é o tratamento de primeira escolha.\n\n### Trauma\n- **Hora de ouro** e mecanismo do trauma.\n- **Choque hemorrágico**: controle do sangramento (compressão, **torniquete** em membros), reposição com **sangue** e cuidado com excesso de cristaloide; **hipotensão permissiva** em casos selecionados.\n- **Tríade letal**: **hipotermia**, **acidose** e **coagulopatia**.\n- **Pneumotórax hipertensivo**: dispneia, desvio de traqueia, turgência jugular, murmúrio abolido → **descompressão** imediata.\n- Imobilização da coluna conforme critérios; restrição de movimento.\n\n### Queimaduras\n- **Profundidade**: 1º grau (epiderme, eritema), 2º grau (derme, **bolhas**, dor), 3º grau (espessura total, indolor, aspecto branco ou carbonizado).\n- **Superfície corporal queimada** (adulto) pela **regra dos nove**: cabeça 9%, cada membro superior 9%, tronco anterior 18%, tronco posterior 18%, cada membro inferior 18%, períneo 1%. Palma da mão do paciente ≈ 1%.\n- Reposição volêmica: **fórmula de Parkland** (4 mL × peso × % SCQ nas primeiras 24 h; **metade nas primeiras 8 h**).\n- Primeiros socorros: **água corrente em temperatura ambiente** por alguns minutos; **não** usar gelo, pasta de dente ou manteiga; não estourar bolhas.\n- Sinais de **lesão inalatória**: queimadura em face, pelos nasais chamuscados, rouquidão, escarro carbonáceo.",
+      "revisao": "**Lembre:** choque = falha de perfusão; hipotensão é sinal tardio. Tipos: hipovolêmico, cardiogênico, distributivo (séptico, anafilático) e obstrutivo. Sepse: lactato, culturas, antibiótico precoce, volume e noradrenalina. Anafilaxia: adrenalina intramuscular. Queimadura: regra dos nove, Parkland, água corrente e nada de pasta de dente."
+    },
+    {
+      "id": "respiratorio",
+      "nome": "Emergências respiratórias, intoxicações e cuidados do socorrista",
+      "resumo": "### Insuficiência respiratória\n- Sinais: dispneia, **uso de musculatura acessória**, tiragem, cianose, **saturação baixa**, confusão.\n- **Asma grave**: broncodilatador de curta ação (**salbutamol**) inalatório repetido, **corticoide** sistêmico, oxigênio, brometo de ipratrópio; sulfato de magnésio em casos graves. Sinais de alarme: tórax silencioso, incapacidade de falar frases, sonolência.\n- **DPOC exacerbada**: broncodilatadores, corticoide, antibiótico quando indicado; oxigênio **controlado** (alvo de saturação de **88–92%**), pois excesso pode piorar a retenção de CO₂.\n- **Edema agudo de pulmão**: paciente sentado, oxigênio/ventilação não invasiva, diurético, nitrato.\n- **Ventilação não invasiva** (CPAP/BiPAP) e **intubação orotraqueal** (sequência rápida) quando necessário.\n\n### Intoxicações exógenas\n- Abordagem: ABC, identificar o agente, **descontaminação** (carvão ativado em situações selecionadas, até cerca de 1 hora), **antídotos**, suporte.\n- Antídotos clássicos: **naloxona** (opioides), **flumazenil** (benzodiazepínicos, uso cauteloso), **N-acetilcisteína** (paracetamol), **atropina** e pralidoxima (organofosforados — síndrome colinérgica), **oxigênio a 100%** (monóxido de carbono), **soro antiofídico** específico.\n- **CIATox**: centros de informação toxicológica (**0800 722 6001**, Disque-Intoxicação).\n- Não induzir vômito em ingestão de **cáusticos** ou derivados de petróleo.\n\n### Animais peçonhentos\nAcidentes com serpentes (botrópico — jararaca, o mais comum; crotálico — cascavel; laquético; elapídico — coral), escorpiões e aranhas: manter a vítima em repouso, **não** fazer torniquete, **não** cortar nem sugar o local; levar ao serviço para **soroterapia** quando indicada.\n\n### Segurança e aspectos legais\n- **Segurança da cena** primeiro: não se tornar outra vítima.\n- **Biossegurança**: luvas, máscara, óculos.\n- **Omissão de socorro** é crime (art. 135 do Código Penal) quando é possível ajudar sem risco pessoal — pelo menos **acionar** o socorro.\n- Registro adequado do atendimento e comunicação com a equipe (passagem de caso estruturada, ex.: **SBAR**).",
+      "revisao": "**Lembre:** asma grave: salbutamol repetido, corticoide e oxigênio; DPOC: saturação alvo 88 a 92%. Antídotos: naloxona (opioide), N-acetilcisteína (paracetamol), atropina (organofosforado), oxigênio 100% (monóxido de carbono). Picada de cobra: sem torniquete, sem cortar ou sugar. Segurança da cena primeiro; omissão de socorro é crime."
+    },
+    {
+      "id": "pediatria",
+      "nome": "Emergências em grupos especiais",
+      "resumo": "### Pediatria\n- **RCP pediátrica**: com **um** socorrista, **30:2**; com **dois** socorristas, **15:2**. Profundidade: cerca de **1/3 do diâmetro anteroposterior** do tórax (aprox. 4 cm no lactente, 5 cm na criança).\n- Lactente: compressões com **dois dedos** ou técnica dos **dois polegares** com mãos envolvendo o tórax.\n- Em crianças, a PCR costuma ser **secundária a hipóxia** (problema respiratório), diferente do adulto (mais causas cardíacas).\n- **Triângulo de avaliação pediátrica**: **aparência**, **trabalho respiratório** e **circulação da pele**.\n- **Desidratação**: reidratação oral (TRO) nos casos leves a moderados; venosa nos graves.\n- **Convulsão febril**: comum entre 6 meses e 5 anos; em geral benigna.\n\n### Gestantes\n- Posicionar em **decúbito lateral esquerdo** (ou deslocar o útero para a esquerda) para evitar compressão da **veia cava**.\n- **Pré-eclâmpsia grave/eclâmpsia**: **sulfato de magnésio** para prevenir/tratar convulsões; controle da PA.\n- **Hemorragia pós-parto**: ocitocina, massagem uterina, ácido tranexâmico.\n\n### Idosos\n- Apresentações **atípicas** (infarto sem dor, infecção sem febre, *delirium* como único sinal).\n- **Quedas**: investigar fraturas (fêmur), uso de medicamentos, anticoagulantes (risco de hematoma intracraniano).\n\n### Emergências psiquiátricas\n- **Agitação psicomotora**: segurança da equipe, **desescalada verbal** primeiro; contenção química e mecânica só como último recurso, com protocolo, registro e monitorização.\n- **Risco de suicídio**: avaliar, não deixar o paciente sozinho, retirar meios letais.\n- Excluir causas **orgânicas** (hipoglicemia, intoxicação, infecção, TCE) antes de atribuir a quadro psiquiátrico.\n\n### Violência\n- **Notificação compulsória** de violência (Lei 10.778/2003; ECA para crianças; Estatuto da Pessoa Idosa).\n- Acolhimento, preservação de vestígios e encaminhamento à rede de proteção.",
+      "revisao": "**Lembre:** RCP pediátrica: 30:2 com um socorrista e 15:2 com dois; 1/3 do tórax; PCR infantil costuma vir de hipóxia. Gestante: lateral esquerdo; eclâmpsia: sulfato de magnésio. Idoso: quadros atípicos. Agitação: desescalada verbal antes de conter. Notificar violência."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "urgencia-emergencia-1",
+      "topico": "rede",
+      "nivel": "conceitual",
+      "pergunta": "No Protocolo de Manchester, a cor que indica atendimento imediato é a:",
+      "opcoes": [
+        "Vermelha",
+        "Amarela",
+        "Verde",
+        "Azul"
+      ],
+      "correta": 0,
+      "explicacao": "Vermelho corresponde à emergência; laranja é muito urgente, com tempo-alvo de 10 minutos."
+    },
+    {
+      "id": "urgencia-emergencia-2",
+      "topico": "rede",
+      "nivel": "conceitual",
+      "pergunta": "No mnemônico XABCDE do atendimento ao trauma, a letra X refere-se a:",
+      "opcoes": [
+        "Exame de raio X",
+        "Controle de hemorragia exsanguinante",
+        "Exposição do paciente",
+        "Xarope para tosse"
+      ],
+      "correta": 1,
+      "explicacao": "Sangramentos externos graves matam em minutos e são controlados antes mesmo da via aérea."
+    },
+    {
+      "id": "urgencia-emergencia-3",
+      "topico": "rede",
+      "nivel": "conceitual",
+      "pergunta": "Uma pontuação de 8 ou menos na Escala de Coma de Glasgow indica:",
+      "opcoes": [
+        "Consciência normal",
+        "Apenas dor leve",
+        "Rebaixamento grave do nível de consciência",
+        "Fratura de membro"
+      ],
+      "correta": 2,
+      "explicacao": "Com Glasgow até 8, o paciente costuma não proteger a via aérea e precisa de intervenção."
+    },
+    {
+      "id": "urgencia-emergencia-4",
+      "topico": "rede",
+      "nivel": "aplicacao",
+      "pergunta": "Numa UPA chegam, ao mesmo tempo, um paciente com dor no peito intensa e sudorese e outro com dor de garganta leve há três dias. Como deve ser a ordem de atendimento?",
+      "opcoes": [
+        "Por ordem de chegada",
+        "Primeiro o caso mais simples, para liberar a fila",
+        "Pelo sorteio da recepção",
+        "Primeiro o paciente com dor torácica, por maior gravidade na classificação de risco"
+      ],
+      "correta": 3,
+      "explicacao": "A classificação de risco prioriza a gravidade clínica, e não a ordem de chegada."
+    },
+    {
+      "id": "urgencia-emergencia-5",
+      "topico": "rede",
+      "nivel": "analise",
+      "pergunta": "Por que o SAMU conta com uma central de regulação médica antes do envio da ambulância?",
+      "opcoes": [
+        "Para definir o recurso adequado a cada caso (orientação, suporte básico ou avançado) e o destino do paciente, otimizando recursos escassos",
+        "Para cobrar o atendimento antecipadamente",
+        "Para dispensar qualquer avaliação clínica",
+        "Para enviar sempre a mesma ambulância"
+      ],
+      "correta": 0,
+      "explicacao": "A regulação evita envio desnecessário de unidades avançadas e direciona o paciente ao serviço certo."
+    },
+    {
+      "id": "urgencia-emergencia-6",
+      "topico": "pcr",
+      "nivel": "conceitual",
+      "pergunta": "Na RCP de alta qualidade em adultos, a frequência de compressões recomendada é de:",
+      "opcoes": [
+        "60 a 80 por minuto",
+        "100 a 120 por minuto",
+        "150 a 180 por minuto",
+        "30 a 40 por minuto"
+      ],
+      "correta": 1,
+      "explicacao": "Frequências fora dessa faixa reduzem o fluxo sanguíneo gerado pelas compressões."
+    },
+    {
+      "id": "urgencia-emergencia-7",
+      "topico": "pcr",
+      "nivel": "conceitual",
+      "pergunta": "São ritmos de parada cardiorrespiratória tratados com desfibrilação:",
+      "opcoes": [
+        "Assistolia e atividade elétrica sem pulso",
+        "Ritmo sinusal e bradicardia sinusal",
+        "Fibrilação ventricular e taquicardia ventricular sem pulso",
+        "Fibrilação atrial com pulso e flutter"
+      ],
+      "correta": 2,
+      "explicacao": "Assistolia e AESP não respondem ao choque; recebem RCP, adrenalina e correção de causas."
+    },
+    {
+      "id": "urgencia-emergencia-8",
+      "topico": "pcr",
+      "nivel": "conceitual",
+      "pergunta": "Sem via aérea avançada, a relação entre compressões e ventilações na RCP de adultos é:",
+      "opcoes": [
+        "15 compressões para 1 ventilação",
+        "5 compressões para 1 ventilação",
+        "50 compressões para 5 ventilações",
+        "30 compressões para 2 ventilações"
+      ],
+      "correta": 3,
+      "explicacao": "Com via aérea avançada, as compressões tornam-se contínuas, com uma ventilação a cada 6 segundos."
+    },
+    {
+      "id": "urgencia-emergencia-9",
+      "topico": "pcr",
+      "nivel": "aplicacao",
+      "pergunta": "Num shopping, um homem cai, não responde e respira de forma agônica. Você não é profissional de saúde. Qual a sequência correta?",
+      "opcoes": [
+        "Chamar ajuda e o 192, pedir um DEA e iniciar compressões torácicas imediatamente",
+        "Esperar a ambulância sem tocar na vítima",
+        "Dar água para a vítima",
+        "Procurar pulso por cinco minutos antes de agir"
+      ],
+      "correta": 0,
+      "explicacao": "Respiração agônica não é respiração normal; RCP precoce e DEA aumentam muito a sobrevivência."
+    },
+    {
+      "id": "urgencia-emergencia-10",
+      "topico": "pcr",
+      "nivel": "analise",
+      "pergunta": "Por que minimizar interrupções nas compressões é tão importante na RCP?",
+      "opcoes": [
+        "Porque as compressões causam dor e devem ser curtas",
+        "Porque a pressão de perfusão coronária e cerebral cai rapidamente a cada pausa e demora a se recuperar",
+        "Porque o desfibrilador só funciona sem compressões anteriores",
+        "Porque as pausas melhoram a oxigenação"
+      ],
+      "correta": 1,
+      "explicacao": "Cada interrupção reduz o fluxo para coração e cérebro, piorando as chances de retorno da circulação."
+    },
+    {
+      "id": "urgencia-emergencia-11",
+      "topico": "cardio",
+      "nivel": "conceitual",
+      "pergunta": "Na suspeita de síndrome coronariana aguda, o eletrocardiograma deve ser realizado em até:",
+      "opcoes": [
+        "2 horas",
+        "24 horas",
+        "10 minutos após a chegada do paciente",
+        "Uma semana"
+      ],
+      "correta": 2,
+      "explicacao": "O ECG precoce identifica o infarto com supra de ST, que exige reperfusão urgente."
+    },
+    {
+      "id": "urgencia-emergencia-12",
+      "topico": "cardio",
+      "nivel": "conceitual",
+      "pergunta": "A diferença entre emergência e urgência hipertensiva é que, na emergência:",
+      "opcoes": [
+        "A pressão é sempre menor",
+        "O paciente não tem sintomas",
+        "Basta repouso em casa",
+        "Há lesão aguda de órgão-alvo, como AVC, infarto ou edema agudo de pulmão"
+      ],
+      "correta": 3,
+      "explicacao": "Na emergência a redução da PA é feita com medicação intravenosa e monitorização."
+    },
+    {
+      "id": "urgencia-emergencia-13",
+      "topico": "cardio",
+      "nivel": "conceitual",
+      "pergunta": "Uma crise convulsiva que dura 5 minutos ou mais, ou crises repetidas sem recuperação da consciência, caracteriza:",
+      "opcoes": [
+        "Estado de mal epiléptico",
+        "Síncope vasovagal",
+        "Crise de ansiedade",
+        "Hipotensão postural"
+      ],
+      "correta": 0,
+      "explicacao": "É emergência neurológica tratada inicialmente com benzodiazepínico."
+    },
+    {
+      "id": "urgencia-emergencia-14",
+      "topico": "cardio",
+      "nivel": "aplicacao",
+      "pergunta": "Uma senhora apresenta de repente desvio da boca, fraqueza no braço direito e fala enrolada. O que é mais importante registrar para definir o tratamento?",
+      "opcoes": [
+        "O número de filhos",
+        "O horário de início dos sintomas ou a última vez em que foi vista normal",
+        "A marca do remédio para dormir",
+        "O peso de um ano atrás"
+      ],
+      "correta": 1,
+      "explicacao": "A janela para trombólise depende do tempo desde o início dos sintomas."
+    },
+    {
+      "id": "urgencia-emergencia-15",
+      "topico": "cardio",
+      "nivel": "analise",
+      "pergunta": "Por que a tomografia de crânio é feita antes de iniciar trombolítico no AVC?",
+      "opcoes": [
+        "Porque o trombolítico só funciona após a tomografia",
+        "Porque a tomografia dissolve o coágulo",
+        "Porque é preciso excluir hemorragia, já que o trombolítico pioraria um AVC hemorrágico",
+        "Porque o exame substitui o exame neurológico"
+      ],
+      "correta": 2,
+      "explicacao": "Os sintomas de AVC isquêmico e hemorrágico podem ser iguais; só a imagem os diferencia com segurança."
+    },
+    {
+      "id": "urgencia-emergencia-16",
+      "topico": "choque",
+      "nivel": "conceitual",
+      "pergunta": "O tratamento de primeira escolha na anafilaxia é:",
+      "opcoes": [
+        "Anti-histamínico oral apenas",
+        "Corticoide inalatório",
+        "Observação sem medicação",
+        "Adrenalina por via intramuscular"
+      ],
+      "correta": 3,
+      "explicacao": "A adrenalina reverte a vasodilatação e o broncoespasmo; anti-histamínicos e corticoides são complementares."
+    },
+    {
+      "id": "urgencia-emergencia-17",
+      "topico": "choque",
+      "nivel": "conceitual",
+      "pergunta": "O pneumotórax hipertensivo e o tamponamento cardíaco são causas de choque do tipo:",
+      "opcoes": [
+        "Obstrutivo",
+        "Hipovolêmico",
+        "Distributivo",
+        "Cardiogênico"
+      ],
+      "correta": 0,
+      "explicacao": "Eles impedem o enchimento ou o fluxo do coração, exigindo descompressão imediata."
+    },
+    {
+      "id": "urgencia-emergencia-18",
+      "topico": "choque",
+      "nivel": "conceitual",
+      "pergunta": "Segundo a regra dos nove, cada membro inferior de um adulto corresponde a aproximadamente:",
+      "opcoes": [
+        "9% da superfície corporal",
+        "18% da superfície corporal",
+        "1% da superfície corporal",
+        "36% da superfície corporal"
+      ],
+      "correta": 1,
+      "explicacao": "Cabeça e cada membro superior valem 9%; tronco anterior, posterior e cada membro inferior, 18%."
+    },
+    {
+      "id": "urgencia-emergencia-19",
+      "topico": "choque",
+      "nivel": "aplicacao",
+      "pergunta": "Uma criança queima o braço com água fervente. Qual é a primeira medida correta antes de chegar ao serviço de saúde?",
+      "opcoes": [
+        "Passar pasta de dente",
+        "Colocar gelo diretamente",
+        "Resfriar com água corrente em temperatura ambiente por alguns minutos",
+        "Estourar as bolhas"
+      ],
+      "correta": 2,
+      "explicacao": "Água corrente limita o aprofundamento da lesão; gelo e substâncias caseiras pioram o dano e infectam."
+    },
+    {
+      "id": "urgencia-emergencia-20",
+      "topico": "choque",
+      "nivel": "analise",
+      "pergunta": "Por que a hipotensão é considerada um sinal tardio de choque hemorrágico?",
+      "opcoes": [
+        "Porque a pressão nunca se altera no choque",
+        "Porque a hemorragia aumenta a pressão arterial",
+        "Porque só ocorre em idosos",
+        "Porque mecanismos compensatórios, como taquicardia e vasoconstrição, mantêm a pressão até ocorrer grande perda de volume"
+      ],
+      "correta": 3,
+      "explicacao": "Esperar a hipotensão para agir atrasa o tratamento; taquicardia e má perfusão aparecem antes."
+    },
+    {
+      "id": "urgencia-emergencia-21",
+      "topico": "respiratorio",
+      "nivel": "conceitual",
+      "pergunta": "O antídoto usado na intoxicação por paracetamol é a:",
+      "opcoes": [
+        "N-acetilcisteína",
+        "Naloxona",
+        "Atropina",
+        "Vitamina K"
+      ],
+      "correta": 0,
+      "explicacao": "A N-acetilcisteína repõe a glutationa e protege o fígado da lesão causada pelo metabólito tóxico."
+    },
+    {
+      "id": "urgencia-emergencia-22",
+      "topico": "respiratorio",
+      "nivel": "conceitual",
+      "pergunta": "Na exacerbação da DPOC, a oxigenoterapia costuma buscar saturação-alvo de:",
+      "opcoes": [
+        "100% sempre",
+        "88% a 92%",
+        "70% a 75%",
+        "Qualquer valor, sem controle"
+      ],
+      "correta": 1,
+      "explicacao": "Oxigênio em excesso pode aumentar a retenção de CO2 em pacientes com DPOC."
+    },
+    {
+      "id": "urgencia-emergencia-23",
+      "topico": "respiratorio",
+      "nivel": "conceitual",
+      "pergunta": "Em um acidente com serpente, a conduta correta de primeiros socorros inclui:",
+      "opcoes": [
+        "Fazer torniquete apertado",
+        "Cortar e sugar o local da picada",
+        "Manter a vítima em repouso e levá-la rapidamente ao serviço de saúde para avaliação de soroterapia",
+        "Aplicar querosene na ferida"
+      ],
+      "correta": 2,
+      "explicacao": "Torniquete, cortes e sucção aumentam lesões e não removem o veneno."
+    },
+    {
+      "id": "urgencia-emergencia-24",
+      "topico": "respiratorio",
+      "nivel": "aplicacao",
+      "pergunta": "Um jovem é encontrado sonolento, com respiração muito lenta e pupilas puntiformes, ao lado de seringas. Qual antídoto deve ser considerado?",
+      "opcoes": [
+        "Flumazenil, para qualquer intoxicação",
+        "Atropina",
+        "Glicose hipertônica apenas",
+        "Naloxona, por suspeita de intoxicação por opioides"
+      ],
+      "correta": 3,
+      "explicacao": "Miose, depressão respiratória e rebaixamento formam a tríade da intoxicação opioide."
+    },
+    {
+      "id": "urgencia-emergencia-25",
+      "topico": "respiratorio",
+      "nivel": "analise",
+      "pergunta": "Por que a segurança da cena é o primeiro passo em qualquer atendimento de emergência?",
+      "opcoes": [
+        "Porque um socorrista ferido deixa de ajudar e se torna mais uma vítima, aumentando a demanda por resgate",
+        "Porque a vítima pode esperar indefinidamente",
+        "Porque é exigência apenas burocrática",
+        "Porque substitui a avaliação da vítima"
+      ],
+      "correta": 0,
+      "explicacao": "Riscos como trânsito, fogo, eletricidade ou violência devem ser controlados antes da abordagem."
+    },
+    {
+      "id": "urgencia-emergencia-26",
+      "topico": "pediatria",
+      "nivel": "conceitual",
+      "pergunta": "Na RCP pediátrica realizada por dois socorristas, a relação compressão-ventilação recomendada é:",
+      "opcoes": [
+        "30:2",
+        "15:2",
+        "5:1",
+        "50:2"
+      ],
+      "correta": 1,
+      "explicacao": "Com um socorrista usa-se 30:2; com dois, 15:2, para oferecer mais ventilações."
+    },
+    {
+      "id": "urgencia-emergencia-27",
+      "topico": "pediatria",
+      "nivel": "conceitual",
+      "pergunta": "Na eclâmpsia, o fármaco de escolha para prevenir e tratar as convulsões é o:",
+      "opcoes": [
+        "Diazepam isolado",
+        "Paracetamol",
+        "Sulfato de magnésio",
+        "Adrenalina"
+      ],
+      "correta": 2,
+      "explicacao": "O sulfato de magnésio reduz recorrência de convulsões e mortalidade materna."
+    },
+    {
+      "id": "urgencia-emergencia-28",
+      "topico": "pediatria",
+      "nivel": "conceitual",
+      "pergunta": "Em crianças, a parada cardiorrespiratória costuma ser:",
+      "opcoes": [
+        "Quase sempre causada por infarto",
+        "Provocada por fibrilação ventricular na maioria dos casos",
+        "Sem relação com a respiração",
+        "Secundária a hipóxia, por problemas respiratórios"
+      ],
+      "correta": 3,
+      "explicacao": "Por isso, ventilação e oxigenação têm papel central na reanimação pediátrica."
+    },
+    {
+      "id": "urgencia-emergencia-29",
+      "topico": "pediatria",
+      "nivel": "aplicacao",
+      "pergunta": "Uma gestante de 32 semanas sofre PCR. Além da RCP de qualidade, qual medida ajuda o retorno venoso?",
+      "opcoes": [
+        "Deslocar manualmente o útero para a esquerda",
+        "Elevar as pernas e manter o útero à direita",
+        "Interromper as compressões a cada 5 segundos",
+        "Deitar a gestante de bruços"
+      ],
+      "correta": 0,
+      "explicacao": "O útero gravídico comprime a veia cava inferior em decúbito dorsal, reduzindo o débito cardíaco."
+    },
+    {
+      "id": "urgencia-emergencia-30",
+      "topico": "pediatria",
+      "nivel": "analise",
+      "pergunta": "Por que, diante de um paciente agitado no pronto-socorro, é fundamental excluir causas orgânicas antes de concluir que se trata de quadro psiquiátrico?",
+      "opcoes": [
+        "Porque quadros psiquiátricos nunca causam agitação",
+        "Porque hipoglicemia, intoxicações, infecções e traumatismos podem causar agitação e matam se não forem tratados",
+        "Porque a contenção resolve qualquer causa",
+        "Porque os exames são dispensáveis"
+      ],
+      "correta": 1,
+      "explicacao": "O diagnóstico de transtorno mental só deve ser firmado após afastar condições clínicas reversíveis."
+    }
+  ]
+}

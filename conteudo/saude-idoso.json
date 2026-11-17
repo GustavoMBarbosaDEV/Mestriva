@@ -1,0 +1,465 @@
+{
+  "id": "saude-idoso",
+  "nome": "Saúde do Idoso",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "envelhecimento",
+      "nome": "Envelhecimento populacional e políticas",
+      "resumo": "### Transição demográfica e epidemiológica\n- Queda da **fecundidade** e da **mortalidade** → aumento da proporção de idosos. O Brasil envelhece **rapidamente** (Censo 2022: cerca de **15,6%** da população com 60 anos ou mais).\n- **Transição epidemiológica**: predomínio das **doenças crônicas não transmissíveis** (DCNT) sobre as infecciosas.\n- **Feminização** da velhice: mulheres vivem mais.\n\n### Conceitos\n- No Brasil, **idoso** é a pessoa com **60 anos ou mais** (Estatuto da Pessoa Idosa, Lei **10.741/2003**). Prioridade especial para os **maiores de 80 anos** (Lei 13.466/2017).\n- **Senescência**: envelhecimento **natural**, fisiológico. **Senilidade**: alterações causadas por **doenças**.\n- **Envelhecimento ativo** (OMS, 2002): otimizar oportunidades de **saúde**, **participação** e **segurança**.\n- **Década do Envelhecimento Saudável** (ONU/OMS, 2021–2030): foco na **capacidade funcional**.\n- **Capacidade funcional**: habilidade de manter as atividades necessárias para uma vida **independente** e **autônoma** — principal indicador de saúde do idoso.\n  - **Autonomia**: capacidade de **decidir**. **Independência**: capacidade de **realizar** as tarefas sozinho.\n\n### Políticas e direitos\n- **Política Nacional do Idoso** (Lei 8.842/1994) e **Política Nacional de Saúde da Pessoa Idosa** (Portaria 2.528/2006): promoção do envelhecimento ativo, atenção integral, **Caderneta de Saúde da Pessoa Idosa**.\n- **Estatuto da Pessoa Idosa**: atendimento **preferencial**, direito a **acompanhante** em internação, medicamentos de uso continuado gratuitos pelo SUS, vedação de reajuste de plano de saúde por idade após os 60, **notificação compulsória** de violência, **Disque 100**.\n- **BPC/LOAS**: benefício de 1 salário mínimo ao idoso com **65 anos ou mais** sem meios de prover a subsistência.\n- **ILPI** (instituições de longa permanência para idosos) regulamentadas pela RDC 502/2021 da Anvisa.",
+      "revisao": "**Lembre:** idoso no Brasil tem 60 anos ou mais (Estatuto, Lei 10.741/2003), com prioridade especial acima de 80. Senescência é natural; senilidade é doença. O principal indicador de saúde é a capacidade funcional. Autonomia = decidir; independência = fazer. BPC a partir de 65 anos."
+    },
+    {
+      "id": "fisiologia",
+      "nome": "Alterações do envelhecimento e farmacologia no idoso",
+      "resumo": "### Alterações fisiológicas (senescência)\n| Sistema | Alterações |\n|---|---|\n| **Cardiovascular** | enrijecimento arterial, aumento da PA sistólica, menor resposta da frequência cardíaca ao esforço |\n| **Respiratório** | menor elasticidade pulmonar, tosse menos eficaz |\n| **Renal** | **queda da filtração glomerular** (creatinina pode parecer normal por menor massa muscular) |\n| **Musculoesquelético** | **sarcopenia** (perda de massa e força muscular), perda de massa óssea (**osteopenia/osteoporose**) |\n| **Sensorial** | **presbiopia** (vista cansada), catarata, **presbiacusia** (perda auditiva), redução do paladar e olfato |\n| **Termorregulação e sede** | **menor percepção de sede** → risco de desidratação |\n| **Composição corporal** | menos água corporal, mais gordura |\n| **Sono** | sono mais fragmentado, mais leve |\n| **Imunidade** | **imunossenescência**: infecções com quadro atípico, menor resposta vacinal |\n\n### Farmacologia no idoso\n- Menos água e mais gordura: fármacos **lipossolúveis** (ex.: benzodiazepínicos) ficam mais tempo no organismo; hidrossolúveis atingem concentrações maiores.\n- Redução do metabolismo hepático e da **excreção renal** → ajustar doses.\n- \"**Comece com dose baixa e aumente devagar**\" (*start low, go slow*).\n- **Polifarmácia**: uso de **5 ou mais** medicamentos; aumenta interações, efeitos adversos e quedas.\n- **Cascata iatrogênica**: efeito adverso interpretado como nova doença e tratado com outro remédio.\n- **Critérios de Beers** (e **STOPP/START**): listas de **medicamentos potencialmente inapropriados** para idosos — ex.: **benzodiazepínicos**, anticolinérgicos (amitriptilina, prometazina), relaxantes musculares, anti-inflamatórios por longo tempo.\n- **Desprescrição**: retirar medicamentos sem benefício claro.",
+      "revisao": "**Lembre:** envelhecer reduz filtração renal, massa muscular (sarcopenia), sede e audição (presbiacusia). Remédios: comece com dose baixa e aumente devagar. Polifarmácia = 5 ou mais; cascata iatrogênica. Critérios de Beers listam medicamentos inapropriados, como benzodiazepínicos e anticolinérgicos."
+    },
+    {
+      "id": "avaliacao",
+      "nome": "Avaliação geriátrica ampla",
+      "resumo": "### Avaliação Geriátrica Ampla (AGA) / Avaliação Multidimensional\nAvaliação **multiprofissional** que vai além da doença, incluindo funcionalidade, cognição, humor, mobilidade, nutrição, suporte social e ambiente.\n\n### Funcionalidade\n- **Atividades básicas de vida diária (ABVD)**: autocuidado — banho, vestir-se, higiene, transferência, continência, alimentação → **Índice de Katz**.\n- **Atividades instrumentais de vida diária (AIVD)**: vida independente na comunidade — usar telefone, fazer compras, preparar refeições, cuidar da casa, usar transporte, **administrar medicamentos e dinheiro** → **Escala de Lawton**.\n- As AIVD costumam ser perdidas **antes** das ABVD (sinal precoce de declínio, inclusive cognitivo).\n\n### Cognição e humor\n- **Miniexame do Estado Mental (MEEM)**: rastreio cognitivo (pontos de corte ajustados à **escolaridade**).\n- Teste do **desenho do relógio**, **fluência verbal**, MoCA.\n- **Escala de Depressão Geriátrica (GDS)**: rastreio de depressão.\n\n### Mobilidade e quedas\n- **Timed Up and Go (TUG)**: levantar da cadeira, andar 3 metros, voltar e sentar; tempo elevado indica risco de quedas.\n- **Velocidade de marcha**, força de preensão palmar, teste de sentar e levantar.\n\n### Nutrição\n**Miniavaliação Nutricional (MAN)**; circunferência da panturrilha (< 31 cm sugere perda de massa muscular); perda de peso não intencional.\n\n### Fragilidade\nSíndrome de **reduzida reserva** fisiológica e maior vulnerabilidade a estressores. **Fenótipo de Fried** (3 ou mais de 5 critérios): **perda de peso** não intencional, **exaustão**, **fraqueza** (preensão), **lentidão** da marcha e **baixa atividade física**. 1–2 critérios: pré-frágil.\n\n### Instrumentos da atenção básica\n**IVCF-20** (Índice de Vulnerabilidade Clínico-Funcional) e **Caderneta da Pessoa Idosa** ajudam a estratificar risco.",
+      "revisao": "**Lembre:** Katz avalia atividades básicas (banho, vestir, continência); Lawton, as instrumentais (telefone, compras, remédios, dinheiro), perdidas primeiro. MEEM rastreia cognição (ajustar à escolaridade), GDS a depressão, TUG o risco de quedas. Fragilidade de Fried: 3 de 5 critérios."
+    },
+    {
+      "id": "sindromes",
+      "nome": "Grandes síndromes geriátricas",
+      "resumo": "### Os \"gigantes da geriatria\" (5 Is)\n**Incapacidade cognitiva**, **instabilidade postural** (quedas), **imobilidade**, **incontinência** e **iatrogenia**. Alguns autores incluem insuficiência familiar e incapacidade comunicativa.\n\n### Quedas\n- Principal causa de **lesão** e de morte por causas externas em idosos; **fratura de fêmur** tem alta mortalidade em 1 ano.\n- Fatores **intrínsecos**: fraqueza, alterações de equilíbrio e visão, hipotensão postural, demência, **medicamentos** (sedativos, anti-hipertensivos).\n- Fatores **extrínsecos**: tapetes soltos, pouca iluminação, ausência de barras de apoio, escadas sem corrimão, calçados inadequados.\n- Prevenção: **exercícios de força e equilíbrio**, revisão de medicamentos, adaptação do domicílio, correção visual, vitamina D quando deficiente.\n- **Síndrome pós-queda**: medo de cair → restrição de atividades → mais fraqueza.\n\n### Delirium x demência x depressão\n| | **Delirium** | **Demência** | **Depressão** |\n|---|---|---|---|\n| Início | **agudo** (horas/dias) | **insidioso** | subagudo |\n| Curso | **flutuante** | progressivo | persistente |\n| Atenção | muito **alterada** | preservada no início | pode estar reduzida |\n| Reversível | em geral sim (tratar a causa) | em geral não | sim |\n- **Delirium** é **emergência médica**: causas comuns — infecções (urinária, pneumonia), desidratação, medicamentos, dor, retenção urinária, internação. Pode ser **hipoativo** (sonolento, muitas vezes não percebido).\n- Prevenção não farmacológica: orientação, óculos e aparelho auditivo, mobilização, sono, hidratação, presença da família.\n\n### Demências\n- **Doença de Alzheimer** (mais comum): início com perda de **memória recente**, progressão gradual.\n- **Vascular** (evolução em degraus, fatores de risco cardiovascular), **corpos de Lewy** (flutuação, **alucinações visuais**, parkinsonismo, sensibilidade a antipsicóticos), **frontotemporal** (alterações de **comportamento** e linguagem, mais precoce).\n- Investigar causas **reversíveis**: deficiência de **vitamina B12**, **hipotireoidismo**, sífilis, hidrocefalia de pressão normal, depressão (\"pseudodemência\").\n\n### Incontinência e imobilidade\n- **Incontinência urinária** não é normal do envelhecimento: tipos de **esforço**, **urgência**, transbordamento e funcional. Tratamento inclui **treino vesical** e fisioterapia do assoalho pélvico.\n- **Imobilidade** leva a **lesão por pressão**, trombose, perda muscular, pneumonia, constipação. Avaliar risco com a **escala de Braden**; mudança de decúbito.",
+      "revisao": "**Lembre:** gigantes da geriatria: incapacidade cognitiva, instabilidade (quedas), imobilidade, incontinência e iatrogenia. Delirium é agudo, flutuante, com desatenção e causa tratável (emergência). Alzheimer começa pela memória recente; Lewy tem alucinações visuais. Investigar B12 e tireoide. Braden avalia risco de lesão por pressão."
+    },
+    {
+      "id": "doencas",
+      "nome": "Doenças crônicas e cuidado no idoso",
+      "resumo": "### Doenças crônicas frequentes\n- **Hipertensão arterial**: a mais prevalente; metas de PA individualizadas, cuidado com **hipotensão ortostática** e quedas.\n- **Diabetes mellitus**: metas glicêmicas **menos rígidas** em idosos frágeis para evitar **hipoglicemia** (que causa quedas, arritmias e déficit cognitivo).\n- **Osteoporose**: diagnóstico por **densitometria** (T-score ≤ –2,5) ou por fratura de fragilidade; prevenção com **cálcio**, **vitamina D**, exercícios e prevenção de quedas; tratamento com bisfosfonatos e outros.\n- **Osteoartrite**, **DPOC**, **insuficiência cardíaca**, **doença de Parkinson** (tremor de repouso, rigidez, bradicinesia, instabilidade postural).\n- **Depressão** no idoso: frequentemente **subdiagnosticada**; queixas somáticas e cognitivas; risco de **suicídio** elevado em homens idosos.\n\n### Imunização\n- **Influenza**: anual.\n- **Pneumocócica** (VPC13/VPC20 e VPP23 conforme disponibilidade e calendário).\n- **dT**: reforço a cada 10 anos.\n- **Covid-19** conforme calendário vigente; **herpes-zóster** (vacina recombinante) disponível na rede privada e para grupos específicos.\n\n### Nutrição\n- Risco de **desnutrição** e de **sarcopenia**: garantir **proteína** adequada, atenção à saúde bucal, disfagia, isolamento social e depressão.\n- **Disfagia**: risco de **pneumonia aspirativa**; avaliar com fonoaudiólogo; adaptar consistência dos alimentos.\n\n### Cuidado e cuidadores\n- **Cuidador** familiar ou formal: risco de **sobrecarga** (escala de **Zarit**); apoio e orientação são parte do cuidado.\n- **Atenção domiciliar** (Melhor em Casa).\n- **Cuidados paliativos**: alívio de sofrimento físico, psíquico, social e espiritual em doenças que ameaçam a vida; decisões compartilhadas, **diretivas antecipadas de vontade** (Resolução CFM 1.995/2012).\n\n### Violência contra a pessoa idosa\nTipos: **física**, **psicológica**, **financeira/patrimonial** (muito frequente), **sexual**, **negligência**, **abandono** e **autonegligência**. Notificação **compulsória**; denúncia pelo **Disque 100**.",
+      "revisao": "**Lembre:** metas glicêmicas menos rígidas no idoso frágil para evitar hipoglicemia. Osteoporose: T-score até -2,5; cálcio, vitamina D e prevenção de quedas. Vacinas: influenza anual, pneumocócica, dT a cada 10 anos. Disfagia leva a pneumonia aspirativa. Zarit mede sobrecarga do cuidador. Violência financeira é frequente; Disque 100."
+    },
+    {
+      "id": "promocao",
+      "nome": "Promoção da saúde, participação e fim de vida",
+      "resumo": "### Atividade física\n- Recomendação da OMS para idosos: **150 a 300 minutos** semanais de atividade **moderada** (ou 75 a 150 de vigorosa), **fortalecimento muscular** em 2 ou mais dias e exercícios de **equilíbrio** (treino multicomponente) em 3 ou mais dias.\n- Benefícios: menos quedas, manutenção da **capacidade funcional**, melhor humor, sono e cognição; combate à **sarcopenia**.\n- **Comportamento sedentário** deve ser reduzido em qualquer idade.\n\n### Saúde mental e social\n- **Solidão** e **isolamento social** aumentam risco de depressão, declínio cognitivo e mortalidade.\n- Participação em **grupos de convivência**, voluntariado, **universidades abertas à terceira idade**, atividades intergeracionais.\n- **Ageísmo** (idadismo): preconceito e discriminação pela idade; afeta o cuidado (ex.: atribuir tudo \"à idade\") e a autoestima.\n\n### Saúde sexual\n- A sexualidade continua na velhice; alterações fisiológicas (secura vaginal, disfunção erétil) têm tratamento.\n- Aumento de **ISTs** (HIV, sífilis) entre idosos: oferecer **testagem** e orientar o uso de **preservativo**.\n\n### Saúde bucal, sono e nutrição\n- Perda dentária e próteses mal ajustadas prejudicam a alimentação; consulta odontológica regular.\n- Higiene do sono antes de hipnóticos.\n- Alimentação variada, com **proteínas**, frutas, verduras e líquidos.\n\n### Fim de vida\n- **Cuidados paliativos**: abordagem que melhora a qualidade de vida diante de doença que ameaça a vida, com controle de **dor** e outros sintomas, comunicação clara e apoio à família, inclusive no **luto**.\n- **Diretivas antecipadas de vontade**: o paciente registra os cuidados que deseja ou não receber se não puder se expressar.\n- **Ortotanásia** (permitir a morte natural, sem prolongamento artificial e com conforto) é aceita pelo CFM; **eutanásia** é proibida no Brasil; **distanásia** é o prolongamento fútil do sofrimento.\n- **Comunicação de más notícias**: protocolo **SPIKES** (ambiente, percepção, convite, conhecimento, emoções, estratégia).",
+      "revisao": "**Lembre:** OMS: 150 a 300 minutos de atividade moderada por semana, mais força e equilíbrio. Solidão e ageísmo prejudicam a saúde. ISTs aumentam entre idosos: testar e orientar preservativo. Ortotanásia é aceita; eutanásia é proibida; distanásia é prolongar o sofrimento. Diretivas antecipadas registram a vontade do paciente."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "saude-idoso-1",
+      "topico": "envelhecimento",
+      "nivel": "conceitual",
+      "pergunta": "Segundo o Estatuto da Pessoa Idosa, considera-se idosa no Brasil a pessoa com idade igual ou superior a:",
+      "opcoes": [
+        "60 anos",
+        "65 anos",
+        "70 anos",
+        "55 anos"
+      ],
+      "correta": 0,
+      "explicacao": "O BPC usa o corte de 65 anos, mas a definição legal de idoso é 60 anos ou mais."
+    },
+    {
+      "id": "saude-idoso-2",
+      "topico": "envelhecimento",
+      "nivel": "conceitual",
+      "pergunta": "As alterações naturais e progressivas do organismo ao envelhecer, sem doença, são chamadas de:",
+      "opcoes": [
+        "Senilidade",
+        "Senescência",
+        "Demência",
+        "Fragilidade"
+      ],
+      "correta": 1,
+      "explicacao": "Senilidade refere-se às alterações provocadas por doenças sobrepostas ao envelhecimento."
+    },
+    {
+      "id": "saude-idoso-3",
+      "topico": "envelhecimento",
+      "nivel": "conceitual",
+      "pergunta": "O principal indicador de saúde da pessoa idosa, segundo a Política Nacional de Saúde da Pessoa Idosa, é a:",
+      "opcoes": [
+        "Quantidade de doenças diagnosticadas",
+        "Renda familiar",
+        "Capacidade funcional",
+        "Altura"
+      ],
+      "correta": 2,
+      "explicacao": "Manter-se autônomo e independente é mais relevante que a simples ausência de doenças."
+    },
+    {
+      "id": "saude-idoso-4",
+      "topico": "envelhecimento",
+      "nivel": "aplicacao",
+      "pergunta": "Um idoso decide sozinho como gastar sua aposentadoria, mas precisa de ajuda para tomar banho. Como descrever sua situação?",
+      "opcoes": [
+        "Perdeu a autonomia e a independência",
+        "É totalmente independente",
+        "Não tem autonomia, mas é independente",
+        "Tem autonomia preservada, mas perdeu parte da independência"
+      ],
+      "correta": 3,
+      "explicacao": "Autonomia é a capacidade de decidir; independência, a de executar as atividades."
+    },
+    {
+      "id": "saude-idoso-5",
+      "topico": "envelhecimento",
+      "nivel": "analise",
+      "pergunta": "Por que o envelhecimento rápido da população brasileira desafia o sistema de saúde?",
+      "opcoes": [
+        "Porque aumenta a carga de doenças crônicas e a demanda por cuidados contínuos, em menos tempo do que os países que envelheceram antes",
+        "Porque idosos não usam serviços de saúde",
+        "Porque elimina as doenças crônicas",
+        "Porque reduz a necessidade de atenção básica"
+      ],
+      "correta": 0,
+      "explicacao": "Países europeus levaram mais de um século para envelhecer; o Brasil fará isso em poucas décadas."
+    },
+    {
+      "id": "saude-idoso-6",
+      "topico": "fisiologia",
+      "nivel": "conceitual",
+      "pergunta": "A perda progressiva de massa e força muscular associada ao envelhecimento é denominada:",
+      "opcoes": [
+        "Presbiopia",
+        "Sarcopenia",
+        "Osteomalácia",
+        "Hipertrofia"
+      ],
+      "correta": 1,
+      "explicacao": "A sarcopenia aumenta o risco de quedas, fragilidade e dependência."
+    },
+    {
+      "id": "saude-idoso-7",
+      "topico": "fisiologia",
+      "nivel": "conceitual",
+      "pergunta": "Os critérios de Beers são usados para:",
+      "opcoes": [
+        "Diagnosticar demência",
+        "Classificar o risco de úlcera por pressão",
+        "Identificar medicamentos potencialmente inapropriados para idosos",
+        "Medir a força muscular"
+      ],
+      "correta": 2,
+      "explicacao": "Eles ajudam a evitar fármacos com riscos maiores que os benefícios nessa população."
+    },
+    {
+      "id": "saude-idoso-8",
+      "topico": "fisiologia",
+      "nivel": "conceitual",
+      "pergunta": "A redução da percepção de sede no idoso aumenta o risco de:",
+      "opcoes": [
+        "Hipertensão intracraniana",
+        "Hiperglicemia isolada",
+        "Fratura espontânea",
+        "Desidratação"
+      ],
+      "correta": 3,
+      "explicacao": "Por isso é importante oferecer líquidos ativamente, sobretudo no calor e em doenças agudas."
+    },
+    {
+      "id": "saude-idoso-9",
+      "topico": "fisiologia",
+      "nivel": "aplicacao",
+      "pergunta": "Um idoso começa a usar um remédio que causa tremor; o tremor é tratado como Parkinson com outro fármaco, que provoca confusão. Esse fenômeno é chamado de:",
+      "opcoes": [
+        "Cascata iatrogênica",
+        "Senescência",
+        "Adesão terapêutica",
+        "Desprescrição"
+      ],
+      "correta": 0,
+      "explicacao": "Revisar a lista de medicamentos antes de acrescentar outro evita cascatas desse tipo."
+    },
+    {
+      "id": "saude-idoso-10",
+      "topico": "fisiologia",
+      "nivel": "analise",
+      "pergunta": "Por que a creatinina sérica normal pode esconder uma função renal reduzida no idoso?",
+      "opcoes": [
+        "Porque o rim do idoso funciona melhor",
+        "Porque a menor massa muscular produz menos creatinina, mascarando a queda da filtração glomerular",
+        "Porque a creatinina não depende dos rins",
+        "Porque o exame é sempre impreciso em qualquer idade"
+      ],
+      "correta": 1,
+      "explicacao": "O cálculo da filtração estimada e o ajuste de doses são essenciais nessa população."
+    },
+    {
+      "id": "saude-idoso-11",
+      "topico": "avaliacao",
+      "nivel": "conceitual",
+      "pergunta": "A escala de Lawton avalia:",
+      "opcoes": [
+        "Apenas a força de preensão",
+        "O risco de úlcera por pressão",
+        "Atividades instrumentais de vida diária, como fazer compras e administrar medicamentos",
+        "A profundidade de queimaduras"
+      ],
+      "correta": 2,
+      "explicacao": "O índice de Katz, por sua vez, avalia as atividades básicas de autocuidado."
+    },
+    {
+      "id": "saude-idoso-12",
+      "topico": "avaliacao",
+      "nivel": "conceitual",
+      "pergunta": "O teste Timed Up and Go (TUG) é usado principalmente para avaliar:",
+      "opcoes": [
+        "Memória recente",
+        "Estado nutricional",
+        "Acuidade visual",
+        "Mobilidade e risco de quedas"
+      ],
+      "correta": 3,
+      "explicacao": "O tempo para levantar, andar 3 metros, voltar e sentar reflete equilíbrio e marcha."
+    },
+    {
+      "id": "saude-idoso-13",
+      "topico": "avaliacao",
+      "nivel": "conceitual",
+      "pergunta": "Pelo fenótipo de Fried, uma pessoa é considerada frágil quando apresenta:",
+      "opcoes": [
+        "Três ou mais critérios entre perda de peso, exaustão, fraqueza, lentidão e baixa atividade física",
+        "Apenas idade acima de 80 anos",
+        "Qualquer doença crônica",
+        "Um único critério"
+      ],
+      "correta": 0,
+      "explicacao": "Com um ou dois critérios, a pessoa é classificada como pré-frágil."
+    },
+    {
+      "id": "saude-idoso-14",
+      "topico": "avaliacao",
+      "nivel": "aplicacao",
+      "pergunta": "A filha percebe que o pai, de 74 anos, passou a se confundir com o dinheiro e esquecer os remédios, embora tome banho e se vista sozinho. O que isso sugere?",
+      "opcoes": [
+        "Função totalmente preservada",
+        "Perda inicial de atividades instrumentais, que merece investigação cognitiva",
+        "Perda completa das atividades básicas",
+        "Comportamento normal do envelhecimento que não requer avaliação"
+      ],
+      "correta": 1,
+      "explicacao": "AIVD são afetadas antes das ABVD e podem ser o primeiro sinal de demência."
+    },
+    {
+      "id": "saude-idoso-15",
+      "topico": "avaliacao",
+      "nivel": "analise",
+      "pergunta": "Por que o ponto de corte do Miniexame do Estado Mental deve considerar a escolaridade?",
+      "opcoes": [
+        "Porque o teste só pode ser aplicado em universitários",
+        "Porque escolaridade não influencia a cognição",
+        "Porque o desempenho no teste depende de habilidades escolares, e cortes únicos geram falsos positivos em pessoas com pouca escolaridade",
+        "Porque o MEEM substitui o diagnóstico médico"
+      ],
+      "correta": 2,
+      "explicacao": "No Brasil, há grande variação de escolaridade entre idosos, o que exige cortes ajustados."
+    },
+    {
+      "id": "saude-idoso-16",
+      "topico": "sindromes",
+      "nivel": "conceitual",
+      "pergunta": "O delirium caracteriza-se por:",
+      "opcoes": [
+        "Início insidioso e progressão lenta ao longo de anos",
+        "Humor triste persistente sem alteração da atenção",
+        "Perda isolada da audição",
+        "Início agudo, curso flutuante e alteração importante da atenção"
+      ],
+      "correta": 3,
+      "explicacao": "É emergência médica e costuma ter causa clínica identificável e tratável."
+    },
+    {
+      "id": "saude-idoso-17",
+      "topico": "sindromes",
+      "nivel": "conceitual",
+      "pergunta": "Alucinações visuais bem formadas, flutuação cognitiva e parkinsonismo sugerem demência:",
+      "opcoes": [
+        "Por corpos de Lewy",
+        "Frontotemporal",
+        "Vascular",
+        "Por deficiência de ferro"
+      ],
+      "correta": 0,
+      "explicacao": "Esses pacientes são muito sensíveis a antipsicóticos, que podem causar reações graves."
+    },
+    {
+      "id": "saude-idoso-18",
+      "topico": "sindromes",
+      "nivel": "conceitual",
+      "pergunta": "A escala de Braden é utilizada para avaliar o risco de:",
+      "opcoes": [
+        "Depressão",
+        "Lesão por pressão",
+        "Desnutrição apenas",
+        "Quedas noturnas"
+      ],
+      "correta": 1,
+      "explicacao": "Ela considera percepção sensorial, umidade, atividade, mobilidade, nutrição, fricção e cisalhamento."
+    },
+    {
+      "id": "saude-idoso-19",
+      "topico": "sindromes",
+      "nivel": "aplicacao",
+      "pergunta": "Uma idosa internada com infecção urinária fica, de repente, desatenta e confusa à noite, alternando com momentos lúcidos. Qual a principal hipótese?",
+      "opcoes": [
+        "Doença de Alzheimer de início súbito",
+        "Envelhecimento normal",
+        "Delirium, desencadeado pela infecção e pela internação",
+        "Depressão crônica"
+      ],
+      "correta": 2,
+      "explicacao": "Tratar a causa e adotar medidas não farmacológicas costuma reverter o quadro."
+    },
+    {
+      "id": "saude-idoso-20",
+      "topico": "sindromes",
+      "nivel": "analise",
+      "pergunta": "Por que a revisão de medicamentos é uma das medidas mais importantes na prevenção de quedas em idosos?",
+      "opcoes": [
+        "Porque nenhum medicamento interfere no equilíbrio",
+        "Porque idosos não devem tomar nenhum remédio",
+        "Porque substitui os exercícios de força e equilíbrio",
+        "Porque sedativos, anti-hipertensivos e outros fármacos causam tontura, hipotensão postural e lentidão, fatores modificáveis de queda"
+      ],
+      "correta": 3,
+      "explicacao": "Retirar ou ajustar fármacos de risco é uma intervenção simples e eficaz."
+    },
+    {
+      "id": "saude-idoso-21",
+      "topico": "doencas",
+      "nivel": "conceitual",
+      "pergunta": "Na densitometria óssea, o diagnóstico de osteoporose é feito com T-score:",
+      "opcoes": [
+        "Igual ou menor que -2,5",
+        "Maior que +1",
+        "Entre 0 e +1",
+        "Igual a 0"
+      ],
+      "correta": 0,
+      "explicacao": "Valores entre -1 e -2,5 indicam osteopenia (baixa massa óssea)."
+    },
+    {
+      "id": "saude-idoso-22",
+      "topico": "doencas",
+      "nivel": "conceitual",
+      "pergunta": "A escala de Zarit é usada para avaliar:",
+      "opcoes": [
+        "O risco de quedas do idoso",
+        "A sobrecarga do cuidador",
+        "O estado cognitivo do idoso",
+        "A dor crônica"
+      ],
+      "correta": 1,
+      "explicacao": "Cuidar de quem cuida é parte essencial da atenção à pessoa idosa dependente."
+    },
+    {
+      "id": "saude-idoso-23",
+      "topico": "doencas",
+      "nivel": "conceitual",
+      "pergunta": "Em idosos frágeis, metas de controle glicêmico menos rígidas são recomendadas principalmente para evitar:",
+      "opcoes": [
+        "Ganho de peso",
+        "Uso de insulina em qualquer caso",
+        "Hipoglicemias, que causam quedas, arritmias e piora cognitiva",
+        "Consultas frequentes"
+      ],
+      "correta": 2,
+      "explicacao": "O risco da hipoglicemia supera o benefício do controle muito estrito nessa população."
+    },
+    {
+      "id": "saude-idoso-24",
+      "topico": "doencas",
+      "nivel": "aplicacao",
+      "pergunta": "A equipe percebe que um idoso tem os cartões bancários controlados por um sobrinho, que usa sua aposentadoria sem autorização. Que tipo de violência é essa e o que fazer?",
+      "opcoes": [
+        "Não é violência, pois é um parente",
+        "Violência física; apenas orientar o idoso",
+        "Negligência; aguardar a próxima consulta",
+        "Violência financeira; notificar e acionar a rede de proteção, como o Disque 100"
+      ],
+      "correta": 3,
+      "explicacao": "A violência financeira é comum e de notificação compulsória pelos profissionais de saúde."
+    },
+    {
+      "id": "saude-idoso-25",
+      "topico": "doencas",
+      "nivel": "analise",
+      "pergunta": "Por que a depressão é frequentemente subdiagnosticada em idosos?",
+      "opcoes": [
+        "Porque se manifesta com queixas físicas e cognitivas e muitas vezes é confundida com o 'envelhecimento normal'",
+        "Porque idosos nunca ficam deprimidos",
+        "Porque não há tratamento para idosos",
+        "Porque os sintomas são sempre muito evidentes"
+      ],
+      "correta": 0,
+      "explicacao": "Rastrear com a GDS e perguntar ativamente sobre humor e ideação suicida melhora o diagnóstico."
+    },
+    {
+      "id": "saude-idoso-26",
+      "topico": "promocao",
+      "nivel": "conceitual",
+      "pergunta": "Permitir a morte natural, sem prolongamento artificial da vida e com controle dos sintomas, corresponde à:",
+      "opcoes": [
+        "Eutanásia",
+        "Ortotanásia",
+        "Distanásia",
+        "Mistanásia"
+      ],
+      "correta": 1,
+      "explicacao": "A ortotanásia é aceita pelo Conselho Federal de Medicina; a eutanásia é proibida no Brasil."
+    },
+    {
+      "id": "saude-idoso-27",
+      "topico": "promocao",
+      "nivel": "conceitual",
+      "pergunta": "O preconceito e a discriminação contra pessoas por causa da idade são chamados de:",
+      "opcoes": [
+        "Senescência",
+        "Sarcopenia",
+        "Ageísmo ou idadismo",
+        "Polifarmácia"
+      ],
+      "correta": 2,
+      "explicacao": "O ageísmo leva, por exemplo, a atribuir sintomas tratáveis apenas à velhice."
+    },
+    {
+      "id": "saude-idoso-28",
+      "topico": "promocao",
+      "nivel": "conceitual",
+      "pergunta": "As diretivas antecipadas de vontade servem para:",
+      "opcoes": [
+        "Transferir a aposentadoria para a família",
+        "Autorizar a eutanásia no Brasil",
+        "Dispensar o consentimento em qualquer procedimento",
+        "Registrar os cuidados que a pessoa deseja ou não receber caso não possa se expressar"
+      ],
+      "correta": 3,
+      "explicacao": "Elas respeitam a autonomia do paciente nas decisões de fim de vida."
+    },
+    {
+      "id": "saude-idoso-29",
+      "topico": "promocao",
+      "nivel": "aplicacao",
+      "pergunta": "Um idoso de 70 anos, sedentário, quer começar a se exercitar para reduzir o risco de quedas. Qual programa é mais adequado?",
+      "opcoes": [
+        "Atividade aeróbica moderada, fortalecimento muscular e exercícios de equilíbrio, com progressão gradual",
+        "Apenas alongamento uma vez por mês",
+        "Repouso absoluto para evitar lesões",
+        "Somente caminhada de alta intensidade todos os dias desde o início"
+      ],
+      "correta": 0,
+      "explicacao": "O treino multicomponente combate a sarcopenia e melhora o equilíbrio, reduzindo quedas."
+    },
+    {
+      "id": "saude-idoso-30",
+      "topico": "promocao",
+      "nivel": "analise",
+      "pergunta": "Por que é importante oferecer testagem para ISTs também a pessoas idosas?",
+      "opcoes": [
+        "Porque idosos não têm vida sexual",
+        "Porque a vida sexual continua na velhice e há aumento de casos de HIV e sífilis nessa faixa, muitas vezes por baixa percepção de risco",
+        "Porque as ISTs não afetam idosos",
+        "Porque o preservativo é contraindicado após os 60 anos"
+      ],
+      "correta": 1,
+      "explicacao": "Ignorar a sexualidade do idoso atrasa diagnósticos e reforça o ageísmo."
+    }
+  ]
+}

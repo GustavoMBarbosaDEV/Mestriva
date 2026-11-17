@@ -5277,6 +5277,49 @@
       ]
     },
     {
+      "id": "saude-idoso",
+      "nome": "Saúde do Idoso",
+      "apelidos": [
+        "Saúde do Idoso I",
+        "Enfermagem em Saúde do Idoso",
+        "Geriatria",
+        "Gerontologia",
+        "Geriatria e Gerontologia",
+        "Saúde da Pessoa Idosa",
+        "Atenção à Saúde do Idoso",
+        "Enfermagem Gerontológica",
+        "Envelhecimento Humano",
+        "Fisioterapia em Gerontologia"
+      ],
+      "area": "Biológicas e Saúde",
+      "topicos": [
+        {
+          "id": "envelhecimento",
+          "nome": "Envelhecimento populacional e políticas"
+        },
+        {
+          "id": "fisiologia",
+          "nome": "Alterações do envelhecimento e farmacologia no idoso"
+        },
+        {
+          "id": "avaliacao",
+          "nome": "Avaliação geriátrica ampla"
+        },
+        {
+          "id": "sindromes",
+          "nome": "Grandes síndromes geriátricas"
+        },
+        {
+          "id": "doencas",
+          "nome": "Doenças crônicas e cuidado no idoso"
+        },
+        {
+          "id": "promocao",
+          "nome": "Promoção da saúde, participação e fim de vida"
+        }
+      ]
+    },
+    {
       "id": "saude-mental",
       "nome": "Saúde Mental e Enfermagem Psiquiátrica",
       "apelidos": [
@@ -5867,6 +5910,49 @@
         {
           "id": "refrigeracao",
           "nome": "Refrigeração e psicrometria"
+        }
+      ]
+    },
+    {
+      "id": "urgencia-emergencia",
+      "nome": "Urgência e Emergência",
+      "apelidos": [
+        "Urgência e Emergência I",
+        "Enfermagem em Urgência e Emergência",
+        "Urgências e Emergências",
+        "Atendimento Pré-Hospitalar",
+        "Primeiros Socorros",
+        "Suporte Básico de Vida",
+        "Emergências Clínicas",
+        "Enfermagem em Emergência",
+        "Assistência de Enfermagem em Urgência e Emergência",
+        "Socorros de Urgência"
+      ],
+      "area": "Biológicas e Saúde",
+      "topicos": [
+        {
+          "id": "rede",
+          "nome": "Rede de urgência, classificação de risco e avaliação inicial"
+        },
+        {
+          "id": "pcr",
+          "nome": "Parada cardiorrespiratória e suporte básico de vida"
+        },
+        {
+          "id": "cardio",
+          "nome": "Emergências cardiovasculares e neurológicas"
+        },
+        {
+          "id": "choque",
+          "nome": "Choque, trauma e queimaduras"
+        },
+        {
+          "id": "respiratorio",
+          "nome": "Emergências respiratórias, intoxicações e cuidados do socorrista"
+        },
+        {
+          "id": "pediatria",
+          "nome": "Emergências em grupos especiais"
         }
       ]
     },

@@ -2091,6 +2091,38 @@ export const EXTRA = {
       "Farmacologia dos Psicofármacos",
       "Psicofarmacologia e Dependência Química"
     ]
+  },
+  "urgencia-emergencia": {
+    "area": "Biológicas e Saúde",
+    "apelidos": [
+      "Urgência e Emergência",
+      "Urgência e Emergência I",
+      "Enfermagem em Urgência e Emergência",
+      "Urgências e Emergências",
+      "Atendimento Pré-Hospitalar",
+      "Primeiros Socorros",
+      "Suporte Básico de Vida",
+      "Emergências Clínicas",
+      "Enfermagem em Emergência",
+      "Assistência de Enfermagem em Urgência e Emergência",
+      "Socorros de Urgência"
+    ]
+  },
+  "saude-idoso": {
+    "area": "Biológicas e Saúde",
+    "apelidos": [
+      "Saúde do Idoso",
+      "Saúde do Idoso I",
+      "Enfermagem em Saúde do Idoso",
+      "Geriatria",
+      "Gerontologia",
+      "Geriatria e Gerontologia",
+      "Saúde da Pessoa Idosa",
+      "Atenção à Saúde do Idoso",
+      "Enfermagem Gerontológica",
+      "Envelhecimento Humano",
+      "Fisioterapia em Gerontologia"
+    ]
   }
 };
 
