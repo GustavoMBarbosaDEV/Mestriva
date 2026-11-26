@@ -1,0 +1,465 @@
+{
+  "id": "lingua-inglesa",
+  "nome": "Língua Inglesa (Inglês Instrumental)",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "leitura",
+      "nome": "Estratégias de leitura",
+      "resumo": "### Inglês instrumental (ESP — *English for Specific Purposes*)\nFoco na **compreensão de textos** (acadêmicos, técnicos, de prova) em vez da conversação.\n\n### Estratégias principais\n- **Skimming**: leitura **rápida** para captar a **ideia geral** (título, subtítulos, primeiro e último parágrafos, primeira frase de cada parágrafo).\n- **Scanning**: busca de uma **informação específica** (data, nome, número), sem ler tudo.\n- **Prediction** (predição): levantar hipóteses a partir de título, imagens, fonte e formato.\n- **Conhecimento prévio**: usar o que já se sabe sobre o assunto.\n- **Inferência contextual**: deduzir o sentido de palavras desconhecidas pelo contexto.\n- **Leitura detalhada** (*intensive reading*): compreensão minuciosa de trechos-chave.\n\n### Pistas no texto\n- **Cognatos**: palavras parecidas com o português na forma e no sentido (*information*, *important*, *university*, *hospital*).\n- **Falsos cognatos** (*false friends*): parecidos na forma, mas com outro sentido — ver tópico de vocabulário.\n- **Palavras repetidas** (*keywords*): indicam o tema.\n- **Marcas tipográficas**: negrito, itálico, números, gráficos, legendas.\n- **Gêneros textuais**: *abstract*, artigo, notícia, anúncio, manual, tirinha, verbete — cada um com estrutura própria.\n\n### Estrutura do parágrafo\n- **Topic sentence** (frase-tópico): costuma vir no início e apresenta a ideia central.\n- **Supporting sentences**: desenvolvem com exemplos, dados e explicações.\n- **Concluding sentence**: retoma ou fecha a ideia.\n\n### Referência pronominal\nIdentificar a que termo se referem **it, they, this, these, which, who, its, their** é essencial para entender o texto e é questão frequente em provas.",
+      "revisao": "**Lembre:** skimming = ideia geral; scanning = informação específica. Use cognatos, palavras-chave, título e imagens para prever o conteúdo. A topic sentence costuma abrir o parágrafo. Sempre identifique a que termo se referem pronomes como it, they e which."
+    },
+    {
+      "id": "tempos",
+      "nome": "Tempos verbais",
+      "resumo": "### Presente\n- **Simple Present**: hábitos, verdades gerais, rotinas. *She works every day.* 3ª pessoa do singular recebe **-s/-es**. Negativa e interrogativa com **do/does**: *He doesn't work. Does he work?*\n- **Present Continuous** (be + **-ing**): ação **em andamento** agora ou plano próximo. *They are studying now.*\n- **Present Perfect** (have/has + **particípio**): ação passada **ligada ao presente**, experiência, resultado, tempo não especificado. Marcadores: *already, yet, ever, never, just, since, for*. *I have lived here **for** ten years / **since** 2015.*\n- **Present Perfect Continuous** (have been + -ing): ação que começou no passado e continua, ênfase na duração.\n\n### Passado\n- **Simple Past**: ação **concluída** em tempo definido. Verbos regulares **-ed**; irregulares com forma própria (*go → went, see → saw, buy → bought*). Negativa/interrogativa com **did** + verbo na forma base: *She didn't go. Did she go?* Marcadores: *yesterday, last week, ago, in 2010*.\n- **Past Continuous** (was/were + -ing): ação em andamento no passado, muitas vezes interrompida. *I was reading when he called.*\n- **Past Perfect** (had + particípio): ação anterior a outra no passado. *When I arrived, the train **had left**.*\n\n### Futuro\n- **Will** + verbo: decisões no momento, previsões, promessas. *I'll help you.*\n- **Be going to**: planos e intenções; previsões com evidência. *Look at the clouds! It's going to rain.*\n- Present Continuous para compromissos marcados.\n\n### Verbos auxiliares em resumo\n| Tempo | Auxiliar |\n|---|---|\n| Simple Present | do / does |\n| Simple Past | did |\n| Continuous | be (am/is/are/was/were) |\n| Perfect | have / has / had |\n| Futuro | will |",
+      "revisao": "**Lembre:** Simple Present: hábitos, -s na 3ª pessoa, auxiliar do/does. Simple Past: ação concluída com tempo definido, auxiliar did + forma base. Present Perfect (have + particípio): ligado ao presente, com for, since, already, yet. Past Perfect: ação anterior a outra passada. Will para decisões; going to para planos."
+    },
+    {
+      "id": "gramatica",
+      "nome": "Classes de palavras e estruturas",
+      "resumo": "### Substantivos e artigos\n- Artigos: **the** (definido), **a/an** (indefinido; *an* antes de **som** de vogal: *an hour, a university*).\n- Plural: regra **-s/-es**; irregulares (*man → men, child → children, mouse → mice*).\n- **Contáveis** x **incontáveis** (*water, information, advice, money* não vão ao plural): *much* com incontáveis, *many* com contáveis; *a lot of* serve para ambos.\n\n### Pronomes\n| Sujeito | Objeto | Possessivo adj. | Possessivo pron. | Reflexivo |\n|---|---|---|---|---|\n| I | me | my | mine | myself |\n| you | you | your | yours | yourself |\n| he | him | his | his | himself |\n| she | her | her | hers | herself |\n| it | it | its | — | itself |\n| we | us | our | ours | ourselves |\n| they | them | their | theirs | themselves |\n- Cuidado: **its** (possessivo) x **it's** (*it is*).\n\n### Adjetivos\n- Vêm **antes** do substantivo e **não** vão ao plural: *beautiful houses*.\n- **Comparativo**: curtos **-er than** (*taller than*); longos **more ... than** (*more expensive than*). **Superlativo**: *the -est* / *the most*. Irregulares: *good → better → the best*; *bad → worse → the worst*.\n\n### Modal verbs\n**can** (capacidade/permissão), **could** (passado de can, pedido educado, possibilidade), **may/might** (possibilidade), **must** (obrigação forte, dedução), **should** (conselho), **would** (condicional, pedidos). Não recebem -s e são seguidos do verbo na **forma base**.\n\n### Voz passiva\n**be + particípio**: *The bridge **was built** in 1990.* O agente vem com **by**. Muito comum em textos **científicos** e técnicos, por destacar o processo, não quem o realiza.\n\n### Orações condicionais\n- **Zero**: verdades (*If you heat ice, it melts*).\n- **First** (real/possível): *If it rains, I **will** stay home.*\n- **Second** (hipotética no presente): *If I **had** money, I **would** travel.*\n- **Third** (hipotética no passado): *If I **had studied**, I **would have passed**.*",
+      "revisao": "**Lembre:** an antes de som de vogal. Much com incontáveis, many com contáveis. Its é possessivo; it's é it is. Comparativo -er than ou more than; superlativo the -est ou the most. Modais seguidos do verbo na forma base. Voz passiva: be + particípio. Condicionais zero, first, second e third."
+    },
+    {
+      "id": "vocabulario",
+      "nome": "Vocabulário: formação de palavras, falsos cognatos e phrasal verbs",
+      "resumo": "### Formação de palavras\n- **Prefixos**: *un-*, *in-/im-/il-/ir-* (negação: *unhappy, impossible, illegal, irregular*), *dis-* (*disagree*), *re-* (repetição: *rewrite*), *pre-* (antes), *post-* (depois), *over-* (excesso), *under-* (insuficiente), *mis-* (erro: *misunderstand*), *co-*, *inter-*, *multi-*.\n- **Sufixos**:\n  - Substantivo: *-tion/-sion* (*information*), *-ment* (*development*), *-ness* (*happiness*), *-ity* (*ability*), *-er/-or* (agente: *teacher, actor*), *-ist*, *-ship*, *-hood*.\n  - Adjetivo: *-ful* (com: *useful*), *-less* (sem: *useless*), *-able/-ible*, *-ous*, *-al*, *-ive*, *-ic*.\n  - Advérbio: ***-ly*** (*quickly* — rapidamente).\n  - Verbo: *-ize*, *-en* (*widen*), *-ify*.\n- Identificar a **classe gramatical** pela terminação ajuda muito na leitura.\n\n### Falsos cognatos (*false friends*)\n| Inglês | Significa | Não significa |\n|---|---|---|\n| **actually** | na verdade | atualmente (*currently, nowadays*) |\n| **pretend** | fingir | pretender (*intend*) |\n| **push** | empurrar | puxar (*pull*) |\n| **library** | biblioteca | livraria (*bookstore*) |\n| **college** | faculdade | colégio (*school*) |\n| **parents** | pais | parentes (*relatives*) |\n| **realize** | perceber | realizar (*accomplish*) |\n| **exquisite** | requintado | esquisito (*weird*) |\n| **lunch** | almoço | lanche (*snack*) |\n| **eventually** | finalmente, por fim | eventualmente (*occasionally*) |\n| **assist** | ajudar | assistir (*watch*) |\n| **novel** | romance (livro) | novela (*soap opera*) |\n| **data** | dados | data (*date*) |\n\n### Phrasal verbs\nVerbo + partícula com **sentido novo**: *look for* (procurar), *look after* (cuidar), *give up* (desistir), *find out* (descobrir), *carry out* (realizar — comum em textos científicos), *turn on/off* (ligar/desligar), *point out* (salientar), *set up* (montar, estabelecer), *run out of* (ficar sem).\n\n### Grupos nominais\nEm inglês, o **modificador vem antes** do núcleo: lê-se **de trás para frente**. *Brazilian public health system* = sistema de saúde pública brasileiro. *Water treatment plant* = estação de tratamento de água.",
+      "revisao": "**Lembre:** sufixo -ly forma advérbios; -ful = com, -less = sem; un-, in-, dis- negam. Falsos cognatos: actually (na verdade), pretend (fingir), push (empurrar), library (biblioteca), realize (perceber), parents (pais). Phrasal verbs mudam o sentido: carry out = realizar. Grupos nominais se leem de trás para frente."
+    },
+    {
+      "id": "conectivos",
+      "nome": "Marcadores discursivos (conectivos)",
+      "resumo": "### Por que importam\nOs **conectivos** (*linking words*, *discourse markers*) mostram a **relação lógica** entre ideias. Entendê-los é chave para interpretar argumentos, especialmente em textos acadêmicos e questões de vestibular e concursos.\n\n| Relação | Conectivos |\n|---|---|\n| **Adição** | *and, also, too, as well as, moreover, furthermore, in addition, besides* |\n| **Contraste/oposição** | *but, however, yet, nevertheless, nonetheless, although, though, even though, despite, in spite of, whereas, while, on the other hand* |\n| **Causa** | *because, because of, since, as, due to, owing to* |\n| **Consequência/conclusão** | *so, therefore, thus, hence, consequently, as a result* |\n| **Exemplificação** | *for example, for instance, such as, e.g.* |\n| **Condição** | *if, unless (a menos que), provided that, as long as* |\n| **Finalidade** | *to, in order to, so that* |\n| **Sequência/tempo** | *first, then, next, finally, after, before, meanwhile, while* |\n| **Ênfase/esclarecimento** | *in fact, indeed, that is, i.e., in other words* |\n| **Resumo/conclusão** | *in short, in conclusion, to sum up, overall* |\n\n### Observações\n- **Despite / in spite of** são seguidos de **substantivo** ou **-ing** (*despite the rain*); **although** é seguido de **oração** (*although it was raining*).\n- **However** costuma vir no início da frase, seguido de vírgula.\n- **Unless** = *if not*: *You will fail unless you study* (você vai reprovar, a menos que estude).\n- **Whereas** marca contraste entre dois fatos comparados.\n- Abreviações latinas: **e.g.** (*exempli gratia* = por exemplo), **i.e.** (*id est* = isto é), **etc.**",
+      "revisao": "**Lembre:** however, nevertheless, although e despite indicam contraste; therefore, thus e consequently indicam conclusão; because e due to, causa; moreover e furthermore, adição; unless = a menos que. Despite + substantivo; although + oração. e.g. = por exemplo; i.e. = isto é."
+    },
+    {
+      "id": "textos",
+      "nome": "Gêneros textuais e interpretação",
+      "resumo": "### Gêneros frequentes\n- **Abstract** (resumo acadêmico): objetivo (*aim, purpose*), método (*method*), resultados (*results, findings*) e conclusão. Palavras-chave: *this study aims to, data were collected, results show, we conclude*.\n- **Notícia** (*news article*): manchete (*headline*) — costuma omitir artigos e usar o presente simples para fatos passados; lide responde *who, what, when, where, why, how*.\n- **Anúncio** (*advertisement*): imperativo, adjetivos, linguagem persuasiva.\n- **Tirinha/charge** (*comic strip, cartoon*): humor, ironia, relação texto-imagem.\n- **Manual/instruções**: imperativos (*press, insert, do not*), sequência numerada.\n- **Verbete de dicionário**: classe gramatical (*n., v., adj., adv.*), pronúncia, acepções.\n\n### Interpretação em provas\n- Distinguir **ideia principal** de detalhes.\n- Diferenciar o que o texto **afirma** do que o leitor **supõe** (cuidado com extrapolação).\n- Atenção a **advérbios de frequência e intensidade** e quantificadores: *always, usually, often, sometimes, rarely, never*; *all, most, some, few, none* — mudam o alcance da afirmação.\n- **Modais** indicam grau de certeza: *must* (certeza), *may/might/could* (possibilidade).\n- Perguntas com **NOT/EXCEPT** pedem a alternativa **falsa**.\n- Identificar a **intenção** do autor: informar, persuadir, criticar, ironizar.\n\n### Inglês no mundo\n- Língua **franca** internacional, da ciência, tecnologia e negócios.\n- Variedades: inglês **britânico** x **americano** (vocabulário: *flat/apartment*, *lift/elevator*; ortografia: *colour/color*, *centre/center*), além de variedades de Índia, Nigéria, Austrália etc. Nenhuma é \"mais correta\".\n- No Brasil, o inglês é componente **obrigatório** a partir do 6º ano do ensino fundamental (Lei 13.415/2017, BNCC).",
+      "revisao": "**Lembre:** abstract traz objetivo, método, resultados e conclusão. Manchetes usam presente e omitem artigos. Em provas, separe o que o texto afirma do que você supõe; quantificadores e modais mudam o alcance. NOT/EXCEPT pede a alternativa falsa. Inglês britânico e americano diferem em vocabulário e ortografia."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "lingua-inglesa-1",
+      "topico": "leitura",
+      "nivel": "conceitual",
+      "pergunta": "A estratégia de leitura usada para localizar rapidamente uma informação específica, como uma data ou um número, é o:",
+      "opcoes": [
+        "Scanning",
+        "Skimming",
+        "Prediction",
+        "Translation"
+      ],
+      "correta": 0,
+      "explicacao": "No scanning o leitor percorre o texto procurando apenas o dado desejado."
+    },
+    {
+      "id": "lingua-inglesa-2",
+      "topico": "leitura",
+      "nivel": "conceitual",
+      "pergunta": "O skimming consiste em:",
+      "opcoes": [
+        "Traduzir palavra por palavra",
+        "Ler rapidamente para captar a ideia geral do texto",
+        "Decorar todo o vocabulário desconhecido",
+        "Ler apenas as notas de rodapé"
+      ],
+      "correta": 1,
+      "explicacao": "Títulos, subtítulos e primeiras frases dos parágrafos ajudam a captar o assunto."
+    },
+    {
+      "id": "lingua-inglesa-3",
+      "topico": "leitura",
+      "nivel": "conceitual",
+      "pergunta": "Cognatos são palavras que:",
+      "opcoes": [
+        "Têm forma parecida, mas significados diferentes",
+        "Existem apenas em inglês britânico",
+        "Têm forma e significado semelhantes em inglês e português",
+        "São sempre verbos irregulares"
+      ],
+      "correta": 2,
+      "explicacao": "Words like 'information' e 'university' facilitam a compreensão imediata."
+    },
+    {
+      "id": "lingua-inglesa-4",
+      "topico": "leitura",
+      "nivel": "aplicacao",
+      "pergunta": "Na frase 'The researchers tested a new vaccine. It was effective in 90% of cases', a palavra 'It' refere-se a:",
+      "opcoes": [
+        "The researchers",
+        "The cases",
+        "90%",
+        "A new vaccine"
+      ],
+      "correta": 3,
+      "explicacao": "O pronome singular retoma o último substantivo singular compatível: a vacina."
+    },
+    {
+      "id": "lingua-inglesa-5",
+      "topico": "leitura",
+      "nivel": "analise",
+      "pergunta": "Por que ler o título, as imagens e a fonte antes do texto ajuda na compreensão em língua estrangeira?",
+      "opcoes": [
+        "Porque ativa o conhecimento prévio e permite formular hipóteses sobre o conteúdo, reduzindo a dependência de cada palavra",
+        "Porque dispensa a leitura do texto",
+        "Porque garante a tradução literal correta",
+        "Porque substitui o conhecimento de gramática"
+      ],
+      "correta": 0,
+      "explicacao": "A predição orienta a leitura e facilita a inferência de palavras desconhecidas."
+    },
+    {
+      "id": "lingua-inglesa-6",
+      "topico": "tempos",
+      "nivel": "conceitual",
+      "pergunta": "O Present Perfect é formado por:",
+      "opcoes": [
+        "Did + verbo na forma base",
+        "Have ou has + particípio passado do verbo principal",
+        "Will + verbo no gerúndio",
+        "Was ou were + verbo no infinitivo com to"
+      ],
+      "correta": 1,
+      "explicacao": "Exemplo: She has finished her project. O auxiliar have/has concorda com o sujeito e o verbo principal fica no particípio."
+    },
+    {
+      "id": "lingua-inglesa-7",
+      "topico": "tempos",
+      "nivel": "conceitual",
+      "pergunta": "Na frase 'She didn't go to school yesterday', o verbo principal aparece na forma base porque:",
+      "opcoes": [
+        "O verbo go é regular",
+        "A frase está no futuro",
+        "O auxiliar did já indica o passado",
+        "Yesterday exige o presente"
+      ],
+      "correta": 2,
+      "explicacao": "Em negativas e interrogativas do Simple Past, o passado fica no auxiliar did."
+    },
+    {
+      "id": "lingua-inglesa-8",
+      "topico": "tempos",
+      "nivel": "conceitual",
+      "pergunta": "Qual frase está no Past Continuous?",
+      "opcoes": [
+        "I read a book yesterday",
+        "I have read this book twice",
+        "I will read tomorrow",
+        "I was reading when the phone rang"
+      ],
+      "correta": 3,
+      "explicacao": "Was/were + -ing indica ação em andamento no passado, aqui interrompida."
+    },
+    {
+      "id": "lingua-inglesa-9",
+      "topico": "tempos",
+      "nivel": "aplicacao",
+      "pergunta": "Complete: 'I have lived in this city ___ 2015.'",
+      "opcoes": [
+        "since",
+        "for",
+        "ago",
+        "during"
+      ],
+      "correta": 0,
+      "explicacao": "Since indica o ponto de início; for indica a duração (for ten years)."
+    },
+    {
+      "id": "lingua-inglesa-10",
+      "topico": "tempos",
+      "nivel": "analise",
+      "pergunta": "Qual a diferença de sentido entre 'I lost my keys' e 'I have lost my keys'?",
+      "opcoes": [
+        "Não há nenhuma diferença",
+        "A primeira apenas relata um fato passado concluído; a segunda destaca o resultado no presente, ou seja, as chaves continuam perdidas",
+        "A primeira está no futuro",
+        "A segunda indica que as chaves foram encontradas"
+      ],
+      "correta": 1,
+      "explicacao": "O Present Perfect conecta a ação passada à situação atual."
+    },
+    {
+      "id": "lingua-inglesa-11",
+      "topico": "gramatica",
+      "nivel": "conceitual",
+      "pergunta": "A voz passiva em inglês é formada por:",
+      "opcoes": [
+        "Verbo to have + gerúndio",
+        "Will + infinitivo sem to",
+        "Verbo to be + particípio passado",
+        "Do + forma base"
+      ],
+      "correta": 2,
+      "explicacao": "Ex.: The results were analyzed by the team."
+    },
+    {
+      "id": "lingua-inglesa-12",
+      "topico": "gramatica",
+      "nivel": "conceitual",
+      "pergunta": "O modal 'should' é usado principalmente para expressar:",
+      "opcoes": [
+        "Capacidade física",
+        "Permissão formal no passado",
+        "Certeza absoluta sobre o futuro",
+        "Conselho ou recomendação"
+      ],
+      "correta": 3,
+      "explicacao": "Ex.: You should rest more. Para obrigação forte usa-se must; should é uma recomendação mais suave."
+    },
+    {
+      "id": "lingua-inglesa-13",
+      "topico": "gramatica",
+      "nivel": "conceitual",
+      "pergunta": "Qual alternativa usa corretamente o artigo indefinido?",
+      "opcoes": [
+        "An hour",
+        "A hour",
+        "An university",
+        "A apple"
+      ],
+      "correta": 0,
+      "explicacao": "O que importa é o som inicial: hour começa com som de vogal; university, com som de consoante."
+    },
+    {
+      "id": "lingua-inglesa-14",
+      "topico": "gramatica",
+      "nivel": "aplicacao",
+      "pergunta": "Complete com a forma correta: 'If I ___ more time, I would learn Japanese.'",
+      "opcoes": [
+        "have",
+        "had",
+        "will have",
+        "having"
+      ],
+      "correta": 1,
+      "explicacao": "A second conditional usa o passado na oração com if e would na oração principal."
+    },
+    {
+      "id": "lingua-inglesa-15",
+      "topico": "gramatica",
+      "nivel": "analise",
+      "pergunta": "Por que a voz passiva é tão frequente em artigos científicos em inglês?",
+      "opcoes": [
+        "Porque é a única forma gramaticalmente correta",
+        "Porque evita o uso de verbos",
+        "Porque destaca o processo e os resultados, e não quem realizou a ação, dando tom impessoal e objetivo",
+        "Porque indica sempre o tempo futuro"
+      ],
+      "correta": 2,
+      "explicacao": "Frases como 'The samples were collected' focam o procedimento."
+    },
+    {
+      "id": "lingua-inglesa-16",
+      "topico": "vocabulario",
+      "nivel": "conceitual",
+      "pergunta": "A palavra inglesa 'actually' significa:",
+      "opcoes": [
+        "Atualmente",
+        "Raramente",
+        "Antigamente",
+        "Na verdade"
+      ],
+      "correta": 3,
+      "explicacao": "Para atualmente, usa-se currently ou nowadays."
+    },
+    {
+      "id": "lingua-inglesa-17",
+      "topico": "vocabulario",
+      "nivel": "conceitual",
+      "pergunta": "O sufixo '-less', como em 'useless', indica:",
+      "opcoes": [
+        "Ausência, falta de algo",
+        "Excesso de algo",
+        "Repetição de uma ação",
+        "Pessoa que realiza a ação"
+      ],
+      "correta": 0,
+      "explicacao": "Useful significa útil e useless, inútil: -ful indica presença e -less indica ausência da qualidade."
+    },
+    {
+      "id": "lingua-inglesa-18",
+      "topico": "vocabulario",
+      "nivel": "conceitual",
+      "pergunta": "O phrasal verb 'carry out', comum em textos científicos, significa:",
+      "opcoes": [
+        "Carregar para fora",
+        "Realizar, conduzir (um estudo ou experimento)",
+        "Desistir",
+        "Procurar"
+      ],
+      "correta": 1,
+      "explicacao": "Ex.: The study was carried out in three hospitals."
+    },
+    {
+      "id": "lingua-inglesa-19",
+      "topico": "vocabulario",
+      "nivel": "aplicacao",
+      "pergunta": "Como traduzir adequadamente o grupo nominal 'water quality monitoring program'?",
+      "opcoes": [
+        "Água de qualidade de programa de monitoramento",
+        "Monitoramento de água de programa de qualidade",
+        "Programa de monitoramento da qualidade da água",
+        "Qualidade de programa da água monitorada"
+      ],
+      "correta": 2,
+      "explicacao": "Em grupos nominais, o núcleo é a última palavra, e os modificadores vêm antes."
+    },
+    {
+      "id": "lingua-inglesa-20",
+      "topico": "vocabulario",
+      "nivel": "analise",
+      "pergunta": "Por que os falsos cognatos podem comprometer a compreensão de um texto?",
+      "opcoes": [
+        "Porque não existem em textos técnicos",
+        "Porque sempre têm o mesmo sentido do português",
+        "Porque são todos verbos irregulares",
+        "Porque o leitor atribui a palavra o sentido parecido do português, mudando o significado da frase"
+      ],
+      "correta": 3,
+      "explicacao": "Ler 'pretend' como pretender, por exemplo, troca 'fingir' por 'ter intenção'."
+    },
+    {
+      "id": "lingua-inglesa-21",
+      "topico": "conectivos",
+      "nivel": "conceitual",
+      "pergunta": "O conectivo 'however' expressa uma relação de:",
+      "opcoes": [
+        "Contraste ou oposição",
+        "Adição",
+        "Causa",
+        "Exemplificação"
+      ],
+      "correta": 0,
+      "explicacao": "Equivale a no entanto ou porém e costuma iniciar a frase, seguido de vírgula."
+    },
+    {
+      "id": "lingua-inglesa-22",
+      "topico": "conectivos",
+      "nivel": "conceitual",
+      "pergunta": "'Therefore' e 'consequently' indicam:",
+      "opcoes": [
+        "Contraste",
+        "Consequência ou conclusão",
+        "Condição",
+        "Finalidade"
+      ],
+      "correta": 1,
+      "explicacao": "Equivalem a portanto e consequentemente."
+    },
+    {
+      "id": "lingua-inglesa-23",
+      "topico": "conectivos",
+      "nivel": "conceitual",
+      "pergunta": "A abreviação 'i.e.' significa:",
+      "opcoes": [
+        "Por exemplo",
+        "Entre outros",
+        "Isto é",
+        "Veja também"
+      ],
+      "correta": 2,
+      "explicacao": "Vem do latim id est; para por exemplo usa-se e.g., do latim exempli gratia."
+    },
+    {
+      "id": "lingua-inglesa-24",
+      "topico": "conectivos",
+      "nivel": "aplicacao",
+      "pergunta": "Na frase 'The project was approved, ___ the budget was limited', qual conectivo de contraste completa corretamente a oração?",
+      "opcoes": [
+        "because",
+        "therefore",
+        "for example",
+        "although"
+      ],
+      "correta": 3,
+      "explicacao": "Although introduz uma oração que contrasta com a principal."
+    },
+    {
+      "id": "lingua-inglesa-25",
+      "topico": "conectivos",
+      "nivel": "analise",
+      "pergunta": "Em 'Many people believe the drug is safe. However, recent studies show serious side effects', qual é a função de 'However' na argumentação?",
+      "opcoes": [
+        "Introduzir uma ideia que contradiz a crença apresentada antes, mudando a direção do argumento",
+        "Adicionar um exemplo que confirma a crença",
+        "Indicar a causa da crença",
+        "Concluir que o medicamento é seguro"
+      ],
+      "correta": 0,
+      "explicacao": "Conectivos de contraste costumam anunciar a posição que o autor defende."
+    },
+    {
+      "id": "lingua-inglesa-26",
+      "topico": "textos",
+      "nivel": "conceitual",
+      "pergunta": "Em um abstract acadêmico, expressões como 'results show' e 'findings indicate' introduzem:",
+      "opcoes": [
+        "O objetivo do estudo",
+        "Os resultados da pesquisa",
+        "A lista de referências",
+        "Os agradecimentos"
+      ],
+      "correta": 1,
+      "explicacao": "O abstract costuma seguir a ordem objetivo, método, resultados e conclusão."
+    },
+    {
+      "id": "lingua-inglesa-27",
+      "topico": "textos",
+      "nivel": "conceitual",
+      "pergunta": "Em inglês americano, a palavra equivalente ao britânico 'flat' (apartamento) é:",
+      "opcoes": [
+        "Elevator",
+        "Truck",
+        "Apartment",
+        "Cookie"
+      ],
+      "correta": 2,
+      "explicacao": "Lift/elevator e lorry/truck são outros pares conhecidos."
+    },
+    {
+      "id": "lingua-inglesa-28",
+      "topico": "textos",
+      "nivel": "conceitual",
+      "pergunta": "Quando uma questão pergunta 'All of the following are mentioned in the text EXCEPT', deve-se marcar:",
+      "opcoes": [
+        "A alternativa que resume o texto",
+        "A primeira informação do texto",
+        "A alternativa mais longa",
+        "A alternativa que NÃO aparece no texto"
+      ],
+      "correta": 3,
+      "explicacao": "Except significa exceto; procura-se a informação ausente ou falsa."
+    },
+    {
+      "id": "lingua-inglesa-29",
+      "topico": "textos",
+      "nivel": "aplicacao",
+      "pergunta": "Um texto afirma: 'Some studies suggest that coffee may reduce the risk of diabetes.' Qual conclusão está de acordo com o texto?",
+      "opcoes": [
+        "Há indícios de que o café pode reduzir o risco de diabetes",
+        "O café cura o diabetes",
+        "Todos os estudos provam que o café previne o diabetes",
+        "O café aumenta o risco de diabetes"
+      ],
+      "correta": 0,
+      "explicacao": "Some, suggest e may indicam possibilidade, não certeza."
+    },
+    {
+      "id": "lingua-inglesa-30",
+      "topico": "textos",
+      "nivel": "analise",
+      "pergunta": "Por que manchetes de jornais em inglês costumam omitir artigos e usar o presente simples para fatos já ocorridos?",
+      "opcoes": [
+        "Porque é um erro gramatical aceito apenas no Brasil",
+        "Para economizar espaço e dar sensação de atualidade e impacto à notícia",
+        "Porque indicam que o fato ainda vai acontecer",
+        "Porque o inglês não possui artigos"
+      ],
+      "correta": 1,
+      "explicacao": "Ex.: 'President signs new law' relata um fato recente com concisão."
+    }
+  ]
+}

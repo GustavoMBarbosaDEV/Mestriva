@@ -2167,6 +2167,55 @@ export const EXTRA = {
       "Entomologia Florestal",
       "Controle Biológico de Pragas"
     ]
+  },
+  "literatura-brasileira": {
+    "area": "Letras",
+    "apelidos": [
+      "Literatura Brasileira",
+      "Literatura Brasileira I",
+      "Literatura Brasileira II",
+      "Literatura Brasileira III",
+      "Literatura Brasileira IV",
+      "Literatura Brasileira Colonial",
+      "Literatura Brasileira Contemporânea",
+      "Literatura Brasileira: Romantismo",
+      "Literatura Brasileira Moderna",
+      "Estudos de Literatura Brasileira",
+      "História da Literatura Brasileira"
+    ]
+  },
+  "literatura-portuguesa": {
+    "area": "Letras",
+    "apelidos": [
+      "Literatura Portuguesa",
+      "Literatura Portuguesa I",
+      "Literatura Portuguesa II",
+      "Literatura Portuguesa III",
+      "Literaturas de Língua Portuguesa",
+      "Literaturas Africanas de Língua Portuguesa",
+      "Literaturas Africanas",
+      "Literatura Portuguesa e Africana",
+      "Estudos de Literatura Portuguesa"
+    ]
+  },
+  "lingua-inglesa": {
+    "area": "Letras",
+    "apelidos": [
+      "Língua Inglesa",
+      "Língua Inglesa I",
+      "Língua Inglesa II",
+      "Língua Inglesa III",
+      "Inglês Instrumental",
+      "Inglês Instrumental I",
+      "Inglês Instrumental II",
+      "Inglês Técnico",
+      "Inglês",
+      "Inglês I",
+      "Inglês II",
+      "Leitura em Língua Inglesa",
+      "Inglês para Fins Acadêmicos",
+      "Língua Estrangeira Instrumental - Inglês"
+    ]
   }
 };
 

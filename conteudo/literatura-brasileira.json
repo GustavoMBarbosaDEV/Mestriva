@@ -1,0 +1,465 @@
+{
+  "id": "literatura-brasileira",
+  "nome": "Literatura Brasileira",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "colonial",
+      "nome": "Quinhentismo, Barroco e Arcadismo",
+      "resumo": "### Quinhentismo (século XVI)\n- **Literatura informativa**: textos de viajantes e cronistas sobre a terra, com olhar europeu. Marco: a **Carta de Pero Vaz de Caminha** (1500), que descreve a terra e os indígenas e é considerada a \"certidão de nascimento\" do Brasil.\n- Outros: Pero de Magalhães Gândavo, Gabriel Soares de Sousa.\n- **Literatura de catequese (jesuítica)**: **José de Anchieta** — autos, poemas e uma gramática do tupi; teatro com fim **religioso** e pedagógico.\n\n### Barroco (século XVII — marco: *Prosopopeia*, de Bento Teixeira, 1601)\n- Contexto: Contrarreforma; conflito entre **fé e razão**, espírito e matéria, efemeridade da vida.\n- Estilo: **cultismo** ou gongorismo (jogo de palavras, metáforas, antíteses, hipérbatos) e **conceptismo** ou quevedismo (jogo de ideias, raciocínio lógico).\n- Figuras: **antítese**, **paradoxo**, hipérbato.\n- **Gregório de Matos** (\"**Boca do Inferno**\"): poesia **satírica** (critica a sociedade baiana), lírica, amorosa e religiosa.\n- **Padre Antônio Vieira**: prosa — **sermões** (*Sermão da Sexagésima*, *Sermão de Santo Antônio aos Peixes*), estilo **conceptista**, defesa dos indígenas.\n\n### Arcadismo (século XVIII — marco: *Obras Poéticas*, de Cláudio Manuel da Costa, 1768)\n- Contexto: Iluminismo, ciclo do ouro em Minas Gerais, **Inconfidência Mineira**.\n- Características: **bucolismo** (vida no campo), **pastoralismo** (poetas se apresentam como pastores com pseudônimos), simplicidade, retomada de modelos **clássicos**; lemas latinos: ***fugere urbem*** (fugir da cidade), ***carpe diem*** (aproveitar o dia), ***locus amoenus*** (lugar ameno), ***aurea mediocritas*** (vida simples).\n- Autores: **Tomás Antônio Gonzaga** (*Marília de Dirceu*, lírica; *Cartas Chilenas*, sátira), **Cláudio Manuel da Costa**, **Basílio da Gama** (*O Uraguai*, épico sobre a guerra guaranítica), **Santa Rita Durão** (*Caramuru*), Silva Alvarenga, Alvarenga Peixoto.",
+      "revisao": "**Lembre:** Carta de Caminha abre a literatura informativa; Anchieta, a de catequese. Barroco: conflito, antíteses e paradoxos; Gregório de Matos (sátira) e Vieira (sermões). Arcadismo: bucolismo, pastores, fugere urbem e carpe diem; Gonzaga (Marília de Dirceu) e Basílio da Gama (O Uraguai)."
+    },
+    {
+      "id": "romantismo",
+      "nome": "Romantismo",
+      "resumo": "### Contexto e marco\n- Independência (1822) e busca de uma **identidade nacional**. Marco: ***Suspiros Poéticos e Saudades***, de **Gonçalves de Magalhães** (1836).\n- Características: **subjetivismo**, sentimentalismo, **idealização** (da mulher, do herói, da natureza), **nacionalismo**, liberdade formal, escapismo.\n\n### Poesia romântica — três gerações\n| Geração | Temas | Autores |\n|---|---|---|\n| **1ª — Indianista/nacionalista** | índio como herói, natureza, pátria | **Gonçalves Dias** (*Canção do Exílio*, *I-Juca-Pirama*) |\n| **2ª — Ultrarromântica (\"mal do século\")** | morte, tédio, amor impossível, pessimismo, influência de Byron | **Álvares de Azevedo** (*Lira dos Vinte Anos*, *Noite na Taverna*), Casimiro de Abreu, Junqueira Freire, Fagundes Varela |\n| **3ª — Condoreira (social)** | **abolicionismo**, liberdade, retórica grandiosa | **Castro Alves** (*O Navio Negreiro*, *Vozes d'África*), o \"**Poeta dos Escravos**\"; Sousândrade |\n\n### Prosa romântica\n- **José de Alencar** (projeto de retratar todo o Brasil):\n  - **Indianistas**: *O Guarani*, ***Iracema*** (anagrama de América), *Ubirajara*.\n  - **Urbanos**: ***Senhora***, *Lucíola*, *Diva* (crítica ao casamento por interesse).\n  - **Regionalistas**: *O Gaúcho*, *O Sertanejo*.\n  - **Históricos**: *As Minas de Prata*.\n- **Joaquim Manuel de Macedo**: ***A Moreninha*** (1844), marco do romance urbano.\n- **Manuel Antônio de Almeida**: ***Memórias de um Sargento de Milícias*** — personagem malandro (Leonardo), retrato das camadas populares; antecipa traços **realistas**.\n- **Bernardo Guimarães** (*A Escrava Isaura*), **Visconde de Taunay** (*Inocência*, regionalista).\n\n### Teatro\n**Martins Pena**: **comédia de costumes** (*O Juiz de Paz da Roça*).",
+      "revisao": "**Lembre:** marco: Suspiros Poéticos e Saudades (1836). Poesia: 1ª geração indianista (Gonçalves Dias), 2ª ultrarromântica (Álvares de Azevedo), 3ª condoreira e abolicionista (Castro Alves). Prosa: Alencar (Iracema, O Guarani, Senhora), Macedo (A Moreninha), Manuel Antônio de Almeida (Memórias de um Sargento de Milícias)."
+    },
+    {
+      "id": "realismo",
+      "nome": "Realismo, Naturalismo, Parnasianismo e Simbolismo",
+      "resumo": "### Realismo (marco: *Memórias Póstumas de Brás Cubas*, 1881)\n- Reação ao Romantismo: **objetividade**, análise **psicológica** e crítica social (burguesia, casamento, adultério, hipocrisia).\n- **Machado de Assis**: fase madura com *Memórias Póstumas de Brás Cubas* (narrador **defunto-autor**, ironia, digressões, diálogo com o leitor), ***Dom Casmurro*** (narrador em 1ª pessoa, Bentinho; a dúvida sobre a traição de **Capitu**, \"olhos de ressaca\"), *Quincas Borba* (**Humanitismo**, \"ao vencedor, as batatas\"), contos (*O Alienista*, *A Cartomante*, *Missa do Galo*). Fundador da **Academia Brasileira de Letras** (1897).\n\n### Naturalismo (marco: *O Mulato*, de Aluísio Azevedo, 1881)\n- Realismo levado ao extremo com base **científica**: **determinismo** (meio, raça e momento histórico — Taine), **evolucionismo** (Darwin), **zoomorfização** das personagens, patologias, sexualidade, coletivo.\n- **Aluísio Azevedo**: ***O Cortiço*** (o cortiço como personagem coletiva; João Romão, Bertoleza, Rita Baiana), *O Mulato*, *Casa de Pensão*.\n- **Raul Pompeia**: *O Ateneu* (internato, estilo impressionista); **Adolfo Caminha**: *Bom-Crioulo*.\n\n### Parnasianismo (poesia, final do século XIX)\n- \"**Arte pela arte**\", culto da **forma** perfeita, rimas ricas, **soneto**, vocabulário erudito, objetividade, temas da Antiguidade clássica.\n- **Tríade parnasiana**: **Olavo Bilac** (*Profissão de Fé*, *Via Láctea*; autor do *Hino à Bandeira*), **Alberto de Oliveira**, **Raimundo Correia**.\n\n### Simbolismo (marco: *Missal* e *Broquéis*, de Cruz e Sousa, 1893)\n- Subjetividade, **misticismo**, espiritualidade, sugestão em vez de descrição, **musicalidade** (aliterações, assonâncias), **sinestesia**, cor branca e imagens vagas.\n- **Cruz e Sousa** (\"Cisne Negro\", poeta negro catarinense), **Alphonsus de Guimaraens** (tema da morte da amada, Ismália).",
+      "revisao": "**Lembre:** Realismo: Machado de Assis (Brás Cubas com defunto-autor; Dom Casmurro e a dúvida sobre Capitu). Naturalismo: determinismo e zoomorfização; O Cortiço de Aluísio Azevedo. Parnasianismo: arte pela arte e soneto; Bilac. Simbolismo: musicalidade, misticismo, sinestesia; Cruz e Sousa."
+    },
+    {
+      "id": "premodernismo",
+      "nome": "Pré-Modernismo e Semana de Arte Moderna",
+      "resumo": "### Pré-Modernismo (1902–1922)\nNão é uma escola, mas um período de transição com **denúncia da realidade brasileira**.\n- **Euclides da Cunha**: ***Os Sertões*** (1902) — sobre a **Guerra de Canudos**; dividido em *A Terra*, *O Homem* e *A Luta*; mistura ciência, história e literatura; \"o sertanejo é, antes de tudo, um forte\".\n- **Lima Barreto**: *Triste Fim de Policarpo Quaresma* (nacionalismo ingênuo e ufanista do major Quaresma), crítica ao racismo e à República, linguagem mais **simples**.\n- **Monteiro Lobato**: *Urupês* (personagem **Jeca Tatu**, o caipira), literatura infantil (*Sítio do Picapau Amarelo*).\n- **Graça Aranha**: *Canaã* (imigração).\n- **Augusto dos Anjos**: *Eu* — poesia singular, vocabulário **científico**, temas mórbidos, decomposição, pessimismo.\n\n### Semana de Arte Moderna (fevereiro de **1922**, Theatro Municipal de São Paulo)\n- Centenário da Independência; ruptura com o **academicismo** e o Parnasianismo.\n- Participantes: **Mário de Andrade**, **Oswald de Andrade**, Menotti del Picchia, **Anita Malfatti**, Di Cavalcanti, **Villa-Lobos**, Graça Aranha.\n- Antecedente: exposição de **Anita Malfatti** (1917), criticada por Monteiro Lobato.\n- Influências das **vanguardas europeias**: Futurismo, Cubismo, Expressionismo, Dadaísmo, Surrealismo.\n\n### Primeira fase do Modernismo (1922–1930) — \"fase heroica\"\n- **Verso livre**, linguagem **coloquial**, humor, **poema-piada**, nacionalismo crítico, valorização da cultura popular.\n- **Manifestos**: *Pau-Brasil* (1924) e ***Antropófago*** (1928), de Oswald — \"devorar\" a cultura estrangeira e transformá-la em algo brasileiro; *Verde-Amarelo*/Anta (nacionalismo conservador).\n- **Mário de Andrade**: *Pauliceia Desvairada* (1922), ***Macunaíma*** (1928) — \"o herói sem nenhum caráter\", rapsódia que mistura mitos e culturas.\n- **Oswald de Andrade**: *Memórias Sentimentais de João Miramar*, poesia *Pau-Brasil*.\n- **Manuel Bandeira**: *Os Sapos* (crítica ao Parnasianismo, lido na Semana), *Libertinagem*.",
+      "revisao": "**Lembre:** Pré-Modernismo denuncia o Brasil: Os Sertões (Canudos), Policarpo Quaresma (Lima Barreto), Jeca Tatu (Lobato), Augusto dos Anjos. Semana de 1922 rompe com o academicismo. 1ª fase: verso livre, humor, Manifesto Antropófago (Oswald) e Macunaíma (Mário)."
+    },
+    {
+      "id": "modernismo2",
+      "nome": "Segunda fase do Modernismo (1930–1945)",
+      "resumo": "### Contexto\nCrise de 1929, **Era Vargas**, tensões políticas. A literatura amadurece: menos ruptura formal, mais **consciência social** e reflexão existencial.\n\n### Poesia\n- **Carlos Drummond de Andrade**: *Alguma Poesia* (*Poema de Sete Faces*, \"gauche\"), *Sentimento do Mundo*, *A Rosa do Povo* (engajamento, guerra), *Claro Enigma*; ironia, reflexão sobre o indivíduo e o mundo; poema *No Meio do Caminho* (a pedra).\n- **Cecília Meireles**: lirismo intimista, **efemeridade**, musicalidade (herança simbolista); *Romanceiro da Inconfidência*.\n- **Vinicius de Moraes**: sonetos amorosos, depois a **bossa nova**.\n- **Murilo Mendes** (surrealismo, religiosidade) e **Jorge de Lima**.\n\n### Prosa — o \"romance de 30\" (regionalismo nordestino)\nDenúncia da **seca**, da **miséria**, do **coronelismo** e das desigualdades.\n- **Rachel de Queiroz**: ***O Quinze*** (1930) — a seca de 1915 no Ceará.\n- **Graciliano Ramos**: ***Vidas Secas*** (Fabiano, sinhá Vitória, a cachorra **Baleia**; capítulos que podem ser lidos separadamente, linguagem **seca** e econômica), ***São Bernardo*** (Paulo Honório, o sentimento de posse), *Angústia*, *Memórias do Cárcere*.\n- **José Lins do Rego**: **ciclo da cana-de-açúcar** (*Menino de Engenho*, *Fogo Morto*) — decadência dos engenhos.\n- **Jorge Amado**: Bahia, cacau, questões sociais (*Capitães da Areia*, *Terras do Sem-Fim*; depois *Gabriela*, *Dona Flor*).\n- **José Américo de Almeida**: ***A Bagaceira*** (1928), precursor do romance de 30.\n\n### Prosa urbana e intimista\n- **Érico Veríssimo**: *O Tempo e o Vento* (formação do Rio Grande do Sul).\n- **Dyonélio Machado** (*Os Ratos*), Cyro dos Anjos, Lúcio Cardoso (romance psicológico).",
+      "revisao": "**Lembre:** 2ª fase: maturidade e consciência social. Drummond (gauche, pedra no caminho, A Rosa do Povo), Cecília Meireles (efemeridade). Romance de 30: O Quinze (Rachel de Queiroz), Vidas Secas e São Bernardo (Graciliano), ciclo da cana (José Lins do Rego), Jorge Amado (Capitães da Areia)."
+    },
+    {
+      "id": "contemporanea",
+      "nome": "Geração de 45, Pós-Modernismo e literatura contemporânea",
+      "resumo": "### Geração de 45 e terceira fase modernista\n- **Poesia**: retorno ao rigor formal; destaque para **João Cabral de Melo Neto** — poesia \"**engenheira**\", objetiva, antilírica; ***Morte e Vida Severina*** (auto de Natal sobre o retirante Severino), *O Cão sem Plumas*, *A Educação pela Pedra*.\n- **Prosa instrumentalista** (inovação da linguagem):\n  - **Guimarães Rosa**: ***Grande Sertão: Veredas*** (1956) — narrador **Riobaldo**, Diadorim, o pacto com o diabo; **neologismos**, oralidade sertaneja recriada, temas universais no sertão; *Sagarana*, *Primeiras Estórias* (*A Terceira Margem do Rio*).\n  - **Clarice Lispector**: romance **introspectivo**, fluxo de consciência, **epifania** (momento de revelação); *A Hora da Estrela* (Macabéa), *A Paixão segundo G.H.*, *Laços de Família* (contos).\n\n### Vanguardas dos anos 1950–60\n**Concretismo** (Augusto e Haroldo de Campos, Décio Pignatari): poema visual, espacial, fim do verso; Poesia práxis, Poema-processo, **Tropicalismo** (música e poesia).\n\n### Teatro\n**Nelson Rodrigues** (*Vestido de Noiva*, 1943 — marco do teatro moderno), **Ariano Suassuna** (*Auto da Compadecida*, cultura popular nordestina), Jorge Andrade, Gianfrancesco Guarnieri, Dias Gomes.\n\n### Crônica\nGênero muito brasileiro: **Rubem Braga**, Fernando Sabino, Paulo Mendes Campos, Luis Fernando Verissimo.\n\n### Literatura contemporânea (a partir dos anos 1970)\n- Repressão e resistência (literatura durante a ditadura), conto brutalista (**Rubem Fonseca**), Dalton Trevisan, Lygia Fagundes Telles, Ferreira Gullar (*Poema Sujo*), poesia marginal (Ana Cristina Cesar, Chacal, Cacaso), Adélia Prado, Paulo Leminski, Hilda Hilst, Raduan Nassar (*Lavoura Arcaica*), Milton Hatoum.\n- Vozes de **autoria negra e periférica**: **Carolina Maria de Jesus** (*Quarto de Despejo*, 1960), **Conceição Evaristo** (*escrevivência*), Ferréz, Itamar Vieira Junior (*Torto Arado*).\n- **Literatura indígena** contemporânea: Daniel Munduruku, Ailton Krenak.",
+      "revisao": "**Lembre:** João Cabral: poesia engenheira, Morte e Vida Severina. Guimarães Rosa: Grande Sertão: Veredas, neologismos e Riobaldo. Clarice Lispector: introspecção e epifania, A Hora da Estrela. Concretismo: poema visual. Teatro: Nelson Rodrigues e Suassuna. Contemporâneos: Carolina Maria de Jesus, Conceição Evaristo (escrevivência)."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "literatura-brasileira-1",
+      "topico": "colonial",
+      "nivel": "conceitual",
+      "pergunta": "O apelido 'Boca do Inferno' refere-se a:",
+      "opcoes": [
+        "Gregório de Matos, por sua poesia satírica",
+        "Padre Antônio Vieira, por seus sermões",
+        "José de Anchieta, por seus autos",
+        "Tomás Antônio Gonzaga, por suas liras"
+      ],
+      "correta": 0,
+      "explicacao": "Gregório de Matos criticava com ironia os costumes e figuras da Bahia do século XVII."
+    },
+    {
+      "id": "literatura-brasileira-2",
+      "topico": "colonial",
+      "nivel": "conceitual",
+      "pergunta": "O lema árcade 'fugere urbem' expressa:",
+      "opcoes": [
+        "A valorização da vida urbana e industrial",
+        "O desejo de fugir da cidade em busca da vida simples no campo",
+        "O medo da morte e do pecado",
+        "A exaltação do indígena como herói nacional"
+      ],
+      "correta": 1,
+      "explicacao": "O bucolismo árcade idealiza a natureza e a simplicidade pastoril."
+    },
+    {
+      "id": "literatura-brasileira-3",
+      "topico": "colonial",
+      "nivel": "conceitual",
+      "pergunta": "O Barroco é marcado por figuras de linguagem como:",
+      "opcoes": [
+        "Apenas linguagem coloquial e humor",
+        "Versos livres e ausência de rima",
+        "Antítese e paradoxo, que expressam o conflito entre opostos",
+        "Neologismos inspirados na fala popular"
+      ],
+      "correta": 2,
+      "explicacao": "O conflito entre fé e razão, matéria e espírito aparece nas oposições da linguagem barroca."
+    },
+    {
+      "id": "literatura-brasileira-4",
+      "topico": "colonial",
+      "nivel": "aplicacao",
+      "pergunta": "Um poema apresenta o eu lírico como pastor que convida a amada a aproveitar a juventude num cenário campestre tranquilo. A qual escola ele se filia?",
+      "opcoes": [
+        "Barroco",
+        "Modernismo",
+        "Naturalismo",
+        "Arcadismo"
+      ],
+      "correta": 3,
+      "explicacao": "Pastoralismo, carpe diem e locus amoenus são marcas árcades."
+    },
+    {
+      "id": "literatura-brasileira-5",
+      "topico": "colonial",
+      "nivel": "analise",
+      "pergunta": "Por que a Carta de Pero Vaz de Caminha costuma abrir os estudos de literatura brasileira, embora não tenha intenção literária?",
+      "opcoes": [
+        "Porque registra o primeiro olhar europeu sobre a terra e influenciou temas como a natureza exuberante e o indígena, retomados depois pela literatura",
+        "Porque foi escrita por um autor nascido no Brasil",
+        "Porque é um romance de ficção",
+        "Porque inaugurou o Modernismo"
+      ],
+      "correta": 0,
+      "explicacao": "Textos informativos tornaram-se fonte para o nacionalismo romântico e modernista."
+    },
+    {
+      "id": "literatura-brasileira-6",
+      "topico": "romantismo",
+      "nivel": "conceitual",
+      "pergunta": "Castro Alves, conhecido como 'Poeta dos Escravos', pertence à geração romântica:",
+      "opcoes": [
+        "Indianista",
+        "Condoreira, de temática social e abolicionista",
+        "Ultrarromântica",
+        "Árcade"
+      ],
+      "correta": 1,
+      "explicacao": "O Navio Negreiro denuncia o tráfico de escravizados com linguagem grandiosa."
+    },
+    {
+      "id": "literatura-brasileira-7",
+      "topico": "romantismo",
+      "nivel": "conceitual",
+      "pergunta": "Iracema, de José de Alencar, é um romance:",
+      "opcoes": [
+        "Urbano",
+        "Naturalista",
+        "Indianista",
+        "Modernista"
+      ],
+      "correta": 2,
+      "explicacao": "O nome da heroína é anagrama de América e a obra simboliza a formação do povo brasileiro."
+    },
+    {
+      "id": "literatura-brasileira-8",
+      "topico": "romantismo",
+      "nivel": "conceitual",
+      "pergunta": "A segunda geração romântica, chamada ultrarromântica, caracteriza-se por:",
+      "opcoes": [
+        "Combate à escravidão e retórica grandiosa",
+        "Exaltação do índio como herói nacional",
+        "Objetividade científica e determinismo",
+        "Pessimismo, obsessão pela morte e amor idealizado e impossível"
+      ],
+      "correta": 3,
+      "explicacao": "Álvares de Azevedo é o principal nome do chamado mal do século."
+    },
+    {
+      "id": "literatura-brasileira-9",
+      "topico": "romantismo",
+      "nivel": "aplicacao",
+      "pergunta": "Um estudante lê um romance em que a protagonista 'compra' o marido que antes a rejeitou por dinheiro, numa crítica ao casamento por interesse. Que obra é essa?",
+      "opcoes": [
+        "Senhora, de José de Alencar",
+        "Iracema, de José de Alencar",
+        "O Cortiço, de Aluísio Azevedo",
+        "Macunaíma, de Mário de Andrade"
+      ],
+      "correta": 0,
+      "explicacao": "Senhora é um romance urbano que critica o valor do dinheiro nas relações sociais."
+    },
+    {
+      "id": "literatura-brasileira-10",
+      "topico": "romantismo",
+      "nivel": "analise",
+      "pergunta": "Por que o indianismo romântico idealizou o indígena?",
+      "opcoes": [
+        "Porque retratava fielmente a situação real dos povos indígenas",
+        "Porque buscava um herói nacional que representasse a origem do Brasil, distinto do colonizador português, num projeto de identidade após a Independência",
+        "Porque seguia o determinismo científico",
+        "Porque desejava criticar a vida urbana"
+      ],
+      "correta": 1,
+      "explicacao": "O índio de Alencar e Gonçalves Dias tem valores de cavaleiro medieval, longe da realidade histórica."
+    },
+    {
+      "id": "literatura-brasileira-11",
+      "topico": "realismo",
+      "nivel": "conceitual",
+      "pergunta": "Em Memórias Póstumas de Brás Cubas, o narrador é:",
+      "opcoes": [
+        "Um narrador onisciente neutro",
+        "Um índio que narra a colonização",
+        "Um defunto-autor que conta sua vida depois de morto",
+        "Um retirante nordestino"
+      ],
+      "correta": 2,
+      "explicacao": "A ironia e as digressões desse narrador inauguram o Realismo brasileiro em 1881."
+    },
+    {
+      "id": "literatura-brasileira-12",
+      "topico": "realismo",
+      "nivel": "conceitual",
+      "pergunta": "A tríade parnasiana é formada por:",
+      "opcoes": [
+        "Castro Alves, Gonçalves Dias e Álvares de Azevedo",
+        "Cruz e Sousa, Alphonsus de Guimaraens e Augusto dos Anjos",
+        "Mário de Andrade, Oswald de Andrade e Manuel Bandeira",
+        "Olavo Bilac, Alberto de Oliveira e Raimundo Correia"
+      ],
+      "correta": 3,
+      "explicacao": "Esses poetas cultuaram a forma perfeita e o soneto."
+    },
+    {
+      "id": "literatura-brasileira-13",
+      "topico": "realismo",
+      "nivel": "conceitual",
+      "pergunta": "O Naturalismo se distingue do Realismo por:",
+      "opcoes": [
+        "Explicar o comportamento humano por determinismos do meio, da raça e da biologia, com visão científica",
+        "Idealizar o herói e a mulher",
+        "Valorizar a musicalidade e o misticismo",
+        "Romper com a pontuação e a sintaxe"
+      ],
+      "correta": 0,
+      "explicacao": "Em O Cortiço, o ambiente molda e degrada as personagens."
+    },
+    {
+      "id": "literatura-brasileira-14",
+      "topico": "realismo",
+      "nivel": "aplicacao",
+      "pergunta": "Um poema usa aliterações, palavras ligadas ao branco e ao etéreo e mistura sensações como 'sons perfumados'. A que estética ele pertence?",
+      "opcoes": [
+        "Parnasianismo",
+        "Simbolismo",
+        "Arcadismo",
+        "Naturalismo"
+      ],
+      "correta": 1,
+      "explicacao": "Musicalidade e sinestesia são marcas centrais do Simbolismo."
+    },
+    {
+      "id": "literatura-brasileira-15",
+      "topico": "realismo",
+      "nivel": "analise",
+      "pergunta": "Por que, em Dom Casmurro, não é possível afirmar com certeza se Capitu traiu Bentinho?",
+      "opcoes": [
+        "Porque o livro termina antes do casamento",
+        "Porque o narrador é onisciente e neutro",
+        "Porque a história é contada apenas pelo ponto de vista de Bentinho, narrador ciumento e pouco confiável",
+        "Porque Capitu narra a própria versão no final"
+      ],
+      "correta": 2,
+      "explicacao": "A narração em primeira pessoa torna a 'verdade' parcial e convida o leitor a desconfiar."
+    },
+    {
+      "id": "literatura-brasileira-16",
+      "topico": "premodernismo",
+      "nivel": "conceitual",
+      "pergunta": "Os Sertões, de Euclides da Cunha, tem como tema central:",
+      "opcoes": [
+        "A Inconfidência Mineira",
+        "A vida dos imigrantes em São Paulo",
+        "A abolição da escravatura no Rio de Janeiro",
+        "A Guerra de Canudos, no sertão da Bahia"
+      ],
+      "correta": 3,
+      "explicacao": "A obra se divide em A Terra, O Homem e A Luta."
+    },
+    {
+      "id": "literatura-brasileira-17",
+      "topico": "premodernismo",
+      "nivel": "conceitual",
+      "pergunta": "O Manifesto Antropófago, de Oswald de Andrade, propunha:",
+      "opcoes": [
+        "Devorar criticamente a cultura estrangeira para produzir uma arte brasileira original",
+        "Rejeitar totalmente qualquer influência externa",
+        "Retomar os modelos parnasianos",
+        "Imitar fielmente as vanguardas europeias"
+      ],
+      "correta": 0,
+      "explicacao": "A metáfora da antropofagia transforma influências externas em criação nacional."
+    },
+    {
+      "id": "literatura-brasileira-18",
+      "topico": "premodernismo",
+      "nivel": "conceitual",
+      "pergunta": "A Semana de Arte Moderna ocorreu em:",
+      "opcoes": [
+        "1888, no Rio de Janeiro",
+        "1922, no Theatro Municipal de São Paulo",
+        "1945, em Belo Horizonte",
+        "1956, em Brasília"
+      ],
+      "correta": 1,
+      "explicacao": "O evento coincidiu com o centenário da Independência."
+    },
+    {
+      "id": "literatura-brasileira-19",
+      "topico": "premodernismo",
+      "nivel": "aplicacao",
+      "pergunta": "Um romance apresenta um herói que nasce na mata, muda de cor, vai a São Paulo atrás de um amuleto e é chamado de 'herói sem nenhum caráter'. Qual é a obra?",
+      "opcoes": [
+        "Iracema, de José de Alencar",
+        "Vidas Secas, de Graciliano Ramos",
+        "Macunaíma, de Mário de Andrade",
+        "O Guarani, de José de Alencar"
+      ],
+      "correta": 2,
+      "explicacao": "Macunaíma mistura lendas indígenas, cultura popular e crítica ao Brasil moderno."
+    },
+    {
+      "id": "literatura-brasileira-20",
+      "topico": "premodernismo",
+      "nivel": "analise",
+      "pergunta": "Por que o poema Os Sapos, de Manuel Bandeira, foi provocador na Semana de 1922?",
+      "opcoes": [
+        "Porque exaltava o soneto parnasiano",
+        "Porque defendia o retorno ao Arcadismo",
+        "Porque era um poema épico sobre a Independência",
+        "Porque satirizava o formalismo parnasiano, representando os poetas presos à métrica como sapos repetitivos"
+      ],
+      "correta": 3,
+      "explicacao": "A sátira anunciava a liberdade formal que os modernistas defendiam."
+    },
+    {
+      "id": "literatura-brasileira-21",
+      "topico": "modernismo2",
+      "nivel": "conceitual",
+      "pergunta": "O romance O Quinze, de Rachel de Queiroz, retrata:",
+      "opcoes": [
+        "A grande seca de 1915 no Ceará",
+        "A Guerra de Canudos",
+        "A vida urbana no Rio de Janeiro do século XIX",
+        "A imigração italiana em São Paulo"
+      ],
+      "correta": 0,
+      "explicacao": "A obra inaugura com força o romance regionalista de 30."
+    },
+    {
+      "id": "literatura-brasileira-22",
+      "topico": "modernismo2",
+      "nivel": "conceitual",
+      "pergunta": "Fabiano, sinhá Vitória e a cachorra Baleia são personagens de:",
+      "opcoes": [
+        "O Cortiço, de Aluísio Azevedo",
+        "Vidas Secas, de Graciliano Ramos",
+        "Capitães da Areia, de Jorge Amado",
+        "Grande Sertão: Veredas, de Guimarães Rosa"
+      ],
+      "correta": 1,
+      "explicacao": "A linguagem econômica do livro reflete a secura da vida dos retirantes."
+    },
+    {
+      "id": "literatura-brasileira-23",
+      "topico": "modernismo2",
+      "nivel": "conceitual",
+      "pergunta": "A principal marca da prosa da segunda fase modernista é:",
+      "opcoes": [
+        "A sátira aos parnasianos com poemas-piada",
+        "A idealização do índio",
+        "O regionalismo de denúncia social, com foco na seca, na miséria e no coronelismo",
+        "A poesia concreta e visual"
+      ],
+      "correta": 2,
+      "explicacao": "O chamado romance de 30 dá densidade social ao regionalismo."
+    },
+    {
+      "id": "literatura-brasileira-24",
+      "topico": "modernismo2",
+      "nivel": "aplicacao",
+      "pergunta": "Um poema fala de um eu lírico 'torto', desajustado no mundo, com ironia e reflexão sobre a própria condição. Qual autor da segunda fase isso evoca?",
+      "opcoes": [
+        "Gonçalves Dias",
+        "Olavo Bilac",
+        "Gregório de Matos",
+        "Carlos Drummond de Andrade"
+      ],
+      "correta": 3,
+      "explicacao": "O Poema de Sete Faces apresenta o eu gauche, marca da poesia drummondiana."
+    },
+    {
+      "id": "literatura-brasileira-25",
+      "topico": "modernismo2",
+      "nivel": "analise",
+      "pergunta": "Por que se diz que a linguagem de Vidas Secas é coerente com seu tema?",
+      "opcoes": [
+        "Porque a escrita enxuta e a pouca fala das personagens expressam a aridez do sertão e a opressão que limita até a comunicação",
+        "Porque usa linguagem rebuscada e cheia de adjetivos",
+        "Porque é escrita em versos rimados",
+        "Porque o narrador é um defunto"
+      ],
+      "correta": 0,
+      "explicacao": "Forma e conteúdo se articulam: a secura do estilo espelha a secura da vida."
+    },
+    {
+      "id": "literatura-brasileira-26",
+      "topico": "contemporanea",
+      "nivel": "conceitual",
+      "pergunta": "Riobaldo e Diadorim são personagens de:",
+      "opcoes": [
+        "Vidas Secas, de Graciliano Ramos",
+        "Grande Sertão: Veredas, de Guimarães Rosa",
+        "A Hora da Estrela, de Clarice Lispector",
+        "O Quinze, de Rachel de Queiroz"
+      ],
+      "correta": 1,
+      "explicacao": "Rosa recria a fala sertaneja com neologismos e temas universais."
+    },
+    {
+      "id": "literatura-brasileira-27",
+      "topico": "contemporanea",
+      "nivel": "conceitual",
+      "pergunta": "A epifania, frequente na obra de Clarice Lispector, é:",
+      "opcoes": [
+        "Uma figura de linguagem baseada em rimas internas",
+        "Um tipo de poema concreto",
+        "Um momento de revelação súbita em que a personagem percebe algo essencial sobre si ou o mundo",
+        "Uma narrativa de aventura histórica"
+      ],
+      "correta": 2,
+      "explicacao": "Situações banais desencadeiam crises interiores em contos como Amor."
+    },
+    {
+      "id": "literatura-brasileira-28",
+      "topico": "contemporanea",
+      "nivel": "conceitual",
+      "pergunta": "O Concretismo propôs:",
+      "opcoes": [
+        "O retorno ao soneto parnasiano",
+        "A idealização romântica do indígena",
+        "Romances regionalistas sobre a seca",
+        "Um poema visual que explora o espaço da página e abandona o verso tradicional"
+      ],
+      "correta": 3,
+      "explicacao": "Os irmãos Campos e Décio Pignatari lideraram o movimento nos anos 1950."
+    },
+    {
+      "id": "literatura-brasileira-29",
+      "topico": "contemporanea",
+      "nivel": "aplicacao",
+      "pergunta": "Um auto de Natal em versos acompanha um retirante que, a caminho do Recife, encontra a morte em toda parte, até presenciar o nascimento de uma criança. Qual é a obra?",
+      "opcoes": [
+        "Morte e Vida Severina, de João Cabral de Melo Neto",
+        "Auto da Compadecida, de Ariano Suassuna",
+        "Os Sertões, de Euclides da Cunha",
+        "Macunaíma, de Mário de Andrade"
+      ],
+      "correta": 0,
+      "explicacao": "A obra une rigor formal e denúncia social sobre o Nordeste."
+    },
+    {
+      "id": "literatura-brasileira-30",
+      "topico": "contemporanea",
+      "nivel": "analise",
+      "pergunta": "Qual é a importância de Quarto de Despejo, de Carolina Maria de Jesus, para a literatura brasileira?",
+      "opcoes": [
+        "Inaugurar o Parnasianismo",
+        "Dar voz a uma mulher negra e favelada narrando a fome e a exclusão a partir da própria experiência",
+        "Ser o primeiro romance indianista",
+        "Representar a visão da elite sobre a favela"
+      ],
+      "correta": 1,
+      "explicacao": "O diário ampliou quem pode ser autor e o que é considerado literatura."
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "id": "literatura-portuguesa",
+  "nome": "Literatura Portuguesa",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "trovadorismo",
+      "nome": "Trovadorismo e Humanismo",
+      "resumo": "### Trovadorismo (1189/1198–1418)\n- Marco: ***Cantiga da Ribeirinha*** (ou *de Guarvaia*), de **Paio Soares de Taveirós**.\n- Língua: **galego-português**. Poesia feita para ser **cantada**, acompanhada de instrumentos; reunida em **cancioneiros** (da Ajuda, da Vaticana, da Biblioteca Nacional).\n- Contexto: feudalismo, **teocentrismo**, vassalagem.\n\n| Cantiga | Eu lírico | Características |\n|---|---|---|\n| **De amor** | **masculino** | **coita** (sofrimento) amorosa; mulher idealizada e inacessível (**senhor**), **vassalagem amorosa**; ambiente palaciano (influência provençal) |\n| **De amigo** | **feminino** (escrita por homem) | saudade do **amigo** (namorado) ausente; ambiente **campestre** e popular; paralelismo e refrão |\n| **De escárnio** | — | sátira **indireta**, com ironia e duplo sentido |\n| **De maldizer** | — | sátira **direta**, nomeando o alvo, linguagem agressiva |\n\n- Prosa: **novelas de cavalaria** (ciclo arturiano — *A Demanda do Santo Graal*), **hagiografias**, cronicões, livros de linhagens.\n- Destaque: o rei **D. Dinis**, trovador.\n\n### Humanismo (1418–1527)\n- Transição da Idade Média ao Renascimento: valorização do **homem** (antropocentrismo nascente), ascensão da burguesia.\n- **Fernão Lopes**: **crônica historiográfica**; nomeado guarda-mor da Torre do Tombo (1418); valoriza o **povo** como agente da história (*Crônica de D. João I*).\n- **Poesia palaciana**: separação entre poesia e música; reunida no ***Cancioneiro Geral*** de Garcia de Resende.\n- **Gil Vicente** — pai do **teatro português**:\n  - **Autos** (religiosos, alegóricos) e **farsas** (cômicas, críticas de costumes).\n  - ***Auto da Barca do Inferno***: personagens de vários grupos sociais (fidalgo, onzeneiro, frade, sapateiro, alcoviteira, corregedor, parvo) são julgados pelo **Anjo** e pelo **Diabo**; crítica à sociedade e à **Igreja**, mas não à fé.\n  - *Farsa de Inês Pereira* (\"mais quero asno que me leve que cavalo que me derrube\").\n  - Teatro **popular**, tipos sociais, sátira moralizante.",
+      "revisao": "**Lembre:** Trovadorismo: galego-português, Cantiga da Ribeirinha; cantiga de amor (eu masculino, coita, vassalagem), de amigo (eu feminino, saudade), de escárnio (indireta) e de maldizer (direta). Humanismo: Fernão Lopes (povo na história) e Gil Vicente, pai do teatro português (Auto da Barca do Inferno)."
+    },
+    {
+      "id": "classicismo",
+      "nome": "Classicismo e Camões",
+      "resumo": "### Classicismo (1527–1580)\n- Marco: retorno de **Sá de Miranda** da Itália (1527), trazendo a **medida nova** (verso **decassílabo**, **soneto**), em contraste com a **medida velha** (redondilhas de 5 e 7 sílabas).\n- Renascimento: **antropocentrismo**, racionalismo, valorização da **Antiguidade greco-latina**, equilíbrio, **mitologia**, ideal de beleza e perfeição.\n- Contexto: **Grandes Navegações**, auge e início do declínio do império português.\n\n### Luís Vaz de Camões\n**Lírica**:\n- Medida velha (redondilhas) e **medida nova** (sonetos).\n- Temas: **amor** platônico e contraditório (sonetos construídos com **antíteses** e paradoxos, como o famoso sobre o amor que é \"fogo que arde sem se ver\"), o **desconcerto do mundo**, a mudança, a passagem do tempo.\n- Influência de **Petrarca** e do **neoplatonismo** (amor como ideia; a amada idealizada).\n\n**Épica — *Os Lusíadas* (1572)**:\n- Tema: a viagem de **Vasco da Gama** às Índias (1497–1498) e a glorificação da história de Portugal (\"os lusos\").\n- Estrutura: **10 cantos**, **1.102 estrofes** em **oitava rima** (8 versos decassílabos, esquema ABABABCC).\n- Partes: **Proposição** (apresenta o tema), **Invocação** (às Tágides, ninfas do Tejo), **Dedicatória** (a D. Sebastião), **Narração** e **Epílogo**.\n- Episódios célebres: **Inês de Castro** (amor trágico), **Gigante Adamastor** (personificação do Cabo das Tormentas), **Velho do Restelo** (crítica à ambição das navegações), **Ilha dos Amores** (recompensa aos navegantes), Consílio dos Deuses.\n- **Plano mitológico** (deuses: **Vênus** ajuda os portugueses, **Baco** os combate) e **plano histórico**.\n\n### Outros\n**Sá de Miranda**, **António Ferreira** (*Castro*, tragédia clássica sobre Inês de Castro), **Bernardim Ribeiro** (*Menina e Moça*). Literatura de viagens: **Fernão Mendes Pinto** (*Peregrinação*).",
+      "revisao": "**Lembre:** Classicismo começa com Sá de Miranda (1527) e a medida nova (decassílabo, soneto). Camões: lírica com antíteses e amor neoplatônico; Os Lusíadas (1572): 10 cantos, oitava rima, viagem de Vasco da Gama; episódios de Inês de Castro, Adamastor e Velho do Restelo; Vênus ajuda e Baco atrapalha."
+    },
+    {
+      "id": "barroco-arcadismo",
+      "nome": "Barroco, Arcadismo e Romantismo em Portugal",
+      "resumo": "### Barroco (1580–1756)\n- Contexto: **domínio espanhol** (União Ibérica, 1580–1640), após a morte de D. Sebastião em Alcácer-Quibir (1578) e o surgimento do **sebastianismo** (crença na volta do rei).\n- Contrarreforma, conflito entre fé e prazer, cultismo e conceptismo.\n- **Padre Antônio Vieira** (sermões — pertence às duas literaturas), poesia da *Fênix Renascida*, **D. Francisco Manuel de Melo**, *Cartas Portuguesas* (Sóror Mariana Alcoforado).\n\n### Arcadismo (1756–1825)\n- Marco: fundação da **Arcádia Lusitana** (1756).\n- Iluminismo, simplicidade, bucolismo, modelos clássicos.\n- **Bocage**: poeta de transição; sonetos líricos, satíricos e eróticos; já antecipa traços **pré-românticos** (subjetividade, sofrimento, morte).\n\n### Romantismo (1825–1865)\n- Marco: ***Camões***, poema de **Almeida Garrett** (1825).\n- Liberalismo, nacionalismo, subjetividade, medievalismo.\n- **Almeida Garrett**: *Frei Luís de Sousa* (drama), *Viagens na Minha Terra* (prosa), *Folhas Caídas* (poesia).\n- **Alexandre Herculano**: **romance histórico** (*Eurico, o Presbítero*), historiador.\n- **Camilo Castelo Branco**: ***Amor de Perdição*** (1862) — amor proibido entre Simão Botelho e Teresa, famílias inimigas, morte; ultrarromantismo passional.\n- **Júlio Dinis**: transição para o Realismo (*As Pupilas do Senhor Reitor*), ambientes rurais equilibrados.\n- **Soares de Passos**: ultrarromantismo poético.",
+      "revisao": "**Lembre:** Barroco português coincide com o domínio espanhol e o sebastianismo; Vieira pertence às duas literaturas. Arcadismo: Arcádia Lusitana (1756) e Bocage. Romantismo: Garrett (Camões, 1825; Frei Luís de Sousa), Herculano (romance histórico), Camilo Castelo Branco (Amor de Perdição)."
+    },
+    {
+      "id": "realismo-pt",
+      "nome": "Realismo e Simbolismo em Portugal",
+      "resumo": "### Questão Coimbrã (1865) e Realismo\n- Polêmica entre jovens de Coimbra (**Antero de Quental**, Teófilo Braga) e o ultrarromântico **António Feliciano de Castilho**: crítica à literatura sentimental e defesa de uma arte comprometida com as ideias do tempo.\n- **Conferências do Cassino Lisbonense** (1871).\n- Características: **objetividade**, crítica à burguesia, ao **clero** e às instituições, influência de Flaubert e das ciências.\n\n### Eça de Queirós\n- ***O Crime do Padre Amaro*** (1875): crítica ao **clero** e à hipocrisia provinciana (Leiria).\n- ***O Primo Basílio*** (1878): **adultério** de Luísa, burguesia lisboeta ociosa, a criada **Juliana** chantageia a patroa; crítica à educação romântica da mulher.\n- ***Os Maias*** (1888): decadência de uma família aristocrática e da sociedade portuguesa; o **incesto** involuntário de Carlos e Maria Eduarda; personagem João da Ega.\n- Fase final mais nostálgica: *A Cidade e as Serras* (campo x cidade), *A Ilustre Casa de Ramires*.\n- Estilo: ironia, descrições precisas, crítica social.\n\n### Poesia realista\n**Antero de Quental**: sonetos filosóficos e metafísicos; **Cesário Verde**: poesia do **cotidiano urbano**, Lisboa, olhar pictórico (*O Sentimento dum Ocidental*); Guerra Junqueiro.\n\n### Simbolismo (1890–1915)\n- Marco: ***Oaristos***, de **Eugênio de Castro** (1890).\n- Musicalidade, sugestão, misticismo, decadentismo.\n- **Camilo Pessanha** (*Clepsidra*): o maior simbolista; **António Nobre** (*Só*: saudosismo, melancolia); **Florbela Espanca** (sonetos intensos e confessionais, já no início do século XX).",
+      "revisao": "**Lembre:** Questão Coimbrã (1865) inaugura o Realismo contra o ultrarromantismo. Eça de Queirós: O Crime do Padre Amaro (clero), O Primo Basílio (adultério, Juliana), Os Maias (decadência, incesto). Cesário Verde: cotidiano de Lisboa. Simbolismo: Oaristos (1890), Camilo Pessanha, António Nobre."
+    },
+    {
+      "id": "modernismo-pt",
+      "nome": "Modernismo português e Fernando Pessoa",
+      "resumo": "### Orpheu (1915) e o Modernismo\n- Revista ***Orpheu*** (1915): **Fernando Pessoa**, **Mário de Sá-Carneiro**, Almada Negreiros. Vanguardas: **Sensacionismo**, **Interseccionismo**, Paulismo, Futurismo.\n- Segunda fase: revista ***Presença*** (1927, **presencismo**: arte introspectiva, psicológica; José Régio, Miguel Torga).\n\n### Fernando Pessoa e a heteronímia\nPessoa criou **heterônimos** — poetas com biografia, estilo e visão de mundo próprios (diferente de pseudônimo, que é só outro nome):\n| Heterônimo | Características |\n|---|---|\n| **Alberto Caeiro** | \"**mestre**\" dos outros; poeta da **natureza** e das **sensações**; antimetafísico (\"pensar é estar doente dos olhos\"); linguagem simples, verso livre; *O Guardador de Rebanhos* |\n| **Ricardo Reis** | **clássico**, médico, monarquista; odes de estilo **horaciano**, **epicurismo** e **estoicismo**, *carpe diem*, linguagem erudita e latinizada |\n| **Álvaro de Campos** | engenheiro naval; fase **futurista**/sensacionista (*Ode Triunfal*, *Ode Marítima*: máquina, velocidade, excesso) e fase **intimista**/niilista (*Tabacaria*: tédio, angústia, fracasso) |\n| **Bernardo Soares** | semi-heterônimo; *Livro do Desassossego* (prosa) |\n- **Pessoa ortônimo** (ele mesmo): lirismo tradicional, musical, tema da **fingimento** poético e da **despersonalização** (*Autopsicografia*: o poeta é um fingidor); ***Mensagem*** (1934), único livro em português publicado em vida — poesia nacionalista, **mítica** e **sebastianista**.\n\n### Neorrealismo e literatura contemporânea\n- **Neorrealismo** (anos 1940): literatura social, marxista (Alves Redol, *Gaibéus*; Fernando Namora; Soeiro Pereira Gomes).\n- Ditadura do **Estado Novo** (Salazar) e censura; **Revolução dos Cravos** (25 de abril de **1974**).\n- **José Saramago** (**Nobel de Literatura em 1998**, o único em língua portuguesa): *Memorial do Convento*, *O Ano da Morte de Ricardo Reis*, *Ensaio sobre a Cegueira*, *O Evangelho segundo Jesus Cristo*; estilo com **pontuação** peculiar (diálogos sem travessão, marcados por vírgulas e maiúsculas), narrador irônico e intromissivo, crítica social e religiosa.\n- Outros: **Sophia de Mello Breyner Andresen** (poesia; Prêmio Camões), **António Lobo Antunes**, Agustina Bessa-Luís, Lídia Jorge, Gonçalo M. Tavares, Valter Hugo Mãe.",
+      "revisao": "**Lembre:** Orpheu (1915) inaugura o Modernismo. Heterônimos de Pessoa: Caeiro (natureza, mestre, antimetafísico), Reis (clássico, carpe diem, odes), Campos (futurista e depois niilista, Tabacaria); ortônimo: o poeta é um fingidor; Mensagem (1934, sebastianista). Saramago: Nobel em 1998, pontuação peculiar."
+    },
+    {
+      "id": "africanas",
+      "nome": "Literaturas africanas de língua portuguesa",
+      "resumo": "### Contexto\nPaíses africanos de língua oficial portuguesa (**PALOP**): **Angola**, **Moçambique**, **Cabo Verde**, **Guiné-Bissau** e **São Tomé e Príncipe**. Literaturas marcadas pela **colonização**, pelas **lutas de libertação** (independências em **1975**, exceto Guiné-Bissau, 1973/74), pela **guerra civil** (Angola, Moçambique) e pela reconstrução da identidade.\n- Temas: **negritude**, oralidade, tradição × modernidade, guerra, mestiçagem, memória, crítica ao colonialismo.\n- No Brasil, o ensino de história e cultura africana é obrigatório (**Lei 10.639/2003**).\n\n### Angola\n- **Agostinho Neto**: poeta e primeiro presidente (*Sagrada Esperança*).\n- **Pepetela** (Prêmio Camões 1997): *Mayombe* (guerrilha), *A Geração da Utopia*.\n- **José Luandino Vieira**: *Luuanda* — mistura de português e **quimbundo**.\n- **Ondjaki**: *Bom Dia, Camaradas*, *Os Da Minha Rua* (infância em Luanda).\n- **José Eduardo Agualusa**: *O Vendedor de Passados*.\n\n### Moçambique\n- **Mia Couto** (Prêmio Camões 2013): ***Terra Sonâmbula*** (guerra civil, realismo mágico, oralidade), *O Último Voo do Flamingo*; **neologismos** e recriação da língua (influência de Guimarães Rosa).\n- **José Craveirinha** (Prêmio Camões 1991): poesia de negritude.\n- **Paulina Chiziane**: primeira romancista moçambicana (*Niketche*); Prêmio Camões 2021.\n- Noémia de Sousa (poesia).\n\n### Cabo Verde\n- Revista ***Claridade*** (1936): virada para a realidade cabo-verdiana (seca, emigração, insularidade, **evasionismo** — \"querer partir e ter de ficar\").\n- **Baltasar Lopes** (*Chiquinho*), **Germano Almeida**, Arménio Vieira (Prêmio Camões 2009).\n\n### Outros\nSão Tomé: **Alda Espírito Santo**, **Conceição Lima**; Guiné-Bissau: **Abdulai Sila**.\n\n### Prêmio Camões\nPrincipal prêmio literário da língua portuguesa, criado em **1988** por Portugal e Brasil.",
+      "revisao": "**Lembre:** PALOP: Angola, Moçambique, Cabo Verde, Guiné-Bissau e São Tomé e Príncipe. Temas: colonização, libertação, guerra, oralidade e negritude. Angola: Pepetela, Luandino Vieira, Ondjaki. Moçambique: Mia Couto (Terra Sonâmbula, neologismos), Craveirinha, Paulina Chiziane. Cabo Verde: revista Claridade."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "literatura-portuguesa-1",
+      "topico": "trovadorismo",
+      "nivel": "conceitual",
+      "pergunta": "Nas cantigas de amigo, o eu lírico é:",
+      "opcoes": [
+        "Feminino, lamentando a ausência do amado",
+        "Masculino, sofrendo pela dama inacessível",
+        "Um narrador satírico",
+        "Um cavaleiro em busca do Graal"
+      ],
+      "correta": 0,
+      "explicacao": "Embora escritas por homens, as cantigas de amigo dão voz a uma mulher do povo."
+    },
+    {
+      "id": "literatura-portuguesa-2",
+      "topico": "trovadorismo",
+      "nivel": "conceitual",
+      "pergunta": "A diferença entre cantiga de escárnio e de maldizer é que:",
+      "opcoes": [
+        "A de escárnio é amorosa e a de maldizer é religiosa",
+        "A de escárnio satiriza de forma indireta e irônica; a de maldizer ataca diretamente, nomeando o alvo",
+        "As duas têm eu lírico feminino",
+        "A de maldizer é sempre elogiosa"
+      ],
+      "correta": 1,
+      "explicacao": "Ambas são satíricas, mas variam no grau de explicitação."
+    },
+    {
+      "id": "literatura-portuguesa-3",
+      "topico": "trovadorismo",
+      "nivel": "conceitual",
+      "pergunta": "Gil Vicente é considerado:",
+      "opcoes": [
+        "O maior poeta épico português",
+        "O criador do soneto em Portugal",
+        "O fundador do teatro português",
+        "O principal romancista realista"
+      ],
+      "correta": 2,
+      "explicacao": "Seus autos e farsas criticam tipos sociais com humor e intenção moralizante."
+    },
+    {
+      "id": "literatura-portuguesa-4",
+      "topico": "trovadorismo",
+      "nivel": "aplicacao",
+      "pergunta": "Uma peça mostra personagens chegando a um cais após a morte, onde o Anjo e o Diabo decidem em que barca embarcarão, de acordo com seus pecados. Qual é a obra?",
+      "opcoes": [
+        "Os Lusíadas, de Camões",
+        "Frei Luís de Sousa, de Almeida Garrett",
+        "O Primo Basílio, de Eça de Queirós",
+        "Auto da Barca do Inferno, de Gil Vicente"
+      ],
+      "correta": 3,
+      "explicacao": "Cada personagem representa um grupo social criticado pelo autor."
+    },
+    {
+      "id": "literatura-portuguesa-5",
+      "topico": "trovadorismo",
+      "nivel": "analise",
+      "pergunta": "Por que a 'vassalagem amorosa' das cantigas de amor reflete a sociedade medieval?",
+      "opcoes": [
+        "Porque o trovador se coloca diante da dama como um vassalo diante do senhor feudal, reproduzindo a hierarquia do feudalismo",
+        "Porque mostra a igualdade entre homens e mulheres",
+        "Porque critica abertamente a Igreja",
+        "Porque retrata a vida urbana burguesa"
+      ],
+      "correta": 0,
+      "explicacao": "A dama é chamada de senhor e servida com lealdade, como no vínculo feudal."
+    },
+    {
+      "id": "literatura-portuguesa-6",
+      "topico": "classicismo",
+      "nivel": "conceitual",
+      "pergunta": "Os Lusíadas narram principalmente:",
+      "opcoes": [
+        "A descoberta do Brasil por Cabral",
+        "A viagem de Vasco da Gama às Índias e a história gloriosa de Portugal",
+        "A vida de Inês de Castro apenas",
+        "A Guerra de Canudos"
+      ],
+      "correta": 1,
+      "explicacao": "A viagem é o fio condutor, e a história portuguesa é narrada em episódios."
+    },
+    {
+      "id": "literatura-portuguesa-7",
+      "topico": "classicismo",
+      "nivel": "conceitual",
+      "pergunta": "A chamada 'medida nova', introduzida por Sá de Miranda, corresponde ao uso de:",
+      "opcoes": [
+        "Redondilhas de cinco e sete sílabas",
+        "Versos livres sem métrica",
+        "Versos decassílabos e da forma soneto",
+        "Prosa poética"
+      ],
+      "correta": 2,
+      "explicacao": "A medida velha corresponde às redondilhas tradicionais da poesia ibérica."
+    },
+    {
+      "id": "literatura-portuguesa-8",
+      "topico": "classicismo",
+      "nivel": "conceitual",
+      "pergunta": "Em Os Lusíadas, a deusa que protege os navegantes portugueses é:",
+      "opcoes": [
+        "Baco",
+        "Juno",
+        "Minerva",
+        "Vênus"
+      ],
+      "correta": 3,
+      "explicacao": "Baco, temendo perder a glória no Oriente, tenta impedir a viagem."
+    },
+    {
+      "id": "literatura-portuguesa-9",
+      "topico": "classicismo",
+      "nivel": "aplicacao",
+      "pergunta": "No momento da partida das naus, um ancião critica a busca de glória e riqueza nas navegações, lembrando os perigos e o abandono do reino. Que episódio é esse?",
+      "opcoes": [
+        "O Velho do Restelo",
+        "O Gigante Adamastor",
+        "A Ilha dos Amores",
+        "Inês de Castro"
+      ],
+      "correta": 0,
+      "explicacao": "O episódio introduz uma voz crítica dentro da própria epopeia."
+    },
+    {
+      "id": "literatura-portuguesa-10",
+      "topico": "classicismo",
+      "nivel": "analise",
+      "pergunta": "Por que a lírica amorosa de Camões usa tantas antíteses e paradoxos?",
+      "opcoes": [
+        "Porque segue o modelo das cantigas de maldizer",
+        "Porque busca expressar a natureza contraditória do amor, que provoca ao mesmo tempo prazer e dor, presença e ausência",
+        "Porque pretende ser apenas descritiva e objetiva",
+        "Porque rejeita qualquer influência de Petrarca"
+      ],
+      "correta": 1,
+      "explicacao": "O amor é pensado racionalmente, mas se revela impossível de definir sem contradições."
+    },
+    {
+      "id": "literatura-portuguesa-11",
+      "topico": "barroco-arcadismo",
+      "nivel": "conceitual",
+      "pergunta": "O Romantismo português tem como marco a publicação do poema:",
+      "opcoes": [
+        "Os Lusíadas, de Camões (1572)",
+        "Mensagem, de Fernando Pessoa (1934)",
+        "Camões, de Almeida Garrett (1825)",
+        "Prosopopeia, de Bento Teixeira (1601)"
+      ],
+      "correta": 2,
+      "explicacao": "Garrett exalta o poeta nacional com um olhar já romântico e subjetivo."
+    },
+    {
+      "id": "literatura-portuguesa-12",
+      "topico": "barroco-arcadismo",
+      "nivel": "conceitual",
+      "pergunta": "Amor de Perdição, de Camilo Castelo Branco, é um romance:",
+      "opcoes": [
+        "Naturalista sobre a vida operária",
+        "Épico sobre as navegações",
+        "Modernista com heterônimos",
+        "Passional, sobre o amor proibido entre jovens de famílias inimigas"
+      ],
+      "correta": 3,
+      "explicacao": "O amor impossível termina em tragédia, típico do ultrarromantismo."
+    },
+    {
+      "id": "literatura-portuguesa-13",
+      "topico": "barroco-arcadismo",
+      "nivel": "conceitual",
+      "pergunta": "O sebastianismo é:",
+      "opcoes": [
+        "A crença messiânica no retorno do rei D. Sebastião, desaparecido em Alcácer-Quibir",
+        "Um estilo de soneto barroco",
+        "Uma escola teatral criada por Gil Vicente",
+        "O movimento realista de Coimbra"
+      ],
+      "correta": 0,
+      "explicacao": "O mito atravessa a cultura portuguesa e reaparece em Mensagem, de Pessoa."
+    },
+    {
+      "id": "literatura-portuguesa-14",
+      "topico": "barroco-arcadismo",
+      "nivel": "aplicacao",
+      "pergunta": "Um poeta do século XVIII escreve sonetos satíricos e líricos, com sofrimento intenso e temas de morte que já anunciam o Romantismo. De quem se trata?",
+      "opcoes": [
+        "Gil Vicente",
+        "Bocage",
+        "Eça de Queirós",
+        "Alberto Caeiro"
+      ],
+      "correta": 1,
+      "explicacao": "Bocage é visto como poeta de transição entre o Arcadismo e o Romantismo."
+    },
+    {
+      "id": "literatura-portuguesa-15",
+      "topico": "barroco-arcadismo",
+      "nivel": "analise",
+      "pergunta": "Por que Alexandre Herculano cultivou o romance histórico no Romantismo português?",
+      "opcoes": [
+        "Porque rejeitava qualquer interesse pela história",
+        "Porque seguia o determinismo naturalista",
+        "Porque o nacionalismo romântico buscava no passado medieval as raízes e a grandeza da nação",
+        "Porque queria imitar os sermões barrocos"
+      ],
+      "correta": 2,
+      "explicacao": "O medievalismo romântico equivale, em Portugal, ao indianismo no Brasil."
+    },
+    {
+      "id": "literatura-portuguesa-16",
+      "topico": "realismo-pt",
+      "nivel": "conceitual",
+      "pergunta": "A Questão Coimbrã (1865) foi:",
+      "opcoes": [
+        "Uma revolta militar em Coimbra",
+        "O lançamento de Os Lusíadas",
+        "A fundação da Arcádia Lusitana",
+        "Uma polêmica literária entre jovens realistas e o ultrarromantismo, que abriu caminho para o Realismo"
+      ],
+      "correta": 3,
+      "explicacao": "Antero de Quental liderou a crítica ao sentimentalismo de Castilho."
+    },
+    {
+      "id": "literatura-portuguesa-17",
+      "topico": "realismo-pt",
+      "nivel": "conceitual",
+      "pergunta": "Em O Primo Basílio, de Eça de Queirós, a criada que chantageia a patroa Luísa é:",
+      "opcoes": [
+        "Juliana",
+        "Capitu",
+        "Maria Eduarda",
+        "Teresa"
+      ],
+      "correta": 0,
+      "explicacao": "A obra critica a burguesia ociosa e a educação sentimental da mulher."
+    },
+    {
+      "id": "literatura-portuguesa-18",
+      "topico": "realismo-pt",
+      "nivel": "conceitual",
+      "pergunta": "Cesário Verde destaca-se na poesia portuguesa por:",
+      "opcoes": [
+        "Escrever epopeias sobre as navegações",
+        "Retratar o cotidiano urbano de Lisboa com olhar descritivo e visual",
+        "Criar heterônimos",
+        "Compor cantigas de amigo"
+      ],
+      "correta": 1,
+      "explicacao": "O Sentimento dum Ocidental mostra a cidade e seus trabalhadores."
+    },
+    {
+      "id": "literatura-portuguesa-19",
+      "topico": "realismo-pt",
+      "nivel": "aplicacao",
+      "pergunta": "Um romance acompanha a decadência de uma família aristocrática lisboeta, culminando na descoberta de que os amantes Carlos e Maria Eduarda são irmãos. Qual é a obra?",
+      "opcoes": [
+        "Amor de Perdição, de Camilo Castelo Branco",
+        "Frei Luís de Sousa, de Garrett",
+        "Os Maias, de Eça de Queirós",
+        "Ensaio sobre a Cegueira, de Saramago"
+      ],
+      "correta": 2,
+      "explicacao": "A tragédia familiar simboliza a decadência da sociedade portuguesa."
+    },
+    {
+      "id": "literatura-portuguesa-20",
+      "topico": "realismo-pt",
+      "nivel": "analise",
+      "pergunta": "Por que O Crime do Padre Amaro provocou escândalo em sua época?",
+      "opcoes": [
+        "Porque defendia o retorno ao feudalismo",
+        "Porque era um poema épico sobre heróis nacionais",
+        "Porque não tinha nenhuma crítica social",
+        "Porque denunciava a corrupção moral e a hipocrisia do clero numa sociedade católica tradicional"
+      ],
+      "correta": 3,
+      "explicacao": "A crítica às instituições, incluindo a Igreja, é marca do Realismo de Eça."
+    },
+    {
+      "id": "literatura-portuguesa-21",
+      "topico": "modernismo-pt",
+      "nivel": "conceitual",
+      "pergunta": "O heterônimo de Fernando Pessoa ligado à natureza, às sensações e considerado o 'mestre' dos demais é:",
+      "opcoes": [
+        "Alberto Caeiro",
+        "Ricardo Reis",
+        "Álvaro de Campos",
+        "Bernardo Soares"
+      ],
+      "correta": 0,
+      "explicacao": "Caeiro rejeita a metafísica e valoriza apenas o que os sentidos percebem."
+    },
+    {
+      "id": "literatura-portuguesa-22",
+      "topico": "modernismo-pt",
+      "nivel": "conceitual",
+      "pergunta": "Ricardo Reis caracteriza-se por:",
+      "opcoes": [
+        "Poemas futuristas exaltando máquinas",
+        "Odes de estilo clássico, com epicurismo, estoicismo e o ideal do carpe diem",
+        "Cantigas de amigo medievais",
+        "Romances realistas sobre a burguesia"
+      ],
+      "correta": 1,
+      "explicacao": "Reis imita Horácio e prega a aceitação serena do destino."
+    },
+    {
+      "id": "literatura-portuguesa-23",
+      "topico": "modernismo-pt",
+      "nivel": "conceitual",
+      "pergunta": "O único escritor de língua portuguesa a receber o Prêmio Nobel de Literatura foi:",
+      "opcoes": [
+        "Fernando Pessoa, em 1934",
+        "Eça de Queirós, em 1888",
+        "José Saramago, em 1998",
+        "Jorge Amado, em 1975"
+      ],
+      "correta": 2,
+      "explicacao": "Saramago é conhecido pela pontuação peculiar e pela crítica social."
+    },
+    {
+      "id": "literatura-portuguesa-24",
+      "topico": "modernismo-pt",
+      "nivel": "aplicacao",
+      "pergunta": "Um poema de Álvaro de Campos exalta máquinas, fábricas, velocidade e o excesso de sensações da modernidade. A que fase de sua obra ele pertence?",
+      "opcoes": [
+        "Fase intimista e niilista",
+        "Fase árcade",
+        "Fase sebastianista",
+        "Fase futurista ou sensacionista"
+      ],
+      "correta": 3,
+      "explicacao": "A Ode Triunfal é o exemplo mais conhecido dessa fase."
+    },
+    {
+      "id": "literatura-portuguesa-25",
+      "topico": "modernismo-pt",
+      "nivel": "analise",
+      "pergunta": "Qual a diferença entre heterônimo e pseudônimo na obra de Fernando Pessoa?",
+      "opcoes": [
+        "O heterônimo é uma personalidade poética com biografia, estilo e visão de mundo próprios; o pseudônimo é apenas outro nome para o mesmo autor",
+        "Não há diferença, são sinônimos",
+        "O pseudônimo tem biografia própria e o heterônimo não",
+        "Heterônimos só escreviam prosa"
+      ],
+      "correta": 0,
+      "explicacao": "Pessoa criou 'outros eus' completos, que dialogam e até discordam entre si."
+    },
+    {
+      "id": "literatura-portuguesa-26",
+      "topico": "africanas",
+      "nivel": "conceitual",
+      "pergunta": "Terra Sonâmbula, romance sobre a guerra civil marcado pela oralidade e por neologismos, é de:",
+      "opcoes": [
+        "Pepetela",
+        "Mia Couto",
+        "José Saramago",
+        "Eça de Queirós"
+      ],
+      "correta": 1,
+      "explicacao": "O autor moçambicano dialoga com a recriação da língua feita por Guimarães Rosa."
+    },
+    {
+      "id": "literatura-portuguesa-27",
+      "topico": "africanas",
+      "nivel": "conceitual",
+      "pergunta": "A revista Claridade (1936) é marco da literatura de:",
+      "opcoes": [
+        "Angola",
+        "Moçambique",
+        "Cabo Verde",
+        "Portugal"
+      ],
+      "correta": 2,
+      "explicacao": "Ela voltou a literatura para a realidade cabo-verdiana: seca, emigração e insularidade."
+    },
+    {
+      "id": "literatura-portuguesa-28",
+      "topico": "africanas",
+      "nivel": "conceitual",
+      "pergunta": "Um tema recorrente nas literaturas africanas de língua portuguesa é:",
+      "opcoes": [
+        "A vassalagem amorosa medieval",
+        "O culto parnasiano à forma",
+        "As navegações de Vasco da Gama como glória",
+        "A colonização e as lutas de libertação nacional"
+      ],
+      "correta": 3,
+      "explicacao": "As independências de 1975 e as guerras civis marcam fortemente essas obras."
+    },
+    {
+      "id": "literatura-portuguesa-29",
+      "topico": "africanas",
+      "nivel": "aplicacao",
+      "pergunta": "Um professor quer trabalhar um romance angolano sobre a guerrilha do MPLA durante a luta de libertação. Qual obra é adequada?",
+      "opcoes": [
+        "Mayombe, de Pepetela",
+        "Os Maias, de Eça de Queirós",
+        "Mensagem, de Fernando Pessoa",
+        "Chiquinho, de Baltasar Lopes"
+      ],
+      "correta": 0,
+      "explicacao": "Mayombe discute ideais e contradições dos guerrilheiros na floresta."
+    },
+    {
+      "id": "literatura-portuguesa-30",
+      "topico": "africanas",
+      "nivel": "analise",
+      "pergunta": "Por que autores como Luandino Vieira e Mia Couto misturam o português com línguas africanas e criam palavras novas?",
+      "opcoes": [
+        "Para imitar fielmente o português de Portugal",
+        "Para afirmar identidades culturais próprias, valorizar a oralidade e transformar a língua do colonizador em expressão local",
+        "Porque desconheciam a norma culta",
+        "Para seguir as regras do Parnasianismo"
+      ],
+      "correta": 1,
+      "explicacao": "A apropriação criativa da língua é um gesto político e estético pós-colonial."
+    }
+  ]
+}

@@ -3757,6 +3757,53 @@
       ]
     },
     {
+      "id": "lingua-inglesa",
+      "nome": "Língua Inglesa (Inglês Instrumental)",
+      "apelidos": [
+        "Língua Inglesa",
+        "Língua Inglesa I",
+        "Língua Inglesa II",
+        "Língua Inglesa III",
+        "Inglês Instrumental",
+        "Inglês Instrumental I",
+        "Inglês Instrumental II",
+        "Inglês Técnico",
+        "Inglês",
+        "Inglês I",
+        "Inglês II",
+        "Leitura em Língua Inglesa",
+        "Inglês para Fins Acadêmicos",
+        "Língua Estrangeira Instrumental - Inglês"
+      ],
+      "area": "Letras",
+      "topicos": [
+        {
+          "id": "leitura",
+          "nome": "Estratégias de leitura"
+        },
+        {
+          "id": "tempos",
+          "nome": "Tempos verbais"
+        },
+        {
+          "id": "gramatica",
+          "nome": "Classes de palavras e estruturas"
+        },
+        {
+          "id": "vocabulario",
+          "nome": "Vocabulário: formação de palavras, falsos cognatos e phrasal verbs"
+        },
+        {
+          "id": "conectivos",
+          "nome": "Marcadores discursivos (conectivos)"
+        },
+        {
+          "id": "textos",
+          "nome": "Gêneros textuais e interpretação"
+        }
+      ]
+    },
+    {
       "id": "linguistica",
       "nome": "Linguística",
       "apelidos": [
@@ -3796,6 +3843,90 @@
         {
           "id": "aquisicao",
           "nome": "Aquisição da linguagem e linguística textual"
+        }
+      ]
+    },
+    {
+      "id": "literatura-brasileira",
+      "nome": "Literatura Brasileira",
+      "apelidos": [
+        "Literatura Brasileira I",
+        "Literatura Brasileira II",
+        "Literatura Brasileira III",
+        "Literatura Brasileira IV",
+        "Literatura Brasileira Colonial",
+        "Literatura Brasileira Contemporânea",
+        "Literatura Brasileira: Romantismo",
+        "Literatura Brasileira Moderna",
+        "Estudos de Literatura Brasileira",
+        "História da Literatura Brasileira"
+      ],
+      "area": "Letras",
+      "topicos": [
+        {
+          "id": "colonial",
+          "nome": "Quinhentismo, Barroco e Arcadismo"
+        },
+        {
+          "id": "romantismo",
+          "nome": "Romantismo"
+        },
+        {
+          "id": "realismo",
+          "nome": "Realismo, Naturalismo, Parnasianismo e Simbolismo"
+        },
+        {
+          "id": "premodernismo",
+          "nome": "Pré-Modernismo e Semana de Arte Moderna"
+        },
+        {
+          "id": "modernismo2",
+          "nome": "Segunda fase do Modernismo (1930–1945)"
+        },
+        {
+          "id": "contemporanea",
+          "nome": "Geração de 45, Pós-Modernismo e literatura contemporânea"
+        }
+      ]
+    },
+    {
+      "id": "literatura-portuguesa",
+      "nome": "Literatura Portuguesa",
+      "apelidos": [
+        "Literatura Portuguesa I",
+        "Literatura Portuguesa II",
+        "Literatura Portuguesa III",
+        "Literaturas de Língua Portuguesa",
+        "Literaturas Africanas de Língua Portuguesa",
+        "Literaturas Africanas",
+        "Literatura Portuguesa e Africana",
+        "Estudos de Literatura Portuguesa"
+      ],
+      "area": "Letras",
+      "topicos": [
+        {
+          "id": "trovadorismo",
+          "nome": "Trovadorismo e Humanismo"
+        },
+        {
+          "id": "classicismo",
+          "nome": "Classicismo e Camões"
+        },
+        {
+          "id": "barroco-arcadismo",
+          "nome": "Barroco, Arcadismo e Romantismo em Portugal"
+        },
+        {
+          "id": "realismo-pt",
+          "nome": "Realismo e Simbolismo em Portugal"
+        },
+        {
+          "id": "modernismo-pt",
+          "nome": "Modernismo português e Fernando Pessoa"
+        },
+        {
+          "id": "africanas",
+          "nome": "Literaturas africanas de língua portuguesa"
         }
       ]
     },
