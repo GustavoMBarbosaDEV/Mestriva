@@ -1,0 +1,465 @@
+{
+  "id": "fisiologia-vegetal",
+  "nome": "Fisiologia Vegetal",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "agua",
+      "nome": "Relações hídricas e transporte",
+      "resumo": "### Potencial hídrico (Ψw)\n- A água se move do **maior** para o **menor** potencial hídrico (mais negativo).\n- **Ψw = Ψs + Ψp (+ Ψg + Ψm)**: **Ψs** (potencial osmótico, sempre ≤ 0, cai com mais solutos), **Ψp** (potencial de pressão, **turgor**), Ψg (gravitacional) e Ψm (mátrico, importante no solo e sementes).\n- Água pura a pressão atmosférica: **Ψw = 0**.\n- Célula **túrgida** (Ψp alto) x **plasmólise** (perda de água em solução hipertônica).\n\n### Absorção pela raiz\n- Pelos radiculares aumentam a superfície. Vias: **apoplasto** (paredes e espaços), **simplasto** (citoplasmas ligados por **plasmodesmos**) e transmembrana.\n- Na **endoderme**, as **estrias de Caspary** (suberina) bloqueiam o apoplasto e obrigam a água e os íons a passar por membranas → **seletividade**.\n- **Pressão de raiz**: provoca **gutação** (gotas nas bordas das folhas, por hidatódios) à noite.\n\n### Transporte no xilema — teoria da coesão-tensão\n- A **transpiração** nas folhas cria **tensão** (pressão negativa) que puxa a coluna de água.\n- **Coesão** (pontes de hidrogênio entre moléculas de água) e **adesão** às paredes dos vasos mantêm a coluna contínua.\n- **Cavitação/embolia**: bolhas de ar rompem a coluna sob seca intensa ou congelamento.\n\n### Transpiração e estômatos\n- Mais de **90%** da água absorvida é perdida por transpiração, principalmente pelos **estômatos**.\n- Abertura: entrada de **K⁺** nas **células-guarda** → queda de Ψs → entrada de água → turgor → abertura. Estimulada por **luz azul**, baixa concentração interna de CO₂.\n- Fechamento: hormônio **ácido abscísico (ABA)** em déficit hídrico.\n- Fatores que aumentam a transpiração: alta temperatura, **baixa umidade relativa**, vento, luz.\n\n### Transporte no floema\n- **Hipótese do fluxo de pressão (Münch)**: açúcares (principalmente **sacarose**) são carregados na **fonte** (folhas maduras), a água entra por osmose, gerando pressão que empurra a seiva até o **dreno** (raízes, frutos, sementes, folhas jovens).\n- Células: **elementos de tubo crivado** e **células companheiras**.",
+      "revisao": "**Lembre:** a água vai do maior para o menor potencial hídrico; Ψw = Ψs + Ψp. Estrias de Caspary forçam a passagem pelas membranas. Xilema: coesão-tensão puxada pela transpiração. Estômatos abrem com entrada de K+ e luz azul; fecham com ABA. Floema: fluxo de pressão da fonte para o dreno."
+    },
+    {
+      "id": "fotossintese",
+      "nome": "Fotossíntese",
+      "resumo": "### Equação geral\n**6 CO₂ + 12 H₂O + luz → C₆H₁₂O₆ + 6 O₂ + 6 H₂O**. O **O₂** liberado vem da **água** (fotólise).\n\n### Etapa fotoquímica (reações dependentes de luz) — **tilacoides**\n- Pigmentos: **clorofila a** (principal), clorofila b e **carotenoides** (acessórios e fotoprotetores). Absorvem mais no **azul** e no **vermelho**; refletem o **verde**.\n- **Fotossistema II** (P680) → fotólise da água → cadeia de transporte de elétrons → **fotossistema I** (P700).\n- Produtos: **ATP** (fotofosforilação, ATP sintase) e **NADPH**; libera **O₂**.\n\n### Etapa bioquímica — **ciclo de Calvin** (estroma)\n- Enzima **Rubisco** fixa o CO₂ na ribulose-1,5-bisfosfato (RuBP), formando **3-fosfoglicerato** (3 carbonos).\n- Usa ATP e NADPH para formar **triose-fosfato** (gliceraldeído-3-fosfato) → sacarose e amido.\n\n### Fotorrespiração\nA Rubisco também fixa **O₂** (atividade **oxigenase**), sobretudo com calor, estômatos fechados e baixo CO₂ → perda de carbono e energia.\n\n### Plantas C3, C4 e CAM\n| Tipo | Primeiro produto | Estratégia | Exemplos |\n|---|---|---|---|\n| **C3** | composto de 3 C | ciclo de Calvin direto; mais fotorrespiração | soja, trigo, arroz, feijão, café |\n| **C4** | **oxaloacetato** (4 C) | **PEP-carboxilase** fixa CO₂ no mesofilo e o concentra na **bainha do feixe** (anatomia **Kranz**) | **milho**, **cana-de-açúcar**, sorgo, capins tropicais |\n| **CAM** | ácidos orgânicos à noite | estômatos abertos **à noite**, fixação separada **no tempo** | **abacaxi**, cactos, agave, orquídeas |\n- C4: alta eficiência em calor e luz intensa, menos fotorrespiração e maior **eficiência no uso da água**.\n- CAM: máxima economia de água em ambientes áridos.\n\n### Fatores limitantes\n**Luz** (ponto de compensação luminosa e de saturação), **CO₂**, **temperatura**, água e nutrientes (N e Mg na clorofila).",
+      "revisao": "**Lembre:** fotoquímica nos tilacoides gera ATP, NADPH e O2 (que vem da água); ciclo de Calvin no estroma usa a Rubisco. Fotorrespiração ocorre quando a Rubisco fixa O2. C4 (milho, cana) concentra CO2 na bainha; CAM (abacaxi, cactos) abre estômatos à noite."
+    },
+    {
+      "id": "nutricao",
+      "nome": "Nutrição mineral",
+      "resumo": "### Elementos essenciais\nCritérios de essencialidade (Arnon e Stout): sem o elemento a planta **não completa o ciclo**, ele não pode ser **substituído** e participa **diretamente** do metabolismo.\n- **Macronutrientes**: **N, P, K, Ca, Mg, S** (além de C, H e O, obtidos do ar e da água).\n- **Micronutrientes**: **B, Cl, Cu, Fe, Mn, Mo, Ni, Zn**.\n- **Lei do mínimo** (Liebig): o crescimento é limitado pelo nutriente em **menor** disponibilidade relativa.\n\n### Funções e mobilidade\n| Nutriente | Função | Mobilidade no floema | Sintoma de deficiência |\n|---|---|---|---|\n| **N** | proteínas, clorofila | **móvel** | clorose em folhas **velhas** |\n| **P** | ATP, ácidos nucleicos | móvel | folhas velhas arroxeadas, pouco crescimento |\n| **K** | ativação enzimática, controle estomático | móvel | necrose nas **bordas** de folhas velhas |\n| **Mg** | centro da **clorofila** | móvel | clorose **entre nervuras** em folhas velhas |\n| **Ca** | parede celular (pectatos) | **imóvel** | danos em **tecidos novos** (ex.: **podridão apical** do tomate) |\n| **S** | aminoácidos (cisteína, metionina) | pouco móvel | clorose em folhas novas |\n| **Fe** | citocromos, síntese de clorofila | **imóvel** | clorose internerval em folhas **novas** |\n| **B** | parede celular, pólen | imóvel | morte de gemas, má formação de frutos |\n- Regra prática: deficiência de nutrientes **móveis** aparece primeiro em folhas **velhas**; de **imóveis**, em folhas **novas**.\n\n### Fixação biológica de nitrogênio\n- Bactérias do grupo **rizóbios** (*Bradyrhizobium*, *Rhizobium*) em **nódulos** de leguminosas, com a enzima **nitrogenase** (sensível ao O₂; **leg-hemoglobina** protege).\n- Na **soja**, a inoculação com *Bradyrhizobium* dispensa adubação nitrogenada — grande economia para o Brasil.\n- **Molibdênio** e **cobalto** são importantes para a fixação.\n\n### Micorrizas\nAssociação de fungos com raízes que **amplia a absorção**, especialmente de **fósforo**.",
+      "revisao": "**Lembre:** macronutrientes N, P, K, Ca, Mg, S; micronutrientes B, Cl, Cu, Fe, Mn, Mo, Ni, Zn. Lei do mínimo de Liebig. Nutriente móvel falta primeiro nas folhas velhas (N, P, K, Mg); imóvel nas novas (Ca, Fe, B). Podridão apical do tomate = cálcio. Soja + Bradyrhizobium dispensa N."
+    },
+    {
+      "id": "hormonios",
+      "nome": "Hormônios vegetais (fitormônios)",
+      "resumo": "### Principais hormônios\n| Hormônio | Principais efeitos | Aplicações |\n|---|---|---|\n| **Auxina** (AIA) | alongamento celular, **dominância apical**, **fototropismo** e gravitropismo, enraizamento, desenvolvimento de frutos | enraizamento de estacas (AIB), herbicidas (**2,4-D**) |\n| **Giberelina** (GA) | alongamento do caule, **germinação** (mobiliza reservas via α-amilase), floração, crescimento de frutos | uvas sem semente maiores, malte de cevada |\n| **Citocinina** | **divisão celular**, retarda a **senescência**, quebra da dominância apical (gemas laterais) | cultura de tecidos (com auxina) |\n| **Etileno** (gás) | **amadurecimento** de frutos climatéricos, abscisão, senescência, resposta tríplice | amadurecimento controlado (etefon); retirado com permanganato ou bloqueado com 1-MCP |\n| **Ácido abscísico** (ABA) | **dormência** de sementes e gemas, **fechamento estomático**, resposta à seca | — |\n| **Brassinosteroides** | crescimento e alongamento | — |\n| **Jasmonatos** e **ácido salicílico** | **defesa** contra herbívoros e patógenos (resistência sistêmica) | — |\n| **Estrigolactonas** | ramificação e sinalização com micorrizas | — |\n\n### Conceitos importantes\n- **Dominância apical**: a auxina produzida no ápice inibe as gemas laterais; a **poda** do ápice estimula a brotação lateral.\n- **Fototropismo**: a auxina se acumula no lado **sombreado**, que cresce mais → curvatura para a luz (experimentos de Darwin, Went).\n- **Cultura de tecidos**: relação **auxina/citocinina** alta → raízes; baixa → brotos; equilibrada → **calo**.\n- **Frutos climatéricos** (banana, tomate, maçã, manga, abacate) continuam amadurecendo após colhidos com pico de etileno e respiração; **não climatéricos** (uva, laranja, morango, abacaxi) não.\n- **Germinação** x **dormência**: equilíbrio **GA/ABA**.",
+      "revisao": "**Lembre:** auxina: alongamento, dominância apical, fototropismo e enraizamento. Giberelina: alongamento e germinação. Citocinina: divisão e retardo da senescência. Etileno: amadurecimento de frutos climatéricos. ABA: dormência e fechamento estomático. Auxina/citocinina alta forma raiz; baixa forma broto."
+    },
+    {
+      "id": "desenvolvimento",
+      "nome": "Crescimento, desenvolvimento e respostas ao ambiente",
+      "resumo": "### Germinação\n- Exige **água** (embebição), **oxigênio** e **temperatura** adequada; algumas sementes exigem **luz** (fotoblásticas positivas, como a alface).\n- **Dormência**: mecanismos como tegumento impermeável (quebrado por **escarificação**), inibidores químicos (ABA), embrião imaturo, necessidade de frio (**estratificação**).\n\n### Fotoperiodismo\nResposta à **duração do período escuro** (noite contínua).\n- **Plantas de dia curto** (PDC): florescem quando a noite é **maior** que um valor crítico (ex.: **soja**, crisântemo).\n- **Plantas de dia longo** (PDL): florescem quando a noite é **menor** que o crítico (ex.: trigo, alface).\n- **Neutras**: não dependem (ex.: tomate, milho para muitas cultivares).\n- Interromper a noite com um flash de luz **vermelha** impede a floração de PDC — prova de que o importante é a **noite contínua**.\n- No Brasil, a **época de semeadura** da soja e o **período juvenil longo** de cultivares adaptadas permitiram expandir o cultivo para regiões de baixa latitude.\n\n### Fitocromo\n- Pigmento que detecta **vermelho** (V, ~660 nm) e **vermelho-distante** (VD, ~730 nm).\n- Forma **Fv** (inativa) ↔ **Fvd** (ativa). Luz vermelha converte em Fvd; vermelho-distante ou escuro revertem.\n- Controla germinação, **estiolamento**/desestiolamento, fotoperiodismo e a **síndrome de evitação da sombra** (alongamento sob dossel).\n\n### Vernalização\nExigência de período de **frio** para florescer (ex.: trigo de inverno, algumas frutíferas de clima temperado).\n\n### Estresses\n- **Hídrico**: fechamento estomático, acúmulo de **osmólitos** (prolina), raízes mais profundas.\n- **Salino**: estresse osmótico + toxicidade iônica (Na⁺, Cl⁻).\n- **Térmico**: proteínas de choque térmico.\n- **Alagamento**: falta de O₂ → **aerênquima**, fermentação.\n\n### Senescência e abscisão\nProgramadas e influenciadas por **etileno** e **ABA**; retardadas por citocininas. Abscisão ocorre na **zona de abscisão** na base do pecíolo.",
+      "revisao": "**Lembre:** germinação exige água, O2 e temperatura. Fotoperiodismo depende da noite contínua: soja é de dia curto. Fitocromo: vermelho ativa (Fvd), vermelho-distante reverte. Vernalização = frio para florescer. Seca: fechamento estomático e prolina; alagamento: aerênquima."
+    },
+    {
+      "id": "respiracao",
+      "nome": "Respiração, metabolismo e produção vegetal",
+      "resumo": "### Respiração celular\n- **Glicólise** (citosol) → **ciclo de Krebs** (matriz mitocondrial) → **cadeia respiratória** e fosforilação oxidativa.\n- **Respiração de manutenção** e **de crescimento**; consome parte importante do carbono fixado.\n- **Via alternativa** (oxidase alternativa, resistente ao cianeto) dissipa energia como calor (ex.: inflorescências termogênicas).\n- Em **pós-colheita**, reduzir a respiração (refrigeração, atmosfera controlada com menos O₂ e mais CO₂) prolonga a vida útil.\n\n### Metabolismo secundário\n- Compostos não essenciais ao crescimento direto, mas importantes para **defesa** e interação:\n  - **Terpenos** (óleos essenciais, borracha, carotenoides);\n  - **Compostos fenólicos** (lignina, taninos, **flavonoides**, antocianinas);\n  - **Compostos nitrogenados** (alcaloides: cafeína, nicotina, morfina; glicosídeos cianogênicos da mandioca).\n- Base de muitos **fármacos**, corantes e inseticidas naturais.\n\n### Análise de crescimento e produtividade\n- **Índice de área foliar (IAF)**: área de folhas por área de solo; há um **IAF ótimo** para interceptar luz.\n- **Partição de assimilados** e **índice de colheita** (fração da biomassa que vai para o produto colhido) — elevado pelo melhoramento (Revolução Verde).\n- **Taxa de crescimento relativo** e **eficiência no uso da radiação**.\n\n### Fisiologia aplicada ao manejo\n- **Reguladores de crescimento**: redutores de porte em cereais (evitam acamamento), maturadores na cana (aumentam sacarose), raleio de frutos.\n- **Dessecação pré-colheita** para uniformizar a lavoura.\n- **Cultivo protegido** e enriquecimento com CO₂ em estufas.\n- **Hidroponia**: cultivo com solução nutritiva sem solo.",
+      "revisao": "**Lembre:** respiração: glicólise, Krebs e cadeia respiratória; refrigeração e atmosfera controlada reduzem a respiração na pós-colheita. Metabólitos secundários: terpenos, fenólicos e alcaloides, ligados à defesa. IAF ótimo e índice de colheita explicam produtividade. Reguladores reduzem porte e acamamento."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "fisiologia-vegetal-1",
+      "topico": "agua",
+      "nivel": "conceitual",
+      "pergunta": "Segundo a teoria da coesão-tensão, a força principal que puxa a água pelo xilema é:",
+      "opcoes": [
+        "A tensão gerada pela transpiração nas folhas",
+        "A pressão de raiz durante o dia",
+        "O bombeamento ativo das células do floema",
+        "A gravidade"
+      ],
+      "correta": 0,
+      "explicacao": "A coesão entre moléculas de água mantém a coluna contínua da raiz às folhas."
+    },
+    {
+      "id": "fisiologia-vegetal-2",
+      "topico": "agua",
+      "nivel": "conceitual",
+      "pergunta": "As estrias de Caspary, presentes na endoderme da raiz, têm a função de:",
+      "opcoes": [
+        "Produzir hormônios de crescimento",
+        "Bloquear o caminho apoplástico e obrigar água e íons a atravessar membranas",
+        "Armazenar amido",
+        "Realizar fotossíntese"
+      ],
+      "correta": 1,
+      "explicacao": "Assim a planta controla seletivamente o que entra no cilindro vascular."
+    },
+    {
+      "id": "fisiologia-vegetal-3",
+      "topico": "agua",
+      "nivel": "conceitual",
+      "pergunta": "O hormônio que promove o fechamento dos estômatos em situação de déficit hídrico é o:",
+      "opcoes": [
+        "Auxina",
+        "Giberelina",
+        "Ácido abscísico (ABA)",
+        "Citocinina"
+      ],
+      "correta": 2,
+      "explicacao": "O ABA reduz o turgor das células-guarda, limitando a perda de água."
+    },
+    {
+      "id": "fisiologia-vegetal-4",
+      "topico": "agua",
+      "nivel": "aplicacao",
+      "pergunta": "Num dia quente, seco e com vento, o que acontece com a transpiração de uma lavoura bem irrigada?",
+      "opcoes": [
+        "Para completamente",
+        "Diminui, porque o vento fecha as folhas",
+        "Não se altera",
+        "Aumenta, pois a diferença de umidade entre folha e ar e o vento intensificam a perda de vapor"
+      ],
+      "correta": 3,
+      "explicacao": "Baixa umidade, temperatura alta e vento aumentam a demanda evaporativa da atmosfera."
+    },
+    {
+      "id": "fisiologia-vegetal-5",
+      "topico": "agua",
+      "nivel": "analise",
+      "pergunta": "Por que um fruto em crescimento recebe açúcares mesmo estando longe das folhas?",
+      "opcoes": [
+        "Porque o fruto é um dreno: o carregamento de sacarose na fonte gera pressão que desloca a seiva do floema até ele",
+        "Porque o fruto faz toda a sua própria fotossíntese",
+        "Porque o xilema leva açúcares das raízes",
+        "Porque os açúcares se movem por difusão simples a longas distâncias"
+      ],
+      "correta": 0,
+      "explicacao": "O fluxo de pressão de Münch explica o transporte entre fontes e drenos."
+    },
+    {
+      "id": "fisiologia-vegetal-6",
+      "topico": "fotossintese",
+      "nivel": "conceitual",
+      "pergunta": "O oxigênio liberado na fotossíntese tem origem na:",
+      "opcoes": [
+        "Molécula de CO2",
+        "Molécula de água, quebrada na fotólise",
+        "Glicose produzida",
+        "Clorofila"
+      ],
+      "correta": 1,
+      "explicacao": "Experimentos com isótopos mostraram que o O2 vem da água, no fotossistema II."
+    },
+    {
+      "id": "fisiologia-vegetal-7",
+      "topico": "fotossintese",
+      "nivel": "conceitual",
+      "pergunta": "A enzima que fixa o CO2 no ciclo de Calvin é a:",
+      "opcoes": [
+        "PEP-carboxilase exclusivamente",
+        "Amilase",
+        "Rubisco",
+        "Nitrogenase"
+      ],
+      "correta": 2,
+      "explicacao": "Nas plantas C4 a PEP-carboxilase faz a fixação inicial, mas a Rubisco atua no ciclo de Calvin."
+    },
+    {
+      "id": "fisiologia-vegetal-8",
+      "topico": "fotossintese",
+      "nivel": "conceitual",
+      "pergunta": "Milho e cana-de-açúcar são exemplos de plantas com metabolismo:",
+      "opcoes": [
+        "C3",
+        "CAM",
+        "Heterotrófico",
+        "C4"
+      ],
+      "correta": 3,
+      "explicacao": "A anatomia Kranz concentra CO2 e reduz a fotorrespiração em ambientes quentes."
+    },
+    {
+      "id": "fisiologia-vegetal-9",
+      "topico": "fotossintese",
+      "nivel": "aplicacao",
+      "pergunta": "Um produtor observa que o abacaxi mantém os estômatos fechados durante o dia quente e seco. Que estratégia explica isso?",
+      "opcoes": [
+        "Metabolismo CAM: o CO2 é captado à noite e usado de dia, economizando água",
+        "Metabolismo C3 com fotorrespiração intensa",
+        "Falta total de fotossíntese",
+        "Transporte de água pelo floema"
+      ],
+      "correta": 0,
+      "explicacao": "Separar a captação e a fixação no tempo reduz drasticamente a transpiração."
+    },
+    {
+      "id": "fisiologia-vegetal-10",
+      "topico": "fotossintese",
+      "nivel": "analise",
+      "pergunta": "Por que plantas C3 perdem mais eficiência fotossintética em dias muito quentes?",
+      "opcoes": [
+        "Porque a clorofila deixa de absorver luz",
+        "Porque, com estômatos fechados e menos CO2 interno, a Rubisco fixa mais O2, aumentando a fotorrespiração",
+        "Porque o ciclo de Calvin só ocorre à noite",
+        "Porque as plantas C3 não possuem Rubisco"
+      ],
+      "correta": 1,
+      "explicacao": "A afinidade da Rubisco pelo O2 cresce com a temperatura, desperdiçando carbono e energia."
+    },
+    {
+      "id": "fisiologia-vegetal-11",
+      "topico": "nutricao",
+      "nivel": "conceitual",
+      "pergunta": "A podridão apical em frutos de tomate está associada principalmente à deficiência de:",
+      "opcoes": [
+        "Nitrogênio",
+        "Potássio",
+        "Cálcio",
+        "Molibdênio"
+      ],
+      "correta": 2,
+      "explicacao": "O cálcio é pouco móvel no floema e chega mal aos frutos em crescimento, sobretudo com irrigação irregular."
+    },
+    {
+      "id": "fisiologia-vegetal-12",
+      "topico": "nutricao",
+      "nivel": "conceitual",
+      "pergunta": "O nutriente que ocupa o centro da molécula de clorofila é o:",
+      "opcoes": [
+        "Ferro",
+        "Cálcio",
+        "Zinco",
+        "Magnésio"
+      ],
+      "correta": 3,
+      "explicacao": "Sua deficiência causa clorose entre as nervuras das folhas mais velhas, por ser móvel."
+    },
+    {
+      "id": "fisiologia-vegetal-13",
+      "topico": "nutricao",
+      "nivel": "conceitual",
+      "pergunta": "Segundo a lei do mínimo de Liebig, a produtividade de uma cultura é limitada:",
+      "opcoes": [
+        "Pelo nutriente em menor disponibilidade em relação à necessidade da planta",
+        "Pelo nutriente presente em maior quantidade",
+        "Apenas pela quantidade de água",
+        "Pelo número total de nutrientes aplicados"
+      ],
+      "correta": 0,
+      "explicacao": "Adubar com excesso um nutriente não compensa a falta de outro."
+    },
+    {
+      "id": "fisiologia-vegetal-14",
+      "topico": "nutricao",
+      "nivel": "aplicacao",
+      "pergunta": "Em uma lavoura de milho, as folhas mais velhas ficam amareladas a partir da ponta, enquanto as novas continuam verdes. Qual deficiência é mais provável?",
+      "opcoes": [
+        "Ferro, que é imóvel",
+        "Nitrogênio, que é móvel e redistribuído para as folhas novas",
+        "Cálcio, que afeta tecidos novos",
+        "Boro, que afeta gemas"
+      ],
+      "correta": 1,
+      "explicacao": "Nutrientes móveis são remobilizados das folhas velhas, onde surge o sintoma primeiro."
+    },
+    {
+      "id": "fisiologia-vegetal-15",
+      "topico": "nutricao",
+      "nivel": "analise",
+      "pergunta": "Por que a inoculação da soja com Bradyrhizobium tem grande importância econômica no Brasil?",
+      "opcoes": [
+        "Porque elimina pragas da lavoura",
+        "Porque substitui a adubação com fósforo",
+        "Porque a fixação biológica supre o nitrogênio da cultura e dispensa a adubação nitrogenada, que é cara e poluente",
+        "Porque aumenta a transpiração da planta"
+      ],
+      "correta": 2,
+      "explicacao": "A economia anual com fertilizantes nitrogenados é estimada em bilhões de dólares."
+    },
+    {
+      "id": "fisiologia-vegetal-16",
+      "topico": "hormonios",
+      "nivel": "conceitual",
+      "pergunta": "O hormônio gasoso responsável pelo amadurecimento de frutos climatéricos, como a banana, é o:",
+      "opcoes": [
+        "Ácido abscísico",
+        "Giberelina",
+        "Auxina",
+        "Etileno"
+      ],
+      "correta": 3,
+      "explicacao": "Por isso uma fruta madura acelera o amadurecimento das outras guardadas junto."
+    },
+    {
+      "id": "fisiologia-vegetal-17",
+      "topico": "hormonios",
+      "nivel": "conceitual",
+      "pergunta": "A dominância apical é causada principalmente pela:",
+      "opcoes": [
+        "Auxina produzida no ápice caulinar, que inibe as gemas laterais",
+        "Citocinina produzida nas folhas velhas",
+        "Etileno liberado pelas raízes",
+        "Giberelina das sementes"
+      ],
+      "correta": 0,
+      "explicacao": "A retirada do ápice (poda) reduz a auxina e libera o crescimento das gemas laterais."
+    },
+    {
+      "id": "fisiologia-vegetal-18",
+      "topico": "hormonios",
+      "nivel": "conceitual",
+      "pergunta": "Em cultura de tecidos, uma alta relação auxina/citocinina tende a induzir a formação de:",
+      "opcoes": [
+        "Brotos",
+        "Raízes",
+        "Flores",
+        "Frutos"
+      ],
+      "correta": 1,
+      "explicacao": "Relação baixa favorece brotos, e relação equilibrada favorece a formação de calo."
+    },
+    {
+      "id": "fisiologia-vegetal-19",
+      "topico": "hormonios",
+      "nivel": "aplicacao",
+      "pergunta": "Um viveirista quer aumentar o enraizamento de estacas de uma planta ornamental. Qual hormônio deve aplicar?",
+      "opcoes": [
+        "Ácido abscísico",
+        "Etileno",
+        "Uma auxina, como o ácido indolbutírico (AIB)",
+        "Nenhum, pois hormônios inibem raízes"
+      ],
+      "correta": 2,
+      "explicacao": "Auxinas sintéticas estimulam a formação de raízes adventícias na base das estacas."
+    },
+    {
+      "id": "fisiologia-vegetal-20",
+      "topico": "hormonios",
+      "nivel": "analise",
+      "pergunta": "Por que o herbicida 2,4-D controla plantas daninhas de folha larga em lavouras de gramíneas como o milho?",
+      "opcoes": [
+        "Porque bloqueia a fotossíntese de todas as plantas igualmente",
+        "Porque é um tipo de giberelina",
+        "Porque afeta apenas as raízes do milho",
+        "Porque é uma auxina sintética que, em altas doses, desorganiza o crescimento das dicotiledôneas, mais sensíveis que as gramíneas"
+      ],
+      "correta": 3,
+      "explicacao": "A seletividade decorre da diferença de sensibilidade e metabolismo entre mono e dicotiledôneas."
+    },
+    {
+      "id": "fisiologia-vegetal-21",
+      "topico": "desenvolvimento",
+      "nivel": "conceitual",
+      "pergunta": "No fotoperiodismo, o fator que de fato controla a floração é:",
+      "opcoes": [
+        "A duração do período escuro contínuo",
+        "A intensidade da luz ao meio-dia",
+        "A cor do solo",
+        "A quantidade de chuva no ano"
+      ],
+      "correta": 0,
+      "explicacao": "Um flash de luz no meio da noite anula o efeito de noites longas em plantas de dia curto."
+    },
+    {
+      "id": "fisiologia-vegetal-22",
+      "topico": "desenvolvimento",
+      "nivel": "conceitual",
+      "pergunta": "O fitocromo é um pigmento que percebe principalmente:",
+      "opcoes": [
+        "Luz ultravioleta e raios X",
+        "Luz vermelha e vermelho-distante",
+        "Somente luz verde",
+        "Calor do solo"
+      ],
+      "correta": 1,
+      "explicacao": "A conversão entre Fv e Fvd regula germinação, floração e respostas à sombra."
+    },
+    {
+      "id": "fisiologia-vegetal-23",
+      "topico": "desenvolvimento",
+      "nivel": "conceitual",
+      "pergunta": "A exigência de um período de frio para que algumas plantas floresçam é chamada de:",
+      "opcoes": [
+        "Estiolamento",
+        "Gutação",
+        "Vernalização",
+        "Escarificação"
+      ],
+      "correta": 2,
+      "explicacao": "Trigo de inverno e várias frutíferas temperadas dependem do frio para florescer."
+    },
+    {
+      "id": "fisiologia-vegetal-24",
+      "topico": "desenvolvimento",
+      "nivel": "aplicacao",
+      "pergunta": "Um produtor semeia soja muito tarde, quando as noites já estão ficando longas, e as plantas florescem cedo e ficam baixas. Como explicar?",
+      "opcoes": [
+        "A soja é indiferente ao fotoperíodo",
+        "Noites longas atrasam a floração da soja",
+        "O problema é falta de vernalização",
+        "A soja é planta de dia curto; noites longas induzem floração precoce, reduzindo o crescimento vegetativo"
+      ],
+      "correta": 3,
+      "explicacao": "Por isso a época de semeadura é decisiva para a produtividade da soja."
+    },
+    {
+      "id": "fisiologia-vegetal-25",
+      "topico": "desenvolvimento",
+      "nivel": "analise",
+      "pergunta": "Por que uma planta cultivada sob a sombra de outras tende a alongar o caule?",
+      "opcoes": [
+        "Porque a sombra rica em vermelho-distante reduz o fitocromo ativo, desencadeando a evitação da sombra",
+        "Porque a sombra aumenta a fotossíntese",
+        "Porque falta etileno no ambiente",
+        "Porque a planta recebe mais luz vermelha"
+      ],
+      "correta": 0,
+      "explicacao": "As folhas absorvem o vermelho e deixam passar o vermelho-distante, sinalizando competição."
+    },
+    {
+      "id": "fisiologia-vegetal-26",
+      "topico": "respiracao",
+      "nivel": "conceitual",
+      "pergunta": "Cafeína, nicotina e morfina pertencem a qual grupo de metabólitos secundários?",
+      "opcoes": [
+        "Terpenos",
+        "Alcaloides",
+        "Carboidratos",
+        "Lipídios de membrana"
+      ],
+      "correta": 1,
+      "explicacao": "Os alcaloides são compostos nitrogenados frequentemente ligados à defesa contra herbívoros."
+    },
+    {
+      "id": "fisiologia-vegetal-27",
+      "topico": "respiracao",
+      "nivel": "conceitual",
+      "pergunta": "O índice de colheita representa:",
+      "opcoes": [
+        "O número de colheitas por ano",
+        "A área de folhas por área de solo",
+        "A fração da biomassa total da planta que corresponde ao produto colhido",
+        "A quantidade de água usada por hectare"
+      ],
+      "correta": 2,
+      "explicacao": "Variedades modernas aumentaram o índice de colheita, direcionando mais assimilados aos grãos."
+    },
+    {
+      "id": "fisiologia-vegetal-28",
+      "topico": "respiracao",
+      "nivel": "conceitual",
+      "pergunta": "Na pós-colheita, a refrigeração e a atmosfera controlada prolongam a vida útil das frutas porque:",
+      "opcoes": [
+        "Aumentam a fotossíntese dos frutos",
+        "Eliminam toda a água dos frutos",
+        "Estimulam a germinação das sementes",
+        "Reduzem a taxa respiratória e a produção de etileno"
+      ],
+      "correta": 3,
+      "explicacao": "Menos respiração significa menor consumo de reservas e amadurecimento mais lento."
+    },
+    {
+      "id": "fisiologia-vegetal-29",
+      "topico": "respiracao",
+      "nivel": "aplicacao",
+      "pergunta": "Lavouras de trigo muito adubadas com nitrogênio estão acamando (tombando). Qual prática fisiológica pode ajudar?",
+      "opcoes": [
+        "Aplicar redutor de crescimento para diminuir o porte e fortalecer os colmos",
+        "Aplicar giberelina para alongar mais o caule",
+        "Retirar toda a adubação de fósforo",
+        "Irrigar em excesso"
+      ],
+      "correta": 0,
+      "explicacao": "Redutores inibem a síntese de giberelinas, deixando plantas mais baixas e resistentes ao tombamento."
+    },
+    {
+      "id": "fisiologia-vegetal-30",
+      "topico": "respiracao",
+      "nivel": "analise",
+      "pergunta": "Por que um índice de área foliar muito acima do ótimo pode reduzir a produtividade?",
+      "opcoes": [
+        "Porque mais folhas sempre aumentam a produção",
+        "Porque as folhas de baixo ficam sombreadas e passam a respirar mais do que fotossintetizam, consumindo assimilados",
+        "Porque as folhas deixam de transpirar",
+        "Porque a planta para de absorver nutrientes"
+      ],
+      "correta": 1,
+      "explicacao": "O excesso de autossombreamento aumenta gastos respiratórios sem ganho de fotossíntese."
+    }
+  ]
+}

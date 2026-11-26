@@ -2377,6 +2377,48 @@
       ]
     },
     {
+      "id": "entomologia-agricola",
+      "nome": "Entomologia Agrícola",
+      "apelidos": [
+        "Entomologia",
+        "Entomologia Geral",
+        "Entomologia Aplicada",
+        "Entomologia Econômica",
+        "Manejo Integrado de Pragas",
+        "Pragas Agrícolas",
+        "Pragas das Plantas Cultivadas",
+        "Entomologia Florestal",
+        "Controle Biológico de Pragas"
+      ],
+      "area": "Agrárias",
+      "topicos": [
+        {
+          "id": "morfologia",
+          "nome": "Morfologia e fisiologia dos insetos"
+        },
+        {
+          "id": "ordens",
+          "nome": "Principais ordens de importância agrícola"
+        },
+        {
+          "id": "mip",
+          "nome": "Manejo integrado de pragas (MIP)"
+        },
+        {
+          "id": "biologico",
+          "nome": "Controle biológico e outros métodos"
+        },
+        {
+          "id": "quimico",
+          "nome": "Controle químico e resistência"
+        },
+        {
+          "id": "pragas-culturas",
+          "nome": "Pragas das principais culturas brasileiras"
+        }
+      ]
+    },
+    {
       "id": "epidemiologia",
       "nome": "Epidemiologia",
       "apelidos": [
@@ -2991,6 +3033,89 @@
         {
           "id": "endocrino",
           "nome": "Sistema endócrino"
+        }
+      ]
+    },
+    {
+      "id": "fisiologia-vegetal",
+      "nome": "Fisiologia Vegetal",
+      "apelidos": [
+        "Fisiologia Vegetal I",
+        "Fisiologia Vegetal II",
+        "Fisiologia das Plantas",
+        "Fisiologia de Plantas Cultivadas",
+        "Fisiologia da Produção Vegetal",
+        "Fisiologia Vegetal Aplicada",
+        "Ecofisiologia Vegetal"
+      ],
+      "area": "Agrárias",
+      "topicos": [
+        {
+          "id": "agua",
+          "nome": "Relações hídricas e transporte"
+        },
+        {
+          "id": "fotossintese",
+          "nome": "Fotossíntese"
+        },
+        {
+          "id": "nutricao",
+          "nome": "Nutrição mineral"
+        },
+        {
+          "id": "hormonios",
+          "nome": "Hormônios vegetais (fitormônios)"
+        },
+        {
+          "id": "desenvolvimento",
+          "nome": "Crescimento, desenvolvimento e respostas ao ambiente"
+        },
+        {
+          "id": "respiracao",
+          "nome": "Respiração, metabolismo e produção vegetal"
+        }
+      ]
+    },
+    {
+      "id": "fitopatologia",
+      "nome": "Fitopatologia",
+      "apelidos": [
+        "Fitopatologia I",
+        "Fitopatologia II",
+        "Fitopatologia Geral",
+        "Fitopatologia Agrícola",
+        "Fitopatologia Aplicada",
+        "Patologia Vegetal",
+        "Doenças de Plantas",
+        "Doenças das Plantas Cultivadas",
+        "Manejo de Doenças de Plantas",
+        "Fitossanidade"
+      ],
+      "area": "Agrárias",
+      "topicos": [
+        {
+          "id": "conceitos",
+          "nome": "Conceitos de doença de plantas"
+        },
+        {
+          "id": "fungos",
+          "nome": "Doenças fúngicas e por oomicetos"
+        },
+        {
+          "id": "bacterias",
+          "nome": "Bacterioses, viroses, nematoides e outros agentes"
+        },
+        {
+          "id": "epidemiologia",
+          "nome": "Epidemiologia e diagnose"
+        },
+        {
+          "id": "controle",
+          "nome": "Princípios e métodos de controle"
+        },
+        {
+          "id": "fisiologia-parasit",
+          "nome": "Fisiologia do parasitismo e defesa das plantas"
         }
       ]
     },

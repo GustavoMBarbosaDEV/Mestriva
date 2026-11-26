@@ -1,0 +1,465 @@
+{
+  "id": "fitopatologia",
+  "nome": "Fitopatologia",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "conceitos",
+      "nome": "Conceitos de doença de plantas",
+      "resumo": "### O que é doença\nAlteração **contínua** no funcionamento da planta, causada por um agente (biótico ou abiótico), que resulta em **sintomas**. Diferente de **injúria** (dano momentâneo, como granizo ou mordida de inseto).\n\n### Tipos de causa\n- **Bióticas** (infecciosas, transmissíveis): **fungos** (a maioria das doenças), **oomicetos**, **bactérias**, **vírus**, **viroides**, **fitoplasmas**, **nematoides**, plantas parasitas.\n- **Abióticas** (não infecciosas): deficiências e toxidez de nutrientes, seca, encharcamento, geada, poluentes, fitotoxidez de produtos.\n\n### Triângulo da doença\nA doença só ocorre com a interação de **hospedeiro suscetível** + **patógeno virulento** + **ambiente favorável**. Inclui-se o **tempo** (tetraedro) e o **homem** (manejo).\n\n### Sintomas e sinais\n- **Sintoma**: reação da planta — **mancha**, **clorose**, **murcha**, **necrose**, **podridão**, **galha**, **mosaico**, **cancro**, **tombamento**, nanismo.\n- **Sinal**: estrutura do **patógeno** visível — micélio, **esporos**, pústulas de ferrugem, escleródios, pó branco do oídio, exsudato bacteriano.\n\n### Postulados de Koch\nPara provar que um organismo causa a doença:\n1. Associação constante do patógeno com a doença;\n2. **Isolamento** em cultura pura;\n3. **Inoculação** em planta sadia reproduz os sintomas;\n4. **Reisolamento** do mesmo organismo.\n\n### Ciclo das relações patógeno-hospedeiro\n**Sobrevivência** (inóculo em restos culturais, sementes, solo, hospedeiros alternativos) → **disseminação** (vento, água, insetos vetores, sementes, máquinas, homem) → **infecção** (germinação, penetração, colonização) → **reprodução** → nova disseminação.\n- Penetração **direta** (cutícula), por **aberturas naturais** (estômatos, hidatódios) ou por **ferimentos**.\n- **Período de incubação** (inoculação → sintomas) e **período latente** (inoculação → produção de novo inóculo).\n- **Doenças monocíclicas** (um ciclo por safra) x **policíclicas** (vários ciclos, como ferrugens e oídios — epidemias explosivas).",
+      "revisao": "**Lembre:** doença é alteração contínua; injúria é momentânea. Triângulo: hospedeiro suscetível, patógeno virulento e ambiente favorável. Sintoma é da planta; sinal é do patógeno. Postulados de Koch: associar, isolar, inocular e reisolar. Policíclicas (ferrugens) geram epidemias rápidas."
+    },
+    {
+      "id": "fungos",
+      "nome": "Doenças fúngicas e por oomicetos",
+      "resumo": "### Fungos\n- Eucariotos heterotróficos, com parede de **quitina**, corpo formado por **hifas** (micélio); reprodução por **esporos** sexuados e assexuados.\n- **Biotróficos** (precisam de tecido vivo: ferrugens, oídios, míldios) x **necrotróficos** (matam o tecido e se alimentam dele: podridões, manchas).\n\n### Doenças importantes no Brasil\n| Doença | Agente | Cultura | Observação |\n|---|---|---|---|\n| **Ferrugem asiática** | *Phakopsora pachyrhizi* | **soja** | uma das mais destrutivas; **vazio sanitário** obrigatório |\n| **Ferrugem do cafeeiro** | *Hemileia vastatrix* | café | desfolha e queda de produção |\n| **Brusone** | *Pyricularia oryzae* (*Magnaporthe*) | arroz e trigo | manchas em losango; brusone no pescoço |\n| **Antracnose** | *Colletotrichum* spp. | feijão, frutas, soja | lesões escuras deprimidas |\n| **Mofo-branco** | *Sclerotinia sclerotiorum* | soja, feijão | **escleródios** pretos sobrevivem anos no solo |\n| **Vassoura-de-bruxa** | *Moniliophthora perniciosa* | **cacau** | devastou a produção na Bahia |\n| **Mal-do-Panamá** | *Fusarium oxysporum* f. sp. *cubense* | banana | murcha vascular |\n| **Sigatoka-negra** | *Pseudocercospora fijiensis* | banana | manchas foliares |\n| **Ferrugem do eucalipto** | *Austropuccinia psidii* | eucalipto, mirtáceas | |\n\n### Oomicetos\n- Antigamente classificados como fungos; hoje no reino **Stramenopila/Chromista**: parede de **celulose**, esporos **flagelados** (zoósporos) → favorecidos por **água livre** e umidade.\n- *Phytophthora infestans*: **requeima** da batata e do tomate (Grande Fome da Irlanda, 1845–1849).\n- *Plasmopara viticola*: **míldio** da videira.\n- *Pythium*: **tombamento** de mudas.\n- Fungicidas específicos para oomicetos (ex.: metalaxil, fosfitos), pois diferem bioquimicamente dos fungos verdadeiros.",
+      "revisao": "**Lembre:** fungos têm quitina e esporos; biotróficos (ferrugens, oídios) precisam de tecido vivo. Ferrugem asiática da soja exige vazio sanitário; vassoura-de-bruxa atacou o cacau; mofo-branco forma escleródios. Oomicetos têm celulose e zoósporos: requeima (Phytophthora) e míldio."
+    },
+    {
+      "id": "bacterias",
+      "nome": "Bacterioses, viroses, nematoides e outros agentes",
+      "resumo": "### Bactérias fitopatogênicas\n- Procariotos; penetram por **aberturas naturais** e **ferimentos**; disseminam-se por **água** (respingos), sementes, ferramentas e insetos.\n- Sintomas: manchas encharcadas, **murchas vasculares**, podridões moles, cancros, galhas.\n- Exemplos:\n  - *Xanthomonas citri*: **cancro cítrico** (lesões salientes com halo; erradicação/manejo).\n  - *Xylella fastidiosa*: **CVC** (clorose variegada dos citros, transmitida por cigarrinhas).\n  - **Greening (HLB)** dos citros: *Candidatus* Liberibacter, transmitido pelo **psilídeo** *Diaphorina citri* — a doença mais grave da citricultura; eliminação de plantas doentes e controle do vetor.\n  - *Ralstonia solanacearum*: **murcha bacteriana** (teste do copo: fluxo leitoso de bactérias).\n  - *Pectobacterium*: **podridão mole**.\n- Controle químico limitado (cúpricos); ênfase em **prevenção**: sementes e mudas sadias, desinfestação de ferramentas, quebra-ventos.\n\n### Vírus\n- Partículas de ácido nucleico + capa proteica; **parasitas obrigatórios**.\n- Transmissão por **vetores** (pulgões, **mosca-branca**, tripes, cigarrinhas), sementes, propagação vegetativa e enxertia.\n- Sintomas: **mosaico**, mosqueado, enrolamento, nanismo, deformações.\n- Ex.: **mosaico-dourado do feijoeiro** (mosca-branca *Bemisia tabaci*), vira-cabeça do tomateiro (tripes), mosaico da cana.\n- **Não há controle curativo**: usar **material propagativo sadio**, **cultivares resistentes**, controle de vetores, eliminação de plantas doentes.\n\n### Nematoides\n- Vermes microscópicos de solo com **estilete**; atacam raízes.\n- **Formadores de galhas** (*Meloidogyne*), de **lesões** (*Pratylenchus*), de **cistos** (*Heterodera glycines* — nematoide de cisto da soja).\n- Sintomas na parte aérea parecem deficiência ou falta de água (reboleiras).\n- Manejo: **rotação** com plantas não hospedeiras (crotalária), cultivares resistentes, matéria orgânica, nematicidas biológicos.\n\n### Outros\n- **Fitoplasmas**: bactérias sem parede (enfezamento do milho, transmitido por cigarrinha *Dalbulus maidis*).\n- **Plantas parasitas**: cuscuta, erva-de-passarinho.",
+      "revisao": "**Lembre:** bactérias entram por aberturas e ferimentos e se espalham com água: cancro cítrico, CVC e greening (psilídeo). Vírus não têm cura: mudas sadias, resistência e controle de vetores (mosca-branca, pulgão). Nematoides: Meloidogyne forma galhas; manejo com rotação e crotalária."
+    },
+    {
+      "id": "epidemiologia",
+      "nome": "Epidemiologia e diagnose",
+      "resumo": "### Epidemiologia\nEstuda a doença em **populações** de plantas no tempo e no espaço.\n- **Curva de progresso da doença**: incidência ou severidade ao longo do tempo.\n- **Incidência**: proporção de plantas ou órgãos doentes. **Severidade**: proporção da **área** do tecido afetada (avaliada com **escalas diagramáticas**).\n- **Área abaixo da curva de progresso da doença (AACPD)**: resume a intensidade da epidemia.\n- **Modelos**: monomolecular (doenças monocíclicas, inóculo inicial), **logístico** (policíclicas), Gompertz.\n- **Vanderplank**: para monocíclicas, reduzir o **inóculo inicial** (x₀); para policíclicas, reduzir também a **taxa de progresso** (r).\n\n### Fatores do ambiente\n- **Molhamento foliar** (duração de água livre nas folhas) e **umidade relativa** — decisivos para germinação de esporos.\n- **Temperatura**, chuva (respingos), vento, luz.\n- **Sistemas de previsão/alerta**: combinam clima e inóculo para indicar o momento da pulverização (ex.: requeima, ferrugem).\n\n### Distribuição espacial\n- **Aleatória**, **agregada** (reboleiras — típica de patógenos de solo e nematoides) ou com **gradiente** a partir de um foco.\n\n### Diagnose\n1. Histórico da área, cultivar, clima, manejo.\n2. Observação de **sintomas** e **sinais** e do padrão no campo (um foco que cresce sugere doença biótica; padrão uniforme ou em faixas sugere causa abiótica, como aplicação de produto).\n3. Exame em **lupa** e **microscópio** (esporos, estruturas).\n4. **Câmara úmida** para induzir esporulação.\n5. Isolamento em meio de cultura, testes **sorológicos** (**ELISA**) e **moleculares** (**PCR**), especialmente para vírus e bactérias.\n6. Clínicas fitossanitárias e laboratórios credenciados.",
+      "revisao": "**Lembre:** incidência = proporção de plantas doentes; severidade = área do tecido afetada (escala diagramática). AACPD resume a epidemia. Monocíclicas: reduzir o inóculo inicial; policíclicas: reduzir também a taxa. Molhamento foliar favorece esporos. Diagnose: sintomas, sinais, câmara úmida, ELISA e PCR."
+    },
+    {
+      "id": "controle",
+      "nome": "Princípios e métodos de controle",
+      "resumo": "### Princípios de Whetzel\n1. **Exclusão**: impedir a entrada do patógeno em área livre (**quarentena**, sementes certificadas, inspeção de mudas).\n2. **Erradicação**: eliminar o patógeno já estabelecido (destruição de restos culturais, eliminação de plantas doentes, tratamento do solo).\n3. **Proteção**: barreira entre patógeno e hospedeiro (fungicidas **protetores**, controle de vetores).\n4. **Imunização/resistência**: plantas **resistentes** (genética) ou indução de resistência.\n5. **Terapia**: curar a planta já infectada (fungicidas **sistêmicos/curativos**, termoterapia).\n6. **Regulação/evasão**: modificar ambiente ou época para fugir da doença (época de plantio, espaçamento, irrigação).\n\n### Métodos\n- **Cultural**: rotação de culturas, **vazio sanitário**, eliminação de restos, adubação equilibrada, densidade adequada, sementes sadias.\n- **Genético**: **resistência vertical** (específica, poucos genes, pode ser \"quebrada\" por novas raças) x **horizontal** (quantitativa, vários genes, mais durável).\n- **Químico**: fungicidas **protetores** (multissítio: mancozebe, cúpricos, clorotalonil) e **sistêmicos** (triazóis, estrobilurinas, carboxamidas). Risco de **resistência** do patógeno: alternar e associar **modos de ação** (classificação **FRAC**), usar multissítios.\n- **Biológico**: *Trichoderma* (antagonista de patógenos de solo), *Bacillus* spp., fungos micoparasitas.\n- **Físico**: termoterapia de sementes e mudas, **solarização** do solo.\n- **Legislativo**: quarentena e defesa sanitária vegetal (MAPA).\n\n### Manejo integrado de doenças (MID)\nCombinação de métodos com base em **monitoramento** e **nível de ação**, priorizando prevenção e reduzindo uso de agrotóxicos.\n\n### Tecnologia de aplicação e segurança\n- Volume de calda, tamanho de gotas, cobertura, condições climáticas (evitar vento forte e calor), **deriva**.\n- **Receituário agronômico** obrigatório (Lei dos Agrotóxicos, hoje Lei **14.785/2023**), **EPI**, intervalo de segurança (carência), **tríplice lavagem** e devolução das embalagens.",
+      "revisao": "**Lembre:** princípios de Whetzel: exclusão, erradicação, proteção, imunização, terapia e regulação. Resistência vertical é específica e pode ser quebrada; horizontal é mais durável. Alternar modos de ação (FRAC) evita resistência a fungicidas. Trichoderma é biocontrole. Receituário, EPI, carência e tríplice lavagem."
+    },
+    {
+      "id": "fisiologia-parasit",
+      "nome": "Fisiologia do parasitismo e defesa das plantas",
+      "resumo": "### Como o patógeno ataca\n- **Enzimas** que degradam a parede celular (**cutinases**, **pectinases**, celulases) — importantes nas **podridões moles**.\n- **Toxinas**: **não específicas** (afetam várias espécies) e **específicas ao hospedeiro**.\n- **Reguladores de crescimento**: auxinas e citocininas produzidas por patógenos causam **galhas** (ex.: *Agrobacterium tumefaciens* transfere genes — base de ferramentas de **engenharia genética**).\n- **Efetores**: proteínas que suprimem as defesas da planta.\n- **Obstrução vascular**: murchas (fungos e bactérias no xilema).\n\n### Alterações fisiológicas na planta doente\nRedução da **fotossíntese** (manchas, clorose), aumento da **respiração**, distúrbios na **translocação** de água (murchas) e de assimilados, alterações hormonais e de crescimento.\n\n### Defesas da planta\n- **Pré-formadas** (constitutivas): estruturais (**cutícula**, cera, parede celular, tricomas) e bioquímicas (compostos fenólicos, saponinas, inibidores).\n- **Pós-formadas** (induzidas): **papilas**, lignificação, camada de cortiça, tiloses (estruturais); **fitoalexinas**, proteínas relacionadas à patogênese (**PR-proteínas**) e **reação de hipersensibilidade (HR)** — morte rápida das células no local da infecção, isolando patógenos biotróficos.\n\n### Reconhecimento\n- **PTI** (imunidade disparada por padrões moleculares do patógeno, PAMPs).\n- **ETI** (imunidade disparada por efetores, gene-a-gene): **teoria gene-a-gene de Flor** — para cada gene de **resistência (R)** no hospedeiro, há um gene de **avirulência (Avr)** correspondente no patógeno; a incompatibilidade (resistência) ocorre quando ambos estão presentes.\n\n### Resistência sistêmica\n- **Resistência sistêmica adquirida (RSA/SAR)**: após infecção local, a planta fica mais resistente em outras partes; mediada pelo **ácido salicílico**.\n- **Resistência sistêmica induzida (RSI/ISR)**: induzida por microrganismos benéficos da raiz; mediada por **jasmonato** e **etileno**.\n- **Indutores de resistência** (ex.: acibenzolar-S-metil, fosfitos, silício) são usados no manejo.",
+      "revisao": "**Lembre:** patógenos usam enzimas de parede, toxinas, hormônios (galhas por Agrobacterium) e efetores. Defesas pré-formadas (cutícula) e induzidas (fitoalexinas, PR-proteínas, hipersensibilidade). Gene-a-gene de Flor: gene R da planta x gene Avr do patógeno. SAR via ácido salicílico; ISR via jasmonato e etileno."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "fitopatologia-1",
+      "topico": "conceitos",
+      "nivel": "conceitual",
+      "pergunta": "Segundo o triângulo da doença, para que uma doença infecciosa ocorra é necessário:",
+      "opcoes": [
+        "Hospedeiro suscetível, patógeno virulento e ambiente favorável",
+        "Apenas a presença do patógeno",
+        "Somente clima chuvoso",
+        "Hospedeiro resistente e patógeno avirulento"
+      ],
+      "correta": 0,
+      "explicacao": "Faltando qualquer vértice, a doença não ocorre ou é pouco intensa."
+    },
+    {
+      "id": "fitopatologia-2",
+      "topico": "conceitos",
+      "nivel": "conceitual",
+      "pergunta": "Pústulas de ferrugem e o pó branco do oídio sobre as folhas são exemplos de:",
+      "opcoes": [
+        "Sintomas abióticos",
+        "Sinais, pois são estruturas do próprio patógeno",
+        "Injúrias mecânicas",
+        "Deficiências nutricionais"
+      ],
+      "correta": 1,
+      "explicacao": "Sintomas são reações da planta; sinais são estruturas visíveis do patógeno."
+    },
+    {
+      "id": "fitopatologia-3",
+      "topico": "conceitos",
+      "nivel": "conceitual",
+      "pergunta": "A etapa dos postulados de Koch que reproduz a doença em planta sadia é a:",
+      "opcoes": [
+        "Associação constante",
+        "Análise de solo",
+        "Inoculação do organismo isolado em cultura pura",
+        "Contagem de folhas"
+      ],
+      "correta": 2,
+      "explicacao": "Depois da inoculação, o organismo deve ser reisolado para fechar a prova."
+    },
+    {
+      "id": "fitopatologia-4",
+      "topico": "conceitos",
+      "nivel": "aplicacao",
+      "pergunta": "Após uma geada, várias folhas de uma lavoura ficam queimadas, mas o problema não se espalha nos dias seguintes. Como classificar o caso?",
+      "opcoes": [
+        "Doença fúngica policíclica",
+        "Virose transmitida por insetos",
+        "Bacteriose sistêmica",
+        "Dano abiótico, não infeccioso"
+      ],
+      "correta": 3,
+      "explicacao": "Danos abióticos não se transmitem de planta para planta."
+    },
+    {
+      "id": "fitopatologia-5",
+      "topico": "conceitos",
+      "nivel": "analise",
+      "pergunta": "Por que doenças policíclicas, como a ferrugem asiática da soja, podem causar epidemias explosivas?",
+      "opcoes": [
+        "Porque o patógeno completa vários ciclos na mesma safra, multiplicando o inóculo rapidamente",
+        "Porque têm apenas um ciclo por ano",
+        "Porque só sobrevivem em sementes",
+        "Porque não dependem do ambiente"
+      ],
+      "correta": 0,
+      "explicacao": "Cada ciclo gera novos esporos que infectam mais plantas, num crescimento quase exponencial."
+    },
+    {
+      "id": "fitopatologia-6",
+      "topico": "fungos",
+      "nivel": "conceitual",
+      "pergunta": "A ferrugem asiática da soja é causada por:",
+      "opcoes": [
+        "Hemileia vastatrix",
+        "Phakopsora pachyrhizi",
+        "Phytophthora infestans",
+        "Xanthomonas citri"
+      ],
+      "correta": 1,
+      "explicacao": "É uma das doenças mais destrutivas da soja e motivou o vazio sanitário no Brasil."
+    },
+    {
+      "id": "fitopatologia-7",
+      "topico": "fungos",
+      "nivel": "conceitual",
+      "pergunta": "Os oomicetos diferem dos fungos verdadeiros por apresentarem:",
+      "opcoes": [
+        "Parede de quitina e ausência de esporos",
+        "Reprodução apenas por bactérias",
+        "Parede celular de celulose e zoósporos flagelados",
+        "Clorofila e fotossíntese"
+      ],
+      "correta": 2,
+      "explicacao": "Por isso exigem fungicidas específicos e são favorecidos por água livre."
+    },
+    {
+      "id": "fitopatologia-8",
+      "topico": "fungos",
+      "nivel": "conceitual",
+      "pergunta": "A vassoura-de-bruxa, que devastou a cacauicultura na Bahia, é causada por:",
+      "opcoes": [
+        "Sclerotinia sclerotiorum",
+        "Fusarium oxysporum",
+        "Pyricularia oryzae",
+        "Moniliophthora perniciosa"
+      ],
+      "correta": 3,
+      "explicacao": "A doença reduziu drasticamente a produção baiana a partir de 1989."
+    },
+    {
+      "id": "fitopatologia-9",
+      "topico": "fungos",
+      "nivel": "aplicacao",
+      "pergunta": "Numa área com histórico de mofo-branco, o agricultor encontra estruturas pretas e duras no solo e nos restos culturais. O que são e qual sua importância?",
+      "opcoes": [
+        "Escleródios de Sclerotinia, que sobrevivem por anos e servem de inóculo para novas safras",
+        "Ovos de lagarta sem importância",
+        "Esporos de ferrugem que só vivem dias",
+        "Nódulos de bactérias fixadoras"
+      ],
+      "correta": 0,
+      "explicacao": "Rotação com gramíneas, palhada e biocontrole com Trichoderma ajudam a reduzir esse inóculo."
+    },
+    {
+      "id": "fitopatologia-10",
+      "topico": "fungos",
+      "nivel": "analise",
+      "pergunta": "Por que o vazio sanitário da soja ajuda a controlar a ferrugem asiática?",
+      "opcoes": [
+        "Porque o fungo sobrevive apenas nas sementes armazenadas",
+        "Porque o fungo é biotrófico e, sem plantas vivas de soja por um período, sua sobrevivência e o inóculo inicial diminuem",
+        "Porque elimina a necessidade de qualquer fungicida",
+        "Porque a ferrugem é causada por vírus"
+      ],
+      "correta": 1,
+      "explicacao": "Biotróficos dependem de hospedeiro vivo; interromper sua presença quebra a ponte verde entre safras."
+    },
+    {
+      "id": "fitopatologia-11",
+      "topico": "bacterias",
+      "nivel": "conceitual",
+      "pergunta": "O greening (HLB), considerado a doença mais grave dos citros, é transmitido pelo:",
+      "opcoes": [
+        "Pulgão-verde",
+        "Nematoide de galhas",
+        "Psilídeo Diaphorina citri",
+        "Vento apenas"
+      ],
+      "correta": 2,
+      "explicacao": "O controle do vetor e a eliminação de plantas doentes são a base do manejo."
+    },
+    {
+      "id": "fitopatologia-12",
+      "topico": "bacterias",
+      "nivel": "conceitual",
+      "pergunta": "Nematoides do gênero Meloidogyne causam principalmente:",
+      "opcoes": [
+        "Pústulas nas folhas",
+        "Podridão mole dos frutos",
+        "Mosaico foliar",
+        "Galhas nas raízes"
+      ],
+      "correta": 3,
+      "explicacao": "As galhas prejudicam a absorção de água e nutrientes, causando sintomas semelhantes a deficiências."
+    },
+    {
+      "id": "fitopatologia-13",
+      "topico": "bacterias",
+      "nivel": "conceitual",
+      "pergunta": "Sobre o controle de viroses em plantas, é correto afirmar:",
+      "opcoes": [
+        "Não há controle curativo; o manejo usa material sadio, resistência genética e controle de vetores",
+        "São curadas facilmente com fungicidas",
+        "Antibióticos agrícolas eliminam os vírus da planta",
+        "Basta podar as folhas com sintomas"
+      ],
+      "correta": 0,
+      "explicacao": "Uma vez infectada, a planta permanece doente; a prevenção é a única saída."
+    },
+    {
+      "id": "fitopatologia-14",
+      "topico": "bacterias",
+      "nivel": "aplicacao",
+      "pergunta": "Um produtor corta o caule de um tomateiro murcho e o coloca num copo com água; surge um fluxo leitoso saindo do corte. Qual o diagnóstico provável?",
+      "opcoes": [
+        "Deficiência de nitrogênio",
+        "Murcha bacteriana causada por Ralstonia solanacearum",
+        "Ferrugem",
+        "Ataque de pulgões"
+      ],
+      "correta": 1,
+      "explicacao": "O teste do copo revela massas bacterianas saindo dos vasos do xilema."
+    },
+    {
+      "id": "fitopatologia-15",
+      "topico": "bacterias",
+      "nivel": "analise",
+      "pergunta": "Por que a desinfestação de ferramentas de poda é recomendada em pomares com bacterioses?",
+      "opcoes": [
+        "Porque as bactérias se espalham apenas pelo vento",
+        "Porque as ferramentas produzem toxinas",
+        "Porque as bactérias penetram por ferimentos e podem ser levadas de planta em planta pelas lâminas",
+        "Porque evita a germinação de sementes"
+      ],
+      "correta": 2,
+      "explicacao": "Ferramentas contaminadas são veículos eficientes de disseminação de bactérias."
+    },
+    {
+      "id": "fitopatologia-16",
+      "topico": "epidemiologia",
+      "nivel": "conceitual",
+      "pergunta": "A severidade de uma doença foliar refere-se:",
+      "opcoes": [
+        "Ao número de plantas doentes na lavoura",
+        "À quantidade de chuva no período",
+        "Ao número de aplicações de fungicida",
+        "À proporção da área do tecido afetada pela doença"
+      ],
+      "correta": 3,
+      "explicacao": "A incidência mede a proporção de plantas ou órgãos doentes; a severidade, a área lesionada."
+    },
+    {
+      "id": "fitopatologia-17",
+      "topico": "epidemiologia",
+      "nivel": "conceitual",
+      "pergunta": "O fator climático mais associado à germinação de esporos e à infecção por muitos fungos foliares é:",
+      "opcoes": [
+        "A duração do molhamento foliar",
+        "A velocidade de rotação da Terra",
+        "O tipo de embalagem do fungicida",
+        "A cor da folha"
+      ],
+      "correta": 0,
+      "explicacao": "Esporos geralmente precisam de água livre por certo número de horas para germinar e penetrar."
+    },
+    {
+      "id": "fitopatologia-18",
+      "topico": "epidemiologia",
+      "nivel": "conceitual",
+      "pergunta": "Testes como ELISA e PCR são especialmente úteis na diagnose de:",
+      "opcoes": [
+        "Danos de granizo",
+        "Vírus e bactérias, que não formam estruturas visíveis a olho nu",
+        "Deficiência de luz",
+        "Fitotoxidez por herbicida apenas"
+      ],
+      "correta": 1,
+      "explicacao": "Esses métodos detectam proteínas ou material genético específico do patógeno."
+    },
+    {
+      "id": "fitopatologia-19",
+      "topico": "epidemiologia",
+      "nivel": "aplicacao",
+      "pergunta": "Numa lavoura, plantas com sintomas aparecem em faixas retas que coincidem com a passagem do pulverizador. Qual a hipótese mais provável?",
+      "opcoes": [
+        "Epidemia de ferrugem",
+        "Disseminação de nematoides por reboleiras",
+        "Problema abiótico, como fitotoxidez de produto aplicado",
+        "Virose transmitida por pulgões"
+      ],
+      "correta": 2,
+      "explicacao": "Padrões geométricos ligados a operações de máquinas sugerem causa não infecciosa."
+    },
+    {
+      "id": "fitopatologia-20",
+      "topico": "epidemiologia",
+      "nivel": "analise",
+      "pergunta": "Segundo Vanderplank, por que reduzir apenas o inóculo inicial é pouco eficaz contra doenças policíclicas?",
+      "opcoes": [
+        "Porque doenças policíclicas não têm inóculo inicial",
+        "Porque só o clima importa",
+        "Porque a resistência genética não funciona",
+        "Porque a doença se multiplica em vários ciclos e um pequeno inóculo inicial ainda gera epidemia, sendo preciso reduzir também a taxa de progresso"
+      ],
+      "correta": 3,
+      "explicacao": "Para policíclicas, fungicidas protetores e resistência que reduzem a taxa são essenciais."
+    },
+    {
+      "id": "fitopatologia-21",
+      "topico": "controle",
+      "nivel": "conceitual",
+      "pergunta": "A quarentena e o uso de sementes certificadas para impedir a entrada de um patógeno em área livre correspondem ao princípio da:",
+      "opcoes": [
+        "Exclusão",
+        "Terapia",
+        "Erradicação",
+        "Regulação"
+      ],
+      "correta": 0,
+      "explicacao": "Exclusão evita a introdução; erradicação elimina o patógeno já presente."
+    },
+    {
+      "id": "fitopatologia-22",
+      "topico": "controle",
+      "nivel": "conceitual",
+      "pergunta": "A resistência horizontal (quantitativa) caracteriza-se por:",
+      "opcoes": [
+        "Depender de um único gene facilmente superado",
+        "Ser controlada por vários genes e ser mais durável",
+        "Funcionar apenas contra vírus",
+        "Eliminar totalmente o patógeno"
+      ],
+      "correta": 1,
+      "explicacao": "A resistência vertical é mais completa, porém mais suscetível à quebra por novas raças."
+    },
+    {
+      "id": "fitopatologia-23",
+      "topico": "controle",
+      "nivel": "conceitual",
+      "pergunta": "Para retardar a resistência de patógenos a fungicidas, recomenda-se:",
+      "opcoes": [
+        "Usar sempre o mesmo produto em doses menores",
+        "Aplicar somente quando a lavoura estiver totalmente doente",
+        "Alternar e associar fungicidas de diferentes modos de ação, incluindo multissítios",
+        "Evitar qualquer monitoramento"
+      ],
+      "correta": 2,
+      "explicacao": "A pressão de seleção constante com um único modo de ação favorece populações resistentes."
+    },
+    {
+      "id": "fitopatologia-24",
+      "topico": "controle",
+      "nivel": "aplicacao",
+      "pergunta": "Um produtor de hortaliças tem tombamento de mudas causado por patógenos de solo. Que opção de controle biológico é adequada?",
+      "opcoes": [
+        "Aumentar a irrigação até encharcar",
+        "Plantar sempre a mesma cultura no local",
+        "Usar sementes de origem desconhecida",
+        "Aplicar Trichoderma, fungo antagonista de patógenos de solo"
+      ],
+      "correta": 3,
+      "explicacao": "O Trichoderma compete, parasita e produz compostos que inibem patógenos como Pythium e Rhizoctonia."
+    },
+    {
+      "id": "fitopatologia-25",
+      "topico": "controle",
+      "nivel": "analise",
+      "pergunta": "Por que a rotação de culturas é eficiente contra doenças causadas por patógenos de solo com gama restrita de hospedeiros?",
+      "opcoes": [
+        "Porque, sem o hospedeiro por alguns ciclos, a população do patógeno no solo diminui",
+        "Porque a rotação aumenta o inóculo",
+        "Porque elimina a necessidade de sementes sadias",
+        "Porque os patógenos de solo vivem para sempre sem hospedeiro"
+      ],
+      "correta": 0,
+      "explicacao": "Plantas não hospedeiras quebram o ciclo, enquanto a microbiota do solo degrada o inóculo."
+    },
+    {
+      "id": "fitopatologia-26",
+      "topico": "fisiologia-parasit",
+      "nivel": "conceitual",
+      "pergunta": "A reação de hipersensibilidade (HR) nas plantas consiste em:",
+      "opcoes": [
+        "Crescimento exagerado de folhas",
+        "Morte rápida das células no local da infecção, limitando o avanço do patógeno",
+        "Produção de flores fora de época",
+        "Aumento da transpiração sem relação com defesa"
+      ],
+      "correta": 1,
+      "explicacao": "A HR é eficaz sobretudo contra patógenos biotróficos, que dependem de células vivas."
+    },
+    {
+      "id": "fitopatologia-27",
+      "topico": "fisiologia-parasit",
+      "nivel": "conceitual",
+      "pergunta": "Segundo a teoria gene-a-gene de Flor, a planta é resistente quando:",
+      "opcoes": [
+        "Não possui nenhum gene de resistência",
+        "O patógeno não tem nenhum gene",
+        "Possui o gene de resistência correspondente ao gene de avirulência presente no patógeno",
+        "Recebe adubo nitrogenado em excesso"
+      ],
+      "correta": 2,
+      "explicacao": "A interação entre o produto do gene R e o do gene Avr dispara a defesa."
+    },
+    {
+      "id": "fitopatologia-28",
+      "topico": "fisiologia-parasit",
+      "nivel": "conceitual",
+      "pergunta": "Fitoalexinas são:",
+      "opcoes": [
+        "Toxinas fabricadas pelos fungos",
+        "Fertilizantes de liberação lenta",
+        "Estruturas de sobrevivência dos fungos",
+        "Compostos antimicrobianos produzidos pela planta após o ataque do patógeno"
+      ],
+      "correta": 3,
+      "explicacao": "São defesas químicas induzidas, que se acumulam em torno do local da infecção."
+    },
+    {
+      "id": "fitopatologia-29",
+      "topico": "fisiologia-parasit",
+      "nivel": "aplicacao",
+      "pergunta": "Um pesquisador usa Agrobacterium tumefaciens para inserir um gene de interesse em uma planta. Que característica natural da bactéria é aproveitada?",
+      "opcoes": [
+        "A capacidade de transferir parte de seu DNA para o genoma da planta, que naturalmente causa galhas",
+        "A produção de fitoalexinas",
+        "A formação de escleródios",
+        "A transmissão por insetos vetores"
+      ],
+      "correta": 0,
+      "explicacao": "O plasmídeo Ti da bactéria foi adaptado como vetor de transformação genética."
+    },
+    {
+      "id": "fitopatologia-30",
+      "topico": "fisiologia-parasit",
+      "nivel": "analise",
+      "pergunta": "Por que a resistência baseada em um único gene R pode ser 'quebrada' após alguns anos de cultivo?",
+      "opcoes": [
+        "Porque a planta perde seus genes com a idade",
+        "Porque surgem raças do patógeno sem o gene Avr reconhecido, escapando da defesa e sendo selecionadas pelo cultivo massivo",
+        "Porque os fungicidas eliminam os genes R",
+        "Porque o clima altera o DNA da planta"
+      ],
+      "correta": 1,
+      "explicacao": "A pressão de seleção favorece variantes virulentas, por isso se combinam genes e estratégias."
+    }
+  ]
+}

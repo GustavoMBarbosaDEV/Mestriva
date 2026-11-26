@@ -2123,6 +2123,50 @@ export const EXTRA = {
       "Envelhecimento Humano",
       "Fisioterapia em Gerontologia"
     ]
+  },
+  "fisiologia-vegetal": {
+    "area": "Agrárias",
+    "apelidos": [
+      "Fisiologia Vegetal",
+      "Fisiologia Vegetal I",
+      "Fisiologia Vegetal II",
+      "Fisiologia das Plantas",
+      "Fisiologia de Plantas Cultivadas",
+      "Fisiologia da Produção Vegetal",
+      "Fisiologia Vegetal Aplicada",
+      "Ecofisiologia Vegetal"
+    ]
+  },
+  "fitopatologia": {
+    "area": "Agrárias",
+    "apelidos": [
+      "Fitopatologia",
+      "Fitopatologia I",
+      "Fitopatologia II",
+      "Fitopatologia Geral",
+      "Fitopatologia Agrícola",
+      "Fitopatologia Aplicada",
+      "Patologia Vegetal",
+      "Doenças de Plantas",
+      "Doenças das Plantas Cultivadas",
+      "Manejo de Doenças de Plantas",
+      "Fitossanidade"
+    ]
+  },
+  "entomologia-agricola": {
+    "area": "Agrárias",
+    "apelidos": [
+      "Entomologia Agrícola",
+      "Entomologia",
+      "Entomologia Geral",
+      "Entomologia Aplicada",
+      "Entomologia Econômica",
+      "Manejo Integrado de Pragas",
+      "Pragas Agrícolas",
+      "Pragas das Plantas Cultivadas",
+      "Entomologia Florestal",
+      "Controle Biológico de Pragas"
+    ]
   }
 };
 

@@ -1,0 +1,465 @@
+{
+  "id": "entomologia-agricola",
+  "nome": "Entomologia Agrícola",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "morfologia",
+      "nome": "Morfologia e fisiologia dos insetos",
+      "resumo": "### Características gerais (classe Insecta, filo Arthropoda)\n- Corpo dividido em **cabeça**, **tórax** e **abdome**.\n- **3 pares de pernas** (no tórax), **1 par de antenas**, geralmente **2 pares de asas** (ausentes em alguns grupos).\n- **Exoesqueleto** de **quitina**, que exige **ecdise** (muda) para crescer.\n- Respiração **traqueal** (espiráculos); sistema circulatório **aberto** (hemolinfa); excreção por **túbulos de Malpighi**.\n\n### Cabeça e aparelhos bucais\n| Tipo | Exemplos | Importância |\n|---|---|---|\n| **Mastigador** | gafanhotos, besouros, **lagartas** (larvas de lepidópteros), formigas | desfolha, broqueamento |\n| **Sugador labial** (picador-sugador) | percevejos, pulgões, cigarrinhas, mosca-branca | sugam seiva; **transmitem vírus** |\n| **Sugador maxilar** (espirotromba) | borboletas e mariposas adultas | néctar |\n| **Raspador-sugador** | **tripes** | raspam tecidos e sugam |\n| **Lambedor** | moscas domésticas | — |\n| **Mastigador-lambedor** | abelhas | — |\n\n- O tipo de aparelho bucal orienta o **tipo de inseticida**: **sistêmicos** para sugadores de seiva; inseticidas de **contato/ingestão** para mastigadores.\n\n### Antenas e asas\n- Antenas: órgãos sensoriais (olfação de **feromônios**).\n- Asas com variações: **élitros** (besouros), **hemiélitros** (percevejos), membranosas (abelhas), com escamas (lepidópteros), **halteres** (moscas — dípteros).\n\n### Desenvolvimento (metamorfose)\n- **Ametábolos**: sem metamorfose (traças-dos-livros).\n- **Hemimetábolos** (metamorfose incompleta): **ovo → ninfa → adulto**; ninfas parecidas com adultos (percevejos, gafanhotos, pulgões, cigarrinhas).\n- **Holometábolos** (completa): **ovo → larva → pupa → adulto** (besouros, borboletas, moscas, abelhas, formigas).\n- Hormônios: **ecdisona** (muda) e **hormônio juvenil**; base dos **reguladores de crescimento de insetos** (inibidores da síntese de quitina).",
+      "revisao": "**Lembre:** inseto: cabeça, tórax e abdome; 3 pares de pernas; 1 par de antenas; exoesqueleto de quitina. Mastigadores (lagartas, besouros) desfolham; sugadores (percevejos, pulgões, mosca-branca) sugam seiva e transmitem vírus. Hemimetábolos: ovo, ninfa, adulto; holometábolos: ovo, larva, pupa, adulto."
+    },
+    {
+      "id": "ordens",
+      "nome": "Principais ordens de importância agrícola",
+      "resumo": "| Ordem | Características | Pragas importantes |\n|---|---|---|\n| **Lepidoptera** | asas com escamas; larvas = **lagartas** mastigadoras | **lagarta-do-cartucho** (*Spodoptera frugiperda*, milho), *Helicoverpa armigera*, lagarta-da-soja (*Anticarsia gemmatalis*), **broca-da-cana** (*Diatraea saccharalis*), traça-do-tomateiro (*Tuta absoluta*), bicho-mineiro do café (*Leucoptera coffeella*) |\n| **Coleoptera** | **élitros**; maior ordem de animais | **bicudo-do-algodoeiro** (*Anthonomus grandis*), **broca-do-café** (*Hypothenemus hampei*), vaquinha (*Diabrotica speciosa*), corós, gorgulhos de grãos armazenados |\n| **Hemiptera** | sugadores; inclui percevejos (Heteroptera) e pulgões, cigarrinhas, cochonilhas, mosca-branca (Sternorrhyncha e Auchenorrhyncha) | **percevejo-marrom** da soja (*Euschistus heros*), **mosca-branca** (*Bemisia tabaci*), **cigarrinha-do-milho** (*Dalbulus maidis*, vetor do enfezamento), pulgões, **psilídeo** dos citros, cigarrinha-das-pastagens |\n| **Hymenoptera** | abelhas, vespas, **formigas** | **formigas cortadeiras** (saúvas — *Atta* — e quenquéns — *Acromyrmex*); muitos **parasitoides** benéficos |\n| **Diptera** | um par de asas + halteres | **mosca-das-frutas** (*Anastrepha*, *Ceratitis capitata*), moscas-minadoras |\n| **Thysanoptera** | tripes, asas franjadas | tripes do tomateiro e cebola (vetores de tospovírus) |\n| **Orthoptera** | gafanhotos, grilos, paquinhas | gafanhotos em surtos |\n| **Isoptera** (hoje em Blattodea) | **cupins** | cupins de solo e de montículo |\n\n### Ácaros (não são insetos)\nClasse **Arachnida**, **4 pares de pernas** (adultos). Pragas: **ácaro-rajado** (*Tetranychus urticae*), ácaro-da-leprose dos citros (*Brevipalpus*, vetor de vírus), ácaro-branco. Controle com **acaricidas** (nem todo inseticida atua).",
+      "revisao": "**Lembre:** Lepidoptera: lagartas (lagarta-do-cartucho no milho, broca-da-cana). Coleoptera: bicudo-do-algodoeiro e broca-do-café. Hemiptera: percevejo-marrom da soja, mosca-branca, cigarrinha-do-milho. Hymenoptera: formigas cortadeiras e parasitoides benéficos. Diptera: mosca-das-frutas. Ácaros têm 4 pares de pernas e exigem acaricidas."
+    },
+    {
+      "id": "mip",
+      "nome": "Manejo integrado de pragas (MIP)",
+      "resumo": "### Conceitos\n- **Praga**: organismo cuja população causa **dano econômico**. Inseto presente ≠ praga.\n- **Praga-chave**: ocorre com frequência e causa danos todos os anos; **secundária**: só vira problema quando há desequilíbrio (ex.: após inseticidas que matam inimigos naturais); **ocasional**: surtos em certas condições.\n- **Nível de dano econômico (NDE)**: densidade em que o **prejuízo** se iguala ao **custo do controle**.\n- **Nível de controle (NC)** ou nível de ação: densidade **abaixo** do NDE na qual se deve agir para que a praga não o atinja.\n- **Nível de equilíbrio**: densidade média da população ao longo do tempo.\n\n### Pilares do MIP\n1. **Amostragem/monitoramento** (pano de batida para percevejos e lagartas na soja, armadilhas com **feromônio** e cor, contagem de plantas atacadas).\n2. **Tomada de decisão** com base no **nível de controle**.\n3. Integração de **vários métodos** de controle, priorizando os menos impactantes.\n4. Preservação de **inimigos naturais**.\n\n### Benefícios\nRedução do uso de inseticidas e de custos, atraso na evolução de **resistência**, menos impacto ambiental e à saúde, menos **ressurgência** de pragas e surtos de **pragas secundárias**.\n\n### MIP-Soja no Brasil\nPrograma da **Embrapa** com monitoramento por pano de batida e decisões por níveis de controle para lagartas e percevejos; reduziu significativamente o número de aplicações.\n\n### Ressurgência e surtos secundários\n- **Ressurgência**: após o inseticida, a praga volta em população **maior** (inimigos naturais foram eliminados).\n- **Surto de praga secundária**: outra espécie, antes controlada naturalmente, torna-se problema.",
+      "revisao": "**Lembre:** nível de dano econômico = prejuízo igual ao custo do controle; nível de controle é menor e indica quando agir. MIP: amostrar, decidir pelo nível, integrar métodos e preservar inimigos naturais. Inseticida sem critério causa ressurgência e pragas secundárias. MIP-Soja usa pano de batida."
+    },
+    {
+      "id": "biologico",
+      "nome": "Controle biológico e outros métodos",
+      "resumo": "### Controle biológico\nUso de **inimigos naturais** para reduzir populações de pragas.\n- **Predadores**: consomem várias presas (**joaninhas** contra pulgões, crisopídeos, percevejos predadores, ácaros predadores, aranhas).\n- **Parasitoides**: desenvolvem-se dentro ou sobre um hospedeiro, matando-o (**vespas** e moscas).\n  - ***Trichogramma*** (parasitoide de **ovos** de lepidópteros).\n  - ***Cotesia flavipes*** contra a **broca-da-cana** — um dos maiores programas de controle biológico do mundo.\n- **Entomopatógenos**:\n  - **Fungos**: *Beauveria bassiana*, *Metarhizium anisopliae* (cigarrinha-das-pastagens e da cana).\n  - **Bactérias**: ***Bacillus thuringiensis* (Bt)** — toxinas Cry que agem no intestino de lagartas.\n  - **Vírus**: **baculovírus** (*Baculovirus anticarsia* contra a lagarta-da-soja, programa pioneiro da Embrapa).\n  - **Nematoides entomopatogênicos**.\n- Estratégias: **clássico** (introdução de inimigo natural exótico), **aumentativo** (liberações em massa) e **conservativo** (preservar e favorecer os inimigos naturais locais).\n\n### Outros métodos\n- **Cultural**: rotação, época de plantio, **vazio sanitário**, destruição de restos culturais (ex.: soqueira do algodão contra o bicudo), plantas armadilha.\n- **Resistência de plantas**: antibiose, antixenose (não preferência) e tolerância; **plantas transgênicas Bt** (exigem **área de refúgio** para retardar a resistência das pragas).\n- **Comportamental**: **feromônios** para monitoramento, **coleta massal** e **confusão sexual**.\n- **Mecânico/físico**: barreiras, ensacamento de frutos, armadilhas luminosas.\n- **Legislativo**: quarentena, programas de erradicação (ex.: bicudo, mosca-da-carambola).\n- **Técnica do inseto estéril**: liberação de machos estéreis (mosca-das-frutas).",
+      "revisao": "**Lembre:** predadores comem várias presas (joaninhas); parasitoides matam um hospedeiro (Trichogramma em ovos, Cotesia contra a broca-da-cana). Entomopatógenos: Beauveria, Metarhizium, Bt e baculovírus. Biológico clássico, aumentativo e conservativo. Plantas Bt exigem refúgio. Feromônios: monitoramento e confusão sexual."
+    },
+    {
+      "id": "quimico",
+      "nome": "Controle químico e resistência",
+      "resumo": "### Grupos de inseticidas (modos de ação — classificação IRAC)\n- **Organofosforados** e **carbamatos**: inibem a **acetilcolinesterase**; amplo espectro, alta toxicidade a vertebrados.\n- **Piretroides**: moduladores dos **canais de sódio**; ação de choque.\n- **Neonicotinoides**: agonistas dos receptores **nicotínicos** da acetilcolina; **sistêmicos**; preocupação com **abelhas**.\n- **Diamidas**: atuam nos receptores de rianodina (lagartas).\n- **Espinosinas**, **avermectinas** (abamectina), **reguladores de crescimento** (benzoilureias — inibem quitina), **fenilpirazóis** (fipronil).\n- Formas de ação: **contato**, **ingestão**, **fumigação**, **sistêmica**; tratamento de **sementes**.\n\n### Resistência de pragas\n- Seleção de indivíduos resistentes pelo uso **repetido** do mesmo modo de ação.\n- Casos no Brasil: lagarta-do-cartucho, *Helicoverpa*, mosca-branca, ácaros, e quebra de tecnologias Bt.\n- **Manejo da resistência**: **rotacionar modos de ação** (grupos IRAC), respeitar doses de bula, usar MIP, refúgio para Bt, aplicar só quando necessário.\n\n### Seletividade\n- **Fisiológica**: produto mais tóxico à praga que ao inimigo natural.\n- **Ecológica**: uso de forma a reduzir contato com inimigos naturais (época, local, tratamento de sementes, iscas).\n\n### Segurança e legislação\n- **Receituário agronômico** obrigatório; registro no **MAPA**, avaliação de Anvisa e Ibama; **Lei 14.785/2023**.\n- **Classificação toxicológica** (faixas coloridas no rótulo) e **intervalo de segurança** (período de carência entre a última aplicação e a colheita).\n- **EPI**, **período de reentrada**, armazenamento seguro, **tríplice lavagem** e **devolução** das embalagens vazias (sistema Campo Limpo — inpEV).\n- Proteção de **polinizadores**: evitar aplicações na floração e nos horários de visita das abelhas.\n\n### Pragas de grãos armazenados\nGorgulhos (*Sitophilus*), traças, *Rhyzopertha*; controle com limpeza, secagem adequada, resfriamento, **expurgo** (fumigação com fosfina por profissional habilitado), monitoramento.",
+      "revisao": "**Lembre:** organofosforados e carbamatos inibem a acetilcolinesterase; piretroides agem nos canais de sódio; neonicotinoides são sistêmicos e afetam abelhas. Resistência: rotacionar modos de ação (IRAC). Receituário, carência, EPI, tríplice lavagem e devolução das embalagens. Evitar aplicações na floração."
+    },
+    {
+      "id": "pragas-culturas",
+      "nome": "Pragas das principais culturas brasileiras",
+      "resumo": "### Soja\n- **Lagartas**: lagarta-da-soja (*Anticarsia gemmatalis*), falsa-medideira (*Chrysodeixis includens*), *Helicoverpa armigera*, *Spodoptera* spp.\n- **Percevejos**: **percevejo-marrom** (*Euschistus heros*), percevejo-verde-pequeno (*Piezodorus guildinii*) — atacam vagens e grãos, causando grãos chochos e retenção foliar.\n- **Mosca-branca** e ácaros em safras secas.\n\n### Milho\n- **Lagarta-do-cartucho** (*Spodoptera frugiperda*): praga-chave; ataca o cartucho e espigas.\n- **Cigarrinha-do-milho** (*Dalbulus maidis*): vetor dos enfezamentos.\n- **Percevejo-barriga-verde** (*Dichelops* spp.) na fase inicial; corós e larva-alfinete (*Diabrotica*) no solo.\n\n### Cana-de-açúcar\n- **Broca-da-cana** (*Diatraea saccharalis*): controlada com *Cotesia flavipes*.\n- **Cigarrinha-das-raízes** (*Mahanarva fimbriolata*): aumentou com a colheita **sem queima** (palhada); controle com *Metarhizium*.\n- *Sphenophorus levis* (bicudo-da-cana).\n\n### Café\n- **Broca-do-café** (*Hypothenemus hampei*): perfura os frutos; controle com colheita bem feita (repasse), *Beauveria bassiana*.\n- **Bicho-mineiro** (*Leucoptera coffeella*): minas nas folhas, desfolha.\n\n### Algodão\n- **Bicudo-do-algodoeiro**: destruição de **soqueiras**, vazio sanitário, monitoramento com feromônio.\n- Lagartas, pulgões, mosca-branca, ácaros.\n\n### Citros\n- **Psilídeo** (*Diaphorina citri*, vetor do greening), **ácaro-da-leprose**, cigarrinhas (CVC), mosca-das-frutas.\n\n### Hortaliças\n- **Traça-do-tomateiro** (*Tuta absoluta*), mosca-branca (geminivírus), tripes (tospovírus), traça-das-crucíferas (*Plutella xylostella*).\n\n### Pastagens e florestas\n- **Cigarrinhas-das-pastagens** (*Deois*, *Notozulia*), **formigas cortadeiras** (iscas formicidas), cupins, lagartas desfolhadoras do eucalipto (com controle biológico por percevejos predadores).",
+      "revisao": "**Lembre:** soja: lagartas e percevejo-marrom (pano de batida). Milho: lagarta-do-cartucho e cigarrinha. Cana: broca (Cotesia) e cigarrinha-das-raízes (Metarhizium). Café: broca-do-café e bicho-mineiro. Algodão: bicudo (destruir soqueiras). Citros: psilídeo do greening. Pastagens: cigarrinhas e formigas cortadeiras."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "entomologia-agricola-1",
+      "topico": "morfologia",
+      "nivel": "conceitual",
+      "pergunta": "Os insetos possuem:",
+      "opcoes": [
+        "Três pares de pernas, um par de antenas e corpo dividido em cabeça, tórax e abdome",
+        "Quatro pares de pernas e nenhuma antena",
+        "Corpo dividido em cefalotórax e abdome",
+        "Dois pares de antenas e cinco pares de pernas"
+      ],
+      "correta": 0,
+      "explicacao": "Aracnídeos, como ácaros, têm quatro pares de pernas e não são insetos."
+    },
+    {
+      "id": "entomologia-agricola-2",
+      "topico": "morfologia",
+      "nivel": "conceitual",
+      "pergunta": "Percevejos, pulgões e mosca-branca têm aparelho bucal do tipo:",
+      "opcoes": [
+        "Mastigador",
+        "Sugador labial (picador-sugador)",
+        "Lambedor",
+        "Sugador maxilar exclusivo de néctar"
+      ],
+      "correta": 1,
+      "explicacao": "Ao sugar seiva, esses insetos podem transmitir vírus às plantas."
+    },
+    {
+      "id": "entomologia-agricola-3",
+      "topico": "morfologia",
+      "nivel": "conceitual",
+      "pergunta": "A metamorfose completa (holometabolia) segue a sequência:",
+      "opcoes": [
+        "Ovo, ninfa e adulto",
+        "Ovo e adulto, sem fases intermediárias",
+        "Ovo, larva, pupa e adulto",
+        "Larva, ovo e adulto"
+      ],
+      "correta": 2,
+      "explicacao": "Besouros, lepidópteros, moscas e himenópteros são holometábolos."
+    },
+    {
+      "id": "entomologia-agricola-4",
+      "topico": "morfologia",
+      "nivel": "aplicacao",
+      "pergunta": "Uma lavoura de algodão está infestada por pulgões que sugam a seiva. Que tipo de inseticida tende a ser mais eficaz?",
+      "opcoes": [
+        "Apenas iscas granuladas para formigas",
+        "Somente produtos de ação no solo para larvas",
+        "Nenhum, pois pulgões não são pragas",
+        "Sistêmico, que circula pela seiva e atinge o inseto sugador"
+      ],
+      "correta": 3,
+      "explicacao": "Sugadores ingerem a seiva, onde se encontra o ingrediente ativo dos sistêmicos."
+    },
+    {
+      "id": "entomologia-agricola-5",
+      "topico": "morfologia",
+      "nivel": "analise",
+      "pergunta": "Por que inseticidas reguladores de crescimento, como os inibidores da síntese de quitina, são considerados mais seletivos?",
+      "opcoes": [
+        "Porque atuam na muda e na formação do exoesqueleto, processos próprios dos artrópodes, afetando pouco vertebrados",
+        "Porque matam qualquer organismo vivo",
+        "Porque agem apenas em plantas",
+        "Porque não precisam ser ingeridos ou tocados"
+      ],
+      "correta": 0,
+      "explicacao": "Mesmo assim, podem afetar inimigos naturais artrópodes, exigindo uso criterioso."
+    },
+    {
+      "id": "entomologia-agricola-6",
+      "topico": "ordens",
+      "nivel": "conceitual",
+      "pergunta": "A lagarta-do-cartucho (Spodoptera frugiperda), praga-chave do milho, pertence à ordem:",
+      "opcoes": [
+        "Coleoptera",
+        "Lepidoptera",
+        "Hemiptera",
+        "Diptera"
+      ],
+      "correta": 1,
+      "explicacao": "As larvas de lepidópteros são as lagartas, com aparelho bucal mastigador."
+    },
+    {
+      "id": "entomologia-agricola-7",
+      "topico": "ordens",
+      "nivel": "conceitual",
+      "pergunta": "O bicudo-do-algodoeiro (Anthonomus grandis) é um inseto da ordem:",
+      "opcoes": [
+        "Lepidoptera",
+        "Hymenoptera",
+        "Coleoptera",
+        "Thysanoptera"
+      ],
+      "correta": 2,
+      "explicacao": "É um besouro que ataca botões florais e maçãs do algodoeiro."
+    },
+    {
+      "id": "entomologia-agricola-8",
+      "topico": "ordens",
+      "nivel": "conceitual",
+      "pergunta": "Os ácaros diferem dos insetos principalmente por:",
+      "opcoes": [
+        "Terem três pares de pernas e asas",
+        "Serem vertebrados",
+        "Possuírem antenas longas",
+        "Terem quatro pares de pernas e pertencerem à classe Arachnida"
+      ],
+      "correta": 3,
+      "explicacao": "Por isso exigem acaricidas, e muitos inseticidas não os controlam."
+    },
+    {
+      "id": "entomologia-agricola-9",
+      "topico": "ordens",
+      "nivel": "aplicacao",
+      "pergunta": "Num pomar de manga, os frutos apresentam larvas brancas e podridão interna, com adultos alados de um único par de asas. Qual praga é mais provável?",
+      "opcoes": [
+        "Mosca-das-frutas (Diptera)",
+        "Ácaro-rajado",
+        "Formiga cortadeira",
+        "Percevejo-marrom"
+      ],
+      "correta": 0,
+      "explicacao": "As larvas das moscas-das-frutas se desenvolvem na polpa, inviabilizando a comercialização."
+    },
+    {
+      "id": "entomologia-agricola-10",
+      "topico": "ordens",
+      "nivel": "analise",
+      "pergunta": "Por que a cigarrinha-do-milho (Dalbulus maidis) pode causar perdas maiores do que sugere sua pequena população?",
+      "opcoes": [
+        "Porque devora as espigas inteiras",
+        "Porque transmite molicutes causadores do enfezamento, doença que reduz fortemente a produção",
+        "Porque destrói as raízes por completo",
+        "Porque é um parasitoide de inimigos naturais"
+      ],
+      "correta": 1,
+      "explicacao": "Mesmo poucos insetos infectivos podem disseminar o patógeno pela lavoura."
+    },
+    {
+      "id": "entomologia-agricola-11",
+      "topico": "mip",
+      "nivel": "conceitual",
+      "pergunta": "O nível de dano econômico (NDE) é a densidade populacional da praga em que:",
+      "opcoes": [
+        "A praga é totalmente eliminada",
+        "Aparece o primeiro inseto na lavoura",
+        "O prejuízo causado se iguala ao custo do controle",
+        "Os inimigos naturais desaparecem"
+      ],
+      "correta": 2,
+      "explicacao": "Acima do NDE, o controle passa a compensar economicamente."
+    },
+    {
+      "id": "entomologia-agricola-12",
+      "topico": "mip",
+      "nivel": "conceitual",
+      "pergunta": "No MIP, o nível de controle (ou nível de ação) é definido:",
+      "opcoes": [
+        "Acima do nível de dano econômico",
+        "Igual ao nível de equilíbrio sempre",
+        "Somente após a colheita",
+        "Abaixo do nível de dano econômico, para agir antes que o dano compense o custo"
+      ],
+      "correta": 3,
+      "explicacao": "Agir no nível de controle evita que a população alcance o NDE."
+    },
+    {
+      "id": "entomologia-agricola-13",
+      "topico": "mip",
+      "nivel": "conceitual",
+      "pergunta": "A ressurgência de pragas após o uso de inseticidas ocorre principalmente porque:",
+      "opcoes": [
+        "Os inimigos naturais também morrem, e a praga volta em população maior",
+        "O inseticida estimula a reprodução das plantas",
+        "As pragas se tornam vegetarianas",
+        "O clima fica sempre mais seco"
+      ],
+      "correta": 0,
+      "explicacao": "Inseticidas de amplo espectro desequilibram o controle biológico natural."
+    },
+    {
+      "id": "entomologia-agricola-14",
+      "topico": "mip",
+      "nivel": "aplicacao",
+      "pergunta": "Na amostragem com pano de batida, a soja apresenta número de percevejos abaixo do nível de controle. Qual a decisão correta pelo MIP?",
+      "opcoes": [
+        "Aplicar inseticida imediatamente em toda a área",
+        "Não aplicar inseticida e continuar monitorando",
+        "Dobrar a dose preventivamente",
+        "Colher antes do tempo"
+      ],
+      "correta": 1,
+      "explicacao": "Aplicações abaixo do nível de controle geram custo sem retorno e prejudicam inimigos naturais."
+    },
+    {
+      "id": "entomologia-agricola-15",
+      "topico": "mip",
+      "nivel": "analise",
+      "pergunta": "Por que o calendário fixo de pulverizações é contrário aos princípios do MIP?",
+      "opcoes": [
+        "Porque reduz o uso de inseticidas",
+        "Porque preserva os inimigos naturais",
+        "Porque ignora a densidade real da praga e os níveis de controle, aumentando custos, resistência e impacto sobre inimigos naturais",
+        "Porque substitui o monitoramento com eficiência"
+      ],
+      "correta": 2,
+      "explicacao": "O MIP baseia decisões no monitoramento, não em datas pré-definidas."
+    },
+    {
+      "id": "entomologia-agricola-16",
+      "topico": "biologico",
+      "nivel": "conceitual",
+      "pergunta": "A vespa Cotesia flavipes é amplamente usada no Brasil para o controle biológico da:",
+      "opcoes": [
+        "Ferrugem asiática da soja",
+        "Mosca-branca",
+        "Formiga saúva",
+        "Broca-da-cana (Diatraea saccharalis)"
+      ],
+      "correta": 3,
+      "explicacao": "É um parasitoide de larvas e um dos maiores casos de sucesso de controle biológico."
+    },
+    {
+      "id": "entomologia-agricola-17",
+      "topico": "biologico",
+      "nivel": "conceitual",
+      "pergunta": "Bacillus thuringiensis (Bt) atua sobre lagartas porque:",
+      "opcoes": [
+        "Produz toxinas Cry que, ingeridas, destroem o intestino do inseto",
+        "Repele os insetos pelo cheiro",
+        "Mata as plantas daninhas",
+        "Age apenas sobre ácaros"
+      ],
+      "correta": 0,
+      "explicacao": "Os genes dessas toxinas também foram inseridos em cultivares transgênicas Bt."
+    },
+    {
+      "id": "entomologia-agricola-18",
+      "topico": "biologico",
+      "nivel": "conceitual",
+      "pergunta": "Preservar e favorecer os inimigos naturais já presentes na área, por exemplo, com seletividade de produtos e refúgios, é chamado de controle biológico:",
+      "opcoes": [
+        "Clássico",
+        "Conservativo",
+        "Aumentativo",
+        "Químico"
+      ],
+      "correta": 1,
+      "explicacao": "O clássico introduz inimigos exóticos e o aumentativo faz liberações em massa."
+    },
+    {
+      "id": "entomologia-agricola-19",
+      "topico": "biologico",
+      "nivel": "aplicacao",
+      "pergunta": "Um produtor de milho Bt pergunta por que precisa plantar uma área de refúgio com milho não Bt. Qual a explicação correta?",
+      "opcoes": [
+        "O refúgio serve apenas para aumentar a produção total",
+        "O milho não Bt elimina as pragas do milho Bt",
+        "O refúgio mantém insetos suscetíveis que cruzam com os raros resistentes, retardando a evolução da resistência",
+        "O refúgio é exigido só para fins estéticos"
+      ],
+      "correta": 2,
+      "explicacao": "Sem refúgio, a pressão de seleção favorece rapidamente populações resistentes às toxinas Bt."
+    },
+    {
+      "id": "entomologia-agricola-20",
+      "topico": "biologico",
+      "nivel": "analise",
+      "pergunta": "Por que a confusão sexual com feromônios é considerada um método seletivo de controle?",
+      "opcoes": [
+        "Porque mata todos os insetos da área",
+        "Porque esteriliza as plantas",
+        "Porque age como inseticida sistêmico",
+        "Porque interfere na localização dos parceiros apenas da espécie-alvo, sem matar inimigos naturais ou outros organismos"
+      ],
+      "correta": 3,
+      "explicacao": "Feromônios são específicos para cada espécie, reduzindo o acasalamento sem efeitos amplos."
+    },
+    {
+      "id": "entomologia-agricola-21",
+      "topico": "quimico",
+      "nivel": "conceitual",
+      "pergunta": "Organofosforados e carbamatos agem nos insetos por meio da:",
+      "opcoes": [
+        "Inibição da enzima acetilcolinesterase",
+        "Inibição da síntese de quitina",
+        "Produção de toxinas Cry",
+        "Ativação de fitoalexinas"
+      ],
+      "correta": 0,
+      "explicacao": "O acúmulo de acetilcolina causa hiperexcitação e morte; também são tóxicos a vertebrados."
+    },
+    {
+      "id": "entomologia-agricola-22",
+      "topico": "quimico",
+      "nivel": "conceitual",
+      "pergunta": "Para retardar a evolução de resistência de pragas a inseticidas, recomenda-se:",
+      "opcoes": [
+        "Usar sempre o mesmo grupo químico",
+        "Rotacionar inseticidas com diferentes modos de ação",
+        "Reduzir a dose abaixo da bula",
+        "Aplicar semanalmente, mesmo sem praga"
+      ],
+      "correta": 1,
+      "explicacao": "A classificação IRAC agrupa os produtos por modo de ação para orientar essa rotação."
+    },
+    {
+      "id": "entomologia-agricola-23",
+      "topico": "quimico",
+      "nivel": "conceitual",
+      "pergunta": "O intervalo de segurança (período de carência) corresponde ao:",
+      "opcoes": [
+        "Tempo de validade da embalagem",
+        "Período em que a lavoura não pode ser irrigada",
+        "Tempo mínimo entre a última aplicação e a colheita",
+        "Intervalo entre duas safras"
+      ],
+      "correta": 2,
+      "explicacao": "Respeitá-lo evita resíduos acima do limite permitido nos alimentos."
+    },
+    {
+      "id": "entomologia-agricola-24",
+      "topico": "quimico",
+      "nivel": "aplicacao",
+      "pergunta": "Uma lavoura de girassol em plena floração precisa de controle de lagartas. Qual cuidado é essencial para proteger as abelhas?",
+      "opcoes": [
+        "Aplicar neonicotinoide ao meio-dia",
+        "Aumentar a dose para acabar logo",
+        "Aplicar sobre as colmeias para proteger",
+        "Escolher produto seletivo e aplicar fora dos horários de visitação, avisando apicultores vizinhos"
+      ],
+      "correta": 3,
+      "explicacao": "Polinizadores são essenciais e sensíveis a muitos inseticidas."
+    },
+    {
+      "id": "entomologia-agricola-25",
+      "topico": "quimico",
+      "nivel": "analise",
+      "pergunta": "Por que o uso de inseticidas de amplo espectro em excesso pode aumentar os problemas de pragas no médio prazo?",
+      "opcoes": [
+        "Porque eliminam inimigos naturais, selecionam pragas resistentes e provocam ressurgência e surtos secundários",
+        "Porque aumentam a população de inimigos naturais",
+        "Porque reduzem a resistência das pragas",
+        "Porque não têm efeito sobre as pragas"
+      ],
+      "correta": 0,
+      "explicacao": "Esse ciclo leva a mais aplicações, custos maiores e perda de eficiência dos produtos."
+    },
+    {
+      "id": "entomologia-agricola-26",
+      "topico": "pragas-culturas",
+      "nivel": "conceitual",
+      "pergunta": "A praga que perfura os frutos do café e se desenvolve dentro deles é a:",
+      "opcoes": [
+        "Lagarta-do-cartucho",
+        "Broca-do-café (Hypothenemus hampei)",
+        "Cigarrinha-do-milho",
+        "Bicudo-do-algodoeiro"
+      ],
+      "correta": 1,
+      "explicacao": "O repasse na colheita e o fungo Beauveria bassiana ajudam no controle."
+    },
+    {
+      "id": "entomologia-agricola-27",
+      "topico": "pragas-culturas",
+      "nivel": "conceitual",
+      "pergunta": "Na soja, os percevejos causam prejuízo principalmente porque:",
+      "opcoes": [
+        "Desfolham completamente as plantas em um dia",
+        "Abrem galerias no caule",
+        "Sugam vagens e grãos, causando grãos chochos e perda de qualidade",
+        "Transmitem a ferrugem asiática"
+      ],
+      "correta": 2,
+      "explicacao": "O dano é direto na parte colhida, por isso os níveis de controle são mais baixos."
+    },
+    {
+      "id": "entomologia-agricola-28",
+      "topico": "pragas-culturas",
+      "nivel": "conceitual",
+      "pergunta": "No algodão, a destruição das soqueiras após a colheita é importante para o controle do:",
+      "opcoes": [
+        "Bicho-mineiro",
+        "Psilídeo",
+        "Gorgulho do milho",
+        "Bicudo-do-algodoeiro"
+      ],
+      "correta": 3,
+      "explicacao": "Sem restos de plantas, o bicudo perde alimento e abrigo entre as safras."
+    },
+    {
+      "id": "entomologia-agricola-29",
+      "topico": "pragas-culturas",
+      "nivel": "aplicacao",
+      "pergunta": "Com a colheita mecanizada da cana sem queima, um usinador observa aumento de cigarrinha-das-raízes. Qual estratégia biológica é recomendada?",
+      "opcoes": [
+        "Aplicar o fungo Metarhizium anisopliae",
+        "Liberar Cotesia flavipes",
+        "Queimar toda a palhada novamente",
+        "Usar apenas iscas para formigas"
+      ],
+      "correta": 0,
+      "explicacao": "A palhada mantém umidade favorável à cigarrinha e também ao fungo entomopatogênico."
+    },
+    {
+      "id": "entomologia-agricola-30",
+      "topico": "pragas-culturas",
+      "nivel": "analise",
+      "pergunta": "Por que a lagarta-do-cartucho é considerada praga-chave do milho no Brasil?",
+      "opcoes": [
+        "Porque só aparece em anos excepcionais",
+        "Porque ocorre todos os anos em praticamente todas as regiões, ataca desde o início e já desenvolveu resistência a vários inseticidas e tecnologias Bt",
+        "Porque não causa danos econômicos",
+        "Porque é controlada apenas pelo frio"
+      ],
+      "correta": 1,
+      "explicacao": "O clima tropical permite várias gerações por ano e sucessão de hospedeiros."
+    }
+  ]
+}
