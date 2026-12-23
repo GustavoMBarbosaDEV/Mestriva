@@ -1,0 +1,465 @@
+{
+  "id": "saneamento",
+  "nome": "Saneamento Básico",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "marco-saude",
+      "nome": "Saneamento, saúde e marco legal",
+      "resumo": "### O que é saneamento básico\n- Pela **Lei 11.445/2007**, são quatro serviços: **abastecimento de água**, **esgotamento sanitário**, **limpeza urbana e manejo de resíduos sólidos** e **drenagem e manejo das águas pluviais**.\n\n### Novo Marco Legal (Lei 14.026/2020)\n- Metas até **2033**: **99%** da população com água potável e **90%** com coleta e tratamento de esgoto.\n- Estimula a concorrência (licitação) e dá à **ANA** a função de editar normas de referência.\n- Exige planos municipais de saneamento e incentiva a regionalização (blocos de municípios).\n\n### Saúde\n- Falta de saneamento causa **doenças de veiculação hídrica**: diarreias, cólera, hepatite A, febre tifoide, leptospirose (enchentes), esquistossomose.\n- Água parada e lixo favorecem vetores como o *Aedes aegypti* (dengue, zika, chikungunya).\n- Cada real investido em saneamento economiza gastos em saúde.\n\n### Potabilidade\n- Padrões definidos pelo Ministério da Saúde (**Portaria GM/MS nº 888/2021**): ausência de *E. coli* em 100 mL, turbidez, cloro residual livre, flúor, entre outros.",
+      "revisao": "**Lembre:** saneamento básico = água, esgoto, resíduos sólidos e drenagem (Lei 11.445/2007); Marco Legal de 2020 mira 99% de água e 90% de esgoto até 2033; falta de saneamento traz diarreias, hepatite A, leptospirose e dengue."
+    },
+    {
+      "id": "abastecimento",
+      "nome": "Sistemas de abastecimento de água",
+      "resumo": "### Partes do sistema\n1. **Manancial**: superficial (rio, represa) ou subterrâneo (poço, aquífero).\n2. **Captação**: tomada de água, com gradeamento.\n3. **Adução**: adutoras de água bruta (até a ETA) e tratada (até os reservatórios), por gravidade ou recalque (bombas).\n4. **Tratamento** (ETA).\n5. **Reservação**: reservatórios equilibram as variações de consumo e mantêm a pressão.\n6. **Rede de distribuição**: malhada (mais segura) ou ramificada.\n\n### Demanda\n- **Consumo per capita**: em geral 150 a 250 L/hab·dia em cidades brasileiras.\n- **Vazão média**: Q = P·q / 86.400 (L/s), com P em habitantes e q em L/hab·dia.\n- Coeficientes de variação: **K1 ≈ 1,2** (dia de maior consumo) e **K2 ≈ 1,5** (hora de maior consumo).\n- Adução e ETA são dimensionadas com K1; a rede de distribuição com K1·K2.\n\n### Perdas\n- **Perdas físicas** (vazamentos) e **aparentes** (fraudes, erros de medição). No Brasil, perdas médias perto de 40%.",
+      "revisao": "**Lembre:** manancial → captação → adução → ETA → reservação → distribuição; Q = P·q/86.400; K1 ≈ 1,2 para o dia e K2 ≈ 1,5 para a hora de maior consumo; rede malhada é mais segura; perdas no Brasil são altas."
+    },
+    {
+      "id": "tratamento-agua",
+      "nome": "Tratamento de água (ETA)",
+      "resumo": "### Tratamento convencional (ciclo completo)\n1. **Coagulação** (mistura rápida): sulfato de alumínio ou cloreto férrico desestabilizam as partículas.\n2. **Floculação** (mistura lenta): formação de flocos.\n3. **Decantação** (ou flotação): os flocos se separam da água.\n4. **Filtração**: filtros de areia e antracito retêm partículas restantes.\n5. **Desinfecção**: cloro (o mais comum), dióxido de cloro, ozônio ou UV; o **cloro residual** protege a rede.\n6. **Fluoretação**: prevenção de cáries.\n7. **Correção de pH**: cal, para evitar corrosão nas tubulações.\n\n### Outras tecnologias\n- **Filtração direta**: sem decantação, para água bruta de boa qualidade.\n- **Filtração lenta**: sem coagulante, comum em comunidades pequenas.\n- **Membranas** (ultrafiltração, osmose reversa): dessalinização e águas difíceis.\n\n### Lodo da ETA\n- Os decantadores e a lavagem dos filtros geram lodo, que não pode ser lançado sem tratamento no rio; deve ser adensado, desaguado e destinado.",
+      "revisao": "**Lembre:** ETA convencional = coagulação, floculação, decantação, filtração, desinfecção, fluoretação e correção de pH; cloro residual protege a rede; lodo da ETA também precisa de destino adequado."
+    },
+    {
+      "id": "esgoto",
+      "nome": "Esgotamento sanitário",
+      "resumo": "### Sistemas\n- No Brasil adota-se o **separador absoluto**: esgoto sanitário e água de chuva em redes **separadas**.\n- Partes: ligações prediais → **rede coletora** → **coletores-tronco** e **interceptores** → **estações elevatórias** (quando não dá por gravidade) → **ETE** → lançamento (emissário).\n- Projeto por gravidade, com declividade mínima para autolimpeza e **poços de visita** para inspeção.\n- Contribuição de esgoto ≈ **80%** do consumo de água (**coeficiente de retorno 0,8**).\n\n### Tratamento (ETE)\n- **Preliminar**: grades e desarenadores.\n- **Primário**: decantadores (sólidos sedimentáveis).\n- **Secundário** (biológico): **lodos ativados** (aeróbio, compacto, gasta energia), **reator UASB** (anaeróbio, gera biogás, muito usado no Brasil), **lagoas de estabilização** (simples, pedem muita área), filtros biológicos.\n- **Terciário**: remoção de nitrogênio, fósforo e patógenos.\n\n### Soluções individuais\n- **Fossa séptica + filtro anaeróbio + sumidouro** (NBR 7229 e 13969) onde não há rede.\n- Fossa rudimentar (negra) contamina o lençol freático.",
+      "revisao": "**Lembre:** Brasil usa separador absoluto; esgoto ≈ 80% da água consumida; ETE: preliminar, primário, secundário (lodos ativados, UASB, lagoas) e terciário; sem rede, fossa séptica com filtro e sumidouro."
+    },
+    {
+      "id": "drenagem",
+      "nome": "Drenagem urbana e manejo de águas pluviais",
+      "resumo": "### Por que as cidades alagam\n- A **impermeabilização** (asfalto, telhados) reduz a infiltração e aumenta o **escoamento superficial** e o **pico das cheias**, que chega mais rápido.\n- Ocupação de várzeas, canalização de rios e lixo nas bocas de lobo pioram o problema.\n\n### Microdrenagem e macrodrenagem\n- **Microdrenagem**: sarjetas, **bocas de lobo**, galerias — ruas e loteamentos (tempo de retorno de 2 a 10 anos).\n- **Macrodrenagem**: canais, rios urbanos, grandes galerias (tempo de retorno de 25 a 100 anos).\n\n### Método racional\n- Para bacias pequenas (até cerca de 2 km² na prática): **Q = C·i·A**.\n- Com i em mm/h e A em hectares: **Q (m³/s) = C·i·A / 360**.\n- **C** = coeficiente de escoamento (asfalto ≈ 0,9; gramado ≈ 0,2).\n\n### Drenagem sustentável\n- Ideia: **reter e infiltrar** na origem, em vez de só afastar a água.\n- **Reservatórios de detenção** (\"piscinões\"), pavimentos permeáveis, jardins de chuva, telhados verdes, valas de infiltração, parques lineares.",
+      "revisao": "**Lembre:** impermeabilizar aumenta o escoamento e antecipa o pico; microdrenagem (ruas, TR 2–10 anos) e macrodrenagem (canais, TR 25–100 anos); Q = C·i·A/360; drenagem sustentável retém e infiltra na origem."
+    },
+    {
+      "id": "residuos",
+      "nome": "Resíduos sólidos urbanos",
+      "resumo": "### Política Nacional de Resíduos Sólidos (Lei 12.305/2010)\n- **Ordem de prioridade**: não geração → redução → reutilização → reciclagem → tratamento → **disposição final** ambientalmente adequada (só do rejeito).\n- **Responsabilidade compartilhada** pelo ciclo de vida e **logística reversa** (agrotóxicos, pilhas, pneus, óleos, lâmpadas, eletroeletrônicos, embalagens).\n- Inclusão de **catadores** e cooperativas.\n- Lixões são proibidos; prazos de encerramento foram estendidos pelo Marco Legal.\n\n### Gestão\n- Composição típica do lixo brasileiro: cerca de **metade é orgânica**.\n- **Coleta seletiva**, triagem e reciclagem; **compostagem** dos orgânicos.\n- Geração média perto de **1 kg por habitante por dia**.\n\n### Disposição\n- **Aterro sanitário**: impermeabilização de base, drenagem e tratamento de **chorume**, drenagem e queima ou aproveitamento do **biogás**, compactação e cobertura diária, monitoramento.\n- **Aterro controlado**: só cobertura, sem impermeabilização — solução inadequada.\n- **Lixão**: sem controle, contamina solo, água e atrai vetores.",
+      "revisao": "**Lembre:** PNRS prioriza não gerar e manda para aterro só o rejeito; logística reversa e catadores; metade do lixo é orgânica (compostagem); aterro sanitário trata chorume e biogás; aterro controlado e lixão são inadequados."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "saneamento-1",
+      "topico": "marco-saude",
+      "nivel": "conceitual",
+      "pergunta": "Segundo a Lei 11.445/2007, o saneamento básico compreende:",
+      "opcoes": [
+        "Água, esgoto, resíduos sólidos e drenagem pluvial",
+        "Apenas abastecimento de água",
+        "Somente coleta de lixo e varrição",
+        "Energia elétrica e gás encanado"
+      ],
+      "correta": 0,
+      "explicacao": "A lei reúne os quatro serviços porque eles se influenciam: lixo entope drenagem, esgoto contamina mananciais, e assim por diante."
+    },
+    {
+      "id": "saneamento-2",
+      "topico": "marco-saude",
+      "nivel": "conceitual",
+      "pergunta": "O Novo Marco Legal do Saneamento (Lei 14.026/2020) estabelece como meta para 2033:",
+      "opcoes": [
+        "50% da população com água e 30% com esgoto",
+        "99% da população com água potável e 90% com coleta e tratamento de esgoto",
+        "Fim da cobrança pelos serviços",
+        "Proibição de empresas privadas no setor"
+      ],
+      "correta": 1,
+      "explicacao": "As metas de universalização foram fixadas em lei, e os contratos precisam prevê-las sob pena de serem considerados irregulares."
+    },
+    {
+      "id": "saneamento-3",
+      "topico": "marco-saude",
+      "nivel": "conceitual",
+      "pergunta": "Qual doença está associada principalmente ao contato com água de enchentes contaminada por urina de ratos?",
+      "opcoes": [
+        "Tuberculose",
+        "Sarampo",
+        "Leptospirose",
+        "Diabetes"
+      ],
+      "correta": 2,
+      "explicacao": "A bactéria Leptospira é eliminada na urina de roedores; enchentes em áreas sem drenagem e com lixo acumulado favorecem os surtos."
+    },
+    {
+      "id": "saneamento-4",
+      "topico": "marco-saude",
+      "nivel": "aplicacao",
+      "pergunta": "Uma análise de água da rede encontrou E. coli em 100 mL. Pelo padrão de potabilidade, a água:",
+      "opcoes": [
+        "Está adequada, desde que a cor esteja normal",
+        "Só precisa ser fervida se tiver cheiro",
+        "Está boa, pois a bactéria é inofensiva",
+        "Está imprópria para consumo, pois deve haver ausência de E. coli"
+      ],
+      "correta": 3,
+      "explicacao": "A presença de E. coli indica contaminação fecal recente; a norma exige ausência em 100 mL e ação imediata do prestador."
+    },
+    {
+      "id": "saneamento-5",
+      "topico": "marco-saude",
+      "nivel": "analise",
+      "pergunta": "Um município investiu em coleta de lixo e drenagem e, nos anos seguintes, os casos de dengue caíram. A relação mais plausível é:",
+      "opcoes": [
+        "Menos lixo e água parada reduziram os criadouros do mosquito",
+        "A drenagem eliminou o vírus da água potável",
+        "A coleta de lixo vacinou a população",
+        "Não há relação possível entre saneamento e dengue"
+      ],
+      "correta": 0,
+      "explicacao": "Recipientes descartados e água empoçada são criadouros do Aedes; os serviços de resíduos e drenagem atacam essa causa."
+    },
+    {
+      "id": "saneamento-6",
+      "topico": "abastecimento",
+      "nivel": "conceitual",
+      "pergunta": "A principal função dos reservatórios de distribuição é:",
+      "opcoes": [
+        "Tratar a água bruta",
+        "Equilibrar as variações de consumo ao longo do dia e manter a pressão na rede",
+        "Captar água do rio",
+        "Medir o consumo de cada casa"
+      ],
+      "correta": 1,
+      "explicacao": "O reservatório acumula água nas horas de pouco uso e a libera nos picos, além de garantir pressão e reserva para emergências."
+    },
+    {
+      "id": "saneamento-7",
+      "topico": "abastecimento",
+      "nivel": "conceitual",
+      "pergunta": "O coeficiente K2 usado em projetos de abastecimento representa:",
+      "opcoes": [
+        "A perda de água por vazamentos",
+        "A eficiência das bombas",
+        "A variação da hora de maior consumo em relação à média do dia",
+        "A quantidade de cloro aplicada"
+      ],
+      "correta": 2,
+      "explicacao": "K2 (em torno de 1,5) multiplica a vazão do dia de maior consumo para dimensionar a rede no horário de pico."
+    },
+    {
+      "id": "saneamento-8",
+      "topico": "abastecimento",
+      "nivel": "conceitual",
+      "pergunta": "Uma rede de distribuição malhada é preferível à ramificada porque:",
+      "opcoes": [
+        "É sempre mais barata de construir",
+        "Dispensa reservatórios",
+        "Não precisa de tubulações enterradas",
+        "A água pode chegar por mais de um caminho, reduzindo falta em caso de reparo"
+      ],
+      "correta": 3,
+      "explicacao": "Nos anéis da rede malhada, um trecho fechado para conserto não interrompe o abastecimento de toda a área à jusante."
+    },
+    {
+      "id": "saneamento-9",
+      "topico": "abastecimento",
+      "nivel": "aplicacao",
+      "pergunta": "Uma cidade de 86.400 habitantes tem consumo per capita de 200 L/hab·dia. A vazão média de consumo é:",
+      "opcoes": [
+        "200 L/s",
+        "86,4 L/s",
+        "432 L/s",
+        "2.000 L/s"
+      ],
+      "correta": 0,
+      "explicacao": "Q = P·q / 86.400 = 86.400 × 200 / 86.400 = 200 L/s; o dia de maior consumo pediria cerca de 240 L/s (K1 = 1,2)."
+    },
+    {
+      "id": "saneamento-10",
+      "topico": "abastecimento",
+      "nivel": "analise",
+      "pergunta": "Uma companhia produz 100 milhões de litros por dia, mas fatura só 60 milhões. A melhor interpretação é:",
+      "opcoes": [
+        "O sistema está perfeito, pois a diferença é evaporação normal",
+        "Há cerca de 40% de perdas, físicas (vazamentos) e aparentes (fraudes e medição)",
+        "A população consumiu mais do que recebeu",
+        "A ETA produziu água a mais sem motivo"
+      ],
+      "correta": 1,
+      "explicacao": "A diferença entre volume produzido e faturado mede as perdas; reduzi-las adia obras de novos mananciais e economiza energia."
+    },
+    {
+      "id": "saneamento-11",
+      "topico": "tratamento-agua",
+      "nivel": "conceitual",
+      "pergunta": "Na ETA convencional, a etapa de mistura lenta que forma flocos é a:",
+      "opcoes": [
+        "Coagulação",
+        "Fluoretação",
+        "Floculação",
+        "Desinfecção"
+      ],
+      "correta": 2,
+      "explicacao": "Após o coagulante desestabilizar as partículas, a agitação lenta favorece os choques entre elas, formando flocos maiores."
+    },
+    {
+      "id": "saneamento-12",
+      "topico": "tratamento-agua",
+      "nivel": "conceitual",
+      "pergunta": "A filtração direta pode ser usada quando:",
+      "opcoes": [
+        "A água bruta é muito turva e poluída",
+        "Não se deseja desinfetar a água",
+        "A água é do mar",
+        "A água bruta tem boa qualidade, com pouca turbidez"
+      ],
+      "correta": 3,
+      "explicacao": "Sem a decantação, os filtros receberiam muitos sólidos; por isso a técnica só serve para mananciais limpos."
+    },
+    {
+      "id": "saneamento-13",
+      "topico": "tratamento-agua",
+      "nivel": "conceitual",
+      "pergunta": "Por que a ETA corrige o pH da água tratada com cal?",
+      "opcoes": [
+        "Para reduzir a corrosão das tubulações e equipamentos",
+        "Para dar sabor adocicado",
+        "Para substituir o cloro",
+        "Para remover o flúor"
+      ],
+      "correta": 0,
+      "explicacao": "Água ácida ataca canos metálicos e de cimento; o ajuste do pH protege a rede e evita liberar metais na água."
+    },
+    {
+      "id": "saneamento-14",
+      "topico": "tratamento-agua",
+      "nivel": "aplicacao",
+      "pergunta": "Uma comunidade rural pequena, com pouca mão de obra técnica e manancial de baixa turbidez, deve preferir:",
+      "opcoes": [
+        "Osmose reversa de alta pressão",
+        "Filtração lenta, simples e sem uso de coagulante",
+        "Tratamento terciário de esgoto",
+        "Somente fluoretação, sem filtrar"
+      ],
+      "correta": 1,
+      "explicacao": "A filtração lenta trata por processos físicos e biológicos na camada de areia, com operação simples e baixo custo."
+    },
+    {
+      "id": "saneamento-15",
+      "topico": "tratamento-agua",
+      "nivel": "analise",
+      "pergunta": "Uma ETA lança o lodo dos decantadores diretamente no rio. O problema é que:",
+      "opcoes": [
+        "O lodo é água pura e não causa nada",
+        "Isso aumenta o cloro residual da rede",
+        "O lodo tem alumínio e sólidos que poluem o corpo d'água e o assoreiam",
+        "O lodo melhora a turbidez do rio"
+      ],
+      "correta": 2,
+      "explicacao": "O resíduo concentra sólidos e coagulante; lançá-lo sem tratamento turva o rio, afeta a vida aquática e pode ser crime ambiental."
+    },
+    {
+      "id": "saneamento-16",
+      "topico": "esgoto",
+      "nivel": "conceitual",
+      "pergunta": "O sistema separador absoluto, adotado no Brasil, significa que:",
+      "opcoes": [
+        "Esgoto e chuva correm na mesma tubulação",
+        "Cada casa trata o próprio esgoto obrigatoriamente",
+        "O esgoto é separado em líquido e sólido na própria casa",
+        "Esgoto sanitário e águas pluviais são coletados em redes separadas"
+      ],
+      "correta": 3,
+      "explicacao": "Com redes separadas, as ETEs não recebem os grandes volumes de chuva, e a drenagem não leva esgoto aos rios, em teoria."
+    },
+    {
+      "id": "saneamento-17",
+      "topico": "esgoto",
+      "nivel": "conceitual",
+      "pergunta": "Uma vantagem do reator UASB no tratamento de esgoto é:",
+      "opcoes": [
+        "Baixo consumo de energia e produção de biogás",
+        "Remover todo o fósforo sem outra etapa",
+        "Dispensar qualquer pós-tratamento sempre",
+        "Funcionar apenas com oxigênio injetado"
+      ],
+      "correta": 0,
+      "explicacao": "O processo é anaeróbio: não precisa de aeradores e o metano gerado pode ser queimado ou aproveitado como energia."
+    },
+    {
+      "id": "saneamento-18",
+      "topico": "esgoto",
+      "nivel": "conceitual",
+      "pergunta": "O coeficiente de retorno usado em projetos de esgoto representa:",
+      "opcoes": [
+        "A quantidade de chuva que entra na rede",
+        "A fração da água consumida que retorna como esgoto, cerca de 0,8",
+        "A eficiência da ETE",
+        "O número de ligações por rua"
+      ],
+      "correta": 1,
+      "explicacao": "Parte da água consumida não vira esgoto (rega, lavagem de carros), por isso se considera cerca de 80% de retorno."
+    },
+    {
+      "id": "saneamento-19",
+      "topico": "esgoto",
+      "nivel": "aplicacao",
+      "pergunta": "Num loteamento sem rede coletora, a solução individual tecnicamente adequada é:",
+      "opcoes": [
+        "Ligar o esgoto na galeria de águas pluviais",
+        "Fossa negra rasa próxima ao poço",
+        "Tanque séptico seguido de filtro anaeróbio e sumidouro",
+        "Lançar o esgoto direto no córrego"
+      ],
+      "correta": 2,
+      "explicacao": "O conjunto normatizado trata o esgoto antes da infiltração; a fossa rudimentar e as ligações clandestinas contaminam solo e água."
+    },
+    {
+      "id": "saneamento-20",
+      "topico": "esgoto",
+      "nivel": "analise",
+      "pergunta": "Uma cidade pequena com muita área disponível e pouca verba para energia elétrica deve preferir, para o tratamento secundário:",
+      "opcoes": [
+        "Lodos ativados com aeração intensa",
+        "Osmose reversa",
+        "Apenas grades, sem tratamento biológico",
+        "Lagoas de estabilização ou UASB com pós-tratamento simples"
+      ],
+      "correta": 3,
+      "explicacao": "Lagoas e UASB têm operação simples e quase não gastam energia; lodos ativados são compactos, mas caros de operar."
+    },
+    {
+      "id": "saneamento-21",
+      "topico": "drenagem",
+      "nivel": "conceitual",
+      "pergunta": "A impermeabilização do solo urbano tende a:",
+      "opcoes": [
+        "Aumentar o volume escoado e antecipar o pico das cheias",
+        "Reduzir o escoamento superficial",
+        "Aumentar a infiltração no solo",
+        "Não alterar o comportamento das chuvas"
+      ],
+      "correta": 0,
+      "explicacao": "Com menos água infiltrando, o volume vai todo para as ruas e galerias e chega mais depressa aos rios, causando alagamentos."
+    },
+    {
+      "id": "saneamento-22",
+      "topico": "drenagem",
+      "nivel": "conceitual",
+      "pergunta": "No método racional, o coeficiente C representa:",
+      "opcoes": [
+        "A intensidade da chuva",
+        "A fração da chuva que escoa superficialmente",
+        "A área da bacia",
+        "O tempo de concentração"
+      ],
+      "correta": 1,
+      "explicacao": "Superfícies impermeáveis como asfalto têm C perto de 0,9; áreas verdes têm C baixo porque infiltram boa parte da chuva."
+    },
+    {
+      "id": "saneamento-23",
+      "topico": "drenagem",
+      "nivel": "conceitual",
+      "pergunta": "Bocas de lobo, sarjetas e galerias de ruas fazem parte da:",
+      "opcoes": [
+        "Macrodrenagem",
+        "Rede de esgoto sanitário",
+        "Microdrenagem",
+        "Adução de água tratada"
+      ],
+      "correta": 2,
+      "explicacao": "A microdrenagem coleta a água nas vias e loteamentos e a leva até os canais e rios da macrodrenagem."
+    },
+    {
+      "id": "saneamento-24",
+      "topico": "drenagem",
+      "nivel": "aplicacao",
+      "pergunta": "Uma área de 10 ha, com C = 0,9, recebe chuva de 80 mm/h. Pelo método racional, a vazão de pico é:",
+      "opcoes": [
+        "720 m³/s",
+        "0,2 m³/s",
+        "7,2 m³/s",
+        "2,0 m³/s"
+      ],
+      "correta": 3,
+      "explicacao": "Q = C·i·A/360 = 0,9 × 80 × 10 / 360 = 720/360 = 2,0 m³/s."
+    },
+    {
+      "id": "saneamento-25",
+      "topico": "drenagem",
+      "nivel": "analise",
+      "pergunta": "Uma prefeitura quer reduzir alagamentos sem só ampliar galerias. A estratégia mais alinhada à drenagem sustentável é:",
+      "opcoes": [
+        "Exigir retenção e infiltração nos lotes, com jardins de chuva e pavimentos permeáveis",
+        "Canalizar e tampar todos os córregos",
+        "Impermeabilizar as praças para escoar mais rápido",
+        "Permitir ocupação das várzeas"
+      ],
+      "correta": 0,
+      "explicacao": "Tratar a água onde a chuva cai reduz o volume e o pico que chega às redes, adiando ou evitando obras caras a jusante."
+    },
+    {
+      "id": "saneamento-26",
+      "topico": "residuos",
+      "nivel": "conceitual",
+      "pergunta": "Pela PNRS, a primeira prioridade na gestão de resíduos é:",
+      "opcoes": [
+        "A disposição em aterro sanitário",
+        "A não geração",
+        "A incineração",
+        "A reciclagem"
+      ],
+      "correta": 1,
+      "explicacao": "A lei estabelece uma hierarquia: evitar gerar vem antes de reduzir, reutilizar, reciclar, tratar e, por último, dispor o rejeito."
+    },
+    {
+      "id": "saneamento-27",
+      "topico": "residuos",
+      "nivel": "conceitual",
+      "pergunta": "O chorume é:",
+      "opcoes": [
+        "Gás produzido apenas pela queima do lixo",
+        "Material reciclável seco",
+        "Líquido escuro resultante da decomposição do lixo e da água que o atravessa",
+        "Água de chuva limpa acumulada no aterro"
+      ],
+      "correta": 2,
+      "explicacao": "O chorume tem alta carga orgânica e pode ter metais; no aterro sanitário ele é drenado e tratado para não contaminar o lençol."
+    },
+    {
+      "id": "saneamento-28",
+      "topico": "residuos",
+      "nivel": "conceitual",
+      "pergunta": "A diferença entre aterro controlado e aterro sanitário é que o controlado:",
+      "opcoes": [
+        "É mais seguro que o sanitário",
+        "Recebe apenas resíduos recicláveis",
+        "É uma usina de compostagem",
+        "Não tem impermeabilização de base nem tratamento adequado de chorume e gases"
+      ],
+      "correta": 3,
+      "explicacao": "O aterro controlado só cobre o lixo; sem barreira no fundo e sem tratar os efluentes, continua poluindo solo e água."
+    },
+    {
+      "id": "saneamento-29",
+      "topico": "residuos",
+      "nivel": "aplicacao",
+      "pergunta": "Num município onde metade do lixo coletado é orgânico, a medida que mais reduz o volume enviado ao aterro é:",
+      "opcoes": [
+        "Implantar a compostagem dos resíduos orgânicos",
+        "Aumentar a frequência da coleta comum",
+        "Comprar caminhões maiores",
+        "Reabrir o lixão desativado"
+      ],
+      "correta": 0,
+      "explicacao": "Desviar os orgânicos para compostagem tira cerca de metade da massa do aterro e ainda produz adubo."
+    },
+    {
+      "id": "saneamento-30",
+      "topico": "residuos",
+      "nivel": "analise",
+      "pergunta": "Por que a PNRS incentiva cooperativas de catadores na coleta seletiva?",
+      "opcoes": [
+        "Porque catadores substituem o aterro sanitário",
+        "Porque une ganho ambiental (mais reciclagem) com inclusão social e renda",
+        "Porque a reciclagem é proibida a empresas",
+        "Porque elimina a necessidade de reduzir o consumo"
+      ],
+      "correta": 1,
+      "explicacao": "Os catadores já faziam boa parte da reciclagem informalmente; organizá-los melhora a triagem e garante trabalho e renda."
+    }
+  ]
+}

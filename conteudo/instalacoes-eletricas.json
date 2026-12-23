@@ -1,0 +1,465 @@
+{
+  "id": "instalacoes-eletricas",
+  "nome": "Instalações Elétricas",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "fundamentos",
+      "nome": "Fundamentos e NBR 5410",
+      "resumo": "### Normas e grandezas\n- **NBR 5410**: instalações elétricas de **baixa tensão** (até 1.000 V CA). **NBR 14039**: média tensão. **NR-10**: segurança em serviços com eletricidade.\n- Tensões residenciais comuns no Brasil: **127/220 V** ou **220/380 V**, conforme a concessionária.\n\n### Potências\n- **Potência ativa** (W): realiza trabalho (calor, movimento).\n- **Potência reativa** (var): cria campos em motores e reatores.\n- **Potência aparente** (VA): S = V·I; **fator de potência** FP = P/S.\n- Monofásico: P = V·I·FP. Trifásico: **P = √3·V_L·I_L·FP**.\n\n### Componentes da instalação\n- Entrada de serviço e **padrão de entrada** (medidor da concessionária).\n- **Quadro de distribuição (QD)** com disjuntores, DR e DPS.\n- **Circuitos terminais** separados para iluminação, tomadas de uso geral (TUG) e tomadas de uso específico (TUE — chuveiro, ar-condicionado, forno).\n- Cores dos condutores (convenção da norma): **neutro azul-claro**, **proteção (PE) verde-amarelo ou verde**; fases em outras cores.",
+      "revisao": "**Lembre:** NBR 5410 = baixa tensão; S = V·I em VA e FP = P/S; trifásico P = √3·V·I·FP; circuitos separados para iluminação, TUG e TUE; neutro azul-claro, terra verde-amarelo."
+    },
+    {
+      "id": "previsao-cargas",
+      "nome": "Previsão de cargas",
+      "resumo": "### Iluminação (NBR 5410)\n- Ao menos **um ponto de luz no teto** por cômodo.\n- Área até 6 m²: mínimo **100 VA**. Acima: **100 VA para os primeiros 6 m² + 60 VA para cada 4 m² inteiros** a mais.\n\n### Tomadas de uso geral (TUG)\n- Quantidade mínima:\n  - **Banheiro**: 1 junto ao lavatório.\n  - **Cozinha, copa, área de serviço**: 1 a cada **3,5 m** de perímetro (ou fração).\n  - **Salas e dormitórios**: 1 a cada **5 m** de perímetro (ou fração).\n  - Varanda: ao menos 1.\n- Potência: em cozinhas, áreas de serviço e banheiros, **600 VA** para as três primeiras e **100 VA** para as demais; nos outros cômodos, **100 VA** cada.\n\n### Tomadas de uso específico (TUE)\n- Potência nominal do aparelho (chuveiro 5.500 a 7.500 W, ar-condicionado, forno).\n- Instaladas a no máximo 1,5 m do aparelho.\n\n### Demanda\n- Nem tudo liga ao mesmo tempo: aplicam-se **fatores de demanda** para dimensionar a entrada.",
+      "revisao": "**Lembre:** iluminação 100 VA nos primeiros 6 m² + 60 VA a cada 4 m²; TUG: cozinha 1 a cada 3,5 m e sala/quarto 1 a cada 5 m de perímetro; cozinha 600 VA nas três primeiras; TUE = potência do aparelho."
+    },
+    {
+      "id": "condutores",
+      "nome": "Dimensionamento de condutores",
+      "resumo": "### Seções mínimas (cobre, NBR 5410)\n- Circuitos de **iluminação**: **1,5 mm²**.\n- Circuitos de **força / tomadas**: **2,5 mm²**.\n- Condutor neutro: em geral igual à fase em circuitos monofásicos.\n\n### Critérios de dimensionamento\n1. **Capacidade de condução de corrente**: depende do método de instalação (eletroduto embutido, bandeja, enterrado), da temperatura e do **agrupamento** de circuitos (fatores de correção).\n2. **Queda de tensão**: limites da norma (em geral **4%** nos circuitos terminais a partir do quadro, e 7% no total a partir da origem, em instalações alimentadas por transformador próprio).\n3. **Seção mínima** e coordenação com a proteção.\n\n### Fórmulas\n- Corrente de projeto monofásica: **Ib = P / V** (para FP ≈ 1).\n- Queda de tensão aproximada (monofásico): ΔV = 2·ρ·L·I / S.\n- O condutor escolhido é o **maior** entre os critérios.\n\n### Isolação\n- PVC (70 °C) e EPR/XLPE (90 °C) — este suporta mais corrente na mesma seção.",
+      "revisao": "**Lembre:** mínimo 1,5 mm² para iluminação e 2,5 mm² para tomadas; dimensionar por capacidade de corrente (com agrupamento e temperatura), queda de tensão e seção mínima — vence o maior; Ib = P/V."
+    },
+    {
+      "id": "protecao",
+      "nome": "Dispositivos de proteção",
+      "resumo": "### Disjuntor termomagnético\n- **Parte térmica**: protege contra **sobrecarga** (atua com atraso).\n- **Parte magnética**: protege contra **curto-circuito** (atuação instantânea).\n- Curvas **B** (cargas resistivas), **C** (uso geral, motores pequenos), **D** (correntes de partida altas).\n\n### Coordenação\n- **Ib ≤ In ≤ Iz**: corrente de projeto ≤ corrente nominal do disjuntor ≤ capacidade do condutor.\n- O disjuntor protege o **cabo**, não o aparelho.\n\n### Dispositivo DR (diferencial-residual)\n- Compara a corrente que vai e volta; detecta **fuga para a terra** e desliga.\n- **DR de alta sensibilidade (30 mA)** é **obrigatório** em circuitos de banheiros, cozinhas, lavanderias, áreas externas e tomadas em locais molhados.\n- Protege **pessoas contra choque** e reduz risco de incêndio por fuga.\n\n### DPS (dispositivo de proteção contra surtos)\n- Desvia para a terra **sobretensões transitórias** (raios, manobras na rede).\n\n### Seletividade\n- O dispositivo mais próximo da falha deve atuar primeiro, sem desligar o quadro inteiro.",
+      "revisao": "**Lembre:** disjuntor: térmico para sobrecarga, magnético para curto; Ib ≤ In ≤ Iz e o disjuntor protege o cabo; DR de 30 mA protege pessoas em áreas molhadas; DPS desvia surtos de tensão."
+    },
+    {
+      "id": "aterramento",
+      "nome": "Aterramento e choque elétrico",
+      "resumo": "### Esquemas de aterramento (NBR 5410)\n- Letras: 1ª = situação da alimentação em relação à terra; 2ª = das massas.\n- **TN**: neutro aterrado e massas ligadas ao neutro/proteção.\n  - **TN-S**: neutro e proteção **separados** em toda a instalação (o recomendado).\n  - **TN-C**: neutro e proteção no mesmo condutor (PEN) — não pode haver DR.\n- **TT**: neutro aterrado na fonte e massas em **eletrodo próprio** — exige DR.\n- **IT**: alimentação isolada ou aterrada por impedância — hospitais, processos que não podem parar.\n\n### Choque elétrico\n- Efeito depende da **corrente**, do **caminho** e do **tempo**.\n- Faixas aproximadas (60 Hz, mão a mão/pés): ~1 mA percepção; ~10 mA dificuldade de soltar (tetanização); **acima de ~30 mA** risco de **fibrilação ventricular**.\n- **Contato direto** (parte viva) e **indireto** (massa energizada por falha).\n\n### NR-10\n- Exige treinamento (curso básico de 40 h), desenergização com bloqueio e etiquetagem, EPIs e EPCs, prontuário das instalações (acima de 75 kW).",
+      "revisao": "**Lembre:** TN-S separa neutro e terra (recomendado), TT tem eletrodo próprio e precisa de DR, IT é isolado; acima de ~30 mA há risco de fibrilação; NR-10 exige treinamento e bloqueio/etiquetagem."
+    },
+    {
+      "id": "luminotecnica",
+      "nome": "Luminotécnica",
+      "resumo": "### Grandezas\n- **Fluxo luminoso** (lúmen, lm): quantidade de luz emitida pela fonte.\n- **Iluminância** (lux, lx = lm/m²): luz que chega à superfície.\n- **Eficiência luminosa** (lm/W): LED ≈ 100–200 lm/W, fluorescente ≈ 60–90, incandescente ≈ 10–15.\n- **Temperatura de cor** (K): 2.700–3.000 K luz quente (aconchego); 4.000 K neutra; 5.000–6.500 K fria (atenção, trabalho).\n- **IRC** (índice de reprodução de cor): de 0 a 100; acima de 80 para ambientes comuns.\n\n### Níveis de iluminância\n- Definidos na **NBR ISO/CIE 8995-1**: escritórios cerca de **500 lx**, corredores ~100 lx, salas de aula ~300–500 lx.\n\n### Método dos lúmens\n- **Φ total = E·A / (u·d)** — E = iluminância desejada, A = área, u = fator de utilização, d = fator de depreciação (manutenção).\n- **Número de luminárias** N = Φ total / Φ por luminária.\n\n### Eficiência energética\n- Trocar lâmpadas por **LED**, usar sensores de presença, aproveitar luz natural.",
+      "revisao": "**Lembre:** lúmen = luz emitida, lux = luz que chega (lm/m²); LED tem a maior eficiência; escritório ~500 lx; método dos lúmens: Φ = E·A/(u·d) e N = Φ total / Φ da luminária."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "instalacoes-eletricas-1",
+      "topico": "fundamentos",
+      "nivel": "conceitual",
+      "pergunta": "A norma brasileira que trata das instalações elétricas de baixa tensão é a:",
+      "opcoes": [
+        "NBR 5410",
+        "NBR 6118",
+        "NR-35",
+        "NBR 9050"
+      ],
+      "correta": 0,
+      "explicacao": "A NBR 5410 cobre instalações até 1.000 V em corrente alternada; a NBR 6118 é de concreto e a NBR 9050 de acessibilidade."
+    },
+    {
+      "id": "instalacoes-eletricas-2",
+      "topico": "fundamentos",
+      "nivel": "conceitual",
+      "pergunta": "Pela convenção da NBR 5410, o condutor de proteção (terra) deve ter a cor:",
+      "opcoes": [
+        "Azul-claro",
+        "Verde-amarela ou verde",
+        "Preta",
+        "Vermelha"
+      ],
+      "correta": 1,
+      "explicacao": "O verde-amarelo é exclusivo do condutor de proteção; o azul-claro é reservado ao neutro, evitando confusões na manutenção."
+    },
+    {
+      "id": "instalacoes-eletricas-3",
+      "topico": "fundamentos",
+      "nivel": "conceitual",
+      "pergunta": "O fator de potência de uma instalação é a razão entre:",
+      "opcoes": [
+        "Potência reativa e potência ativa",
+        "Tensão e corrente",
+        "Potência ativa e potência aparente",
+        "Corrente e resistência"
+      ],
+      "correta": 2,
+      "explicacao": "FP = P/S indica quanto da potência aparente realmente vira trabalho; valores baixos aumentam a corrente e as perdas."
+    },
+    {
+      "id": "instalacoes-eletricas-4",
+      "topico": "fundamentos",
+      "nivel": "aplicacao",
+      "pergunta": "Um motor trifásico de 380 V consome 10 A com fator de potência 0,8. A potência ativa é aproximadamente:",
+      "opcoes": [
+        "3,0 kW",
+        "6,6 kW",
+        "3,8 kW",
+        "5,3 kW"
+      ],
+      "correta": 3,
+      "explicacao": "P = √3 × 380 × 10 × 0,8 ≈ 1,732 × 3.040 ≈ 5.265 W, ou cerca de 5,3 kW."
+    },
+    {
+      "id": "instalacoes-eletricas-5",
+      "topico": "fundamentos",
+      "nivel": "analise",
+      "pergunta": "Por que a norma exige circuitos separados para o chuveiro e para as tomadas de uso geral?",
+      "opcoes": [
+        "Para dimensionar cabo e proteção conforme cada carga e evitar desligar tudo em uma falha",
+        "Porque chuveiros funcionam em corrente contínua",
+        "Para economizar cabos na instalação",
+        "Porque tomadas não precisam de proteção"
+      ],
+      "correta": 0,
+      "explicacao": "O chuveiro tem corrente alta e exige cabo e disjuntor próprios; circuitos separados também limitam o efeito de um defeito."
+    },
+    {
+      "id": "instalacoes-eletricas-6",
+      "topico": "previsao-cargas",
+      "nivel": "conceitual",
+      "pergunta": "Pela NBR 5410, num dormitório a quantidade mínima de tomadas de uso geral é:",
+      "opcoes": [
+        "Uma a cada 3,5 m de perímetro",
+        "Uma a cada 5 m (ou fração) de perímetro",
+        "Exatamente uma por cômodo",
+        "Uma a cada 10 m² de área"
+      ],
+      "correta": 1,
+      "explicacao": "Salas e dormitórios seguem a regra de 5 m de perímetro; cozinhas e áreas de serviço usam 3,5 m por concentrarem aparelhos."
+    },
+    {
+      "id": "instalacoes-eletricas-7",
+      "topico": "previsao-cargas",
+      "nivel": "conceitual",
+      "pergunta": "Nas cozinhas, as três primeiras tomadas de uso geral devem ser previstas com:",
+      "opcoes": [
+        "100 VA cada",
+        "60 VA cada",
+        "600 VA cada",
+        "1.500 VA cada"
+      ],
+      "correta": 2,
+      "explicacao": "Cozinhas recebem eletrodomésticos de maior potência; as excedentes às três primeiras ficam com 100 VA cada."
+    },
+    {
+      "id": "instalacoes-eletricas-8",
+      "topico": "previsao-cargas",
+      "nivel": "conceitual",
+      "pergunta": "A tomada de uso específico (TUE) é dimensionada com:",
+      "opcoes": [
+        "Sempre 100 VA",
+        "Sempre 600 VA",
+        "A metade da potência do aparelho",
+        "A potência nominal do equipamento que vai alimentar"
+      ],
+      "correta": 3,
+      "explicacao": "Como alimenta um aparelho definido (chuveiro, forno, ar-condicionado), a TUE usa a potência real informada pelo fabricante."
+    },
+    {
+      "id": "instalacoes-eletricas-9",
+      "topico": "previsao-cargas",
+      "nivel": "aplicacao",
+      "pergunta": "Uma sala de 4 m × 4,5 m (18 m²) tem carga mínima de iluminação de:",
+      "opcoes": [
+        "280 VA",
+        "100 VA",
+        "180 VA",
+        "160 VA"
+      ],
+      "correta": 0,
+      "explicacao": "Primeiros 6 m²: 100 VA; restam 12 m², que contêm três blocos de 4 m² (3 × 60 = 180 VA). Total: 280 VA."
+    },
+    {
+      "id": "instalacoes-eletricas-10",
+      "topico": "previsao-cargas",
+      "nivel": "analise",
+      "pergunta": "Por que se aplicam fatores de demanda ao dimensionar a entrada de energia de uma residência?",
+      "opcoes": [
+        "Porque a norma proíbe somar cargas",
+        "Porque nem todos os equipamentos funcionam ao mesmo tempo na potência máxima",
+        "Para aumentar artificialmente a potência instalada",
+        "Porque as tomadas não consomem energia"
+      ],
+      "correta": 1,
+      "explicacao": "Somar tudo na potência nominal superdimensionaria cabos e disjuntores de entrada; o fator de demanda reflete o uso simultâneo real."
+    },
+    {
+      "id": "instalacoes-eletricas-11",
+      "topico": "condutores",
+      "nivel": "conceitual",
+      "pergunta": "Pela NBR 5410, a seção mínima de cobre para circuitos de tomadas é:",
+      "opcoes": [
+        "1,5 mm²",
+        "0,75 mm²",
+        "2,5 mm²",
+        "10 mm²"
+      ],
+      "correta": 2,
+      "explicacao": "Circuitos de força exigem pelo menos 2,5 mm²; iluminação pode usar 1,5 mm² por ter correntes menores."
+    },
+    {
+      "id": "instalacoes-eletricas-12",
+      "topico": "condutores",
+      "nivel": "conceitual",
+      "pergunta": "O agrupamento de vários circuitos no mesmo eletroduto exige:",
+      "opcoes": [
+        "Usar condutores mais finos",
+        "Eliminar o condutor de proteção",
+        "Aumentar a tensão do circuito",
+        "Aplicar fator de correção que reduz a capacidade de corrente dos condutores"
+      ],
+      "correta": 3,
+      "explicacao": "Juntos, os cabos dissipam pior o calor; para não superaquecer, a corrente admissível de cada um é reduzida."
+    },
+    {
+      "id": "instalacoes-eletricas-13",
+      "topico": "condutores",
+      "nivel": "conceitual",
+      "pergunta": "Ao dimensionar um condutor pelos critérios de capacidade de corrente e de queda de tensão, escolhe-se:",
+      "opcoes": [
+        "A maior seção entre as obtidas pelos critérios",
+        "A menor seção entre elas",
+        "A média das seções",
+        "Sempre 1,5 mm², independentemente do cálculo"
+      ],
+      "correta": 0,
+      "explicacao": "O condutor precisa atender todos os critérios ao mesmo tempo, e só a maior seção encontrada satisfaz a todos."
+    },
+    {
+      "id": "instalacoes-eletricas-14",
+      "topico": "condutores",
+      "nivel": "aplicacao",
+      "pergunta": "Um chuveiro de 5.500 W em 220 V tem corrente de projeto de aproximadamente:",
+      "opcoes": [
+        "43 A",
+        "25 A",
+        "12,5 A",
+        "55 A"
+      ],
+      "correta": 1,
+      "explicacao": "Ib = P/V = 5.500/220 = 25 A; com essa corrente, o cabo e o disjuntor são escolhidos nas tabelas da norma."
+    },
+    {
+      "id": "instalacoes-eletricas-15",
+      "topico": "condutores",
+      "nivel": "analise",
+      "pergunta": "Um circuito longo até um galpão atende à capacidade de corrente com 4 mm², mas a queda de tensão calculada passou do limite. A solução correta é:",
+      "opcoes": [
+        "Manter 4 mm², pois a capacidade de corrente já foi atendida",
+        "Trocar por um disjuntor maior",
+        "Aumentar a seção do condutor até atender a queda de tensão",
+        "Retirar o condutor de proteção para reduzir perdas"
+      ],
+      "correta": 2,
+      "explicacao": "Em circuitos longos a queda de tensão costuma decidir; cabo mais grosso reduz a resistência e mantém a tensão nos equipamentos."
+    },
+    {
+      "id": "instalacoes-eletricas-16",
+      "topico": "protecao",
+      "nivel": "conceitual",
+      "pergunta": "O dispositivo DR de alta sensibilidade (30 mA) tem como principal função:",
+      "opcoes": [
+        "Proteger contra sobretensões de raios",
+        "Medir o consumo de energia",
+        "Aumentar a tensão da instalação",
+        "Proteger pessoas contra choques elétricos por fuga de corrente"
+      ],
+      "correta": 3,
+      "explicacao": "Ele compara as correntes de ida e volta; se parte escapa pelo corpo de alguém para a terra, desliga em milissegundos."
+    },
+    {
+      "id": "instalacoes-eletricas-17",
+      "topico": "protecao",
+      "nivel": "conceitual",
+      "pergunta": "Na proteção de um circuito, deve ser respeitada a relação:",
+      "opcoes": [
+        "Ib ≤ In ≤ Iz",
+        "Iz ≤ In ≤ Ib",
+        "In ≤ Ib ≤ Iz",
+        "Ib = Iz e In livre"
+      ],
+      "correta": 0,
+      "explicacao": "O disjuntor precisa suportar a corrente de projeto e, ao mesmo tempo, desarmar antes que o condutor ultrapasse sua capacidade."
+    },
+    {
+      "id": "instalacoes-eletricas-18",
+      "topico": "protecao",
+      "nivel": "conceitual",
+      "pergunta": "A parte magnética de um disjuntor termomagnético atua contra:",
+      "opcoes": [
+        "Sobrecargas leves e prolongadas",
+        "Curto-circuito, com desligamento instantâneo",
+        "Fuga de corrente para a terra",
+        "Surtos de raios"
+      ],
+      "correta": 1,
+      "explicacao": "Correntes muito altas criam força magnética suficiente para abrir o disjuntor imediatamente; sobrecargas leves ficam a cargo do térmico."
+    },
+    {
+      "id": "instalacoes-eletricas-19",
+      "topico": "protecao",
+      "nivel": "aplicacao",
+      "pergunta": "Um morador troca o disjuntor de 20 A do circuito de tomadas (cabo 2,5 mm², Iz ≈ 24 A) por um de 40 A porque desarmava. O risco é:",
+      "opcoes": [
+        "Nenhum, pois disjuntor maior protege mais",
+        "O DR deixar de existir",
+        "O cabo sobreaquecer sem o disjuntor desligar, com risco de incêndio",
+        "A tensão da casa dobrar"
+      ],
+      "correta": 2,
+      "explicacao": "O disjuntor protege o condutor; com In maior que Iz, o cabo pode passar do limite térmico e derreter a isolação antes de qualquer desarme."
+    },
+    {
+      "id": "instalacoes-eletricas-20",
+      "topico": "protecao",
+      "nivel": "analise",
+      "pergunta": "Após uma tempestade, vários aparelhos queimaram numa casa, embora nenhum disjuntor tenha desarmado. O dispositivo que poderia ter evitado isso é:",
+      "opcoes": [
+        "Disjuntor com curva D",
+        "DR de 300 mA",
+        "Condutor neutro de maior seção",
+        "DPS, que desvia sobretensões transitórias para a terra"
+      ],
+      "correta": 3,
+      "explicacao": "Surtos de raio duram microssegundos e não elevam a corrente a ponto de desarmar disjuntores; o DPS limita a tensão nos aparelhos."
+    },
+    {
+      "id": "instalacoes-eletricas-21",
+      "topico": "aterramento",
+      "nivel": "conceitual",
+      "pergunta": "No esquema TN-S, os condutores neutro e de proteção:",
+      "opcoes": [
+        "São separados em toda a instalação",
+        "São o mesmo condutor em toda a instalação",
+        "Não existem",
+        "São ligados apenas ao DPS"
+      ],
+      "correta": 0,
+      "explicacao": "O S vem de 'separado': o PE leva as correntes de falha, e o neutro só a corrente de serviço, o que permite usar o DR."
+    },
+    {
+      "id": "instalacoes-eletricas-22",
+      "topico": "aterramento",
+      "nivel": "conceitual",
+      "pergunta": "Correntes de choque acima de cerca de 30 mA passando pelo tórax são perigosas principalmente por:",
+      "opcoes": [
+        "Causarem apenas formigamento leve",
+        "Poderem provocar fibrilação ventricular",
+        "Serem imperceptíveis",
+        "Aumentarem a tensão da rede"
+      ],
+      "correta": 1,
+      "explicacao": "Nessa faixa a corrente pode desorganizar o ritmo do coração; por isso os DRs de proteção de pessoas são de 30 mA."
+    },
+    {
+      "id": "instalacoes-eletricas-23",
+      "topico": "aterramento",
+      "nivel": "conceitual",
+      "pergunta": "Um contato indireto ocorre quando a pessoa toca:",
+      "opcoes": [
+        "Diretamente o fio fase descascado",
+        "Um condutor desligado e aterrado",
+        "Uma massa metálica que ficou energizada por falha de isolação",
+        "A tomada sem nenhum plugue ligado"
+      ],
+      "correta": 2,
+      "explicacao": "A carcaça normalmente não tem tensão; com uma falha ela fica energizada, e o aterramento com DR garante o desligamento."
+    },
+    {
+      "id": "instalacoes-eletricas-24",
+      "topico": "aterramento",
+      "nivel": "aplicacao",
+      "pergunta": "Antes de trocar um disjuntor no quadro, conforme a NR-10, o eletricista deve:",
+      "opcoes": [
+        "Trabalhar com o circuito ligado para economizar tempo",
+        "Apenas pedir que ninguém ligue nada",
+        "Usar luvas comuns de borracha doméstica",
+        "Desenergizar, bloquear, etiquetar e testar a ausência de tensão"
+      ],
+      "correta": 3,
+      "explicacao": "A sequência de desenergização com impedimento de religamento e teste evita que alguém religue o circuito durante o serviço."
+    },
+    {
+      "id": "instalacoes-eletricas-25",
+      "topico": "aterramento",
+      "nivel": "analise",
+      "pergunta": "Numa instalação antiga TN-C (neutro e terra juntos), o dono quer instalar DR. O problema é:",
+      "opcoes": [
+        "O DR não funciona corretamente com PEN; é preciso separar neutro e proteção (TN-S) a partir do ponto do DR",
+        "O DR funciona normalmente sem mudança alguma",
+        "TN-C dispensa qualquer proteção",
+        "Basta inverter fase e neutro"
+      ],
+      "correta": 0,
+      "explicacao": "No PEN a corrente de falha volta pelo mesmo condutor medido pelo DR, que não enxerga a diferença; a separação resolve."
+    },
+    {
+      "id": "instalacoes-eletricas-26",
+      "topico": "luminotecnica",
+      "nivel": "conceitual",
+      "pergunta": "A iluminância, medida em lux, representa:",
+      "opcoes": [
+        "A potência elétrica da lâmpada",
+        "O fluxo luminoso que incide por metro quadrado de superfície",
+        "A cor da luz",
+        "A vida útil da lâmpada"
+      ],
+      "correta": 1,
+      "explicacao": "1 lux = 1 lúmen por m²; é a grandeza medida com luxímetro e comparada aos níveis exigidos pela norma."
+    },
+    {
+      "id": "instalacoes-eletricas-27",
+      "topico": "luminotecnica",
+      "nivel": "conceitual",
+      "pergunta": "Qual tipo de lâmpada tem, em geral, a maior eficiência luminosa (lm/W)?",
+      "opcoes": [
+        "Incandescente",
+        "Halógena",
+        "LED",
+        "Vela"
+      ],
+      "correta": 2,
+      "explicacao": "O LED converte muito mais energia em luz e menos em calor, chegando a mais de 100 lm/W, contra 10 a 15 da incandescente."
+    },
+    {
+      "id": "instalacoes-eletricas-28",
+      "topico": "luminotecnica",
+      "nivel": "conceitual",
+      "pergunta": "Uma luz de 2.700 K é percebida como:",
+      "opcoes": [
+        "Fria e azulada, típica de escritórios técnicos",
+        "Invisível ao olho humano",
+        "Ultravioleta",
+        "Quente, amarelada, indicada para ambientes de descanso"
+      ],
+      "correta": 3,
+      "explicacao": "Temperaturas de cor baixas lembram a chama e a luz incandescente; valores acima de 5.000 K parecem frios e azulados."
+    },
+    {
+      "id": "instalacoes-eletricas-29",
+      "topico": "luminotecnica",
+      "nivel": "aplicacao",
+      "pergunta": "Um escritório de 40 m² precisa de 500 lx, com u = 0,5 e d = 0,8. Usando luminárias de 2.500 lm, o número necessário é:",
+      "opcoes": [
+        "20 luminárias",
+        "8 luminárias",
+        "40 luminárias",
+        "10 luminárias"
+      ],
+      "correta": 0,
+      "explicacao": "Φ total = 500 × 40 / (0,5 × 0,8) = 20.000/0,4 = 50.000 lm; N = 50.000 / 2.500 = 20 luminárias."
+    },
+    {
+      "id": "instalacoes-eletricas-30",
+      "topico": "luminotecnica",
+      "nivel": "analise",
+      "pergunta": "Num projeto, por que se usa um fator de depreciação menor que 1 no método dos lúmens?",
+      "opcoes": [
+        "Para economizar luminárias no início",
+        "Porque a luz emitida cai com o tempo por envelhecimento e sujeira",
+        "Porque lâmpadas novas emitem menos luz",
+        "Porque o lux é maior que o lúmen"
+      ],
+      "correta": 1,
+      "explicacao": "O fator compensa a perda de fluxo ao longo da manutenção, garantindo a iluminância mínima mesmo antes da limpeza ou troca."
+    }
+  ]
+}

@@ -3502,6 +3502,50 @@
       ]
     },
     {
+      "id": "geodesia",
+      "nome": "Geodésia",
+      "apelidos": [
+        "Geodésia I",
+        "Geodésia Geométrica",
+        "Geodésia por Satélites",
+        "Geodésia e Cartografia",
+        "Cartografia",
+        "Cartografia Básica",
+        "Cartografia Geral",
+        "Georreferenciamento",
+        "Georreferenciamento de Imóveis Rurais",
+        "Posicionamento por GNSS",
+        "Geodésia Aplicada"
+      ],
+      "area": "Exatas",
+      "topicos": [
+        {
+          "id": "forma-terra",
+          "nome": "Forma da Terra: geoide e elipsoide"
+        },
+        {
+          "id": "referencia",
+          "nome": "Sistemas geodésicos de referência"
+        },
+        {
+          "id": "coordenadas",
+          "nome": "Sistemas de coordenadas e UTM"
+        },
+        {
+          "id": "altitudes",
+          "nome": "Altitudes e modelo geoidal"
+        },
+        {
+          "id": "gnss",
+          "nome": "Posicionamento por satélites (GNSS)"
+        },
+        {
+          "id": "cartografia",
+          "nome": "Projeções cartográficas, escala e georreferenciamento"
+        }
+      ]
+    },
+    {
       "id": "geometria-analitica",
       "nome": "Geometria Analítica",
       "apelidos": [
@@ -3923,6 +3967,48 @@
         {
           "id": "autoimunidade-imunodeficiencias",
           "nome": "Autoimunidade, imunodeficiências e transplantes"
+        }
+      ]
+    },
+    {
+      "id": "instalacoes-eletricas",
+      "nome": "Instalações Elétricas",
+      "apelidos": [
+        "Instalações Elétricas I",
+        "Instalações Elétricas II",
+        "Instalações Elétricas Prediais",
+        "Instalações Elétricas Residenciais",
+        "Instalações Elétricas de Baixa Tensão",
+        "Instalações Elétricas Industriais",
+        "Projeto de Instalações Elétricas",
+        "Projetos Elétricos",
+        "Luminotécnica"
+      ],
+      "area": "Exatas",
+      "topicos": [
+        {
+          "id": "fundamentos",
+          "nome": "Fundamentos e NBR 5410"
+        },
+        {
+          "id": "previsao-cargas",
+          "nome": "Previsão de cargas"
+        },
+        {
+          "id": "condutores",
+          "nome": "Dimensionamento de condutores"
+        },
+        {
+          "id": "protecao",
+          "nome": "Dispositivos de proteção"
+        },
+        {
+          "id": "aterramento",
+          "nome": "Aterramento e choque elétrico"
+        },
+        {
+          "id": "luminotecnica",
+          "nome": "Luminotécnica"
         }
       ]
     },
@@ -5951,6 +6037,49 @@
         {
           "id": "combinadas",
           "nome": "Estado de tensões e critérios de falha"
+        }
+      ]
+    },
+    {
+      "id": "saneamento",
+      "nome": "Saneamento Básico",
+      "apelidos": [
+        "Saneamento",
+        "Saneamento Ambiental",
+        "Saneamento I",
+        "Saneamento II",
+        "Saneamento Urbano",
+        "Sistemas de Abastecimento de Água",
+        "Abastecimento de Água",
+        "Sistemas de Esgotamento Sanitário",
+        "Abastecimento de Água e Esgotamento Sanitário",
+        "Tratamento de Água e Esgoto"
+      ],
+      "area": "Exatas",
+      "topicos": [
+        {
+          "id": "marco-saude",
+          "nome": "Saneamento, saúde e marco legal"
+        },
+        {
+          "id": "abastecimento",
+          "nome": "Sistemas de abastecimento de água"
+        },
+        {
+          "id": "tratamento-agua",
+          "nome": "Tratamento de água (ETA)"
+        },
+        {
+          "id": "esgoto",
+          "nome": "Esgotamento sanitário"
+        },
+        {
+          "id": "drenagem",
+          "nome": "Drenagem urbana e manejo de águas pluviais"
+        },
+        {
+          "id": "residuos",
+          "nome": "Resíduos sólidos urbanos"
         }
       ]
     },

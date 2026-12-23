@@ -2445,6 +2445,54 @@ export const EXTRA = {
       "Biofísica e Radiologia",
       "Biofísica das Radiações"
     ]
+  },
+  "saneamento": {
+    "area": "Exatas",
+    "apelidos": [
+      "Saneamento Básico",
+      "Saneamento",
+      "Saneamento Ambiental",
+      "Saneamento I",
+      "Saneamento II",
+      "Saneamento Urbano",
+      "Sistemas de Abastecimento de Água",
+      "Abastecimento de Água",
+      "Sistemas de Esgotamento Sanitário",
+      "Abastecimento de Água e Esgotamento Sanitário",
+      "Tratamento de Água e Esgoto"
+    ]
+  },
+  "instalacoes-eletricas": {
+    "area": "Exatas",
+    "apelidos": [
+      "Instalações Elétricas",
+      "Instalações Elétricas I",
+      "Instalações Elétricas II",
+      "Instalações Elétricas Prediais",
+      "Instalações Elétricas Residenciais",
+      "Instalações Elétricas de Baixa Tensão",
+      "Instalações Elétricas Industriais",
+      "Projeto de Instalações Elétricas",
+      "Projetos Elétricos",
+      "Luminotécnica"
+    ]
+  },
+  "geodesia": {
+    "area": "Exatas",
+    "apelidos": [
+      "Geodésia",
+      "Geodésia I",
+      "Geodésia Geométrica",
+      "Geodésia por Satélites",
+      "Geodésia e Cartografia",
+      "Cartografia",
+      "Cartografia Básica",
+      "Cartografia Geral",
+      "Georreferenciamento",
+      "Georreferenciamento de Imóveis Rurais",
+      "Posicionamento por GNSS",
+      "Geodésia Aplicada"
+    ]
   }
 };
 

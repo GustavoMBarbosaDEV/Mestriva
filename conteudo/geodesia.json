@@ -1,0 +1,465 @@
+{
+  "id": "geodesia",
+  "nome": "Geodésia",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "forma-terra",
+      "nome": "Forma da Terra: geoide e elipsoide",
+      "resumo": "### Três superfícies\n- **Superfície topográfica**: o terreno real, irregular.\n- **Geoide**: superfície equipotencial do campo da gravidade que coincide aproximadamente com o **nível médio dos mares** prolongado sob os continentes. É irregular, porque a massa da Terra não é homogênea.\n- **Elipsoide de revolução**: figura matemática (elipse girando em torno do eixo menor) usada para os cálculos de coordenadas.\n\n### Parâmetros do elipsoide\n- **Semieixo maior a** e **achatamento f = (a − b)/a**.\n- GRS80 (usado no SIRGAS2000): a = 6.378.137 m; f ≈ 1/298,257.\n- A Terra é achatada nos polos: o raio equatorial é cerca de 21 km maior que o polar.\n\n### Geodésia\n- Ciência que estuda a **forma, as dimensões e o campo de gravidade** da Terra e suas variações.\n- Divide-se em geodésia geométrica, física e por satélites.\n- Diferença para a topografia: a topografia trabalha em áreas pequenas considerando a Terra **plana**; a geodésia considera a **curvatura**.",
+      "revisao": "**Lembre:** geoide = nível médio dos mares (físico, irregular); elipsoide = modelo matemático para coordenadas (GRS80: a = 6.378.137 m, f ≈ 1/298); geodésia considera a curvatura, a topografia trata áreas pequenas como planas."
+    },
+    {
+      "id": "referencia",
+      "nome": "Sistemas geodésicos de referência",
+      "resumo": "### Datum\n- Conjunto de parâmetros que fixa um elipsoide e sua posição em relação à Terra.\n- **Datum topocêntrico** (clássico): elipsoide ajustado a uma região, com ponto de origem na superfície (ex.: **SAD69**, origem em Chuá-MG; Córrego Alegre).\n- **Datum geocêntrico**: centro do elipsoide no **centro de massa** da Terra (ex.: **WGS84**, **SIRGAS2000**).\n\n### No Brasil\n- **SIRGAS2000** é o sistema oficial (IBGE), com transição concluída em **2015**.\n- Para fins práticos, **SIRGAS2000 e WGS84** são compatíveis no nível do metro.\n- Dados antigos em SAD69 ou Córrego Alegre precisam ser **transformados**; a diferença para SIRGAS2000 pode passar de **60 m**.\n\n### Rede geodésica\n- O **IBGE** mantém o Sistema Geodésico Brasileiro: marcos planimétricos, **referências de nível** (altimetria) e a **RBMC** (Rede Brasileira de Monitoramento Contínuo dos sistemas GNSS), com estações que rastreiam satélites o tempo todo.\n- Datum vertical: marégrafos de **Imbituba (SC)** e Santana (AP).",
+      "revisao": "**Lembre:** datum define elipsoide e posição; SAD69 é topocêntrico, SIRGAS2000 e WGS84 geocêntricos e praticamente equivalentes; SIRGAS2000 é o oficial do Brasil; RBMC rastreia GNSS continuamente; datum vertical em Imbituba."
+    },
+    {
+      "id": "coordenadas",
+      "nome": "Sistemas de coordenadas e UTM",
+      "resumo": "### Coordenadas geodésicas\n- **Latitude (φ)**: ângulo a partir do Equador, de 0° a 90° N ou S (negativa no hemisfério sul).\n- **Longitude (λ)**: ângulo a partir do meridiano de **Greenwich**, de 0° a 180° E ou W (negativa a oeste).\n- **Altura elipsoidal (h)**.\n- Também há **coordenadas cartesianas geocêntricas** (X, Y, Z), usadas nos cálculos GNSS.\n\n### Projeção UTM (Universal Transversa de Mercator)\n- Divide a Terra em **60 fusos de 6°** de longitude, numerados a partir do antimeridiano (180°).\n- Cada fuso tem seu **meridiano central (MC)**; o Brasil ocupa os fusos **18 a 25**.\n- **Fator de escala** no MC: **k₀ = 0,9996** (cresce em direção às bordas do fuso).\n- Coordenadas planas em metros: **E (leste)** e **N (norte)**.\n  - **Falso leste** de **500.000 m** no MC.\n  - **Falso norte** de **10.000.000 m** no Equador para o hemisfério **sul** (0 m no norte).\n- Usada até latitudes de 84° N e 80° S.\n- Conversão de distâncias: a distância plana UTM difere da distância no terreno pelo fator de escala e pela altitude.",
+      "revisao": "**Lembre:** latitude a partir do Equador, longitude a partir de Greenwich (negativas no sul e oeste); UTM = 60 fusos de 6°, k₀ = 0,9996 no MC, falso leste 500.000 m e falso norte 10.000.000 m no hemisfério sul; Brasil nos fusos 18 a 25."
+    },
+    {
+      "id": "altitudes",
+      "nome": "Altitudes e modelo geoidal",
+      "resumo": "### Tipos de altura\n- **Altura elipsoidal (h)**: distância do ponto ao **elipsoide**, medida na normal. É a que o **GNSS** fornece diretamente.\n- **Altitude ortométrica (H)**: distância ao **geoide**, ao longo da vertical. É a altitude \"do mapa\", obtida por **nivelamento**.\n- **Ondulação geoidal (N)**: separação entre geoide e elipsoide naquele local.\n\n### Relação\n- **h = H + N** → **H = h − N**.\n- No Brasil, N varia aproximadamente de −30 m a +20 m conforme a região.\n- O IBGE disponibiliza o modelo **MAPGEO** (hgeoHNOR2020) para obter N em qualquer ponto.\n\n### Por que importa\n- Água corre conforme o **geoide** (gravidade), não conforme o elipsoide: projetos de **drenagem, saneamento e canais** precisam de altitudes ortométricas (ou normais).\n- Usar a altura elipsoidal do GPS como se fosse altitude pode errar dezenas de metros.\n\n### Nivelamento\n- **Geométrico**: nível e miras — o mais preciso.\n- **Trigonométrico**: ângulos verticais e distâncias (estação total).\n- **GNSS + modelo geoidal**.",
+      "revisao": "**Lembre:** h (elipsoidal, do GNSS) = H (ortométrica, do geoide) + N (ondulação); H = h − N, com N do MAPGEO; obras hidráulicas usam altitudes ligadas ao geoide; nivelamento geométrico é o mais preciso."
+    },
+    {
+      "id": "gnss",
+      "nome": "Posicionamento por satélites (GNSS)",
+      "resumo": "### Constelações\n- **GPS** (EUA), **GLONASS** (Rússia), **Galileo** (União Europeia), **BeiDou** (China). GNSS é o nome geral.\n- Para calcular posição 3D e o erro do relógio do receptor são necessários no mínimo **4 satélites**.\n\n### Métodos de posicionamento\n- **Absoluto (por ponto)**: um receptor só; precisão de metros (navegação).\n- **Relativo**: dois ou mais receptores rastreando ao mesmo tempo, um em ponto de coordenadas conhecidas (base ou estação da RBMC) — precisão centimétrica a milimétrica.\n  - **Estático**: rastreio longo, alta precisão (marcos geodésicos).\n  - **RTK** (tempo real cinemático): correções via rádio/internet; centímetros em segundos (locação, levantamentos).\n- **PPP** (posicionamento por ponto preciso): um receptor com efemérides e relógios precisos; serviço **IBGE-PPP** gratuito.\n\n### Fontes de erro\n- Atraso na **ionosfera** e **troposfera**, **multicaminho** (reflexões em prédios e água), obstruções, erros de órbita e relógio.\n- **Geometria dos satélites (PDOP)**: quanto menor, melhor.\n- Receptores de **dupla frequência** eliminam boa parte do erro ionosférico.",
+      "revisao": "**Lembre:** GNSS = GPS, GLONASS, Galileo, BeiDou; mínimo de 4 satélites; absoluto dá metros, relativo (estático, RTK) dá centímetros; IBGE-PPP é gratuito; erros: ionosfera, troposfera, multicaminho e PDOP alto."
+    },
+    {
+      "id": "cartografia",
+      "nome": "Projeções cartográficas, escala e georreferenciamento",
+      "resumo": "### Projeções\n- Transformam a superfície curva em plano — **sempre com alguma deformação**.\n- **Conformes**: preservam **ângulos e formas** locais (Mercator, UTM) — navegação, cartas topográficas.\n- **Equivalentes**: preservam **áreas** (Albers, Peters) — mapas temáticos de distribuição.\n- **Equidistantes**: preservam distâncias em certas direções.\n- Por superfície: **cilíndricas**, **cônicas** e **planas (azimutais)**.\n- Na Mercator, áreas perto dos polos aparecem muito ampliadas (Groenlândia parece do tamanho da África).\n\n### Escala\n- **E = d (mapa) / D (terreno)**, escrita como 1:50.000.\n- Escala **grande** = denominador pequeno = **mais detalhe** (1:1.000 é maior que 1:100.000).\n- Mapeamento sistemático brasileiro: cartas 1:1.000.000, 1:250.000, 1:100.000, 1:50.000, 1:25.000.\n\n### Georreferenciamento de imóveis rurais\n- **Lei 10.267/2001**: imóveis rurais precisam ter os vértices do perímetro georreferenciados ao **SIRGAS2000**, com precisão definida pelo **INCRA**.\n- Certificação no **SIGEF**, feita por profissional credenciado; necessária para desmembramento, venda e registro.",
+      "revisao": "**Lembre:** conforme preserva ângulos (UTM, Mercator), equivalente preserva áreas; escala grande = denominador pequeno = mais detalhe; imóveis rurais são georreferenciados ao SIRGAS2000 e certificados no SIGEF (Lei 10.267/2001)."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "geodesia-1",
+      "topico": "forma-terra",
+      "nivel": "conceitual",
+      "pergunta": "A superfície que coincide aproximadamente com o nível médio dos mares prolongado sob os continentes é o:",
+      "opcoes": [
+        "Geoide",
+        "Elipsoide de revolução",
+        "Plano topográfico",
+        "Datum vertical arbitrário"
+      ],
+      "correta": 0,
+      "explicacao": "O geoide é uma superfície equipotencial da gravidade, irregular porque acompanha as variações de massa da Terra."
+    },
+    {
+      "id": "geodesia-2",
+      "topico": "forma-terra",
+      "nivel": "conceitual",
+      "pergunta": "Por que se usa o elipsoide, e não o geoide, para calcular coordenadas geodésicas?",
+      "opcoes": [
+        "Porque o elipsoide coincide com o relevo real",
+        "Porque o elipsoide tem definição matemática simples, e o geoide é irregular",
+        "Porque o geoide é perfeitamente esférico",
+        "Porque o elipsoide considera a gravidade de cada ponto"
+      ],
+      "correta": 1,
+      "explicacao": "Fórmulas de latitude, longitude e distâncias precisam de uma superfície regular; o geoide serve como referência das altitudes."
+    },
+    {
+      "id": "geodesia-3",
+      "topico": "forma-terra",
+      "nivel": "conceitual",
+      "pergunta": "A principal diferença entre geodésia e topografia é que a geodésia:",
+      "opcoes": [
+        "Trabalha apenas com plantas de casas",
+        "Ignora o campo de gravidade",
+        "Considera a curvatura da Terra em áreas extensas",
+        "Considera a Terra plana em qualquer extensão"
+      ],
+      "correta": 2,
+      "explicacao": "A topografia supõe um plano para levantamentos locais; em áreas grandes o erro dessa hipótese cresce e a geodésia é necessária."
+    },
+    {
+      "id": "geodesia-4",
+      "topico": "forma-terra",
+      "nivel": "aplicacao",
+      "pergunta": "Um elipsoide tem semieixo maior a = 6.378.000 m e semieixo menor b = 6.357.000 m. O achatamento é aproximadamente:",
+      "opcoes": [
+        "1/21",
+        "1/6.378",
+        "1/2",
+        "1/304"
+      ],
+      "correta": 3,
+      "explicacao": "f = (a − b)/a = 21.000/6.378.000 ≈ 0,00329, que corresponde a cerca de 1/304."
+    },
+    {
+      "id": "geodesia-5",
+      "topico": "forma-terra",
+      "nivel": "analise",
+      "pergunta": "Num levantamento de uma rodovia de 300 km, o engenheiro adotou plano topográfico único. A crítica correta é:",
+      "opcoes": [
+        "Em extensões tão grandes a curvatura gera erros significativos; é preciso tratamento geodésico",
+        "Está correto, a Terra pode ser considerada plana em qualquer distância",
+        "O correto seria usar o geoide como plano",
+        "A curvatura só importa para altitudes, nunca para distâncias"
+      ],
+      "correta": 0,
+      "explicacao": "O plano topográfico vale só para áreas limitadas; em centenas de quilômetros as distorções de distância e direção se acumulam."
+    },
+    {
+      "id": "geodesia-6",
+      "topico": "referencia",
+      "nivel": "conceitual",
+      "pergunta": "O sistema geodésico de referência oficial do Brasil atualmente é o:",
+      "opcoes": [
+        "SAD69",
+        "SIRGAS2000",
+        "Córrego Alegre",
+        "NAD27"
+      ],
+      "correta": 1,
+      "explicacao": "O IBGE adotou o SIRGAS2000, geocêntrico, e encerrou em 2015 o período de convivência com o SAD69."
+    },
+    {
+      "id": "geodesia-7",
+      "topico": "referencia",
+      "nivel": "conceitual",
+      "pergunta": "Um datum geocêntrico é aquele em que:",
+      "opcoes": [
+        "O elipsoide toca a superfície num ponto do território",
+        "Não há elipsoide associado",
+        "O centro do elipsoide coincide com o centro de massa da Terra",
+        "As altitudes são medidas a partir de um rio"
+      ],
+      "correta": 2,
+      "explicacao": "Sistemas geocêntricos são compatíveis com os satélites GNSS, que orbitam em torno do centro de massa terrestre."
+    },
+    {
+      "id": "geodesia-8",
+      "topico": "referencia",
+      "nivel": "conceitual",
+      "pergunta": "A RBMC, mantida pelo IBGE, é:",
+      "opcoes": [
+        "Um conjunto de marégrafos de rios",
+        "Um mapa rodoviário oficial",
+        "Um software de desenho topográfico",
+        "Uma rede de estações que rastreiam satélites GNSS continuamente"
+      ],
+      "correta": 3,
+      "explicacao": "Seus dados servem de base para o posicionamento relativo e para manter e atualizar o referencial SIRGAS2000."
+    },
+    {
+      "id": "geodesia-9",
+      "topico": "referencia",
+      "nivel": "aplicacao",
+      "pergunta": "Um profissional vai sobrepor uma planta antiga em SAD69 a imagens em SIRGAS2000. Ele deve:",
+      "opcoes": [
+        "Transformar as coordenadas entre os sistemas antes de sobrepor",
+        "Sobrepor direto, pois são o mesmo sistema",
+        "Converter apenas as altitudes",
+        "Usar o WGS84 sem transformação nenhuma para o SAD69"
+      ],
+      "correta": 0,
+      "explicacao": "Os data são diferentes e o deslocamento pode passar de 60 m; sem transformação, as feições ficam visivelmente fora do lugar."
+    },
+    {
+      "id": "geodesia-10",
+      "topico": "referencia",
+      "nivel": "analise",
+      "pergunta": "Um receptor GNSS fornece coordenadas em WGS84 e o projeto exige SIRGAS2000. Para um levantamento expedito de precisão métrica:",
+      "opcoes": [
+        "É impossível usar os dados, pois a diferença é de quilômetros",
+        "As coordenadas podem ser consideradas compatíveis, pois a diferença é da ordem de centímetros",
+        "É obrigatório transformar para SAD69 primeiro",
+        "O WGS84 não tem coordenadas geográficas"
+      ],
+      "correta": 1,
+      "explicacao": "Os dois são geocêntricos e baseados em elipsoides quase idênticos; para trabalhos de alta precisão consideram-se época e realização."
+    },
+    {
+      "id": "geodesia-11",
+      "topico": "coordenadas",
+      "nivel": "conceitual",
+      "pergunta": "No sistema UTM, cada fuso tem amplitude de:",
+      "opcoes": [
+        "15° de longitude",
+        "1° de latitude",
+        "6° de longitude",
+        "30° de longitude"
+      ],
+      "correta": 2,
+      "explicacao": "São 60 fusos de 6° cobrindo os 360° de longitude, cada um com seu meridiano central e coordenadas planas próprias."
+    },
+    {
+      "id": "geodesia-12",
+      "topico": "coordenadas",
+      "nivel": "conceitual",
+      "pergunta": "No hemisfério sul, a coordenada N do Equador no sistema UTM vale:",
+      "opcoes": [
+        "Zero, como no hemisfério norte",
+        "500.000 m, o mesmo do falso leste",
+        "6.378.137 m, o raio equatorial",
+        "10.000.000 m (falso norte)"
+      ],
+      "correta": 3,
+      "explicacao": "O falso norte de 10.000.000 m evita valores negativos de N ao sul do Equador; no hemisfério norte o Equador vale 0 m."
+    },
+    {
+      "id": "geodesia-13",
+      "topico": "coordenadas",
+      "nivel": "conceitual",
+      "pergunta": "O fator de escala no meridiano central de um fuso UTM é:",
+      "opcoes": [
+        "0,9996",
+        "1,0000",
+        "1,0010",
+        "0,5000"
+      ],
+      "correta": 0,
+      "explicacao": "A secante reduz a escala no centro para 0,9996, equilibrando as distorções, que aumentam em direção às bordas do fuso."
+    },
+    {
+      "id": "geodesia-14",
+      "topico": "coordenadas",
+      "nivel": "aplicacao",
+      "pergunta": "Um ponto tem coordenada E = 500.000 m no sistema UTM. Isso significa que ele está:",
+      "opcoes": [
+        "Na borda leste do fuso",
+        "Exatamente sobre o meridiano central do fuso",
+        "Sobre o Equador",
+        "Em Greenwich"
+      ],
+      "correta": 1,
+      "explicacao": "O falso leste de 500.000 m é atribuído ao meridiano central; valores menores ficam a oeste e maiores a leste dele."
+    },
+    {
+      "id": "geodesia-15",
+      "topico": "coordenadas",
+      "nivel": "analise",
+      "pergunta": "Uma fazenda fica exatamente na divisa entre dois fusos UTM. O cuidado necessário é:",
+      "opcoes": [
+        "Somar diretamente as coordenadas dos dois fusos",
+        "Ignorar o fuso, pois as coordenadas são idênticas",
+        "Não misturar coordenadas de fusos diferentes, adotando um único fuso ou um sistema local para o projeto",
+        "Trocar para latitude negativa"
+      ],
+      "correta": 2,
+      "explicacao": "Cada fuso tem origem própria; pontos de fusos diferentes têm coordenadas incompatíveis e geram erros enormes se combinados."
+    },
+    {
+      "id": "geodesia-16",
+      "topico": "altitudes",
+      "nivel": "conceitual",
+      "pergunta": "A altura fornecida diretamente por um receptor GNSS é a:",
+      "opcoes": [
+        "Altitude ortométrica (H)",
+        "Profundidade batimétrica",
+        "Altura da antena apenas",
+        "Altura elipsoidal (h)"
+      ],
+      "correta": 3,
+      "explicacao": "Os satélites trabalham com o elipsoide; para obter a altitude em relação ao nível do mar é preciso corrigir pela ondulação geoidal."
+    },
+    {
+      "id": "geodesia-17",
+      "topico": "altitudes",
+      "nivel": "conceitual",
+      "pergunta": "A relação correta entre altura elipsoidal (h), altitude ortométrica (H) e ondulação geoidal (N) é:",
+      "opcoes": [
+        "Elipsoidal = ortométrica + ondulação",
+        "Ortométrica = elipsoidal + ondulação",
+        "Ondulação = elipsoidal + ortométrica",
+        "Elipsoidal = ortométrica − 2 × ondulação"
+      ],
+      "correta": 0,
+      "explicacao": "A ondulação é a distância entre geoide e elipsoide; somada à altitude ortométrica, dá a altura sobre o elipsoide."
+    },
+    {
+      "id": "geodesia-18",
+      "topico": "altitudes",
+      "nivel": "conceitual",
+      "pergunta": "O modelo MAPGEO, do IBGE, é usado para:",
+      "opcoes": [
+        "Desenhar plantas de edificações",
+        "Obter a ondulação geoidal e converter alturas GNSS em altitudes",
+        "Medir ângulos horizontais",
+        "Calcular áreas de imóveis em hectares"
+      ],
+      "correta": 1,
+      "explicacao": "Com o N do modelo, o profissional transforma a altura elipsoidal do receptor na altitude ortométrica usada em projetos."
+    },
+    {
+      "id": "geodesia-19",
+      "topico": "altitudes",
+      "nivel": "aplicacao",
+      "pergunta": "Um GNSS mede h = 820,40 m num ponto onde a ondulação geoidal é N = −5,60 m. A altitude ortométrica é:",
+      "opcoes": [
+        "814,80 m",
+        "820,40 m",
+        "826,00 m",
+        "5,60 m"
+      ],
+      "correta": 2,
+      "explicacao": "H = h − N = 820,40 − (−5,60) = 826,00 m; com N negativo, o geoide fica abaixo do elipsoide naquele local."
+    },
+    {
+      "id": "geodesia-20",
+      "topico": "altitudes",
+      "nivel": "analise",
+      "pergunta": "Num projeto de canal de irrigação, usaram-se alturas elipsoidais do GPS sem correção. O risco principal é:",
+      "opcoes": [
+        "Nenhum, pois h e H são sempre iguais",
+        "Apenas erro de área, sem efeito no escoamento",
+        "O canal ficar mais curto",
+        "Declividades erradas, pois a água segue o geoide e não o elipsoide"
+      ],
+      "correta": 3,
+      "explicacao": "A ondulação varia de um ponto a outro; sem corrigir, o canal pode ter caimento invertido ou insuficiente e a água não escoa."
+    },
+    {
+      "id": "geodesia-21",
+      "topico": "gnss",
+      "nivel": "conceitual",
+      "pergunta": "Qual o número mínimo de satélites para determinar a posição tridimensional e o erro do relógio do receptor?",
+      "opcoes": [
+        "4",
+        "2",
+        "3",
+        "12"
+      ],
+      "correta": 0,
+      "explicacao": "São quatro incógnitas (X, Y, Z e o tempo); cada satélite fornece uma equação de distância, então são necessários quatro."
+    },
+    {
+      "id": "geodesia-22",
+      "topico": "gnss",
+      "nivel": "conceitual",
+      "pergunta": "O método RTK se caracteriza por:",
+      "opcoes": [
+        "Uso de um único receptor sem correções",
+        "Posicionamento relativo com correções em tempo real e precisão centimétrica",
+        "Precisão de centenas de metros",
+        "Medição feita apenas com trena e nível"
+      ],
+      "correta": 1,
+      "explicacao": "A base envia correções ao receptor móvel por rádio ou internet, permitindo levantamentos e locações com centímetros de precisão."
+    },
+    {
+      "id": "geodesia-23",
+      "topico": "gnss",
+      "nivel": "conceitual",
+      "pergunta": "O multicaminho é um erro causado por:",
+      "opcoes": [
+        "Falta de energia no receptor",
+        "Uso de coordenadas UTM",
+        "Sinais refletidos em superfícies próximas antes de chegar à antena",
+        "Satélites desligados no espaço"
+      ],
+      "correta": 2,
+      "explicacao": "Prédios, veículos e superfícies d'água refletem o sinal, que percorre caminho maior e distorce a distância medida."
+    },
+    {
+      "id": "geodesia-24",
+      "topico": "gnss",
+      "nivel": "aplicacao",
+      "pergunta": "Um agrimensor com um único receptor de dupla frequência quer coordenadas de precisão centimétrica, sem base própria. Uma opção gratuita é:",
+      "opcoes": [
+        "Usar o GPS do celular por 10 segundos",
+        "Fazer posicionamento absoluto instantâneo",
+        "Medir com bússola e trena",
+        "Rastrear por longo período e processar no serviço IBGE-PPP"
+      ],
+      "correta": 3,
+      "explicacao": "O PPP usa órbitas e relógios precisos; com rastreio de algumas horas e dupla frequência, chega a poucos centímetros."
+    },
+    {
+      "id": "geodesia-25",
+      "topico": "gnss",
+      "nivel": "analise",
+      "pergunta": "Um levantamento GNSS embaixo de árvores e entre prédios teve resultados ruins. A explicação mais provável é:",
+      "opcoes": [
+        "Obstrução do céu, poucos satélites com geometria ruim (PDOP alto) e multicaminho",
+        "Excesso de satélites visíveis",
+        "Uso do SIRGAS2000",
+        "O receptor era de dupla frequência"
+      ],
+      "correta": 0,
+      "explicacao": "O GNSS precisa de céu aberto; obstáculos bloqueiam e refletem sinais, e a geometria dos satélites restantes piora a precisão."
+    },
+    {
+      "id": "geodesia-26",
+      "topico": "cartografia",
+      "nivel": "conceitual",
+      "pergunta": "Uma projeção conforme é aquela que preserva:",
+      "opcoes": [
+        "As áreas de todas as regiões",
+        "Os ângulos e as formas em pequenas áreas",
+        "As distâncias em todas as direções",
+        "Ângulos, áreas e distâncias ao mesmo tempo"
+      ],
+      "correta": 1,
+      "explicacao": "Nenhuma projeção preserva tudo; a conforme mantém os ângulos, por isso é usada em navegação e no sistema UTM."
+    },
+    {
+      "id": "geodesia-27",
+      "topico": "cartografia",
+      "nivel": "conceitual",
+      "pergunta": "Entre as escalas abaixo, a que apresenta maior nível de detalhe é:",
+      "opcoes": [
+        "1:50.000",
+        "1:250.000",
+        "1:1.000",
+        "1:1.000.000"
+      ],
+      "correta": 2,
+      "explicacao": "Quanto menor o denominador, maior a escala: em 1:1.000, 1 cm representa só 10 m, permitindo mostrar muito mais detalhes."
+    },
+    {
+      "id": "geodesia-28",
+      "topico": "cartografia",
+      "nivel": "conceitual",
+      "pergunta": "A certificação do georreferenciamento de imóveis rurais é feita pelo INCRA no sistema:",
+      "opcoes": [
+        "RBMC",
+        "MAPGEO",
+        "SAD69",
+        "SIGEF"
+      ],
+      "correta": 3,
+      "explicacao": "Após o levantamento pelo profissional credenciado, os vértices são enviados ao SIGEF, que verifica sobreposições e certifica o imóvel."
+    },
+    {
+      "id": "geodesia-29",
+      "topico": "cartografia",
+      "nivel": "aplicacao",
+      "pergunta": "Num mapa na escala 1:50.000, uma distância de 4 cm corresponde no terreno a:",
+      "opcoes": [
+        "2 km",
+        "200 m",
+        "20 km",
+        "50 km"
+      ],
+      "correta": 0,
+      "explicacao": "D = d × 50.000 = 4 cm × 50.000 = 200.000 cm = 2.000 m, ou seja, 2 km."
+    },
+    {
+      "id": "geodesia-30",
+      "topico": "cartografia",
+      "nivel": "analise",
+      "pergunta": "Um estudante comparou o tamanho da Groenlândia e da África num mapa de Mercator e concluiu que são parecidos. O erro é:",
+      "opcoes": [
+        "A Mercator é equivalente e mostra as áreas reais",
+        "A Mercator é conforme e amplia muito as áreas em altas latitudes; a África é cerca de 14 vezes maior",
+        "A Groenlândia é de fato do tamanho da África",
+        "O erro vem da escala, não da projeção"
+      ],
+      "correta": 1,
+      "explicacao": "Para comparar áreas é preciso uma projeção equivalente; na Mercator as regiões perto dos polos aparecem exageradas."
+    }
+  ]
+}
