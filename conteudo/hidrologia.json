@@ -1,0 +1,465 @@
+{
+  "id": "hidrologia",
+  "nome": "Hidrologia",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "bacia",
+      "nome": "Ciclo hidrológico e bacia hidrográfica",
+      "resumo": "### Ciclo hidrológico\n**Precipitação** → **interceptação** pela vegetação → **infiltração** no solo → **escoamento superficial** e **subterrâneo** → rios e mares → **evaporação** e **transpiração** (juntas, **evapotranspiração**) → nuvens.\n\n### Bacia hidrográfica\nÁrea que drena a água da chuva para um único ponto de saída, o **exutório**, delimitada pelos **divisores de água** (pontos mais altos do relevo).\n\n### Características físicas\n- **Área** (km²) e **perímetro**.\n- **Forma**: **coeficiente de compacidade (Kc)** — perto de 1, bacia **circular**, mais sujeita a **picos de cheia** (água chega junta ao exutório); **fator de forma** baixo = bacia alongada, menos sujeita a enchentes.\n- **Densidade de drenagem**: comprimento total dos rios ÷ área; alta indica boa drenagem.\n- **Declividade** e **tipo de solo e cobertura**: influem na infiltração e na velocidade do escoamento.\n- **Tempo de concentração (tc)**: tempo que a água leva do ponto **mais distante** da bacia até o exutório.\n\n### Balanço hídrico\n**P = ET + Q + ΔS** — precipitação = evapotranspiração + escoamento + variação do armazenamento (solo, aquíferos, reservatórios).",
+      "revisao": "**Lembre:** divisores de água delimitam a bacia e o exutório é a saída; bacia circular (Kc perto de 1) concentra cheias; tc é o tempo do ponto mais distante até a saída; P = ET + Q + ΔS."
+    },
+    {
+      "id": "precipitacao",
+      "nome": "Precipitação",
+      "resumo": "### Tipos de chuva\n- **Convectiva**: ar quente sobe rápido — chuvas **intensas e curtas**, localizadas (pancadas de verão).\n- **Orográfica**: ar forçado a subir por montanhas — chove na encosta voltada ao vento.\n- **Frontal**: encontro de massas de ar — chuvas **longas** e extensas.\n\n### Medição\n- **Pluviômetro**: total acumulado (lido em intervalos). **Pluviógrafo**: registra a variação no tempo.\n- Altura em **mm**: **1 mm = 1 litro por m²**.\n- **Intensidade**: mm/h.\n\n### Chuva média na bacia\n- **Média aritmética**: só em áreas planas e com postos bem distribuídos.\n- **Thiessen**: cada posto pesa pela área de influência (polígonos).\n- **Isoietas**: linhas de igual precipitação; o mais preciso com bom número de postos.\n\n### Chuvas intensas\n- **Curva IDF** (intensidade-duração-frequência): para a mesma frequência, **quanto maior a duração, menor a intensidade média**.\n- **Período de retorno (TR)**: tempo médio entre eventos iguais ou maiores. **P = 1/TR** (probabilidade em um ano).\n- **Risco** de ocorrer ao menos uma vez em **n anos**: **R = 1 − (1 − 1/TR)ⁿ**.",
+      "revisao": "**Lembre:** 1 mm = 1 L/m²; Thiessen pesa postos pela área; IDF: mais duração, menos intensidade; P anual = 1/TR; risco em n anos = 1 − (1 − 1/TR)ⁿ."
+    },
+    {
+      "id": "infiltracao",
+      "nome": "Infiltração e evapotranspiração",
+      "resumo": "### Infiltração\nPassagem da água da superfície para dentro do solo.\n- **Capacidade de infiltração**: taxa máxima que o solo absorve; **diminui com o tempo** de chuva (o solo satura) até um valor constante (modelo de **Horton**).\n- Fatores: **textura** (arenoso infiltra mais), **estrutura**, **umidade inicial**, **cobertura vegetal**, **compactação** e impermeabilização.\n- Quando a intensidade da chuva supera a capacidade de infiltração, sobra água para o **escoamento superficial**.\n\n### Evaporação e evapotranspiração\n- **Evaporação**: de superfícies livres (lagos, solo nu). Medida com **tanque classe A** e evaporímetros.\n- **Transpiração**: água que sai pelas plantas.\n- **Evapotranspiração potencial (ETp ou ETo de referência)**: com água à vontade para uma cultura de referência (grama).\n- **Evapotranspiração real**: a que ocorre com a água efetivamente disponível.\n- **Evapotranspiração da cultura**: **ETc = Kc × ETo**, com **Kc** variando conforme a fase da planta.\n\n### Fatores climáticos\nRadiação solar, temperatura, **umidade do ar** (ar seco evapora mais), **vento** e pressão.",
+      "revisao": "**Lembre:** capacidade de infiltração cai durante a chuva; solo arenoso e com cobertura infiltra mais; chuva acima da capacidade vira escoamento; ETc = Kc × ETo; ar seco, quente e com vento evapora mais."
+    },
+    {
+      "id": "escoamento",
+      "nome": "Escoamento superficial e hidrograma",
+      "resumo": "### Componentes da vazão\n- **Escoamento superficial direto**: resposta rápida à chuva.\n- **Escoamento subsuperficial**.\n- **Escoamento de base** (subterrâneo): mantém o rio na estiagem.\n\n### Hidrograma\nGráfico da vazão no tempo num ponto do rio: **ramo de ascensão**, **pico**, **ramo de recessão**. Separar o escoamento de base mostra o volume do escoamento direto.\n\n### Método racional\nPara **bacias pequenas** (em geral até 2 a 3 km²), estima a vazão de pico:\n**Q = C × i × A ÷ 3,6**\n- Q em m³/s; i (intensidade) em mm/h com duração igual ao **tempo de concentração**; A em km².\n- **C** (coeficiente de escoamento): fração da chuva que escoa — alto em áreas **impermeáveis** (0,7 a 0,95), baixo em matas e gramados (0,1 a 0,3).\n\n### Urbanização\nAumenta o C, reduz o tempo de concentração e eleva o pico. Medidas: **reservatórios de detenção** (piscinões), pavimentos permeáveis, **jardins de chuva**, parques lineares.\n\n### Hidrograma unitário\nResposta da bacia a uma chuva efetiva de 1 unidade (ex.: 1 mm) em uma duração; por proporcionalidade e superposição, estima-se a cheia de outras chuvas.",
+      "revisao": "**Lembre:** escoamento de base mantém o rio na seca; hidrograma tem subida, pico e recessão; racional Q = C·i·A/3,6 para bacias pequenas; urbanizar aumenta C, antecipa e eleva o pico."
+    },
+    {
+      "id": "fluviometria",
+      "nome": "Fluviometria e vazões de referência",
+      "resumo": "### Medindo a vazão\n**Q = V × A** (velocidade média × área da seção molhada).\n- **Molinete** hidrométrico: mede a velocidade em vários pontos da seção.\n- **ADCP** (efeito Doppler acústico): mede velocidade e profundidade a partir de um barco.\n- Em córregos pequenos: **vertedores**, flutuadores, método volumétrico (balde e cronômetro).\n\n### Curva-chave\nRelação **cota (nível) × vazão** numa seção. Lendo-se a **régua linimétrica** ou o **linígrafo**, obtém-se a vazão sem medir a velocidade todo dia.\n\n### Séries e estatísticas\n- **Curva de permanência**: indica a porcentagem do tempo em que cada vazão é **igualada ou superada**.\n- **Q90** e **Q95**: vazões superadas em 90% e 95% do tempo.\n- **Q7,10**: menor média de **7 dias** consecutivos com **período de retorno de 10 anos**.\n- Essas vazões mínimas são usadas na **outorga de direito de uso** de recursos hídricos: os órgãos limitam a retirada a uma fração delas.\n\n### Vazões máximas\nEstimadas por estatística de séries de cheias (ex.: distribuição de Gumbel) ou por modelos chuva-vazão, para dimensionar pontes, vertedores e canais.",
+      "revisao": "**Lembre:** Q = V × A; curva-chave converte nível em vazão; Q95 é superada 95% do tempo; Q7,10 é a mínima de 7 dias com TR de 10 anos; vazões mínimas baseiam a outorga."
+    },
+    {
+      "id": "subterranea",
+      "nome": "Águas subterrâneas e reservatórios",
+      "resumo": "### Aquíferos\nFormações que armazenam e transmitem água.\n- **Livre (freático)**: topo é o **lençol freático**, em contato com a atmosfera pelos poros; recarga direta pela chuva.\n- **Confinado**: entre camadas pouco permeáveis; água sob **pressão**. Se o nível piezométrico fica acima do terreno, o poço é **jorrante** (artesiano surgente).\n- **Porosidade**: volume de vazios. **Permeabilidade (condutividade hidráulica, K)**: facilidade de a água passar. Argila tem alta porosidade mas baixa permeabilidade.\n\n### Lei de Darcy\n**Q = K × i × A** — vazão = condutividade hidráulica × gradiente hidráulico × área da seção.\n\n### Poços\nO bombeamento forma um **cone de rebaixamento**; poços muito próximos interferem entre si. A exploração acima da **recarga** esgota o aquífero.\n\n### Reservatórios\n- **Regularização**: guardar água das cheias para liberar na seca; o volume necessário pode ser estimado pelo **diagrama de massas (Rippl)**.\n- **Volume útil** (entre níveis mínimo e máximo operacional) e **volume morto** (abaixo da tomada d'água).\n- **Amortecimento de cheias**: o reservatório retém parte do volume e **reduz e atrasa o pico** a jusante.",
+      "revisao": "**Lembre:** aquífero livre tem lençol freático, confinado tem pressão; argila guarda água mas deixa passar pouco; Q = K × i × A; bombear mais que a recarga esgota o aquífero; reservatório regulariza e amortece cheias."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "hidrologia-1",
+      "topico": "bacia",
+      "nivel": "conceitual",
+      "pergunta": "O que delimita uma bacia hidrográfica?",
+      "opcoes": [
+        "Os divisores de água, linhas que passam pelos pontos mais altos do relevo",
+        "Os limites municipais",
+        "As curvas de nível de cota zero",
+        "A margem do rio principal"
+      ],
+      "correta": 0,
+      "explicacao": "Do lado de dentro do divisor, toda a chuva escoa para o mesmo exutório; do lado de fora, segue para outra bacia."
+    },
+    {
+      "id": "hidrologia-2",
+      "topico": "bacia",
+      "nivel": "conceitual",
+      "pergunta": "Tempo de concentração de uma bacia é:",
+      "opcoes": [
+        "A duração total da chuva",
+        "O tempo que a água leva do ponto mais distante da bacia até o exutório",
+        "O tempo para encher um reservatório",
+        "O tempo que a água fica no aquífero"
+      ],
+      "correta": 1,
+      "explicacao": "Quando a chuva dura pelo menos o tc, toda a bacia contribui ao mesmo tempo na saída, gerando a vazão máxima."
+    },
+    {
+      "id": "hidrologia-3",
+      "topico": "bacia",
+      "nivel": "conceitual",
+      "pergunta": "Uma bacia com forma próxima de um círculo (Kc perto de 1) tende a:",
+      "opcoes": [
+        "Nunca ter enchentes",
+        "Ter tempo de concentração infinito",
+        "Ter picos de cheia mais altos, pois a água chega quase junta ao exutório",
+        "Ter vazão constante o ano todo"
+      ],
+      "correta": 2,
+      "explicacao": "Com distâncias parecidas de todos os pontos à saída, as contribuições se somam ao mesmo tempo e o pico aumenta."
+    },
+    {
+      "id": "hidrologia-4",
+      "topico": "bacia",
+      "nivel": "aplicacao",
+      "pergunta": "Numa bacia, chove 1.200 mm por ano e a evapotranspiração é 800 mm, sem variação de armazenamento. Quanto escoa?",
+      "opcoes": [
+        "2.000 mm por ano",
+        "800 mm por ano",
+        "1.200 mm por ano",
+        "400 mm por ano"
+      ],
+      "correta": 3,
+      "explicacao": "Pelo balanço P = ET + Q + ΔS, com ΔS = 0: Q = 1.200 − 800 = 400 mm por ano."
+    },
+    {
+      "id": "hidrologia-5",
+      "topico": "bacia",
+      "nivel": "analise",
+      "pergunta": "Substituir mata nativa por áreas pavimentadas numa bacia tende a:",
+      "opcoes": [
+        "Reduzir a infiltração e aumentar o escoamento superficial e os picos de cheia",
+        "Aumentar a infiltração e a recarga dos aquíferos",
+        "Diminuir as enchentes urbanas",
+        "Não alterar o ciclo hidrológico local"
+      ],
+      "correta": 0,
+      "explicacao": "Superfícies impermeáveis impedem a infiltração e aceleram o escoamento, antecipando e elevando os picos de vazão."
+    },
+    {
+      "id": "hidrologia-6",
+      "topico": "precipitacao",
+      "nivel": "conceitual",
+      "pergunta": "Uma chuva de 1 mm corresponde a:",
+      "opcoes": [
+        "1 litro por hectare",
+        "1 litro de água por metro quadrado",
+        "1 m³ por metro quadrado",
+        "10 litros por metro quadrado"
+      ],
+      "correta": 1,
+      "explicacao": "Uma lâmina de 1 mm sobre 1 m² ocupa 0,001 m × 1 m² = 0,001 m³, ou seja, 1 litro."
+    },
+    {
+      "id": "hidrologia-7",
+      "topico": "precipitacao",
+      "nivel": "conceitual",
+      "pergunta": "Nas curvas IDF, para um mesmo período de retorno, à medida que a duração da chuva aumenta:",
+      "opcoes": [
+        "A intensidade média aumenta",
+        "A intensidade não muda",
+        "A intensidade média diminui",
+        "O período de retorno dobra"
+      ],
+      "correta": 2,
+      "explicacao": "Chuvas longas têm total maior, mas distribuído em mais tempo; as rajadas mais fortes duram poucos minutos."
+    },
+    {
+      "id": "hidrologia-8",
+      "topico": "precipitacao",
+      "nivel": "conceitual",
+      "pergunta": "No método de Thiessen, a precipitação média da bacia é calculada:",
+      "opcoes": [
+        "Somando os postos e dividindo pelo número deles, sempre",
+        "Usando só o posto mais próximo do exutório",
+        "Pelo maior valor medido",
+        "Ponderando cada posto pela sua área de influência"
+      ],
+      "correta": 3,
+      "explicacao": "Polígonos traçados entre os postos definem a área de cada um; postos que representam mais área pesam mais."
+    },
+    {
+      "id": "hidrologia-9",
+      "topico": "precipitacao",
+      "nivel": "aplicacao",
+      "pergunta": "Três postos registraram 40 mm, 60 mm e 20 mm, com áreas de influência de 30%, 50% e 20%. Qual a chuva média por Thiessen?",
+      "opcoes": [
+        "46 mm",
+        "40 mm",
+        "60 mm",
+        "120 mm"
+      ],
+      "correta": 0,
+      "explicacao": "Média ponderada = 0,3 × 40 + 0,5 × 60 + 0,2 × 20 = 12 + 30 + 4 = 46 mm."
+    },
+    {
+      "id": "hidrologia-10",
+      "topico": "precipitacao",
+      "nivel": "analise",
+      "pergunta": "Uma obra provisória dura 2 anos e foi dimensionada para cheia de TR = 10 anos. Qual o risco de essa cheia ocorrer ao menos uma vez nesse período?",
+      "opcoes": [
+        "10%",
+        "19%",
+        "20%",
+        "1%"
+      ],
+      "correta": 1,
+      "explicacao": "R = 1 − (1 − 1/10)² = 1 − 0,81 = 0,19, ou seja, 19%, um pouco menos que a soma simples de 20%."
+    },
+    {
+      "id": "hidrologia-11",
+      "topico": "infiltracao",
+      "nivel": "conceitual",
+      "pergunta": "Durante uma chuva longa, a capacidade de infiltração do solo tende a:",
+      "opcoes": [
+        "Aumentar sem limite",
+        "Ficar sempre igual desde o início",
+        "Diminuir com o tempo até um valor quase constante",
+        "Zerar nos primeiros segundos"
+      ],
+      "correta": 2,
+      "explicacao": "No início o solo seco absorve muito; conforme os poros se enchem, a taxa cai até a infiltração de saturação (Horton)."
+    },
+    {
+      "id": "hidrologia-12",
+      "topico": "infiltracao",
+      "nivel": "conceitual",
+      "pergunta": "Qual situação favorece mais a infiltração?",
+      "opcoes": [
+        "Solo argiloso compactado por máquinas",
+        "Asfalto e calçadas",
+        "Solo já encharcado",
+        "Solo arenoso, com cobertura vegetal e pouco compactado"
+      ],
+      "correta": 3,
+      "explicacao": "Poros grandes e bem conectados, mais a proteção da vegetação contra o selamento superficial, deixam a água entrar."
+    },
+    {
+      "id": "hidrologia-13",
+      "topico": "infiltracao",
+      "nivel": "conceitual",
+      "pergunta": "A evapotranspiração potencial de referência (ETo) é aquela que ocorre:",
+      "opcoes": [
+        "Numa cultura de referência sem falta de água",
+        "Somente em lagos e represas",
+        "Apenas à noite",
+        "Em solo nu e seco"
+      ],
+      "correta": 0,
+      "explicacao": "A ETo representa a demanda da atmosfera sob água disponível à vontade; multiplicada por Kc, dá a ETc da cultura."
+    },
+    {
+      "id": "hidrologia-14",
+      "topico": "infiltracao",
+      "nivel": "aplicacao",
+      "pergunta": "A ETo de um dia é 5 mm e o coeficiente da cultura (Kc) do milho naquela fase é 1,2. Qual a ETc?",
+      "opcoes": [
+        "4,2 mm por dia",
+        "6 mm por dia",
+        "3,8 mm por dia",
+        "12 mm por dia"
+      ],
+      "correta": 1,
+      "explicacao": "ETc = Kc × ETo = 1,2 × 5 = 6 mm por dia, valor usado no manejo da irrigação."
+    },
+    {
+      "id": "hidrologia-15",
+      "topico": "infiltracao",
+      "nivel": "analise",
+      "pergunta": "Numa chuva de 30 mm/h sobre solo com capacidade de infiltração de 12 mm/h, o que acontece com o excesso?",
+      "opcoes": [
+        "Todo o volume infiltra",
+        "Nada escoa, pois o solo absorve tudo",
+        "Cerca de 18 mm/h ficam disponíveis para escoamento superficial",
+        "O solo passa a infiltrar 30 mm/h"
+      ],
+      "correta": 2,
+      "explicacao": "O solo só absorve até sua capacidade; a diferença acumula na superfície e escoa, desconsideradas as perdas iniciais."
+    },
+    {
+      "id": "hidrologia-16",
+      "topico": "escoamento",
+      "nivel": "conceitual",
+      "pergunta": "No método racional, o coeficiente C representa:",
+      "opcoes": [
+        "A velocidade da água no rio",
+        "A área da bacia em hectares",
+        "O tempo de concentração",
+        "A fração da chuva que se transforma em escoamento superficial"
+      ],
+      "correta": 3,
+      "explicacao": "C vai de 0 a 1: perto de 1, quase toda a chuva escoa (telhados, asfalto); perto de 0, a maior parte infiltra."
+    },
+    {
+      "id": "hidrologia-17",
+      "topico": "escoamento",
+      "nivel": "conceitual",
+      "pergunta": "O que mantém a vazão de um rio durante os meses sem chuva?",
+      "opcoes": [
+        "O escoamento de base, alimentado pela água subterrânea",
+        "O escoamento superficial direto",
+        "A interceptação pelas folhas",
+        "A evaporação do próprio rio"
+      ],
+      "correta": 0,
+      "explicacao": "Os aquíferos liberam água lentamente para o leito, sustentando a vazão mínima nas estiagens."
+    },
+    {
+      "id": "hidrologia-18",
+      "topico": "escoamento",
+      "nivel": "conceitual",
+      "pergunta": "O método racional é indicado principalmente para:",
+      "opcoes": [
+        "Grandes bacias de milhares de km²",
+        "Bacias pequenas, como as de microdrenagem urbana",
+        "Estudo de águas subterrâneas",
+        "Previsão de secas de longo prazo"
+      ],
+      "correta": 1,
+      "explicacao": "Ele supõe chuva uniforme sobre toda a área durante o tempo de concentração, hipótese razoável só em bacias pequenas."
+    },
+    {
+      "id": "hidrologia-19",
+      "topico": "escoamento",
+      "nivel": "aplicacao",
+      "pergunta": "Uma bacia urbana de 0,5 km² tem C = 0,8 e a chuva de projeto tem 60 mm/h. Pelo método racional, a vazão de pico é cerca de:",
+      "opcoes": [
+        "24 m³/s",
+        "0,67 m³/s",
+        "6,7 m³/s",
+        "67 m³/s"
+      ],
+      "correta": 2,
+      "explicacao": "Q = C × i × A ÷ 3,6 = 0,8 × 60 × 0,5 ÷ 3,6 = 24 ÷ 3,6 ≈ 6,7 m³/s."
+    },
+    {
+      "id": "hidrologia-20",
+      "topico": "escoamento",
+      "nivel": "analise",
+      "pergunta": "Depois que um bairro foi loteado e asfaltado, o hidrograma de um córrego mudou. O mais provável é que:",
+      "opcoes": [
+        "O pico ficou menor e chega mais tarde",
+        "O escoamento de base aumentou",
+        "O hidrograma ficou igual",
+        "O pico ficou maior e chega mais cedo"
+      ],
+      "correta": 3,
+      "explicacao": "Mais área impermeável eleva o C e acelera o escoamento pelas galerias, encurtando o tempo de concentração."
+    },
+    {
+      "id": "hidrologia-21",
+      "topico": "fluviometria",
+      "nivel": "conceitual",
+      "pergunta": "Para que serve a curva-chave de uma estação fluviométrica?",
+      "opcoes": [
+        "Converter a leitura de nível da régua em vazão",
+        "Medir a chuva na bacia",
+        "Calcular a evapotranspiração",
+        "Determinar a qualidade da água"
+      ],
+      "correta": 0,
+      "explicacao": "Construída com medições de vazão em vários níveis, permite obter a vazão diária só pela leitura do nível."
+    },
+    {
+      "id": "hidrologia-22",
+      "topico": "fluviometria",
+      "nivel": "conceitual",
+      "pergunta": "A vazão Q95 de um rio é aquela que:",
+      "opcoes": [
+        "Ocorre só 5% do tempo",
+        "É igualada ou superada em 95% do tempo",
+        "É a maior cheia em 95 anos",
+        "Equivale a 95% da vazão média"
+      ],
+      "correta": 1,
+      "explicacao": "Na curva de permanência, a Q95 é uma vazão baixa, garantida quase sempre; por isso é usada como referência para outorga."
+    },
+    {
+      "id": "hidrologia-23",
+      "topico": "fluviometria",
+      "nivel": "conceitual",
+      "pergunta": "A Q7,10 é definida como:",
+      "opcoes": [
+        "A vazão máxima de 7 dias a cada 10 anos",
+        "A vazão média de 7 meses em 10 anos",
+        "A menor vazão média de 7 dias consecutivos com período de retorno de 10 anos",
+        "A vazão medida 7 vezes em 10 dias"
+      ],
+      "correta": 2,
+      "explicacao": "É uma vazão mínima de estiagem severa, usada por vários estados como base para limitar a retirada de água."
+    },
+    {
+      "id": "hidrologia-24",
+      "topico": "fluviometria",
+      "nivel": "aplicacao",
+      "pergunta": "Numa seção de rio, a área molhada é 12 m² e a velocidade média é 0,5 m/s. Qual a vazão?",
+      "opcoes": [
+        "24 m³/s",
+        "12,5 m³/s",
+        "0,04 m³/s",
+        "6 m³/s"
+      ],
+      "correta": 3,
+      "explicacao": "Q = V × A = 0,5 × 12 = 6 m³/s, ou seja, 6.000 litros passando pela seção a cada segundo."
+    },
+    {
+      "id": "hidrologia-25",
+      "topico": "fluviometria",
+      "nivel": "analise",
+      "pergunta": "Por que a outorga de captação usa vazões mínimas (como Q95 ou Q7,10) e não a vazão média?",
+      "opcoes": [
+        "Para garantir água ao rio e aos demais usuários mesmo na estiagem",
+        "Porque a vazão média não pode ser medida",
+        "Para permitir retirar mais água na seca",
+        "Porque a vazão mínima é sempre maior que a média"
+      ],
+      "correta": 0,
+      "explicacao": "Se a captação fosse baseada na média, nos períodos secos faltaria água para o ecossistema e para outros usos."
+    },
+    {
+      "id": "hidrologia-26",
+      "topico": "subterranea",
+      "nivel": "conceitual",
+      "pergunta": "Num aquífero confinado, a água:",
+      "opcoes": [
+        "Está sempre em contato direto com a atmosfera",
+        "Fica entre camadas pouco permeáveis e sob pressão",
+        "Não pode ser extraída por poços",
+        "É recarregada diretamente em todos os pontos"
+      ],
+      "correta": 1,
+      "explicacao": "As camadas confinantes mantêm a água pressurizada; um poço perfurado faz o nível subir, podendo até jorrar."
+    },
+    {
+      "id": "hidrologia-27",
+      "topico": "subterranea",
+      "nivel": "conceitual",
+      "pergunta": "Por que a argila, apesar de ter alta porosidade, é um mau aquífero?",
+      "opcoes": [
+        "Porque não tem nenhum poro",
+        "Porque é sempre seca",
+        "Seus poros são muito pequenos, o que dá baixa permeabilidade",
+        "Porque é muito permeável"
+      ],
+      "correta": 2,
+      "explicacao": "A água fica presa nos microporos e quase não flui; um bom aquífero precisa de poros grandes e interligados."
+    },
+    {
+      "id": "hidrologia-28",
+      "topico": "subterranea",
+      "nivel": "conceitual",
+      "pergunta": "Um reservatório de amortecimento de cheias (piscinão) atua:",
+      "opcoes": [
+        "Aumentando a vazão de pico",
+        "Impedindo totalmente a chuva",
+        "Elevando o lençol freático instantaneamente",
+        "Reduzindo e atrasando o pico de vazão a jusante"
+      ],
+      "correta": 3,
+      "explicacao": "Ele armazena temporariamente o volume da cheia e o libera aos poucos, aliviando a drenagem a jusante."
+    },
+    {
+      "id": "hidrologia-29",
+      "topico": "subterranea",
+      "nivel": "aplicacao",
+      "pergunta": "Um aquífero tem K = 10 m/dia, gradiente hidráulico de 0,01 e seção de 500 m². Pela lei de Darcy, a vazão é:",
+      "opcoes": [
+        "50 m³/dia",
+        "5 m³/dia",
+        "500 m³/dia",
+        "0,5 m³/dia"
+      ],
+      "correta": 0,
+      "explicacao": "Q = K × i × A = 10 × 0,01 × 500 = 50 m³/dia."
+    },
+    {
+      "id": "hidrologia-30",
+      "topico": "subterranea",
+      "nivel": "analise",
+      "pergunta": "Numa cidade, o número de poços cresceu e o nível da água vem caindo ano a ano. O diagnóstico mais provável é:",
+      "opcoes": [
+        "Excesso de recarga pela chuva",
+        "Retirada maior que a recarga do aquífero, com interferência entre poços",
+        "Aumento natural da permeabilidade",
+        "Problema apenas nas bombas, sem relação com o aquífero"
+      ],
+      "correta": 1,
+      "explicacao": "Se o bombeamento supera a recarga, o armazenamento diminui; cones de rebaixamento sobrepostos agravam a queda."
+    }
+  ]
+}

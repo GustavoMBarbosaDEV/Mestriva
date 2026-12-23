@@ -2309,6 +2309,56 @@ export const EXTRA = {
       "Língua Estrangeira Moderna - Espanhol",
       "Leitura em Língua Espanhola"
     ]
+  },
+  "topografia": {
+    "area": "Exatas",
+    "apelidos": [
+      "Topografia",
+      "Topografia I",
+      "Topografia II",
+      "Topografia Geral",
+      "Topografia e Geodésia",
+      "Topografia Aplicada",
+      "Topografia e Georreferenciamento",
+      "Topografia Básica",
+      "Levantamentos Topográficos",
+      "Planimetria",
+      "Altimetria",
+      "Topografia e Cartografia"
+    ]
+  },
+  "hidrologia": {
+    "area": "Exatas",
+    "apelidos": [
+      "Hidrologia",
+      "Hidrologia Aplicada",
+      "Hidrologia Geral",
+      "Hidrologia I",
+      "Hidrologia e Drenagem",
+      "Hidrologia e Recursos Hídricos",
+      "Recursos Hídricos",
+      "Hidrologia Básica",
+      "Hidrologia Urbana",
+      "Drenagem Urbana",
+      "Manejo de Bacias Hidrográficas"
+    ]
+  },
+  "eletronica-analogica": {
+    "area": "Exatas",
+    "apelidos": [
+      "Eletrônica Analógica",
+      "Eletrônica Analógica I",
+      "Eletrônica Analógica II",
+      "Eletrônica",
+      "Eletrônica I",
+      "Eletrônica II",
+      "Eletrônica Básica",
+      "Eletrônica Geral",
+      "Dispositivos Eletrônicos",
+      "Circuitos Eletrônicos",
+      "Eletrônica Aplicada",
+      "Amplificadores Operacionais"
+    ]
   }
 };
 

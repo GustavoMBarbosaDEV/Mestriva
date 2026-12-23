@@ -2288,6 +2288,50 @@
       ]
     },
     {
+      "id": "eletronica-analogica",
+      "nome": "Eletrônica Analógica",
+      "apelidos": [
+        "Eletrônica Analógica I",
+        "Eletrônica Analógica II",
+        "Eletrônica",
+        "Eletrônica I",
+        "Eletrônica II",
+        "Eletrônica Básica",
+        "Eletrônica Geral",
+        "Dispositivos Eletrônicos",
+        "Circuitos Eletrônicos",
+        "Eletrônica Aplicada",
+        "Amplificadores Operacionais"
+      ],
+      "area": "Exatas",
+      "topicos": [
+        {
+          "id": "semicondutores",
+          "nome": "Semicondutores e junção PN"
+        },
+        {
+          "id": "diodos",
+          "nome": "Diodos e retificadores"
+        },
+        {
+          "id": "bjt",
+          "nome": "Transistor bipolar (TBJ)"
+        },
+        {
+          "id": "amplificadores",
+          "nome": "Amplificadores com transistores e FET"
+        },
+        {
+          "id": "ampop",
+          "nome": "Amplificador operacional"
+        },
+        {
+          "id": "fontes",
+          "nome": "Fontes de alimentação e reguladores"
+        }
+      ]
+    },
+    {
       "id": "empreendedorismo",
       "nome": "Empreendedorismo",
       "apelidos": [
@@ -3507,6 +3551,49 @@
         {
           "id": "aplicacoes",
           "nome": "Sistemas hidráulicos e aplicações"
+        }
+      ]
+    },
+    {
+      "id": "hidrologia",
+      "nome": "Hidrologia",
+      "apelidos": [
+        "Hidrologia Aplicada",
+        "Hidrologia Geral",
+        "Hidrologia I",
+        "Hidrologia e Drenagem",
+        "Hidrologia e Recursos Hídricos",
+        "Recursos Hídricos",
+        "Hidrologia Básica",
+        "Hidrologia Urbana",
+        "Drenagem Urbana",
+        "Manejo de Bacias Hidrográficas"
+      ],
+      "area": "Exatas",
+      "topicos": [
+        {
+          "id": "bacia",
+          "nome": "Ciclo hidrológico e bacia hidrográfica"
+        },
+        {
+          "id": "precipitacao",
+          "nome": "Precipitação"
+        },
+        {
+          "id": "infiltracao",
+          "nome": "Infiltração e evapotranspiração"
+        },
+        {
+          "id": "escoamento",
+          "nome": "Escoamento superficial e hidrograma"
+        },
+        {
+          "id": "fluviometria",
+          "nome": "Fluviometria e vazões de referência"
+        },
+        {
+          "id": "subterranea",
+          "nome": "Águas subterrâneas e reservatórios"
         }
       ]
     },
@@ -6343,6 +6430,50 @@
         {
           "id": "refrigeracao",
           "nome": "Refrigeração e psicrometria"
+        }
+      ]
+    },
+    {
+      "id": "topografia",
+      "nome": "Topografia",
+      "apelidos": [
+        "Topografia I",
+        "Topografia II",
+        "Topografia Geral",
+        "Topografia e Geodésia",
+        "Topografia Aplicada",
+        "Topografia e Georreferenciamento",
+        "Topografia Básica",
+        "Levantamentos Topográficos",
+        "Planimetria",
+        "Altimetria",
+        "Topografia e Cartografia"
+      ],
+      "area": "Exatas",
+      "topicos": [
+        {
+          "id": "fundamentos",
+          "nome": "Fundamentos e escalas"
+        },
+        {
+          "id": "angulos",
+          "nome": "Ângulos e orientação"
+        },
+        {
+          "id": "distancias",
+          "nome": "Medição de distâncias"
+        },
+        {
+          "id": "poligonal",
+          "nome": "Poligonais, coordenadas e áreas"
+        },
+        {
+          "id": "altimetria",
+          "nome": "Altimetria e nivelamento"
+        },
+        {
+          "id": "planialtimetria",
+          "nome": "Curvas de nível e GNSS"
         }
       ]
     },

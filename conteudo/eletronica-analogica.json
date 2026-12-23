@@ -1,0 +1,465 @@
+{
+  "id": "eletronica-analogica",
+  "nome": "Eletrônica Analógica",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "semicondutores",
+      "nome": "Semicondutores e junção PN",
+      "resumo": "### Materiais\n- **Condutores** (cobre): muitos elétrons livres. **Isolantes**: quase nenhum. **Semicondutores** (**silício**, germânio): condução intermediária, controlável.\n- O silício tem **4 elétrons de valência** e forma cristal por ligações covalentes.\n\n### Dopagem\n- **Tipo N**: impureza **pentavalente** (fósforo, arsênio) — sobra **elétron**; elétrons são portadores majoritários.\n- **Tipo P**: impureza **trivalente** (boro, gálio) — falta elétron, surge **lacuna**; lacunas são majoritárias.\n- A **temperatura** aumenta os portadores gerados termicamente (corrente de fuga).\n\n### Junção PN\n- Na junção, elétrons e lacunas se recombinam e forma-se a **camada de depleção**, sem portadores livres.\n- Surge uma **barreira de potencial**: cerca de **0,7 V no silício** e **0,3 V no germânio**.\n- **Polarização direta** (P no positivo): a barreira diminui e há corrente.\n- **Polarização reversa** (P no negativo): a depleção aumenta e só passa uma pequena corrente de fuga — até a **ruptura** (tensão de breakdown).",
+      "revisao": "**Lembre:** N tem elétrons sobrando (pentavalente), P tem lacunas (trivalente); junção PN cria depleção e barreira de ~0,7 V no Si; direta conduz, reversa bloqueia até a ruptura."
+    },
+    {
+      "id": "diodos",
+      "nome": "Diodos e retificadores",
+      "resumo": "### Diodo\nDeixa passar corrente num sentido (**anodo → catodo**) e bloqueia no outro. Modelos: ideal (chave), com queda de **0,7 V**, com resistência.\n\n### Retificadores\n- **Meia onda**: um diodo; aproveita só um semiciclo. **Vdc ≈ Vp / π** (≈ 0,318 Vp). Frequência da ondulação = **f da rede**.\n- **Onda completa com derivação central**: dois diodos e transformador com tap central.\n- **Onda completa em ponte**: quatro diodos; **Vdc ≈ 2Vp / π** (≈ 0,636 Vp). Ondulação com **o dobro da frequência** (120 Hz numa rede de 60 Hz). Na ponte, a corrente passa por **dois diodos** (queda de ~1,4 V).\n\n### Filtro capacitivo\nCapacitor em paralelo com a carga carrega no pico e descarrega devagar, reduzindo o **ripple**. **Vripple ≈ I / (f × C)**, com f = frequência da ondulação.\n\n### Diodo Zener\nOpera na **região de ruptura reversa** mantendo a tensão quase constante: usado como **regulador** e referência. Precisa de **resistor em série** para limitar a corrente.\n\n### LED\nEmite luz em polarização direta; queda de cerca de 1,8 a 3,3 V conforme a cor; sempre com resistor limitador.",
+      "revisao": "**Lembre:** meia onda dá Vp/π, onda completa 2Vp/π; ponte usa quatro diodos e dobra a frequência do ripple; capacitor maior, menos ripple; Zener regula na ruptura reversa com resistor em série."
+    },
+    {
+      "id": "bjt",
+      "nome": "Transistor bipolar (TBJ)",
+      "resumo": "### Estrutura\nTrês regiões: **emissor**, **base** e **coletor**. Tipos **NPN** e **PNP**.\n- **IE = IC + IB**.\n- **IC = β × IB** (β ou hFE: ganho de corrente, tipicamente 50 a 300).\n- **VBE ≈ 0,7 V** (silício) quando conduz.\n\n### Regiões de operação\n- **Corte**: junção base-emissor sem polarização direta; IC ≈ 0 — **chave aberta**.\n- **Ativa**: BE em direta, BC em reversa; IC = β·IB — **amplificador**.\n- **Saturação**: as duas junções em direta; VCE ≈ 0,2 V e IC limitada pelo circuito externo — **chave fechada**.\n\n### Transistor como chave\nPara garantir saturação, a corrente de base deve ser maior que IC(sat)/β (com folga). Usado para acionar relés, LEDs e motores a partir de sinais fracos (com **diodo de roda livre** em cargas indutivas).\n\n### Polarização\nDefine o **ponto quiescente (Q)** na reta de carga. A **polarização por divisor de tensão** com resistor de emissor torna o ponto Q pouco dependente de β e da temperatura.",
+      "revisao": "**Lembre:** IE = IC + IB e IC = β·IB; VBE ≈ 0,7 V; corte = chave aberta, saturação = chave fechada, ativa = amplificador; divisor de tensão com RE estabiliza o ponto Q."
+    },
+    {
+      "id": "amplificadores",
+      "nome": "Amplificadores com transistores e FET",
+      "resumo": "### Configurações com TBJ\n- **Emissor comum**: ganho de tensão e de corrente altos; saída **invertida (180°)**; impedâncias médias. A mais usada para amplificar.\n- **Coletor comum (seguidor de emissor)**: ganho de tensão **≈ 1**, sem inversão; **alta impedância de entrada** e **baixa de saída** — **buffer** (casador de impedâncias).\n- **Base comum**: ganho de tensão alto, baixa impedância de entrada; usada em altas frequências.\n\n### Capacitores de acoplamento e desvio\nBloqueiam a componente contínua entre estágios e, em paralelo com RE, aumentam o ganho em CA.\n\n### FET e MOSFET\n- Controlados por **tensão** na porta (gate), com **impedância de entrada altíssima** (quase nenhuma corrente de porta).\n- **JFET** e **MOSFET** (depleção e **enriquecimento**). O MOSFET de enriquecimento só conduz com **VGS acima da tensão de limiar (Vth)**.\n- Muito usados como **chaves** em fontes chaveadas, controle de motores e circuitos digitais (CMOS), pela baixa resistência em condução (RDS(on)).\n\n### Classes de amplificadores de potência\n**A** (conduz o ciclo todo, baixa eficiência), **B** (cada transistor conduz meio ciclo, distorção de cruzamento), **AB** (corrige a distorção), **D** (chaveado, alta eficiência).",
+      "revisao": "**Lembre:** emissor comum amplifica e inverte; seguidor de emissor tem ganho 1 e serve de buffer; FET é controlado por tensão e quase não consome corrente na porta; classe D é a mais eficiente."
+    },
+    {
+      "id": "ampop",
+      "nome": "Amplificador operacional",
+      "resumo": "### Amp-op ideal\n- **Ganho em malha aberta infinito**, **impedância de entrada infinita** (correntes de entrada nulas), **impedância de saída zero**.\n- Com **realimentação negativa**, vale o **curto-circuito virtual**: V+ ≈ V−.\n\n### Configurações\n- **Inversor**: **G = −Rf / Ri**. Ex.: Rf = 100 kΩ, Ri = 10 kΩ → G = −10.\n- **Não inversor**: **G = 1 + Rf / Ri**.\n- **Seguidor de tensão (buffer)**: saída ligada à entrada inversora; **G = 1**.\n- **Somador inversor**: Vout = −Rf (V1/R1 + V2/R2 + ...).\n- **Diferencial**: amplifica a diferença entre duas entradas.\n- **Integrador** (capacitor na realimentação) e **derivador**.\n\n### Sem realimentação\n- **Comparador**: a saída vai para a tensão de **saturação** positiva ou negativa conforme qual entrada é maior. Com realimentação positiva vira **Schmitt trigger** (histerese contra ruído).\n\n### Limites reais\nA saída não passa das tensões de alimentação (satura perto delas); **slew rate** limita a velocidade de variação; produto **ganho × banda** constante.",
+      "revisao": "**Lembre:** curto-circuito virtual com realimentação negativa; inversor −Rf/Ri; não inversor 1 + Rf/Ri; seguidor = 1; sem realimentação vira comparador; a saída satura perto da alimentação."
+    },
+    {
+      "id": "fontes",
+      "nome": "Fontes de alimentação e reguladores",
+      "resumo": "### Fonte linear\n**Transformador** (abaixa a tensão) → **retificador** → **filtro capacitivo** → **regulador**.\n- Reguladores de três terminais: **78xx** (positivos: **7805 = 5 V**, 7812 = 12 V) e **79xx** (negativos).\n- Precisam de **tensão de entrada** alguns volts acima da saída (**dropout** ≈ 2 V nos 78xx; reguladores **LDO** trabalham com menos).\n- **Potência dissipada**: **P = (Vin − Vout) × I** — vira calor, exigindo **dissipador**.\n- Eficiência baixa quando Vin é bem maior que Vout.\n\n### Fonte chaveada\nTransistor (geralmente MOSFET) chaveia em **alta frequência**, com indutor/transformador pequeno e controle por **PWM**.\n- **Eficiência alta** (80 a 95%), menor e mais leve.\n- Topologias: **buck** (abaixadora), **boost** (elevadora), buck-boost, flyback.\n- Desvantagens: mais **ruído** eletromagnético e projeto mais complexo.\n\n### Proteções\nFusível, limitação de corrente, proteção térmica, diodo contra inversão de polaridade.",
+      "revisao": "**Lembre:** transformador, retificador, filtro e regulador; 7805 dá 5 V e precisa de ~2 V de folga; regulador linear dissipa (Vin − Vout) × I; fonte chaveada é eficiente mas mais ruidosa; buck abaixa e boost eleva."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "eletronica-analogica-1",
+      "topico": "semicondutores",
+      "nivel": "conceitual",
+      "pergunta": "Um semicondutor tipo N é obtido dopando o silício com:",
+      "opcoes": [
+        "Impurezas pentavalentes, como o fósforo",
+        "Impurezas trivalentes, como o boro",
+        "Cobre puro",
+        "Oxigênio"
+      ],
+      "correta": 0,
+      "explicacao": "O átomo de cinco elétrons de valência usa quatro nas ligações e libera o quinto como elétron livre."
+    },
+    {
+      "id": "eletronica-analogica-2",
+      "topico": "semicondutores",
+      "nivel": "conceitual",
+      "pergunta": "Qual a tensão aproximada da barreira de potencial de uma junção PN de silício?",
+      "opcoes": [
+        "0,1 V",
+        "0,7 V",
+        "5 V",
+        "12 V"
+      ],
+      "correta": 1,
+      "explicacao": "É o valor típico que precisa ser vencido para o diodo de silício conduzir bem; no germânio é cerca de 0,3 V."
+    },
+    {
+      "id": "eletronica-analogica-3",
+      "topico": "semicondutores",
+      "nivel": "conceitual",
+      "pergunta": "Na polarização reversa de uma junção PN:",
+      "opcoes": [
+        "A barreira desaparece e a corrente é alta",
+        "O diodo vira um curto-circuito",
+        "A camada de depleção aumenta e só circula uma pequena corrente de fuga",
+        "Os elétrons mudam para o lado P em grande quantidade"
+      ],
+      "correta": 2,
+      "explicacao": "O potencial externo reforça a barreira; os majoritários não atravessam e só os minoritários formam uma corrente mínima."
+    },
+    {
+      "id": "eletronica-analogica-4",
+      "topico": "semicondutores",
+      "nivel": "aplicacao",
+      "pergunta": "Ao aquecer um diodo de silício polarizado reversamente, espera-se que a corrente de fuga:",
+      "opcoes": [
+        "Diminua até zero",
+        "Não se altere",
+        "Inverta de sentido e fique alta em direto",
+        "Aumente, pela geração térmica de portadores"
+      ],
+      "correta": 3,
+      "explicacao": "O calor rompe ligações covalentes e cria pares elétron-lacuna, elevando os portadores minoritários."
+    },
+    {
+      "id": "eletronica-analogica-5",
+      "topico": "semicondutores",
+      "nivel": "analise",
+      "pergunta": "Por que o silício substituiu o germânio na maioria dos dispositivos?",
+      "opcoes": [
+        "Tem menor corrente de fuga e suporta temperaturas maiores",
+        "Tem barreira de potencial menor",
+        "Conduz como um metal",
+        "Não precisa de dopagem"
+      ],
+      "correta": 0,
+      "explicacao": "A banda proibida maior do silício reduz a geração térmica de portadores, dando mais estabilidade em temperatura."
+    },
+    {
+      "id": "eletronica-analogica-6",
+      "topico": "diodos",
+      "nivel": "conceitual",
+      "pergunta": "Num retificador de onda completa em ponte ligado à rede de 60 Hz, a frequência da ondulação na saída é:",
+      "opcoes": [
+        "60 Hz",
+        "120 Hz",
+        "30 Hz",
+        "240 Hz"
+      ],
+      "correta": 1,
+      "explicacao": "Os dois semiciclos são aproveitados e viram pulsos no mesmo sentido, então há dois pulsos por ciclo da rede."
+    },
+    {
+      "id": "eletronica-analogica-7",
+      "topico": "diodos",
+      "nivel": "conceitual",
+      "pergunta": "O diodo Zener é usado como regulador de tensão porque:",
+      "opcoes": [
+        "Conduz igualmente nos dois sentidos",
+        "Amplifica o sinal de entrada",
+        "Mantém a tensão quase constante quando opera na ruptura reversa",
+        "Emite luz proporcional à tensão"
+      ],
+      "correta": 2,
+      "explicacao": "Na região de ruptura, a corrente varia bastante com pequena mudança de tensão; com resistor em série, fixa a saída."
+    },
+    {
+      "id": "eletronica-analogica-8",
+      "topico": "diodos",
+      "nivel": "conceitual",
+      "pergunta": "Em um filtro capacitivo de fonte, aumentar o valor do capacitor tende a:",
+      "opcoes": [
+        "Aumentar o ripple na saída",
+        "Mudar a frequência da rede",
+        "Eliminar a necessidade do retificador",
+        "Reduzir o ripple na saída"
+      ],
+      "correta": 3,
+      "explicacao": "Capacitor maior descarrega menos entre os picos; pela relação Vr ≈ I/(f·C), o ripple cai."
+    },
+    {
+      "id": "eletronica-analogica-9",
+      "topico": "diodos",
+      "nivel": "aplicacao",
+      "pergunta": "Um retificador de onda completa ideal recebe tensão de pico de 10 V. A tensão média na carga, sem filtro, é cerca de:",
+      "opcoes": [
+        "6,4 V",
+        "3,2 V",
+        "10 V",
+        "14,1 V"
+      ],
+      "correta": 0,
+      "explicacao": "Vdc = 2Vp/π = 20/3,14 ≈ 6,4 V; com meia onda, seria cerca de 3,2 V."
+    },
+    {
+      "id": "eletronica-analogica-10",
+      "topico": "diodos",
+      "nivel": "analise",
+      "pergunta": "Um LED com queda de 2 V e corrente de 20 mA será ligado a uma fonte de 12 V. Qual resistor em série é necessário?",
+      "opcoes": [
+        "600 Ω",
+        "500 Ω",
+        "100 Ω",
+        "6 kΩ"
+      ],
+      "correta": 1,
+      "explicacao": "R = (12 − 2) V ÷ 0,02 A = 500 Ω; sem o resistor a corrente dispararia e queimaria o LED."
+    },
+    {
+      "id": "eletronica-analogica-11",
+      "topico": "bjt",
+      "nivel": "conceitual",
+      "pergunta": "Na região ativa de um transistor bipolar:",
+      "opcoes": [
+        "As duas junções estão em reversa",
+        "As duas junções estão em direta",
+        "A junção base-emissor está em direta e a base-coletor em reversa",
+        "Não circula corrente de coletor"
+      ],
+      "correta": 2,
+      "explicacao": "Nessa condição IC = β·IB, e o transistor amplifica; com as duas em direta, satura; com BE sem condução, corta."
+    },
+    {
+      "id": "eletronica-analogica-12",
+      "topico": "bjt",
+      "nivel": "conceitual",
+      "pergunta": "Para usar o transistor como chave fechada, ele deve operar em:",
+      "opcoes": [
+        "Corte",
+        "Região ativa",
+        "Ruptura",
+        "Saturação"
+      ],
+      "correta": 3,
+      "explicacao": "Saturado, o transistor apresenta VCE baixo (cerca de 0,2 V), funcionando como uma chave ligada."
+    },
+    {
+      "id": "eletronica-analogica-13",
+      "topico": "bjt",
+      "nivel": "conceitual",
+      "pergunta": "Qual a relação correta entre as correntes do transistor bipolar?",
+      "opcoes": [
+        "IE = IC + IB",
+        "IC = IE + IB",
+        "IB = IC + IE",
+        "IE = IC − IB"
+      ],
+      "correta": 0,
+      "explicacao": "A corrente que sai pelo emissor é a soma das correntes que entram pelo coletor e pela base (no NPN)."
+    },
+    {
+      "id": "eletronica-analogica-14",
+      "topico": "bjt",
+      "nivel": "aplicacao",
+      "pergunta": "Um transistor com β = 100 recebe corrente de base de 20 µA, na região ativa. Qual a corrente de coletor?",
+      "opcoes": [
+        "0,2 mA",
+        "2 mA",
+        "20 mA",
+        "200 mA"
+      ],
+      "correta": 1,
+      "explicacao": "IC = β × IB = 100 × 20 µA = 2.000 µA = 2 mA."
+    },
+    {
+      "id": "eletronica-analogica-15",
+      "topico": "bjt",
+      "nivel": "analise",
+      "pergunta": "Ao acionar um relé com transistor, coloca-se um diodo em antiparalelo com a bobina para:",
+      "opcoes": [
+        "Aumentar o ganho do transistor",
+        "Fazer o relé ligar mais rápido",
+        "Proteger o transistor do pico de tensão gerado ao desligar a bobina",
+        "Retificar a tensão da rede"
+      ],
+      "correta": 2,
+      "explicacao": "Ao cortar a corrente, a indutância gera uma sobretensão; o diodo de roda livre dá caminho a essa energia."
+    },
+    {
+      "id": "eletronica-analogica-16",
+      "topico": "amplificadores",
+      "nivel": "conceitual",
+      "pergunta": "A configuração emissor comum se caracteriza por:",
+      "opcoes": [
+        "Ganho de tensão igual a 1 sem inversão",
+        "Impedância de entrada próxima de zero e ganho unitário",
+        "Não amplificar corrente",
+        "Ganho de tensão alto e saída defasada de 180° da entrada"
+      ],
+      "correta": 3,
+      "explicacao": "É o amplificador básico: o aumento da corrente de coletor reduz a tensão no coletor, invertendo a fase do sinal."
+    },
+    {
+      "id": "eletronica-analogica-17",
+      "topico": "amplificadores",
+      "nivel": "conceitual",
+      "pergunta": "Qual a principal vantagem do MOSFET em relação ao transistor bipolar no controle?",
+      "opcoes": [
+        "É controlado por tensão, com corrente de porta quase nula",
+        "É controlado por corrente de base alta",
+        "Não tem perdas em nenhuma situação",
+        "Funciona sem fonte de alimentação"
+      ],
+      "correta": 0,
+      "explicacao": "A porta é isolada por óxido; o circuito de comando só precisa carregar a capacitância da porta, sem corrente contínua."
+    },
+    {
+      "id": "eletronica-analogica-18",
+      "topico": "amplificadores",
+      "nivel": "conceitual",
+      "pergunta": "O amplificador classe D é o mais eficiente porque:",
+      "opcoes": [
+        "Conduz durante todo o ciclo em região ativa",
+        "Seus transistores trabalham como chaves, ligados ou desligados",
+        "Não usa transistores",
+        "Funciona só com corrente contínua pura"
+      ],
+      "correta": 1,
+      "explicacao": "Como chave, o transistor tem pouca tensão quando conduz e pouca corrente quando corta, dissipando pouca potência."
+    },
+    {
+      "id": "eletronica-analogica-19",
+      "topico": "amplificadores",
+      "nivel": "aplicacao",
+      "pergunta": "Um sensor de alta impedância precisa alimentar uma carga de baixa impedância sem perder sinal. Qual estágio usar?",
+      "opcoes": [
+        "Base comum",
+        "Emissor comum sem resistor",
+        "Seguidor de emissor (coletor comum)",
+        "Retificador em ponte"
+      ],
+      "correta": 2,
+      "explicacao": "O seguidor tem entrada de alta impedância e saída de baixa impedância, transferindo o sinal com ganho perto de 1."
+    },
+    {
+      "id": "eletronica-analogica-20",
+      "topico": "amplificadores",
+      "nivel": "analise",
+      "pergunta": "Um MOSFET de enriquecimento canal N tem Vth = 2 V. Com VGS = 1 V, ele estará:",
+      "opcoes": [
+        "Saturado com corrente máxima",
+        "Em ruptura",
+        "Conduzindo nos dois sentidos com corrente alta",
+        "Cortado, praticamente sem corrente de dreno"
+      ],
+      "correta": 3,
+      "explicacao": "Abaixo da tensão de limiar o canal não se forma; é preciso VGS bem acima de Vth para conduzir com baixa RDS(on)."
+    },
+    {
+      "id": "eletronica-analogica-21",
+      "topico": "ampop",
+      "nivel": "conceitual",
+      "pergunta": "O ganho de um amplificador inversor com amp-op é dado por:",
+      "opcoes": [
+        "−Rf / Ri",
+        "1 + Rf / Ri",
+        "Ri / Rf",
+        "Rf × Ri"
+      ],
+      "correta": 0,
+      "explicacao": "Pelo curto-circuito virtual, a corrente em Ri é a mesma em Rf; o sinal negativo indica a inversão de fase."
+    },
+    {
+      "id": "eletronica-analogica-22",
+      "topico": "ampop",
+      "nivel": "conceitual",
+      "pergunta": "O conceito de curto-circuito virtual no amp-op com realimentação negativa significa que:",
+      "opcoes": [
+        "As entradas estão ligadas por um fio",
+        "As tensões nas entradas inversora e não inversora ficam praticamente iguais",
+        "A saída fica sempre em zero volt",
+        "A corrente de entrada é muito alta"
+      ],
+      "correta": 1,
+      "explicacao": "Com ganho enorme, basta uma diferença minúscula entre as entradas para gerar a saída; na prática V+ ≈ V−."
+    },
+    {
+      "id": "eletronica-analogica-23",
+      "topico": "ampop",
+      "nivel": "conceitual",
+      "pergunta": "Um seguidor de tensão com amp-op tem ganho:",
+      "opcoes": [
+        "Infinito",
+        "−1",
+        "1, servindo como buffer de impedância",
+        "Igual a Rf/Ri sempre"
+      ],
+      "correta": 2,
+      "explicacao": "A saída reproduz a entrada, mas com alta impedância de entrada e baixa de saída, isolando estágios."
+    },
+    {
+      "id": "eletronica-analogica-24",
+      "topico": "ampop",
+      "nivel": "aplicacao",
+      "pergunta": "Num amplificador inversor com Rf = 100 kΩ e Ri = 10 kΩ, a entrada é 0,2 V. Qual a saída ideal?",
+      "opcoes": [
+        "2 V",
+        "−0,02 V",
+        "2,2 V",
+        "−2 V"
+      ],
+      "correta": 3,
+      "explicacao": "G = −100k/10k = −10; Vout = −10 × 0,2 = −2 V."
+    },
+    {
+      "id": "eletronica-analogica-25",
+      "topico": "ampop",
+      "nivel": "analise",
+      "pergunta": "Um não inversor com Rf = 90 kΩ e Ri = 10 kΩ, alimentado com ±12 V, recebe 2 V na entrada. O que se observa na saída?",
+      "opcoes": [
+        "Saturação perto de +12 V, pois 20 V excede a alimentação",
+        "Exatamente 20 V",
+        "−20 V",
+        "2 V"
+      ],
+      "correta": 0,
+      "explicacao": "G = 1 + 90/10 = 10 daria 20 V, mas a saída não ultrapassa as tensões de alimentação e satura um pouco abaixo de 12 V."
+    },
+    {
+      "id": "eletronica-analogica-26",
+      "topico": "fontes",
+      "nivel": "conceitual",
+      "pergunta": "O regulador 7805 fornece na saída:",
+      "opcoes": [
+        "5 V negativos",
+        "5 V positivos",
+        "78 V",
+        "0,5 V"
+      ],
+      "correta": 1,
+      "explicacao": "Na série 78xx, os dois últimos dígitos indicam a tensão de saída positiva; a série 79xx é a negativa."
+    },
+    {
+      "id": "eletronica-analogica-27",
+      "topico": "fontes",
+      "nivel": "conceitual",
+      "pergunta": "A principal vantagem de uma fonte chaveada sobre uma linear é:",
+      "opcoes": [
+        "Ausência total de ruído",
+        "Não precisar de nenhum componente semicondutor",
+        "Maior eficiência, com menos perdas em calor",
+        "Funcionar sem controle"
+      ],
+      "correta": 2,
+      "explicacao": "O transistor opera como chave e dissipa pouco; por isso a fonte é menor, mais leve e aquece menos."
+    },
+    {
+      "id": "eletronica-analogica-28",
+      "topico": "fontes",
+      "nivel": "conceitual",
+      "pergunta": "Um conversor do tipo buck é usado para:",
+      "opcoes": [
+        "Elevar a tensão contínua",
+        "Converter CC em CA de 60 Hz",
+        "Retificar a tensão da rede sem diodos",
+        "Abaixar a tensão contínua com alta eficiência"
+      ],
+      "correta": 3,
+      "explicacao": "O buck chaveia e filtra com indutor e capacitor, entregando tensão média menor que a de entrada."
+    },
+    {
+      "id": "eletronica-analogica-29",
+      "topico": "fontes",
+      "nivel": "aplicacao",
+      "pergunta": "Um 7805 recebe 12 V na entrada e fornece 0,5 A à carga. Quanta potência ele dissipa?",
+      "opcoes": [
+        "3,5 W",
+        "2,5 W",
+        "6 W",
+        "0,5 W"
+      ],
+      "correta": 0,
+      "explicacao": "P = (Vin − Vout) × I = (12 − 5) × 0,5 = 3,5 W, que exigem um dissipador adequado."
+    },
+    {
+      "id": "eletronica-analogica-30",
+      "topico": "fontes",
+      "nivel": "analise",
+      "pergunta": "Um projeto alimenta um circuito de 3,3 V a partir de bateria de 12 V com 2 A de consumo. Por que uma fonte chaveada é preferível a um regulador linear?",
+      "opcoes": [
+        "O linear daria tensão maior que 12 V",
+        "O linear dissiparia cerca de 17 W em calor, desperdiçando a bateria",
+        "A chaveada não precisa de indutor",
+        "O linear não funciona com corrente contínua"
+      ],
+      "correta": 1,
+      "explicacao": "No linear, P = (12 − 3,3) × 2 ≈ 17 W perdidos; um buck com 90% de eficiência perderia menos de 1 W."
+    }
+  ]
+}

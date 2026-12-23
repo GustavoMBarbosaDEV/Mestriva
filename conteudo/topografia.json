@@ -1,0 +1,465 @@
+{
+  "id": "topografia",
+  "nome": "Topografia",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "fundamentos",
+      "nome": "Fundamentos e escalas",
+      "resumo": "### O que é\n**Topografia** descreve com exatidão uma porção **limitada** da superfície terrestre, considerada **plana** (plano topográfico local), com seus acidentes naturais e artificiais. **Geodésia** trata de grandes áreas, levando em conta a **curvatura** e a forma da Terra.\n\n### Divisões\n- **Planimetria**: posição em planta (distâncias e ângulos horizontais).\n- **Altimetria**: diferenças de nível, cotas e altitudes.\n- **Planialtimetria**: as duas juntas (planta com curvas de nível).\n- **Topologia**: estudo das formas do relevo.\n\n### Escala\n**E = d / D**, em que **d** é a medida no desenho e **D** a medida real, nas mesmas unidades.\n- 1:500 é **maior** que 1:5.000 (mostra mais detalhes, área menor).\n- **Precisão gráfica**: o menor comprimento visível no papel é cerca de **0,2 mm**; o erro real tolerável é **0,2 mm × denominador da escala** (em 1:2.000, 0,4 m).\n\n### Unidades\n- Ângulos em **graus sexagesimais** (360°, 60', 60\"); às vezes em **grados** (400 grd).\n- Áreas em m², **hectare** (1 ha = 10.000 m²), alqueire (varia por região).\n\n### Norma\nNo Brasil, a **NBR 13133** trata da execução de levantamentos topográficos.",
+      "revisao": "**Lembre:** topografia trata áreas pequenas como planas; E = d/D; escala grande tem denominador pequeno; precisão gráfica = 0,2 mm × denominador; 1 ha = 10.000 m²."
+    },
+    {
+      "id": "angulos",
+      "nome": "Ângulos e orientação",
+      "resumo": "### Referências de norte\n- **Norte verdadeiro (geográfico)**: direção do polo geográfico.\n- **Norte magnético**: indicado pela bússola.\n- **Declinação magnética**: ângulo entre os dois; **varia com o lugar e com o tempo**.\n\n### Azimute\nÂngulo medido a partir do **norte**, no **sentido horário**, de **0° a 360°**.\n\n### Rumo\nMenor ângulo entre a direção e a linha **norte-sul**, de **0° a 90°**, acompanhado do quadrante: **NE, SE, SW (SO), NW (NO)**.\n\n### Conversão azimute → rumo\n| Quadrante | Azimute | Rumo |\n|---|---|---|\n| 1º (NE) | 0° a 90° | R = Az (NE) |\n| 2º (SE) | 90° a 180° | R = 180° − Az (SE) |\n| 3º (SW) | 180° a 270° | R = Az − 180° (SW) |\n| 4º (NW) | 270° a 360° | R = 360° − Az (NW) |\n\n### Ângulos horizontais\n- **Internos** e **externos** de uma poligonal; **deflexão** (desvio em relação ao prolongamento do alinhamento anterior, à direita ou à esquerda).\n- **Azimute a ré** = azimute a vante ± 180°.\n\n### Ângulos verticais\n- **Zenital**: medido a partir do **zênite** (vertical para cima), 0° a 180°.\n- **Vertical (de inclinação)**: a partir do **horizonte**; α = 90° − Z.",
+      "revisao": "**Lembre:** azimute vai de 0 a 360° a partir do norte, sentido horário; rumo vai de 0 a 90° com quadrante; Az 135° = 45° SE; azimute a ré = Az ± 180°; α = 90° − zenital."
+    },
+    {
+      "id": "distancias",
+      "nome": "Medição de distâncias",
+      "resumo": "### Métodos\n- **Direta**: **trena** (aço, fibra), com cuidados de **tensão**, **catenária** (barriga), temperatura e alinhamento; medir sempre na **horizontal** ou corrigir.\n- **Indireta - taqueometria (estadimetria)**: leitura dos fios **superior (FS)** e **inferior (FI)** numa **mira** com teodolito ou nível.\n  - Visada horizontal: **D = 100 × (FS − FI)**.\n  - Visada inclinada: **DH = 100 × (FS − FI) × cos² α**.\n- **Eletrônica (MED)**: **estação total** emite onda e mede o tempo ou a diferença de fase; precisão milimétrica em centenas de metros, com ou sem prisma.\n- **GNSS**: coordenadas por satélite, das quais se calcula a distância.\n\n### Distância horizontal x inclinada\n- **DH = DI × cos α** (α: ângulo vertical) ou **DH = DI × sen Z** (Z: zenital).\n- **DN** (diferença de nível) = DI × sen α.\n- Em topografia, as **distâncias de projeto são horizontais**.\n\n### Erros\n- **Grosseiros** (engano de leitura), **sistemáticos** (trena com comprimento errado — corrigíveis) e **acidentais** (aleatórios, reduzidos com repetição).",
+      "revisao": "**Lembre:** distâncias de projeto são horizontais; estadimetria: 100 × (FS − FI) × cos² α; DH = DI × cos α; estação total mede eletronicamente; erro sistemático se corrige, acidental se reduz repetindo."
+    },
+    {
+      "id": "poligonal",
+      "nome": "Poligonais, coordenadas e áreas",
+      "resumo": "### Poligonal\nSequência de alinhamentos medidos (ângulos e distâncias) que serve de esqueleto do levantamento.\n- **Fechada**: volta ao ponto de partida — permite verificar erros.\n- **Aberta** ou **enquadrada** (entre pontos conhecidos).\n\n### Fechamento angular\n- Soma dos ângulos **internos** = **(n − 2) × 180°**.\n- Soma dos **externos** = **(n + 2) × 180°**.\n- **Erro angular** = soma medida − soma teórica; se dentro da tolerância, distribui-se entre os vértices.\n\n### Coordenadas (projeções)\nA partir do azimute e da distância horizontal de cada lado:\n- **ΔX (E) = D × sen Az**\n- **ΔY (N) = D × cos Az**\nNuma poligonal fechada, ΣΔX e ΣΔY deveriam ser zero; o que sobra é o **erro linear de fechamento**, comparado ao perímetro (ex.: 1:5.000).\n\n### Área por coordenadas (Gauss)\n**2A = | Σ (Xi × Yi+1 − Xi+1 × Yi) |**, percorrendo os vértices em ordem e voltando ao primeiro.\n\n### Levantamento de detalhes\nA partir dos vértices, por **irradiação** (ângulo e distância), **interseção** ou **ordenadas**.",
+      "revisao": "**Lembre:** internos = (n − 2) × 180°; ΔX = D sen Az e ΔY = D cos Az; numa poligonal fechada as somas deveriam dar zero; área pela fórmula de Gauss com as coordenadas."
+    },
+    {
+      "id": "altimetria",
+      "nome": "Altimetria e nivelamento",
+      "resumo": "### Cota e altitude\n- **Altitude**: distância vertical ao **nível médio do mar** (no Brasil, referência do datum vertical do IBGE).\n- **Cota**: distância vertical a uma **superfície de referência arbitrária** (ex.: cota 100,000 atribuída a um marco).\n- **RN** (referência de nível): marco com altitude ou cota conhecida.\n\n### Nivelamento geométrico\nCom **nível** e **mira**, lê-se a **ré** (ponto de cota conhecida) e a **vante** (ponto a determinar).\n- **Diferença de nível**: **DN = ré − vante**.\n- **Cota do ponto** = cota anterior + ré − vante.\n- **Altura do instrumento**: AI = cota conhecida + ré; cota = AI − vante.\n- Visadas de ré e vante com distâncias **iguais** reduzem erros de curvatura, refração e de colimação.\n- Nivelamento **fechado** (volta ao início) permite calcular o erro de fechamento.\n\n### Nivelamento trigonométrico\nCom estação total: DN a partir do ângulo vertical e da distância; mais rápido em terreno acidentado.\n\n### Declividade\n**i (%) = DN ÷ DH × 100**. Ex.: 3 m de desnível em 60 m = 5%.",
+      "revisao": "**Lembre:** altitude parte do nível do mar, cota de referência arbitrária; DN = ré − vante; cota nova = cota anterior + ré − vante; distâncias de ré e vante iguais; declividade = DN/DH × 100."
+    },
+    {
+      "id": "planialtimetria",
+      "nome": "Curvas de nível e GNSS",
+      "resumo": "### Curvas de nível\nLinhas que unem pontos de **mesma cota**.\n- **Equidistância**: diferença de cota entre curvas vizinhas, constante na planta (ex.: 1 m).\n- **Propriedades**: não se cruzam nem se dividem; **curvas próximas** = terreno **íngreme**; **afastadas** = terreno **suave**; fecham-se em **topos** ou **depressões**.\n- **Talvegue** (vale): as curvas apontam o \"V\" para **montante**. **Divisor** (espigão): o \"V\" aponta para baixo.\n- **Interpolação** entre pontos cotados para traçá-las; **perfis** cortam o terreno ao longo de um eixo.\n\n### GNSS\nSistemas de satélites: **GPS** (EUA), GLONASS, Galileo, BeiDou.\n- **Absoluto** (um receptor): metros de erro.\n- **Relativo** com base e móvel: **RTK** (tempo real) e pós-processado — precisão centimétrica.\n\n### Sistemas de referência\n- Datum oficial do Brasil: **SIRGAS 2000**.\n- Projeção **UTM**: fusos de **6°**, coordenadas **E** e **N** em metros.\n\n### Georreferenciamento rural\nImóveis rurais têm vértices georreferenciados e certificados pelo **INCRA** (sistema **SIGEF**), com precisão definida em norma técnica.",
+      "revisao": "**Lembre:** curvas próximas = rampa forte; curvas não se cruzam; no vale o V aponta para montante; GNSS relativo/RTK dá centímetros; datum oficial SIRGAS 2000; UTM em fusos de 6°."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "topografia-1",
+      "topico": "fundamentos",
+      "nivel": "conceitual",
+      "pergunta": "Qual a diferença essencial entre topografia e geodésia?",
+      "opcoes": [
+        "A topografia considera a área plana e limitada; a geodésia leva em conta a curvatura da Terra",
+        "A topografia só mede altitudes e a geodésia só mede ângulos",
+        "A geodésia trabalha apenas com mapas de cidades",
+        "Não há diferença, são sinônimos"
+      ],
+      "correta": 0,
+      "explicacao": "Para áreas pequenas, desprezar a curvatura gera erro menor que o das medições; em grandes áreas, ela precisa ser considerada."
+    },
+    {
+      "id": "topografia-2",
+      "topico": "fundamentos",
+      "nivel": "conceitual",
+      "pergunta": "Entre as escalas 1:500 e 1:10.000, qual é a maior e o que isso significa?",
+      "opcoes": [
+        "1:10.000, pois cobre uma área maior",
+        "1:500, pois representa a realidade com mais detalhe",
+        "As duas são iguais em detalhe",
+        "1:10.000, pois o número é maior"
+      ],
+      "correta": 1,
+      "explicacao": "Escala maior é a de menor denominador: cada centímetro do papel corresponde a menos terreno, então há mais detalhe."
+    },
+    {
+      "id": "topografia-3",
+      "topico": "fundamentos",
+      "nivel": "conceitual",
+      "pergunta": "A precisão gráfica de uma planta na escala 1:1.000, considerando 0,2 mm no papel, é de:",
+      "opcoes": [
+        "2 m no terreno",
+        "0,02 m no terreno",
+        "0,2 m no terreno",
+        "20 m no terreno"
+      ],
+      "correta": 2,
+      "explicacao": "Erro real = 0,2 mm × 1.000 = 200 mm = 0,2 m; detalhes menores que isso não aparecem no desenho."
+    },
+    {
+      "id": "topografia-4",
+      "topico": "fundamentos",
+      "nivel": "aplicacao",
+      "pergunta": "Numa planta em escala 1:2.000, uma divisa mede 5 cm. Qual o comprimento real?",
+      "opcoes": [
+        "10 m",
+        "1.000 m",
+        "40 m",
+        "100 m"
+      ],
+      "correta": 3,
+      "explicacao": "D = d × denominador = 5 cm × 2.000 = 10.000 cm = 100 m."
+    },
+    {
+      "id": "topografia-5",
+      "topico": "fundamentos",
+      "nivel": "analise",
+      "pergunta": "Um terreno de 3,5 hectares tem quantos metros quadrados?",
+      "opcoes": [
+        "35.000 m²",
+        "3.500 m²",
+        "350.000 m²",
+        "350 m²"
+      ],
+      "correta": 0,
+      "explicacao": "Cada hectare tem 10.000 m²; logo 3,5 ha × 10.000 = 35.000 m²."
+    },
+    {
+      "id": "topografia-6",
+      "topico": "angulos",
+      "nivel": "conceitual",
+      "pergunta": "O azimute de um alinhamento é:",
+      "opcoes": [
+        "O ângulo medido do sul, de 0° a 90°",
+        "O ângulo medido do norte, no sentido horário, de 0° a 360°",
+        "O ângulo vertical a partir do zênite",
+        "A diferença entre norte verdadeiro e magnético"
+      ],
+      "correta": 1,
+      "explicacao": "O azimute toma o norte como origem e gira no sentido horário, cobrindo a volta inteira de 0° a 360°."
+    },
+    {
+      "id": "topografia-7",
+      "topico": "angulos",
+      "nivel": "conceitual",
+      "pergunta": "A declinação magnética é:",
+      "opcoes": [
+        "O ângulo entre o zênite e o horizonte",
+        "Um erro do aparelho que é sempre zero",
+        "O ângulo entre o norte verdadeiro e o norte magnético, que varia com o local e o tempo",
+        "O mesmo que azimute"
+      ],
+      "correta": 2,
+      "explicacao": "O polo magnético se desloca ao longo dos anos; por isso plantas antigas orientadas por bússola precisam ser atualizadas."
+    },
+    {
+      "id": "topografia-8",
+      "topico": "angulos",
+      "nivel": "conceitual",
+      "pergunta": "Se o azimute a vante de um alinhamento é 70°, o azimute a ré é:",
+      "opcoes": [
+        "110°",
+        "290°",
+        "20°",
+        "250°"
+      ],
+      "correta": 3,
+      "explicacao": "A direção oposta difere de 180°: 70° + 180° = 250°."
+    },
+    {
+      "id": "topografia-9",
+      "topico": "angulos",
+      "nivel": "aplicacao",
+      "pergunta": "Um alinhamento tem azimute de 135°. Qual é o seu rumo?",
+      "opcoes": [
+        "45° SE",
+        "45° NE",
+        "135° SE",
+        "45° SW"
+      ],
+      "correta": 0,
+      "explicacao": "Az entre 90° e 180° está no 2º quadrante (SE); rumo = 180° − 135° = 45° SE."
+    },
+    {
+      "id": "topografia-10",
+      "topico": "angulos",
+      "nivel": "analise",
+      "pergunta": "Um teodolito mede ângulo zenital de 80° numa visada. Qual o ângulo vertical de inclinação e a visada sobe ou desce?",
+      "opcoes": [
+        "80°, a visada é descendente",
+        "10°, a visada é ascendente",
+        "10°, a visada é descendente",
+        "170°, a visada é ascendente"
+      ],
+      "correta": 1,
+      "explicacao": "α = 90° − Z = 10°; zenital menor que 90° significa que a luneta aponta acima do horizonte."
+    },
+    {
+      "id": "topografia-11",
+      "topico": "distancias",
+      "nivel": "conceitual",
+      "pergunta": "Na estadimetria com visada horizontal, a distância é obtida por:",
+      "opcoes": [
+        "Fio médio × 100",
+        "Fio superior + fio inferior",
+        "100 × (fio superior − fio inferior)",
+        "(Fio superior − fio inferior) ÷ 100"
+      ],
+      "correta": 2,
+      "explicacao": "A constante estadimétrica usual é 100: a diferença entre as leituras dos fios na mira, multiplicada por 100, dá a distância."
+    },
+    {
+      "id": "topografia-12",
+      "topico": "distancias",
+      "nivel": "conceitual",
+      "pergunta": "Uma trena de 20 m que, na verdade, mede 20,02 m provoca um erro:",
+      "opcoes": [
+        "Grosseiro, que não pode ser identificado",
+        "Acidental, que se anula sozinho",
+        "Inexistente, pois 2 cm é desprezível sempre",
+        "Sistemático, que pode ser corrigido por cálculo"
+      ],
+      "correta": 3,
+      "explicacao": "Esse erro se repete do mesmo modo em cada trenada; conhecida a diferença, corrige-se proporcionalmente a medida."
+    },
+    {
+      "id": "topografia-13",
+      "topico": "distancias",
+      "nivel": "conceitual",
+      "pergunta": "Por que as distâncias usadas em projetos e plantas topográficas são horizontais?",
+      "opcoes": [
+        "Porque a planta representa a projeção do terreno sobre um plano horizontal",
+        "Porque distâncias inclinadas não podem ser medidas",
+        "Porque o terreno é sempre plano",
+        "Porque a norma proíbe medir em rampa"
+      ],
+      "correta": 0,
+      "explicacao": "A planta é uma projeção horizontal; medidas inclinadas precisam ser reduzidas ao horizonte para serem desenhadas."
+    },
+    {
+      "id": "topografia-14",
+      "topico": "distancias",
+      "nivel": "aplicacao",
+      "pergunta": "Com visada horizontal, os fios da mira marcaram FS = 1,850 m e FI = 1,350 m. Qual a distância?",
+      "opcoes": [
+        "5 m",
+        "50 m",
+        "320 m",
+        "0,5 m"
+      ],
+      "correta": 1,
+      "explicacao": "D = 100 × (1,850 − 1,350) = 100 × 0,500 = 50 m."
+    },
+    {
+      "id": "topografia-15",
+      "topico": "distancias",
+      "nivel": "analise",
+      "pergunta": "Uma estação total mede distância inclinada de 100 m com ângulo vertical de 30°. A distância horizontal é cerca de:",
+      "opcoes": [
+        "50,0 m",
+        "100,0 m",
+        "86,6 m",
+        "115,5 m"
+      ],
+      "correta": 2,
+      "explicacao": "DH = DI × cos α = 100 × cos 30° ≈ 100 × 0,866 = 86,6 m; a componente vertical seria 50 m."
+    },
+    {
+      "id": "topografia-16",
+      "topico": "poligonal",
+      "nivel": "conceitual",
+      "pergunta": "Qual é a soma teórica dos ângulos internos de uma poligonal fechada de 6 lados?",
+      "opcoes": [
+        "1.080°",
+        "540°",
+        "360°",
+        "720°"
+      ],
+      "correta": 3,
+      "explicacao": "Soma interna = (n − 2) × 180° = 4 × 180° = 720°; o valor serve para conferir o fechamento angular."
+    },
+    {
+      "id": "topografia-17",
+      "topico": "poligonal",
+      "nivel": "conceitual",
+      "pergunta": "Por que se prefere poligonal fechada ou enquadrada a uma poligonal aberta solta?",
+      "opcoes": [
+        "Porque permitem calcular os erros de fechamento e verificar a qualidade",
+        "Porque exigem menos medições",
+        "Porque dispensam medir ângulos",
+        "Porque funcionam sem coordenadas"
+      ],
+      "correta": 0,
+      "explicacao": "Voltar a um ponto conhecido mostra quanto as medições se afastaram do esperado; sem isso, erros passam despercebidos."
+    },
+    {
+      "id": "topografia-18",
+      "topico": "poligonal",
+      "nivel": "conceitual",
+      "pergunta": "Num lado com azimute Az e distância D, a projeção no eixo Y (norte) é:",
+      "opcoes": [
+        "D × sen Az",
+        "D × cos Az",
+        "D × tg Az",
+        "D ÷ cos Az"
+      ],
+      "correta": 1,
+      "explicacao": "Como o azimute parte do norte (eixo Y), o cosseno dá a componente norte e o seno a componente leste."
+    },
+    {
+      "id": "topografia-19",
+      "topico": "poligonal",
+      "nivel": "aplicacao",
+      "pergunta": "Um lado tem 100 m e azimute de 30°. Quais são as projeções ΔX (leste) e ΔY (norte)?",
+      "opcoes": [
+        "ΔX = 86,6 m e ΔY = 50,0 m",
+        "ΔX = 100 m e ΔY = 0 m",
+        "ΔX = 50,0 m e ΔY = 86,6 m",
+        "ΔX = 30 m e ΔY = 70 m"
+      ],
+      "correta": 2,
+      "explicacao": "ΔX = 100 × sen 30° = 50,0 m; ΔY = 100 × cos 30° ≈ 86,6 m."
+    },
+    {
+      "id": "topografia-20",
+      "topico": "poligonal",
+      "nivel": "analise",
+      "pergunta": "Um terreno tem vértices (0;0), (50;0), (50;40) e (10;40), em metros. Qual sua área?",
+      "opcoes": [
+        "2.000 m²",
+        "3.600 m²",
+        "1.600 m²",
+        "1.800 m²"
+      ],
+      "correta": 3,
+      "explicacao": "Por Gauss: 0 + 2.000 + 1.600 + 0 = 3.600 = 2A, logo A = 1.800 m²; é um trapézio de bases 50 e 40 e altura 40."
+    },
+    {
+      "id": "topografia-21",
+      "topico": "altimetria",
+      "nivel": "conceitual",
+      "pergunta": "Qual a diferença entre cota e altitude?",
+      "opcoes": [
+        "Altitude refere-se ao nível médio do mar; cota, a uma referência arbitrária",
+        "Cota é sempre maior que altitude",
+        "Altitude é medida só com trena",
+        "São a mesma coisa em qualquer levantamento"
+      ],
+      "correta": 0,
+      "explicacao": "Em obras locais é comum adotar cota 100 num marco; a altitude exige ligação à rede de referência oficial."
+    },
+    {
+      "id": "topografia-22",
+      "topico": "altimetria",
+      "nivel": "conceitual",
+      "pergunta": "No nivelamento geométrico, por que se procura manter iguais as distâncias de ré e de vante?",
+      "opcoes": [
+        "Para dispensar a leitura da mira",
+        "Para anular erros de colimação, curvatura e refração",
+        "Para aumentar a distância entre os pontos",
+        "Porque o nível não funciona de outra forma"
+      ],
+      "correta": 1,
+      "explicacao": "Com distâncias iguais, os erros sistemáticos afetam ré e vante igualmente e se cancelam na diferença."
+    },
+    {
+      "id": "topografia-23",
+      "topico": "altimetria",
+      "nivel": "conceitual",
+      "pergunta": "No nivelamento geométrico, a diferença de nível entre dois pontos é:",
+      "opcoes": [
+        "Leitura de vante menos leitura de ré",
+        "Soma das leituras de ré e vante",
+        "Leitura de ré menos leitura de vante",
+        "Média das leituras"
+      ],
+      "correta": 2,
+      "explicacao": "Se a mira lê mais no ponto de ré, ele está mais baixo; então o ponto de vante está acima por ré − vante."
+    },
+    {
+      "id": "topografia-24",
+      "topico": "altimetria",
+      "nivel": "aplicacao",
+      "pergunta": "O ponto A tem cota 100,000 m. A leitura de ré em A foi 1,850 m e a de vante em B foi 0,620 m. Qual a cota de B?",
+      "opcoes": [
+        "98,770 m",
+        "102,470 m",
+        "100,620 m",
+        "101,230 m"
+      ],
+      "correta": 3,
+      "explicacao": "Cota B = 100,000 + 1,850 − 0,620 = 101,230 m; B está mais alto, pois a mira lê menos nele."
+    },
+    {
+      "id": "topografia-25",
+      "topico": "altimetria",
+      "nivel": "analise",
+      "pergunta": "Uma rua sobe 3 m em 60 m de distância horizontal. Qual a declividade?",
+      "opcoes": [
+        "5%",
+        "20%",
+        "0,05%",
+        "3%"
+      ],
+      "correta": 0,
+      "explicacao": "i = DN ÷ DH × 100 = 3 ÷ 60 × 100 = 5%; cada 100 m de rua horizontal sobem 5 m."
+    },
+    {
+      "id": "topografia-26",
+      "topico": "planialtimetria",
+      "nivel": "conceitual",
+      "pergunta": "Numa planta, curvas de nível muito próximas entre si indicam:",
+      "opcoes": [
+        "Terreno plano",
+        "Terreno íngreme",
+        "Área alagada",
+        "Erro de desenho"
+      ],
+      "correta": 1,
+      "explicacao": "Com equidistância constante, curvas próximas significam que a cota muda muito em pouca distância horizontal."
+    },
+    {
+      "id": "topografia-27",
+      "topico": "planialtimetria",
+      "nivel": "conceitual",
+      "pergunta": "Qual é o sistema geodésico de referência oficial do Brasil?",
+      "opcoes": [
+        "WGS 72",
+        "Córrego Alegre como único",
+        "SIRGAS 2000",
+        "UTM 1950"
+      ],
+      "correta": 2,
+      "explicacao": "Desde a transição concluída em 2015, o SIRGAS 2000 é o referencial oficial para mapeamento e georreferenciamento."
+    },
+    {
+      "id": "topografia-28",
+      "topico": "planialtimetria",
+      "nivel": "conceitual",
+      "pergunta": "Para obter coordenadas com precisão de centímetros por GNSS, usa-se:",
+      "opcoes": [
+        "Um único receptor de celular sem correção",
+        "Bússola junto ao receptor",
+        "Leitura de mira estadimétrica",
+        "Posicionamento relativo, como o RTK com base e receptor móvel"
+      ],
+      "correta": 3,
+      "explicacao": "A base corrige erros comuns dos sinais de satélite; o móvel aplica as correções e chega a poucos centímetros."
+    },
+    {
+      "id": "topografia-29",
+      "topico": "planialtimetria",
+      "nivel": "aplicacao",
+      "pergunta": "Entre dois pontos de cotas 12,0 m e 16,0 m, distantes 40 m na planta, a curva de 13 m passa a que distância do ponto mais baixo?",
+      "opcoes": [
+        "10 m",
+        "13 m",
+        "30 m",
+        "4 m"
+      ],
+      "correta": 0,
+      "explicacao": "O desnível total é 4 m em 40 m (10 m por metro de cota); a curva de 13 m está 1 m acima, logo a 10 m do ponto de cota 12."
+    },
+    {
+      "id": "topografia-30",
+      "topico": "planialtimetria",
+      "nivel": "analise",
+      "pergunta": "Num trecho da planta, as curvas formam um \"V\" com a ponta voltada para as cotas maiores. Isso representa:",
+      "opcoes": [
+        "Um divisor de águas (espigão)",
+        "Um talvegue (vale), por onde a água escoa",
+        "Um topo de morro",
+        "Uma área perfeitamente plana"
+      ],
+      "correta": 1,
+      "explicacao": "Nos vales as curvas sobem pelo leito e o V aponta para montante; nos espigões o V aponta para as cotas menores."
+    }
+  ]
+}
