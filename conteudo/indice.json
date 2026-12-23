@@ -654,6 +654,47 @@
       ]
     },
     {
+      "id": "biofisica",
+      "nome": "Biofísica",
+      "apelidos": [
+        "Biofísica I",
+        "Biofísica Médica",
+        "Biofísica Geral",
+        "Biofísica Básica",
+        "Biofísica Aplicada",
+        "Biofísica Celular",
+        "Biofísica e Radiologia",
+        "Biofísica das Radiações"
+      ],
+      "area": "Biológicas e Saúde",
+      "topicos": [
+        {
+          "id": "membranas",
+          "nome": "Biofísica das membranas e transporte"
+        },
+        {
+          "id": "bioeletricidade",
+          "nome": "Bioeletricidade: potenciais de membrana"
+        },
+        {
+          "id": "fluidos",
+          "nome": "Biofísica da circulação"
+        },
+        {
+          "id": "respiracao",
+          "nome": "Biofísica da respiração"
+        },
+        {
+          "id": "radiacoes",
+          "nome": "Radiações e radioproteção"
+        },
+        {
+          "id": "sentidos",
+          "nome": "Biofísica da audição e da visão"
+        }
+      ]
+    },
+    {
       "id": "biologia-celular",
       "nome": "Biologia Celular",
       "apelidos": [
@@ -2373,6 +2414,47 @@
       ]
     },
     {
+      "id": "embriologia",
+      "nome": "Embriologia",
+      "apelidos": [
+        "Embriologia Humana",
+        "Embriologia Geral",
+        "Embriologia Básica",
+        "Embriologia I",
+        "Embriologia Médica",
+        "Embriologia Comparada",
+        "Biologia do Desenvolvimento",
+        "Desenvolvimento Embrionário"
+      ],
+      "area": "Biológicas e Saúde",
+      "topicos": [
+        {
+          "id": "gametogenese",
+          "nome": "Gametogênese e ciclo reprodutivo"
+        },
+        {
+          "id": "primeira-semana",
+          "nome": "Fecundação e primeira semana"
+        },
+        {
+          "id": "gastrulacao",
+          "nome": "Segunda e terceira semanas: gastrulação"
+        },
+        {
+          "id": "folhetos",
+          "nome": "Derivados dos folhetos germinativos"
+        },
+        {
+          "id": "anexos",
+          "nome": "Anexos embrionários e placenta"
+        },
+        {
+          "id": "fetal-malformacoes",
+          "nome": "Período fetal e malformações congênitas"
+        }
+      ]
+    },
+    {
       "id": "empreendedorismo",
       "nome": "Empreendedorismo",
       "apelidos": [
@@ -2668,6 +2750,46 @@
         {
           "id": "ordenacao",
           "nome": "Ordenação e busca"
+        }
+      ]
+    },
+    {
+      "id": "evolucao",
+      "nome": "Biologia Evolutiva",
+      "apelidos": [
+        "Evolução",
+        "Evolução Biológica",
+        "Evolução dos Seres Vivos",
+        "Teoria da Evolução",
+        "Genética de Populações",
+        "Evolução e Paleontologia",
+        "Biologia Evolutiva e Sistemática"
+      ],
+      "area": "Biológicas e Saúde",
+      "topicos": [
+        {
+          "id": "teorias",
+          "nome": "Lamarck, Darwin e a seleção natural"
+        },
+        {
+          "id": "sintetica",
+          "nome": "Teoria sintética e fatores evolutivos"
+        },
+        {
+          "id": "hardy-weinberg",
+          "nome": "Genética de populações: Hardy-Weinberg"
+        },
+        {
+          "id": "especiacao",
+          "nome": "Especiação e isolamento reprodutivo"
+        },
+        {
+          "id": "evidencias",
+          "nome": "Evidências e filogenia"
+        },
+        {
+          "id": "origem-vida",
+          "nome": "Origem da vida e macroevolução"
         }
       ]
     },

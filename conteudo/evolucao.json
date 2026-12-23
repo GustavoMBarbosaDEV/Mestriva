@@ -1,0 +1,465 @@
+{
+  "id": "evolucao",
+  "nome": "Biologia Evolutiva",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "teorias",
+      "nome": "Lamarck, Darwin e a seleção natural",
+      "resumo": "### Lamarck (1809)\n- **Lei do uso e desuso**: órgãos usados se desenvolvem, os não usados atrofiam.\n- **Herança dos caracteres adquiridos**: as mudanças da vida do indivíduo passariam aos filhos.\n- A segunda ideia foi **refutada**: o que se adquire na vida (músculo treinado) não altera os gametas.\n\n### Darwin e Wallace (1858–1859)\n- *A Origem das Espécies* (1859).\n- Ideias centrais: há **variação** entre indivíduos; parte dela é **herdável**; nascem mais indivíduos do que o ambiente sustenta (**luta pela sobrevivência**); quem tem variações vantajosas sobrevive e se reproduz mais — **seleção natural**.\n- Ao longo de gerações, as características favoráveis ficam mais frequentes: **descendência com modificação** a partir de ancestrais comuns.\n- Darwin não sabia **de onde vinha a variação** nem como era herdada (a genética de Mendel ainda era desconhecida).\n\n### Atenção\n- Seleção natural **não cria** variação de propósito; ela **escolhe** entre variações que já existem.\n- Evolução não tem objetivo nem \"progresso\" pré-definido.",
+      "revisao": "**Lembre:** Lamarck = uso e desuso e herança do adquirido (refutada); Darwin = variação herdável + excesso de descendentes + seleção natural; a seleção escolhe variações que já existem, sem propósito."
+    },
+    {
+      "id": "sintetica",
+      "nome": "Teoria sintética e fatores evolutivos",
+      "resumo": "### Neodarwinismo\n- Une a seleção natural de Darwin com a **genética** (Mendel, mutação, genética de populações).\n- **Evolução** = mudança nas **frequências alélicas** da população ao longo das gerações.\n\n### Fontes de variação\n- **Mutação**: fonte primária de novos alelos; aleatória em relação à necessidade.\n- **Recombinação** (meiose: crossing-over e segregação independente) e fecundação: novas combinações.\n\n### Fatores que mudam as frequências\n- **Seleção natural**: direcional, estabilizadora ou disruptiva.\n- **Deriva genética**: variação ao **acaso**, mais forte em populações pequenas.\n  - **Efeito fundador**: poucos indivíduos colonizam nova área.\n  - **Gargalo populacional**: a população cai drasticamente e perde variabilidade.\n- **Fluxo gênico (migração)**: troca de alelos entre populações; tende a deixá-las parecidas.\n\n### Outros\n- **Seleção sexual**: características que aumentam o sucesso de acasalamento (cauda do pavão).\n- A **unidade** que evolui é a **população**, não o indivíduo.",
+      "revisao": "**Lembre:** evolução = mudança de frequências alélicas; mutação e recombinação geram variação; seleção, deriva (fundador, gargalo) e fluxo gênico mudam as frequências; quem evolui é a população."
+    },
+    {
+      "id": "hardy-weinberg",
+      "nome": "Genética de populações: Hardy-Weinberg",
+      "resumo": "### O princípio\n- Numa população **em equilíbrio**, as frequências alélicas e genotípicas **não mudam** entre gerações.\n- Para um gene com alelos A (frequência **p**) e a (frequência **q**): **p + q = 1**.\n- Genótipos: **AA = p²**, **Aa = 2pq**, **aa = q²**, com **p² + 2pq + q² = 1**.\n\n### Condições do equilíbrio\n- População **muito grande**, **cruzamentos ao acaso**, **sem mutação**, **sem migração** e **sem seleção natural**.\n- Na natureza essas condições raramente se cumprem — o modelo serve como **referência**: se as frequências mudam, há evolução.\n\n### Como calcular\n- Doença recessiva com frequência de afetados q² → q = √(q²); p = 1 − q; portadores = 2pq.\n- Ex.: 1 afetado em 10.000 → q² = 0,0001, q = 0,01, p = 0,99, portadores ≈ 2 × 0,99 × 0,01 ≈ 2%.",
+      "revisao": "**Lembre:** p + q = 1 e p² + 2pq + q² = 1; equilíbrio exige população grande, cruzamento ao acaso e nada de mutação, migração ou seleção; comece por q = √(frequência de recessivos)."
+    },
+    {
+      "id": "especiacao",
+      "nome": "Especiação e isolamento reprodutivo",
+      "resumo": "### Conceito biológico de espécie\n- Grupo de populações que se cruzam na natureza e geram **descendentes férteis**, isolado reprodutivamente de outros grupos.\n\n### Modos de especiação\n- **Alopátrica**: uma barreira geográfica (rio, montanha, mar) separa populações; cada uma acumula diferenças até não se cruzar mais. É a mais comum.\n- **Simpátrica**: surge sem separação geográfica — ex.: **poliploidia** em plantas, mudança de hospedeiro em insetos.\n- **Parapátrica**: populações vizinhas com pouca troca gênica.\n\n### Isolamento reprodutivo\n- **Pré-zigótico** (impede a fecundação): ecológico/de hábitat, temporal (épocas reprodutivas diferentes), comportamental (rituais de corte), mecânico (órgãos incompatíveis), gamético.\n- **Pós-zigótico** (após o zigoto): inviabilidade do híbrido, **esterilidade do híbrido** (mula = égua × jumento), degeneração na segunda geração.\n\n### Padrões\n- **Irradiação adaptativa**: um ancestral origina muitas espécies em ambientes diversos (tentilhões de Galápagos).\n- **Convergência**: grupos distantes ficam parecidos por pressões semelhantes (golfinho e tubarão).",
+      "revisao": "**Lembre:** espécie = cruza e gera prole fértil; alopátrica precisa de barreira geográfica, simpátrica não (poliploidia); isolamento pré-zigótico impede a fecundação, pós-zigótico atua no híbrido (mula estéril)."
+    },
+    {
+      "id": "evidencias",
+      "nome": "Evidências e filogenia",
+      "resumo": "### Evidências da evolução\n- **Fósseis**: registros de organismos do passado, datados por métodos radiométricos; mostram formas de transição (*Archaeopteryx*, *Tiktaalik*).\n- **Anatomia comparada**:\n  - **Órgãos homólogos**: mesma origem embrionária, funções podem diferir (braço humano, asa de morcego, nadadeira de baleia) → **divergência**.\n  - **Órgãos análogos**: mesma função, origens diferentes (asa de inseto e de ave) → **convergência**.\n  - **Órgãos vestigiais**: reduzidos, sem função importante (apêndice, ossos pélvicos de baleias).\n- **Embriologia comparada**: embriões de vertebrados têm fendas faríngeas e cauda.\n- **Evidências moleculares**: semelhança de DNA e proteínas reflete parentesco; o **código genético** é praticamente universal.\n- **Observação direta**: resistência de bactérias a antibióticos e de insetos a inseticidas.\n\n### Filogenia\n- **Cladograma**: árvore que mostra relações de parentesco a partir de **ancestrais comuns**.\n- Grupos **monofiléticos** incluem o ancestral e **todos** os descendentes.\n- Humanos e chimpanzés **compartilham um ancestral comum** — humanos **não** descendem dos chimpanzés atuais.",
+      "revisao": "**Lembre:** homólogos = mesma origem (divergência), análogos = mesma função (convergência); vestigiais, fósseis, embriologia e DNA são evidências; humanos e chimpanzés têm ancestral comum, não descendem um do outro."
+    },
+    {
+      "id": "origem-vida",
+      "nome": "Origem da vida e macroevolução",
+      "resumo": "### Biogênese x abiogênese\n- **Abiogênese (geração espontânea)**: vida surgindo da matéria bruta — derrubada por **Redi** (carne coberta não gera larvas) e **Pasteur** (frascos pescoço de cisne, 1860s).\n- **Biogênese**: todo ser vivo vem de outro ser vivo.\n\n### Origem da vida na Terra primitiva\n- **Hipótese de Oparin e Haldane**: atmosfera primitiva **sem O₂ livre** (CH₄, NH₃, H₂, vapor d'água) + descargas elétricas e UV formariam moléculas orgânicas que se acumulariam nos mares (\"sopa primordial\") e formariam **coacervados**.\n- **Experimento de Miller e Urey (1953)**: simulou essa atmosfera e obteve **aminoácidos**.\n- **Mundo de RNA**: o RNA pode guardar informação e catalisar reações — candidato a primeira molécula replicadora.\n- Primeiros seres: procariontes; a **fotossíntese** (cianobactérias) encheu a atmosfera de O₂.\n- **Teoria endossimbiótica**: mitocôndrias e cloroplastos vieram de bactérias englobadas (têm DNA circular e membrana dupla).\n\n### Macroevolução\n- **Tempo geológico**: eras Paleozoica, Mesozoica (dinossauros) e Cenozoica (mamíferos se diversificam).\n- **Extinções em massa** abrem espaço para irradiações (ex.: fim do Cretáceo, há ~66 milhões de anos).\n- **Gradualismo** x **equilíbrio pontuado** (longos períodos de estabilidade e mudanças rápidas).",
+      "revisao": "**Lembre:** Redi e Pasteur derrubaram a geração espontânea; Oparin-Haldane e Miller-Urey sustentam a origem química em atmosfera sem O₂; mitocôndria e cloroplasto vêm de endossimbiose; extinções em massa abrem irradiações."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "evolucao-1",
+      "topico": "teorias",
+      "nivel": "conceitual",
+      "pergunta": "A ideia de Lamarck que foi refutada pela genética é a de que:",
+      "opcoes": [
+        "Características adquiridas durante a vida são transmitidas aos descendentes",
+        "Os seres vivos se modificam ao longo do tempo",
+        "O ambiente influencia os organismos",
+        "Existem espécies extintas"
+      ],
+      "correta": 0,
+      "explicacao": "Mudanças no corpo, como músculos treinados, não alteram o DNA dos gametas, por isso não passam para os filhos."
+    },
+    {
+      "id": "evolucao-2",
+      "topico": "teorias",
+      "nivel": "conceitual",
+      "pergunta": "Segundo Darwin, a seleção natural atua sobre:",
+      "opcoes": [
+        "Variações criadas pelo organismo por necessidade",
+        "Variações herdáveis que já existem na população",
+        "Somente características adquiridas",
+        "Indivíduos sem nenhuma diferença entre si"
+      ],
+      "correta": 1,
+      "explicacao": "A seleção não produz variação; ela favorece a reprodução dos portadores de variações vantajosas que já estão presentes."
+    },
+    {
+      "id": "evolucao-3",
+      "topico": "teorias",
+      "nivel": "conceitual",
+      "pergunta": "Uma lacuna na teoria original de Darwin era:",
+      "opcoes": [
+        "Não considerar a luta pela sobrevivência",
+        "Negar a existência de ancestrais comuns",
+        "Não explicar a origem da variação nem o mecanismo da herança",
+        "Defender a criação separada de cada espécie"
+      ],
+      "correta": 2,
+      "explicacao": "Sem a genética, Darwin não sabia como surgiam as variações nem como passavam adiante; isso foi resolvido pela teoria sintética."
+    },
+    {
+      "id": "evolucao-4",
+      "topico": "teorias",
+      "nivel": "aplicacao",
+      "pergunta": "Girafas de pescoço mais longo alcançavam mais folhas, sobreviviam e deixavam mais filhotes. Essa explicação é:",
+      "opcoes": [
+        "Lamarckista, baseada no uso e desuso",
+        "Criacionista",
+        "Baseada na deriva genética",
+        "Darwinista, baseada na seleção natural"
+      ],
+      "correta": 3,
+      "explicacao": "A explicação parte de variação já existente e reprodução diferencial; a lamarckista diria que o pescoço cresceu de tanto se esticar."
+    },
+    {
+      "id": "evolucao-5",
+      "topico": "teorias",
+      "nivel": "analise",
+      "pergunta": "Um texto diz que \"as bactérias desenvolveram resistência porque precisavam sobreviver ao antibiótico\". O erro conceitual é:",
+      "opcoes": [
+        "Atribuir propósito: o antibiótico apenas seleciona bactérias que já eram resistentes",
+        "Dizer que bactérias se reproduzem",
+        "Afirmar que antibióticos matam bactérias",
+        "Mencionar resistência, que não existe"
+      ],
+      "correta": 0,
+      "explicacao": "As mutações de resistência surgem ao acaso; o antibiótico mata as sensíveis e as resistentes se multiplicam, sem intenção alguma."
+    },
+    {
+      "id": "evolucao-6",
+      "topico": "sintetica",
+      "nivel": "conceitual",
+      "pergunta": "Na teoria sintética, a fonte primária de novos alelos é a:",
+      "opcoes": [
+        "Seleção natural",
+        "Mutação",
+        "Deriva genética",
+        "Seleção sexual"
+      ],
+      "correta": 1,
+      "explicacao": "Somente a mutação cria alelos novos; a recombinação reorganiza os existentes e os outros fatores mudam suas frequências."
+    },
+    {
+      "id": "evolucao-7",
+      "topico": "sintetica",
+      "nivel": "conceitual",
+      "pergunta": "A deriva genética tem efeito mais intenso em:",
+      "opcoes": [
+        "Populações muito grandes",
+        "Populações com alto fluxo gênico",
+        "Populações pequenas",
+        "Espécies sem reprodução"
+      ],
+      "correta": 2,
+      "explicacao": "Em poucos indivíduos o acaso de quem se reproduz pesa muito, e alelos podem sumir ou se fixar sem relação com vantagem."
+    },
+    {
+      "id": "evolucao-8",
+      "topico": "sintetica",
+      "nivel": "conceitual",
+      "pergunta": "O fluxo gênico entre duas populações tende a:",
+      "opcoes": [
+        "Aumentar as diferenças entre elas",
+        "Impedir mutações",
+        "Causar especiação imediata",
+        "Tornar suas frequências alélicas mais parecidas"
+      ],
+      "correta": 3,
+      "explicacao": "A migração leva alelos de uma população para a outra, homogeneizando o patrimônio genético das duas."
+    },
+    {
+      "id": "evolucao-9",
+      "topico": "sintetica",
+      "nivel": "aplicacao",
+      "pergunta": "Uma ilha foi colonizada por poucos indivíduos, e uma doença rara é hoje muito comum lá. O fenômeno mais provável é:",
+      "opcoes": [
+        "Efeito fundador",
+        "Seleção estabilizadora",
+        "Fluxo gênico intenso",
+        "Convergência evolutiva"
+      ],
+      "correta": 0,
+      "explicacao": "Por acaso os fundadores carregavam esse alelo em frequência alta, e o isolamento manteve essa frequência na população."
+    },
+    {
+      "id": "evolucao-10",
+      "topico": "sintetica",
+      "nivel": "analise",
+      "pergunta": "Em certa espécie, bebês muito pequenos ou muito grandes sobrevivem menos, e o peso médio se mantém. Esse é um exemplo de seleção:",
+      "opcoes": [
+        "Direcional",
+        "Estabilizadora",
+        "Disruptiva",
+        "Artificial"
+      ],
+      "correta": 1,
+      "explicacao": "A seleção estabilizadora favorece os valores intermediários e elimina os extremos, reduzindo a variação sem mudar a média."
+    },
+    {
+      "id": "evolucao-11",
+      "topico": "hardy-weinberg",
+      "nivel": "conceitual",
+      "pergunta": "No equilíbrio de Hardy-Weinberg, a frequência de heterozigotos é dada por:",
+      "opcoes": [
+        "p²",
+        "q²",
+        "2pq",
+        "p + q"
+      ],
+      "correta": 2,
+      "explicacao": "Há duas formas de formar um heterozigoto (A do pai e a da mãe ou o contrário), por isso a frequência é 2pq."
+    },
+    {
+      "id": "evolucao-12",
+      "topico": "hardy-weinberg",
+      "nivel": "conceitual",
+      "pergunta": "Uma condição necessária para o equilíbrio de Hardy-Weinberg é:",
+      "opcoes": [
+        "População muito pequena",
+        "Cruzamentos preferenciais entre parentes",
+        "Alta taxa de migração",
+        "Ausência de seleção natural"
+      ],
+      "correta": 3,
+      "explicacao": "O modelo supõe que nada altera as frequências: sem seleção, mutação, migração ou deriva, com cruzamentos ao acaso."
+    },
+    {
+      "id": "evolucao-13",
+      "topico": "hardy-weinberg",
+      "nivel": "conceitual",
+      "pergunta": "Se a frequência do alelo A é 0,7, a do alelo a é:",
+      "opcoes": [
+        "0,3",
+        "0,7",
+        "0,49",
+        "0,21"
+      ],
+      "correta": 0,
+      "explicacao": "Como só há dois alelos, p + q = 1, então q = 1 − 0,7 = 0,3."
+    },
+    {
+      "id": "evolucao-14",
+      "topico": "hardy-weinberg",
+      "nivel": "aplicacao",
+      "pergunta": "Numa população em equilíbrio, 16% dos indivíduos têm fenótipo recessivo (aa). A frequência de heterozigotos é:",
+      "opcoes": [
+        "16%",
+        "48%",
+        "36%",
+        "84%"
+      ],
+      "correta": 1,
+      "explicacao": "q² = 0,16, então q = 0,4 e p = 0,6; heterozigotos = 2 × 0,6 × 0,4 = 0,48, ou seja, 48%."
+    },
+    {
+      "id": "evolucao-15",
+      "topico": "hardy-weinberg",
+      "nivel": "analise",
+      "pergunta": "Ao comparar gerações, um pesquisador vê a frequência de um alelo subir de 0,2 para 0,5. A conclusão correta é:",
+      "opcoes": [
+        "A população está perfeitamente em equilíbrio",
+        "Isso prova que não há mutação",
+        "A população não está em equilíbrio; algum fator evolutivo está atuando",
+        "As frequências alélicas nunca podem mudar"
+      ],
+      "correta": 2,
+      "explicacao": "No equilíbrio as frequências ficariam constantes; a mudança indica seleção, deriva, migração ou mutação, isto é, evolução."
+    },
+    {
+      "id": "evolucao-16",
+      "topico": "especiacao",
+      "nivel": "conceitual",
+      "pergunta": "A especiação alopátrica ocorre quando:",
+      "opcoes": [
+        "Populações se separam sem nenhuma barreira física",
+        "Dois indivíduos de espécies diferentes geram prole fértil",
+        "Não há variação genética",
+        "Uma barreira geográfica separa populações que passam a evoluir isoladas"
+      ],
+      "correta": 3,
+      "explicacao": "Isoladas, as populações acumulam mutações e sofrem seleções diferentes até que o isolamento reprodutivo se estabeleça."
+    },
+    {
+      "id": "evolucao-17",
+      "topico": "especiacao",
+      "nivel": "conceitual",
+      "pergunta": "A mula, filha de égua com jumento, é estéril. Isso é um exemplo de isolamento:",
+      "opcoes": [
+        "Pós-zigótico",
+        "Pré-zigótico temporal",
+        "Pré-zigótico comportamental",
+        "Geográfico"
+      ],
+      "correta": 0,
+      "explicacao": "Houve fecundação e formou-se o híbrido; a barreira atua depois, na esterilidade, por isso é pós-zigótica."
+    },
+    {
+      "id": "evolucao-18",
+      "topico": "especiacao",
+      "nivel": "conceitual",
+      "pergunta": "A semelhança de forma entre golfinhos e tubarões, que não são parentes próximos, é exemplo de:",
+      "opcoes": [
+        "Irradiação adaptativa",
+        "Convergência evolutiva",
+        "Deriva genética",
+        "Homologia"
+      ],
+      "correta": 1,
+      "explicacao": "Pressões parecidas do ambiente aquático selecionaram corpos hidrodinâmicos semelhantes em linhagens distantes."
+    },
+    {
+      "id": "evolucao-19",
+      "topico": "especiacao",
+      "nivel": "aplicacao",
+      "pergunta": "Duas populações de rãs vivem no mesmo lago, mas uma se reproduz em março e a outra em setembro. O isolamento é:",
+      "opcoes": [
+        "Pós-zigótico por esterilidade",
+        "Mecânico",
+        "Pré-zigótico temporal",
+        "Pós-zigótico por inviabilidade"
+      ],
+      "correta": 2,
+      "explicacao": "Elas não se cruzam porque estão férteis em épocas diferentes; a fecundação nem chega a acontecer."
+    },
+    {
+      "id": "evolucao-20",
+      "topico": "especiacao",
+      "nivel": "analise",
+      "pergunta": "Uma planta diploide gerou, por erro na meiose, descendentes tetraploides que não se cruzam com a população original. Isso ilustra:",
+      "opcoes": [
+        "Especiação alopátrica clássica",
+        "Fluxo gênico",
+        "Seleção estabilizadora",
+        "Especiação simpátrica por poliploidia"
+      ],
+      "correta": 3,
+      "explicacao": "A nova espécie surgiu no mesmo local, sem barreira geográfica; o cruzamento com os diploides gera triploides estéreis."
+    },
+    {
+      "id": "evolucao-21",
+      "topico": "evidencias",
+      "nivel": "conceitual",
+      "pergunta": "O braço humano, a asa do morcego e a nadadeira da baleia são exemplos de órgãos:",
+      "opcoes": [
+        "Homólogos",
+        "Análogos",
+        "Vestigiais sem função",
+        "Sem relação evolutiva"
+      ],
+      "correta": 0,
+      "explicacao": "Eles têm a mesma organização óssea e origem embrionária, herdadas de um ancestral comum, embora tenham funções diferentes."
+    },
+    {
+      "id": "evolucao-22",
+      "topico": "evidencias",
+      "nivel": "conceitual",
+      "pergunta": "A asa de uma borboleta e a asa de um pássaro são órgãos:",
+      "opcoes": [
+        "Homólogos",
+        "Análogos",
+        "Vestigiais",
+        "Idênticos geneticamente"
+      ],
+      "correta": 1,
+      "explicacao": "Têm a mesma função, voar, mas origens e estruturas totalmente diferentes, resultado de convergência evolutiva."
+    },
+    {
+      "id": "evolucao-23",
+      "topico": "evidencias",
+      "nivel": "conceitual",
+      "pergunta": "O fato de o código genético ser praticamente o mesmo em todos os seres vivos indica:",
+      "opcoes": [
+        "Que todos os seres são da mesma espécie",
+        "Que não existe evolução",
+        "Uma origem comum de todas as formas de vida",
+        "Que o DNA não sofre mutações"
+      ],
+      "correta": 2,
+      "explicacao": "A mesma correspondência entre códons e aminoácidos em bactérias, plantas e animais é melhor explicada por ancestralidade comum."
+    },
+    {
+      "id": "evolucao-24",
+      "topico": "evidencias",
+      "nivel": "aplicacao",
+      "pergunta": "Baleias atuais possuem pequenos ossos pélvicos internos, sem papel na locomoção. Eles são considerados:",
+      "opcoes": [
+        "Órgãos análogos às nadadeiras de peixes",
+        "Estruturas recém-surgidas por necessidade",
+        "Prova de que baleias são peixes",
+        "Órgãos vestigiais, herança de ancestrais terrestres com patas"
+      ],
+      "correta": 3,
+      "explicacao": "Esses ossos são restos da cintura pélvica de mamíferos terrestres ancestrais e reforçam a origem terrestre das baleias."
+    },
+    {
+      "id": "evolucao-25",
+      "topico": "evidencias",
+      "nivel": "analise",
+      "pergunta": "Um aluno afirma que \"o ser humano veio do macaco\". A correção mais precisa é:",
+      "opcoes": [
+        "Humanos e outros primatas atuais compartilham ancestrais comuns; não descendemos das espécies atuais",
+        "A frase está correta: descendemos do chimpanzé atual",
+        "Humanos não têm qualquer parentesco com primatas",
+        "Humanos surgiram dos peixes diretamente, sem intermediários"
+      ],
+      "correta": 0,
+      "explicacao": "Os cladogramas mostram linhagens que se separaram de um ancestral comum há milhões de anos; chimpanzés também continuaram evoluindo."
+    },
+    {
+      "id": "evolucao-26",
+      "topico": "origem-vida",
+      "nivel": "conceitual",
+      "pergunta": "O experimento de Pasteur com frascos de pescoço de cisne foi importante porque:",
+      "opcoes": [
+        "Provou que a vida surge do caldo nutritivo exposto",
+        "Derrubou a ideia de geração espontânea, apoiando a biogênese",
+        "Produziu aminoácidos em laboratório",
+        "Mostrou a origem das mitocôndrias"
+      ],
+      "correta": 1,
+      "explicacao": "O caldo fervido só se contaminava quando o pescoço era quebrado, mostrando que os micróbios vinham do ar, não do próprio caldo."
+    },
+    {
+      "id": "evolucao-27",
+      "topico": "origem-vida",
+      "nivel": "conceitual",
+      "pergunta": "O experimento de Miller e Urey obteve, a partir de gases e descargas elétricas:",
+      "opcoes": [
+        "Células completas",
+        "DNA funcional de bactérias",
+        "Aminoácidos",
+        "Oxigênio livre em grande quantidade"
+      ],
+      "correta": 2,
+      "explicacao": "Simulando a atmosfera primitiva proposta por Oparin, eles mostraram que moléculas orgânicas podem surgir de processos químicos."
+    },
+    {
+      "id": "evolucao-28",
+      "topico": "origem-vida",
+      "nivel": "conceitual",
+      "pergunta": "Uma evidência a favor da teoria endossimbiótica é que mitocôndrias e cloroplastos:",
+      "opcoes": [
+        "Não possuem nenhum material genético",
+        "São formados pelo complexo de Golgi",
+        "Existem apenas em células procariontes",
+        "Têm DNA próprio circular e membrana dupla, como bactérias"
+      ],
+      "correta": 3,
+      "explicacao": "Esses traços, além de ribossomos semelhantes aos bacterianos e divisão própria, indicam que já foram bactérias de vida livre."
+    },
+    {
+      "id": "evolucao-29",
+      "topico": "origem-vida",
+      "nivel": "aplicacao",
+      "pergunta": "Segundo a hipótese de Oparin e Haldane, a atmosfera primitiva era diferente da atual principalmente por:",
+      "opcoes": [
+        "Não ter oxigênio livre em quantidade significativa",
+        "Ter mais oxigênio que hoje",
+        "Ser formada só por nitrogênio puro",
+        "Ter uma camada de ozônio mais espessa"
+      ],
+      "correta": 0,
+      "explicacao": "O O₂ livre destruiria as moléculas orgânicas recém-formadas; ele só se acumulou depois, com a fotossíntese das cianobactérias."
+    },
+    {
+      "id": "evolucao-30",
+      "topico": "origem-vida",
+      "nivel": "analise",
+      "pergunta": "Após a extinção dos dinossauros não avianos, os mamíferos se diversificaram rapidamente. Isso exemplifica:",
+      "opcoes": [
+        "Geração espontânea",
+        "Irradiação adaptativa após uma extinção em massa",
+        "Equilíbrio de Hardy-Weinberg",
+        "Convergência entre mamíferos e dinossauros"
+      ],
+      "correta": 1,
+      "explicacao": "Com nichos ecológicos vagos, linhagens sobreviventes ocuparam novos ambientes e originaram muitas espécies em pouco tempo."
+    }
+  ]
+}

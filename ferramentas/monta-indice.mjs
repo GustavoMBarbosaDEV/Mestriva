@@ -2404,6 +2404,47 @@ export const EXTRA = {
       "Eletrônica de Potência Aplicada",
       "Fontes Chaveadas"
     ]
+  },
+  "embriologia": {
+    "area": "Biológicas e Saúde",
+    "apelidos": [
+      "Embriologia",
+      "Embriologia Humana",
+      "Embriologia Geral",
+      "Embriologia Básica",
+      "Embriologia I",
+      "Embriologia Médica",
+      "Embriologia Comparada",
+      "Biologia do Desenvolvimento",
+      "Desenvolvimento Embrionário"
+    ]
+  },
+  "evolucao": {
+    "area": "Biológicas e Saúde",
+    "apelidos": [
+      "Biologia Evolutiva",
+      "Evolução",
+      "Evolução Biológica",
+      "Evolução dos Seres Vivos",
+      "Teoria da Evolução",
+      "Genética de Populações",
+      "Evolução e Paleontologia",
+      "Biologia Evolutiva e Sistemática"
+    ]
+  },
+  "biofisica": {
+    "area": "Biológicas e Saúde",
+    "apelidos": [
+      "Biofísica",
+      "Biofísica I",
+      "Biofísica Médica",
+      "Biofísica Geral",
+      "Biofísica Básica",
+      "Biofísica Aplicada",
+      "Biofísica Celular",
+      "Biofísica e Radiologia",
+      "Biofísica das Radiações"
+    ]
   }
 };
 

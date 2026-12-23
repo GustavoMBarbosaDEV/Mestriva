@@ -1,0 +1,465 @@
+{
+  "id": "biofisica",
+  "nome": "Biofísica",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "membranas",
+      "nome": "Biofísica das membranas e transporte",
+      "resumo": "### Transporte passivo (sem gasto de ATP)\n- **Difusão simples**: a favor do gradiente de concentração (O₂, CO₂). Lei de Fick: o fluxo cresce com a área e o gradiente e cai com a espessura.\n- **Difusão facilitada**: por canais ou proteínas carreadoras (glicose via GLUT); tem **saturação**.\n- **Osmose**: passagem de **água** do meio **hipotônico** para o **hipertônico** através de membrana semipermeável.\n  - Hemácia em meio hipotônico **incha e pode romper** (hemólise); em hipertônico **murcha** (crenação).\n  - **Pressão osmótica** π = i·M·R·T.\n\n### Transporte ativo (gasta energia)\n- **Bomba de sódio e potássio** (Na⁺/K⁺-ATPase): **3 Na⁺ para fora e 2 K⁺ para dentro** por ATP — mantém os gradientes e o potencial de repouso.\n- Transporte ativo secundário: usa o gradiente de Na⁺ (cotransporte de glicose no intestino).\n- Endocitose e exocitose para partículas grandes.\n\n### Soro fisiológico\n- NaCl **0,9%** é **isotônico** com o plasma; por isso não altera o volume das hemácias.",
+      "revisao": "**Lembre:** difusão e osmose são passivas (água vai para o hipertônico); hemácia incha no hipotônico e murcha no hipertônico; bomba Na⁺/K⁺ tira 3 Na⁺ e põe 2 K⁺ por ATP; soro 0,9% é isotônico."
+    },
+    {
+      "id": "bioeletricidade",
+      "nome": "Bioeletricidade: potenciais de membrana",
+      "resumo": "### Potencial de repouso\n- Interior da célula **negativo** em relação ao exterior: cerca de **−70 mV** nos neurônios (−90 mV no músculo).\n- Causas: membrana mais **permeável ao K⁺**, que sai pelos canais de vazamento; bomba Na⁺/K⁺; proteínas negativas internas.\n- **Equação de Nernst** calcula o potencial de equilíbrio de cada íon.\n\n### Potencial de ação\n1. Estímulo leva a membrana ao **limiar** (≈ −55 mV).\n2. **Despolarização**: abrem-se canais de **Na⁺** voltagem-dependentes; Na⁺ entra e o potencial chega a ≈ +30 mV.\n3. **Repolarização**: canais de Na⁺ inativam e canais de **K⁺** abrem; K⁺ sai.\n4. **Hiperpolarização** breve e volta ao repouso.\n- Lei do **tudo ou nada**: atingido o limiar, o potencial tem sempre a mesma amplitude; a intensidade do estímulo é codificada pela **frequência**.\n- **Período refratário**: a célula não responde (absoluto) ou exige estímulo maior (relativo).\n\n### Condução\n- **Mielina** isola o axônio; o impulso salta entre os **nódulos de Ranvier** (**condução saltatória**), muito mais rápida.\n- Maior diâmetro também acelera a condução.\n- Eletrocardiograma e eletroencefalograma registram a soma desses potenciais.",
+      "revisao": "**Lembre:** repouso ≈ −70 mV pela saída de K⁺; despolarização = entrada de Na⁺, repolarização = saída de K⁺; tudo ou nada, intensidade pela frequência; mielina faz condução saltatória."
+    },
+    {
+      "id": "fluidos",
+      "nome": "Biofísica da circulação",
+      "resumo": "### Fluxo e vazão\n- **Vazão** Q = volume/tempo = **A·v** (área × velocidade).\n- **Equação da continuidade**: A₁·v₁ = A₂·v₂ — onde a área total é **maior**, a velocidade é **menor** (capilares: área total enorme, sangue lento, favorecendo as trocas).\n\n### Resistência e Poiseuille\n- Q = ΔP / R. A resistência ao fluxo é **R = 8ηL / (πr⁴)**.\n- O **raio** domina: reduzir o raio à metade aumenta a resistência **16 vezes**.\n- Vasoconstrição e vasodilatação controlam o fluxo nos órgãos.\n\n### Pressão\n- Pressão arterial: sistólica/diastólica (ex.: 120/80 mmHg).\n- Pressão hidrostática: P = ρ·g·h — de pé, a pressão é maior nos pés que na cabeça.\n- Fluxo **laminar** é silencioso; o **turbulento** produz ruídos (sopros, sons de Korotkoff na medida com esfigmomanômetro).\n- **Lei de Laplace** em vasos: T = P·r — vasos dilatados (aneurisma) sofrem mais tensão na parede.\n- Viscosidade do sangue aumenta com o hematócrito.",
+      "revisao": "**Lembre:** Q = A·v e A₁v₁ = A₂v₂ (capilares lentos); Poiseuille: resistência depende de 1/r⁴ (raio pela metade = 16× a resistência); turbulência gera sons; aneurisma maior sofre mais tensão (Laplace)."
+    },
+    {
+      "id": "respiracao",
+      "nome": "Biofísica da respiração",
+      "resumo": "### Mecânica\n- **Lei de Boyle**: P·V = constante. Na **inspiração** o diafragma contrai e desce, o volume do tórax aumenta e a pressão alveolar fica **abaixo da atmosférica** — o ar entra.\n- Expiração em repouso é **passiva** (retração elástica).\n- **Complacência**: facilidade de distender o pulmão (ΔV/ΔP); cai na fibrose e aumenta no enfisema.\n\n### Tensão superficial\n- **Lei de Laplace** para esferas: P = 2T/r — alvéolos pequenos tenderiam a colapsar.\n- O **surfactante** reduz a tensão superficial e estabiliza os alvéolos; falta em prematuros.\n\n### Gases\n- **Lei de Dalton**: a pressão total é a soma das **pressões parciais**. PO₂ do ar ao nível do mar ≈ 0,21 × 760 ≈ **160 mmHg**.\n- Os gases se difundem do lugar de **maior pressão parcial** para o de menor (alvéolo → sangue para O₂; sangue → alvéolo para CO₂).\n- **Lei de Henry**: gás dissolvido é proporcional à pressão parcial — base da **doença descompressiva** de mergulhadores (N₂ formando bolhas ao subir rápido).\n- Em altitude a pressão total cai, e com ela a PO₂.",
+      "revisao": "**Lembre:** inspiração aumenta o volume e baixa a pressão (Boyle); surfactante reduz a tensão e evita colapso (Laplace); Dalton soma pressões parciais (PO₂ ≈ 160 mmHg); Henry explica a doença descompressiva."
+    },
+    {
+      "id": "radiacoes",
+      "nome": "Radiações e radioproteção",
+      "resumo": "### Tipos\n- **Não ionizantes**: rádio, micro-ondas, infravermelho, luz visível, UV de baixa energia — não arrancam elétrons dos átomos.\n- **Ionizantes**: raios X, gama, partículas **alfa** e **beta** e UV de alta energia — arrancam elétrons e podem danificar o **DNA**.\n\n### Partículas e penetração\n- **Alfa** (núcleo de hélio): muito ionizante, pouco penetrante — barrada por papel ou pele; perigosa se ingerida/inalada.\n- **Beta** (elétron): barrada por alguns milímetros de alumínio ou plástico.\n- **Gama e raios X**: muito penetrantes; blindagem com **chumbo** ou concreto.\n\n### Decaimento e doses\n- **Meia-vida**: tempo para a atividade cair à metade.\n- Unidades: dose absorvida em **gray (Gy)**; dose equivalente/efetiva em **sievert (Sv)**, que considera o tipo de radiação e o tecido.\n- Efeitos **determinísticos** (acima de um limiar, ex.: queimadura) e **estocásticos** (probabilidade, ex.: câncer, sem limiar seguro).\n\n### Radioproteção\n- **ALARA**: doses tão baixas quanto razoavelmente possível.\n- Três pilares: **tempo** (menor), **distância** (intensidade cai com o quadrado da distância) e **blindagem**.\n- Usos: radiografia, tomografia, radioterapia, medicina nuclear.",
+      "revisao": "**Lembre:** ionizantes (X, gama, alfa, beta) danificam o DNA; alfa para no papel, beta no alumínio, gama precisa de chumbo; Gy mede dose absorvida e Sv o efeito; proteção por tempo, distância e blindagem (ALARA)."
+    },
+    {
+      "id": "sentidos",
+      "nome": "Biofísica da audição e da visão",
+      "resumo": "### Som e audição\n- Som é **onda mecânica** longitudinal; precisa de meio material.\n- Faixa audível humana: **20 Hz a 20 kHz**; abaixo é infrassom, acima **ultrassom** (usado em exames de imagem).\n- **Intensidade** em decibéis: β = 10·log(I/I₀). **+10 dB = 10 vezes** a intensidade. Exposição prolongada acima de ~85 dB lesa a cóclea.\n- Ouvido médio (martelo, bigorna, estribo) **amplifica a pressão** da membrana timpânica para a janela oval; a **cóclea** separa as frequências.\n\n### Óptica do olho\n- Córnea e **cristalino** formam imagem real e invertida na **retina**.\n- **Acomodação**: o cristalino muda a curvatura para focar perto e longe.\n- **Vergência** em dioptrias: **V = 1/f** (f em metros).\n- **Miopia**: imagem antes da retina (olho longo) — lente **divergente** (dioptria negativa).\n- **Hipermetropia**: imagem depois da retina — lente **convergente** (positiva).\n- **Presbiopia**: perda da acomodação com a idade — lente convergente para perto.\n- **Astigmatismo**: curvatura irregular da córnea — lente **cilíndrica**.",
+      "revisao": "**Lembre:** audição de 20 Hz a 20 kHz, +10 dB = 10× a intensidade; V = 1/f; miopia corrige com divergente, hipermetropia e presbiopia com convergente, astigmatismo com cilíndrica."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "biofisica-1",
+      "topico": "membranas",
+      "nivel": "conceitual",
+      "pergunta": "Na osmose, a água se desloca:",
+      "opcoes": [
+        "Do meio hipotônico para o meio hipertônico",
+        "Do meio hipertônico para o hipotônico",
+        "Somente com gasto de ATP",
+        "Sempre do interior para o exterior da célula"
+      ],
+      "correta": 0,
+      "explicacao": "A água vai para onde há mais soluto e menos água livre, tendendo a igualar as concentrações dos dois lados."
+    },
+    {
+      "id": "biofisica-2",
+      "topico": "membranas",
+      "nivel": "conceitual",
+      "pergunta": "A bomba de sódio e potássio, a cada ATP consumido, transporta:",
+      "opcoes": [
+        "2 Na⁺ para dentro e 3 K⁺ para fora",
+        "3 Na⁺ para fora e 2 K⁺ para dentro da célula",
+        "1 Na⁺ e 1 K⁺ no mesmo sentido",
+        "Apenas água para dentro da célula"
+      ],
+      "correta": 1,
+      "explicacao": "Essa troca desigual gera e mantém os gradientes iônicos e contribui para deixar o interior da célula negativo."
+    },
+    {
+      "id": "biofisica-3",
+      "topico": "membranas",
+      "nivel": "conceitual",
+      "pergunta": "A difusão facilitada se diferencia da simples porque:",
+      "opcoes": [
+        "Gasta ATP",
+        "Ocorre contra o gradiente de concentração",
+        "Usa proteínas de membrana e apresenta saturação",
+        "Só transporta gases"
+      ],
+      "correta": 2,
+      "explicacao": "Como depende de carreadores ou canais em número limitado, a velocidade para de crescer quando todos estão ocupados."
+    },
+    {
+      "id": "biofisica-4",
+      "topico": "membranas",
+      "nivel": "aplicacao",
+      "pergunta": "Hemácias colocadas em água destilada tendem a:",
+      "opcoes": [
+        "Murchar (crenação)",
+        "Permanecer inalteradas",
+        "Perder todo o potássio sem mudar o volume",
+        "Inchar e sofrer hemólise"
+      ],
+      "correta": 3,
+      "explicacao": "A água destilada é hipotônica em relação ao citoplasma; a água entra por osmose até a membrana romper."
+    },
+    {
+      "id": "biofisica-5",
+      "topico": "membranas",
+      "nivel": "analise",
+      "pergunta": "Um paciente desidratado recebe por engano grande volume de solução muito hipertônica na veia. O efeito esperado nas células é:",
+      "opcoes": [
+        "Saída de água das células, que murcham, agravando a desidratação celular",
+        "Entrada de água nas células, que incham",
+        "Nenhum efeito, pois a membrana é impermeável à água",
+        "Aumento imediato da atividade da bomba de cálcio apenas"
+      ],
+      "correta": 0,
+      "explicacao": "Com o plasma mais concentrado, a água sai das células por osmose; por isso se usam soluções isotônicas ou hipotônicas controladas."
+    },
+    {
+      "id": "biofisica-6",
+      "topico": "bioeletricidade",
+      "nivel": "conceitual",
+      "pergunta": "A fase de despolarização do potencial de ação deve-se principalmente à:",
+      "opcoes": [
+        "Saída de íons potássio",
+        "Entrada de íons sódio na célula",
+        "Entrada de íons cloreto",
+        "Parada da bomba de sódio e potássio"
+      ],
+      "correta": 1,
+      "explicacao": "A abertura dos canais de Na⁺ voltagem-dependentes deixa o sódio entrar a favor do gradiente, invertendo o potencial."
+    },
+    {
+      "id": "biofisica-7",
+      "topico": "bioeletricidade",
+      "nivel": "conceitual",
+      "pergunta": "Pela lei do tudo ou nada, um estímulo mais forte que o limiar provoca:",
+      "opcoes": [
+        "Um potencial de ação de amplitude maior",
+        "Nenhum potencial de ação",
+        "Potenciais de ação de mesma amplitude, porém em maior frequência",
+        "Um potencial de repouso mais positivo permanentemente"
+      ],
+      "correta": 2,
+      "explicacao": "Cada potencial tem amplitude fixa; o sistema nervoso codifica a intensidade pelo número de disparos por segundo."
+    },
+    {
+      "id": "biofisica-8",
+      "topico": "bioeletricidade",
+      "nivel": "conceitual",
+      "pergunta": "A condução saltatória ocorre em axônios:",
+      "opcoes": [
+        "Sem mielina e de pequeno diâmetro",
+        "Que não têm canais de sódio",
+        "Apenas no músculo cardíaco",
+        "Mielinizados, com o impulso saltando entre nódulos de Ranvier"
+      ],
+      "correta": 3,
+      "explicacao": "A mielina isola o axônio e os canais ficam concentrados nos nódulos; o sinal salta de um nódulo ao outro, ganhando velocidade."
+    },
+    {
+      "id": "biofisica-9",
+      "topico": "bioeletricidade",
+      "nivel": "aplicacao",
+      "pergunta": "Um anestésico local bloqueia os canais de sódio voltagem-dependentes. O resultado é:",
+      "opcoes": [
+        "Impedir a geração e a condução dos potenciais de ação na região, bloqueando a dor",
+        "Aumentar a frequência dos impulsos de dor",
+        "Tornar o potencial de repouso +30 mV",
+        "Acelerar a condução saltatória"
+      ],
+      "correta": 0,
+      "explicacao": "Sem a entrada de Na⁺ não há despolarização, e o impulso das fibras de dor não chega ao sistema nervoso central."
+    },
+    {
+      "id": "biofisica-10",
+      "topico": "bioeletricidade",
+      "nivel": "analise",
+      "pergunta": "Na esclerose múltipla ocorre destruição da mielina. A consequência biofísica esperada é:",
+      "opcoes": [
+        "Condução mais rápida dos impulsos",
+        "Condução mais lenta ou bloqueada dos impulsos nervosos",
+        "Potencial de repouso de +70 mV",
+        "Eliminação do período refratário"
+      ],
+      "correta": 1,
+      "explicacao": "Sem o isolamento, a corrente se dissipa e a condução saltatória falha, causando fraqueza, alterações visuais e de sensibilidade."
+    },
+    {
+      "id": "biofisica-11",
+      "topico": "fluidos",
+      "nivel": "conceitual",
+      "pergunta": "Pela lei de Poiseuille, o fator que mais influencia a resistência ao fluxo num vaso é:",
+      "opcoes": [
+        "A cor do sangue",
+        "A posição do coração no tórax",
+        "O raio do vaso",
+        "A temperatura da pele"
+      ],
+      "correta": 2,
+      "explicacao": "A resistência é inversamente proporcional à quarta potência do raio; pequenas mudanças de calibre alteram muito o fluxo."
+    },
+    {
+      "id": "biofisica-12",
+      "topico": "fluidos",
+      "nivel": "conceitual",
+      "pergunta": "O sangue flui mais devagar nos capilares porque:",
+      "opcoes": [
+        "Os capilares têm paredes mais grossas",
+        "O coração bate mais devagar nos capilares",
+        "A viscosidade do sangue é nula nos capilares",
+        "A área total de secção dos capilares é muito maior que a da aorta"
+      ],
+      "correta": 3,
+      "explicacao": "Pela continuidade, A·v é constante; somando todos os capilares a área é enorme, então a velocidade cai, favorecendo as trocas."
+    },
+    {
+      "id": "biofisica-13",
+      "topico": "fluidos",
+      "nivel": "conceitual",
+      "pergunta": "Os sons ouvidos ao medir a pressão com esfigmomanômetro (Korotkoff) são produzidos por:",
+      "opcoes": [
+        "Fluxo turbulento na artéria parcialmente comprimida",
+        "Fluxo laminar perfeito",
+        "Contração dos músculos do braço",
+        "Vibração do aparelho de medida apenas"
+      ],
+      "correta": 0,
+      "explicacao": "Quando o manguito estreita a artéria, o sangue passa em jatos turbulentos, que geram os ruídos usados para ler a pressão."
+    },
+    {
+      "id": "biofisica-14",
+      "topico": "fluidos",
+      "nivel": "aplicacao",
+      "pergunta": "Uma arteríola tem seu raio reduzido à metade por vasoconstrição, mantida a pressão. A resistência fica:",
+      "opcoes": [
+        "2 vezes maior",
+        "16 vezes maior",
+        "4 vezes maior",
+        "Igual"
+      ],
+      "correta": 1,
+      "explicacao": "R é proporcional a 1/r⁴: com r/2, a resistência fica multiplicada por 2⁴ = 16, e o fluxo cai na mesma proporção."
+    },
+    {
+      "id": "biofisica-15",
+      "topico": "fluidos",
+      "nivel": "analise",
+      "pergunta": "Por que um aneurisma da aorta tende a crescer e romper com o tempo?",
+      "opcoes": [
+        "Porque o fluxo nele se torna nulo",
+        "Porque o raio maior diminui a tensão na parede",
+        "Pela lei de Laplace, o raio maior aumenta a tensão na parede, que dilata ainda mais",
+        "Porque a pressão arterial cai a zero no aneurisma"
+      ],
+      "correta": 2,
+      "explicacao": "T = P·r: quanto mais dilatado, maior a tensão sobre a parede enfraquecida, num ciclo que favorece expansão e ruptura."
+    },
+    {
+      "id": "biofisica-16",
+      "topico": "respiracao",
+      "nivel": "conceitual",
+      "pergunta": "Durante a inspiração, o ar entra nos pulmões porque:",
+      "opcoes": [
+        "A pressão alveolar fica maior que a atmosférica",
+        "O diafragma relaxa e sobe",
+        "O surfactante empurra o ar para dentro",
+        "O volume torácico aumenta e a pressão alveolar fica menor que a atmosférica"
+      ],
+      "correta": 3,
+      "explicacao": "Pela lei de Boyle, aumentar o volume reduz a pressão; o ar flui da atmosfera, de maior pressão, para os alvéolos."
+    },
+    {
+      "id": "biofisica-17",
+      "topico": "respiracao",
+      "nivel": "conceitual",
+      "pergunta": "A função biofísica do surfactante pulmonar é:",
+      "opcoes": [
+        "Reduzir a tensão superficial nos alvéolos, evitando seu colapso",
+        "Aumentar a tensão superficial dos alvéolos",
+        "Transportar oxigênio no sangue",
+        "Produzir CO₂"
+      ],
+      "correta": 0,
+      "explicacao": "Pela lei de Laplace os alvéolos pequenos tenderiam a esvaziar nos maiores; o surfactante diminui a tensão e iguala as pressões."
+    },
+    {
+      "id": "biofisica-18",
+      "topico": "respiracao",
+      "nivel": "conceitual",
+      "pergunta": "A lei de Dalton afirma que, numa mistura de gases:",
+      "opcoes": [
+        "Todos os gases têm a mesma pressão parcial",
+        "A pressão total é a soma das pressões parciais de cada gás",
+        "O volume é sempre constante",
+        "Gases não se dissolvem em líquidos"
+      ],
+      "correta": 1,
+      "explicacao": "Cada gás contribui com uma pressão proporcional à sua fração; é essa pressão parcial que determina a difusão no pulmão."
+    },
+    {
+      "id": "biofisica-19",
+      "topico": "respiracao",
+      "nivel": "aplicacao",
+      "pergunta": "Num local onde a pressão atmosférica é 600 mmHg, a pressão parcial aproximada de O₂ no ar (21%) é:",
+      "opcoes": [
+        "160 mmHg",
+        "600 mmHg",
+        "126 mmHg",
+        "21 mmHg"
+      ],
+      "correta": 2,
+      "explicacao": "PO₂ = 0,21 × 600 = 126 mmHg; com a pressão total menor em altitude, sobra menos pressão para levar o O₂ ao sangue."
+    },
+    {
+      "id": "biofisica-20",
+      "topico": "respiracao",
+      "nivel": "analise",
+      "pergunta": "Um mergulhador sobe rápido de grande profundidade e sente dores articulares. A explicação biofísica é:",
+      "opcoes": [
+        "O oxigênio deixa de se dissolver no sangue em qualquer profundidade",
+        "O surfactante foi destruído pela água",
+        "A lei de Boyle deixa de valer debaixo d'água",
+        "O nitrogênio dissolvido sob alta pressão forma bolhas ao reduzir a pressão (lei de Henry)"
+      ],
+      "correta": 3,
+      "explicacao": "Em profundidade mais N₂ se dissolve nos tecidos; ao subir depressa ele sai de solução como bolhas, causando a doença descompressiva."
+    },
+    {
+      "id": "biofisica-21",
+      "topico": "radiacoes",
+      "nivel": "conceitual",
+      "pergunta": "Qual radiação é barrada por uma folha de papel ou pela camada externa da pele?",
+      "opcoes": [
+        "Partículas alfa",
+        "Raios gama",
+        "Raios X",
+        "Nêutrons rápidos"
+      ],
+      "correta": 0,
+      "explicacao": "As partículas alfa são pesadas e muito ionizantes, perdendo energia rápido; o risco maior é quando a fonte entra no corpo."
+    },
+    {
+      "id": "biofisica-22",
+      "topico": "radiacoes",
+      "nivel": "conceitual",
+      "pergunta": "A unidade sievert (Sv) expressa:",
+      "opcoes": [
+        "A frequência da radiação",
+        "A dose equivalente ou efetiva, considerando o tipo de radiação e o tecido",
+        "A meia-vida de um isótopo",
+        "Somente a energia de fótons de luz visível"
+      ],
+      "correta": 1,
+      "explicacao": "O gray mede energia absorvida por massa; o sievert ajusta esse valor ao potencial de dano biológico."
+    },
+    {
+      "id": "biofisica-23",
+      "topico": "radiacoes",
+      "nivel": "conceitual",
+      "pergunta": "Os três pilares práticos da radioproteção são:",
+      "opcoes": [
+        "Calor, umidade e luz",
+        "Tensão, corrente e resistência",
+        "Tempo, distância e blindagem",
+        "Volume, massa e densidade"
+      ],
+      "correta": 2,
+      "explicacao": "Menos tempo de exposição, mais distância da fonte e barreiras adequadas reduzem a dose recebida, seguindo o princípio ALARA."
+    },
+    {
+      "id": "biofisica-24",
+      "topico": "radiacoes",
+      "nivel": "aplicacao",
+      "pergunta": "Um técnico dobra sua distância de uma fonte pontual de raios gama. A intensidade que ele recebe passa a ser:",
+      "opcoes": [
+        "Metade da original",
+        "O dobro da original",
+        "Igual à original",
+        "Um quarto da original"
+      ],
+      "correta": 3,
+      "explicacao": "A intensidade cai com o inverso do quadrado da distância: dobrar a distância divide a dose por 2² = 4."
+    },
+    {
+      "id": "biofisica-25",
+      "topico": "radiacoes",
+      "nivel": "analise",
+      "pergunta": "Um isótopo usado em medicina nuclear tem meia-vida de 6 horas. Após 24 horas, resta da atividade inicial:",
+      "opcoes": [
+        "1/16",
+        "1/4",
+        "1/8",
+        "1/24"
+      ],
+      "correta": 0,
+      "explicacao": "24 horas são quatro meias-vidas: 1/2 → 1/4 → 1/8 → 1/16. Por isso se escolhem isótopos de meia-vida curta para exames."
+    },
+    {
+      "id": "biofisica-26",
+      "topico": "sentidos",
+      "nivel": "conceitual",
+      "pergunta": "A miopia é corrigida com lentes:",
+      "opcoes": [
+        "Convergentes",
+        "Divergentes",
+        "Cilíndricas apenas",
+        "Sem grau, só com filtro"
+      ],
+      "correta": 1,
+      "explicacao": "No míope a imagem se forma antes da retina; a lente divergente afasta o ponto de foco até que ele caia sobre a retina."
+    },
+    {
+      "id": "biofisica-27",
+      "topico": "sentidos",
+      "nivel": "conceitual",
+      "pergunta": "A faixa de frequências que o ouvido humano jovem costuma perceber é:",
+      "opcoes": [
+        "De 1 Hz a 100 Hz",
+        "Acima de 50.000 Hz apenas",
+        "De cerca de 20 Hz a 20.000 Hz",
+        "De 200 kHz a 2 MHz"
+      ],
+      "correta": 2,
+      "explicacao": "Sons abaixo de 20 Hz são infrassons e acima de 20 kHz ultrassons, que usamos em diagnóstico por imagem."
+    },
+    {
+      "id": "biofisica-28",
+      "topico": "sentidos",
+      "nivel": "conceitual",
+      "pergunta": "A presbiopia, comum após os 40 anos, ocorre por:",
+      "opcoes": [
+        "Aumento do comprimento do olho",
+        "Curvatura irregular da córnea",
+        "Excesso de ultrassom no ambiente",
+        "Perda da capacidade de acomodação do cristalino"
+      ],
+      "correta": 3,
+      "explicacao": "O cristalino endurece e não aumenta mais a curvatura para focar perto, exigindo lentes convergentes para leitura."
+    },
+    {
+      "id": "biofisica-29",
+      "topico": "sentidos",
+      "nivel": "aplicacao",
+      "pergunta": "Uma lente de óculos tem distância focal de −0,5 m. Sua vergência e uso são:",
+      "opcoes": [
+        "−2 dioptrias, para corrigir miopia",
+        "+2 dioptrias, para hipermetropia",
+        "−0,5 dioptria, para presbiopia",
+        "+0,5 dioptria, para astigmatismo"
+      ],
+      "correta": 0,
+      "explicacao": "V = 1/f = 1/(−0,5) = −2 di; vergência negativa indica lente divergente, usada pelo míope."
+    },
+    {
+      "id": "biofisica-30",
+      "topico": "sentidos",
+      "nivel": "analise",
+      "pergunta": "Um ambiente passa de 80 dB para 100 dB. Em relação à intensidade sonora, isso significa:",
+      "opcoes": [
+        "Um aumento de 20 vezes",
+        "Um aumento de 100 vezes na intensidade",
+        "Um aumento de 25%",
+        "A mesma intensidade, só mais grave"
+      ],
+      "correta": 1,
+      "explicacao": "Cada 10 dB multiplicam a intensidade por 10; 20 dB a mais equivalem a 10 × 10 = 100 vezes, com risco maior para a cóclea."
+    }
+  ]
+}

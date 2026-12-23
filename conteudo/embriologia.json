@@ -1,0 +1,465 @@
+{
+  "id": "embriologia",
+  "nome": "Embriologia",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "gametogenese",
+      "nome": "Gametogênese e ciclo reprodutivo",
+      "resumo": "### Espermatogênese\n- Ocorre nos **túbulos seminíferos** a partir da puberdade, de forma contínua.\n- Espermatogônia → espermatócito I → (meiose I) espermatócito II → (meiose II) espermátides → **espermiogênese** → espermatozoides.\n- Cada espermatócito I gera **4 espermatozoides**. As **células de Sertoli** nutrem; as de **Leydig** produzem testosterona.\n\n### Ovogênese\n- Começa **antes do nascimento**: as ovogônias viram ovócitos I e param na **prófase I**.\n- A cada ciclo, um ovócito retoma a meiose e para na **metáfase II** — é ele que é ovulado.\n- A meiose II só termina se houver **fecundação**.\n- Cada ovócito I gera **1 óvulo** e corpúsculos polares (divisão desigual do citoplasma).\n\n### Ciclo e ovulação\n- FSH estimula o folículo; o pico de **LH** desencadeia a **ovulação** (por volta do 14º dia num ciclo de 28).\n- O folículo rompido vira **corpo lúteo**, que produz progesterona.",
+      "revisao": "**Lembre:** espermatogênese contínua gera 4 gametas; ovogênese começa no feto, para em prófase I e o ovócito é ovulado em metáfase II, completando a meiose só na fecundação; pico de LH causa a ovulação."
+    },
+    {
+      "id": "primeira-semana",
+      "nome": "Fecundação e primeira semana",
+      "resumo": "### Fecundação\n- Ocorre geralmente na **ampola da tuba uterina**.\n- O espermatozoide passa pela **capacitação** no trato feminino e libera enzimas do **acrossomo** para atravessar a corona radiata e a **zona pelúcida**.\n- **Reação cortical/zonal** impede a entrada de outros espermatozoides (bloqueio da polispermia).\n- O ovócito completa a meiose II; os pronúcleos se unem → **zigoto (2n)**. O sexo genético é definido pelo cromossomo do espermatozoide (X ou Y).\n\n### Clivagem\n- Divisões mitóticas rápidas formam **blastômeros** sem aumentar o tamanho total.\n- Cerca de 16 células → **mórula** (3º dia).\n\n### Blastocisto e implantação\n- Entra líquido e forma-se o **blastocisto**: **trofoblasto** (vai originar parte da placenta), **embrioblasto** (massa celular interna → embrião) e blastocele.\n- A zona pelúcida se desfaz e a implantação no endométrio começa por volta do **6º dia**.\n- Implantação fora do útero (geralmente na tuba) = **gravidez ectópica**.",
+      "revisao": "**Lembre:** fecundação na ampola da tuba; acrossomo abre caminho e a reação zonal bloqueia a polispermia; clivagem → mórula (3º dia) → blastocisto; implantação começa por volta do 6º dia."
+    },
+    {
+      "id": "gastrulacao",
+      "nome": "Segunda e terceira semanas: gastrulação",
+      "resumo": "### Segunda semana (\"semana do dois\")\n- Trofoblasto se divide em **citotrofoblasto** e **sinciciotrofoblasto**; este invade o endométrio e produz **hCG** (base dos testes de gravidez).\n- Embrioblasto vira **disco bilaminar**: **epiblasto** e **hipoblasto**.\n- Surgem a **cavidade amniótica** e o **saco vitelino**.\n\n### Terceira semana (\"semana do três\")\n- **Gastrulação**: aparece a **linha primitiva**; células do epiblasto migram e formam os três folhetos — **ectoderma, mesoderma e endoderma** (disco trilaminar).\n- Forma-se a **notocorda**, que induz o sistema nervoso.\n- **Neurulação**: placa neural → sulco → **tubo neural** (fecha por volta da 4ª semana).\n- Formam-se somitos e começa o sistema cardiovascular (o coração bate por volta do 22º dia).\n\n### Período embrionário\n- Da 3ª à 8ª semana formam-se todos os órgãos (**organogênese**) — fase mais sensível a agentes que causam malformações.",
+      "revisao": "**Lembre:** 2ª semana: sinciciotrofoblasto (hCG) e disco bilaminar; 3ª semana: gastrulação forma os três folhetos, notocorda induz o tubo neural; 3ª a 8ª semana é a organogênese, fase crítica."
+    },
+    {
+      "id": "folhetos",
+      "nome": "Derivados dos folhetos germinativos",
+      "resumo": "### Ectoderma\n- **Sistema nervoso** (encéfalo, medula, nervos — via tubo e crista neural).\n- **Epiderme**, pelos, unhas, glândulas da pele, esmalte dos dentes, cristalino e retina.\n- **Crista neural**: gânglios, melanócitos, medula da adrenal, parte do esqueleto da face.\n\n### Mesoderma\n- **Músculos** (esquelético, liso, cardíaco), **ossos e cartilagens**, derme.\n- **Coração, vasos e sangue**, rins e gônadas, baço, córtex da adrenal.\n- Somitos → vértebras, músculos do tronco e derme.\n\n### Endoderma\n- **Epitélio de revestimento** do tubo digestivo e do sistema respiratório.\n- **Fígado, pâncreas**, tireoide, paratireoides, timo, epitélio da bexiga.\n\n### Dica\n- \"Ecto = fora e nervos\", \"Meso = movimento e circulação\", \"Endo = dentro: tubos e glândulas digestivas\".",
+      "revisao": "**Lembre:** ectoderma forma sistema nervoso e epiderme; mesoderma forma músculos, ossos, coração, sangue e rins; endoderma forma o revestimento dos tubos digestivo e respiratório, fígado e pâncreas."
+    },
+    {
+      "id": "anexos",
+      "nome": "Anexos embrionários e placenta",
+      "resumo": "### Anexos\n- **Âmnio**: bolsa com **líquido amniótico** — protege contra choques, evita aderências e mantém a temperatura.\n- **Saco vitelino**: pequeno em humanos; forma as primeiras células sanguíneas e as células germinativas primordiais.\n- **Alantoide**: participa da formação dos vasos umbilicais.\n- **Córion**: origina, com o endométrio, a placenta.\n\n### Placenta\n- Parte **fetal** (córion viloso) e parte **materna** (decídua basal).\n- Funções: trocas de gases, nutrientes e excretas; produção de **hormônios** (hCG, progesterona, estrogênio, lactogênio); barreira **parcial** (passam álcool, muitos fármacos, alguns vírus e anticorpos **IgG**).\n- O sangue materno e o fetal **não se misturam** normalmente.\n\n### Cordão umbilical\n- **Duas artérias** (levam sangue pobre em O₂ do feto à placenta) e **uma veia** (traz sangue oxigenado).\n\n### Gêmeos\n- **Dizigóticos** (fraternos): dois ovócitos e dois espermatozoides.\n- **Monozigóticos** (idênticos): um zigoto que se divide; o tipo de placenta depende de quando ocorre a divisão.",
+      "revisao": "**Lembre:** âmnio protege, saco vitelino faz o primeiro sangue, alantoide forma vasos, córion forma a placenta; cordão tem 2 artérias e 1 veia; placenta troca, produz hormônios e é barreira só parcial."
+    },
+    {
+      "id": "fetal-malformacoes",
+      "nome": "Período fetal e malformações congênitas",
+      "resumo": "### Período fetal\n- Da **9ª semana ao nascimento**: crescimento rápido e amadurecimento dos órgãos já formados.\n- Pulmões amadurecem no fim; o **surfactante** é essencial para respirar ao nascer (prematuros podem ter síndrome do desconforto respiratório).\n\n### Causas de malformações\n- **Genéticas**: alterações cromossômicas (síndrome de Down — trissomia do 21) e gênicas.\n- **Ambientais (teratógenos)**:\n  - Fármacos: **talidomida** (encurtamento dos membros), isotretinoína, alguns anticonvulsivantes, varfarina.\n  - **Álcool**: síndrome alcoólica fetal.\n  - Infecções: **rubéola**, toxoplasmose, citomegalovírus, sífilis, **Zika** (microcefalia).\n  - Radiação ionizante em altas doses e deficiência nutricional.\n- Princípios: o efeito depende do **período** de exposição, da dose e da suscetibilidade genética.\n\n### Prevenção\n- **Ácido fólico** antes da concepção e no início da gestação reduz defeitos do tubo neural.\n- Vacinação prévia (rubéola), pré-natal, evitar álcool e automedicação.",
+      "revisao": "**Lembre:** período fetal (9ª semana em diante) é de crescimento; teratógenos agem mais na organogênese; talidomida, álcool, rubéola e Zika são exemplos clássicos; ácido fólico previne defeitos do tubo neural."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "embriologia-1",
+      "topico": "gametogenese",
+      "nivel": "conceitual",
+      "pergunta": "Em que fase da meiose o ovócito humano se encontra no momento da ovulação?",
+      "opcoes": [
+        "Metáfase II",
+        "Prófase I",
+        "Anáfase I",
+        "Telófase II, já concluída"
+      ],
+      "correta": 0,
+      "explicacao": "Ele é liberado parado em metáfase II e só completa a segunda divisão se for penetrado por um espermatozoide."
+    },
+    {
+      "id": "embriologia-2",
+      "topico": "gametogenese",
+      "nivel": "conceitual",
+      "pergunta": "Qual hormônio, ao atingir um pico, desencadeia a ovulação?",
+      "opcoes": [
+        "Prolactina",
+        "Hormônio luteinizante (LH)",
+        "Ocitocina",
+        "Hormônio do crescimento"
+      ],
+      "correta": 1,
+      "explicacao": "O pico de LH no meio do ciclo provoca a ruptura do folículo maduro e a liberação do ovócito secundário."
+    },
+    {
+      "id": "embriologia-3",
+      "topico": "gametogenese",
+      "nivel": "conceitual",
+      "pergunta": "Na espermatogênese, as células responsáveis pela produção de testosterona são as:",
+      "opcoes": [
+        "Células de Sertoli",
+        "Espermátides",
+        "Células de Leydig",
+        "Células da granulosa"
+      ],
+      "correta": 2,
+      "explicacao": "As células de Leydig ficam no tecido entre os túbulos seminíferos; as de Sertoli sustentam e nutrem as células germinativas."
+    },
+    {
+      "id": "embriologia-4",
+      "topico": "gametogenese",
+      "nivel": "aplicacao",
+      "pergunta": "A partir de 100 espermatócitos primários e de 100 ovócitos primários, formam-se, respectivamente:",
+      "opcoes": [
+        "100 espermatozoides e 400 óvulos",
+        "200 espermatozoides e 200 óvulos",
+        "400 espermatozoides e 400 óvulos",
+        "400 espermatozoides e 100 óvulos"
+      ],
+      "correta": 3,
+      "explicacao": "Cada espermatócito I gera quatro gametas; na ovogênese o citoplasma se divide desigualmente e sobra um óvulo por ovócito I."
+    },
+    {
+      "id": "embriologia-5",
+      "topico": "gametogenese",
+      "nivel": "analise",
+      "pergunta": "O risco de alterações cromossômicas aumenta com a idade materna. Uma explicação ligada à ovogênese é:",
+      "opcoes": [
+        "Os ovócitos ficam parados em prófase I por décadas, o que favorece erros de separação dos cromossomos",
+        "A mulher produz ovócitos novos a cada ciclo",
+        "A espermatogênese para após os 35 anos",
+        "O ovócito completa a meiose antes do nascimento"
+      ],
+      "correta": 0,
+      "explicacao": "O ovócito formado no feto pode esperar 40 anos para concluir a meiose; o envelhecimento das estruturas de separação favorece a não disjunção."
+    },
+    {
+      "id": "embriologia-6",
+      "topico": "primeira-semana",
+      "nivel": "conceitual",
+      "pergunta": "O local mais comum da fecundação humana é:",
+      "opcoes": [
+        "A cavidade do útero",
+        "A ampola da tuba uterina",
+        "O colo do útero",
+        "O ovário"
+      ],
+      "correta": 1,
+      "explicacao": "O ovócito é captado pelas fímbrias e encontra os espermatozoides na ampola, a porção mais larga da tuba."
+    },
+    {
+      "id": "embriologia-7",
+      "topico": "primeira-semana",
+      "nivel": "conceitual",
+      "pergunta": "No blastocisto, a massa celular interna (embrioblasto) dará origem:",
+      "opcoes": [
+        "Somente à placenta",
+        "Ao líquido amniótico apenas",
+        "Ao embrião propriamente dito",
+        "À zona pelúcida"
+      ],
+      "correta": 2,
+      "explicacao": "O embrioblasto forma o embrião e alguns anexos; o trofoblasto, a camada externa, contribui para formar a placenta."
+    },
+    {
+      "id": "embriologia-8",
+      "topico": "primeira-semana",
+      "nivel": "conceitual",
+      "pergunta": "A reação zonal após a entrada do espermatozoide tem a função de:",
+      "opcoes": [
+        "Iniciar a ovulação",
+        "Formar o trofoblasto",
+        "Dividir o zigoto em dois embriões",
+        "Impedir a entrada de outros espermatozoides (polispermia)"
+      ],
+      "correta": 3,
+      "explicacao": "Os grânulos corticais liberam enzimas que alteram a zona pelúcida, tornando-a impenetrável a novos espermatozoides."
+    },
+    {
+      "id": "embriologia-9",
+      "topico": "primeira-semana",
+      "nivel": "aplicacao",
+      "pergunta": "Uma paciente com teste positivo tem dor abdominal e o ultrassom mostra o útero vazio, com massa na tuba. O diagnóstico provável é:",
+      "opcoes": [
+        "Gravidez ectópica tubária",
+        "Gestação gemelar normal",
+        "Mórula implantada no fundo do útero",
+        "Ovulação tardia"
+      ],
+      "correta": 0,
+      "explicacao": "O blastocisto se implantou na tuba; ela não suporta o crescimento e pode romper, causando hemorragia grave."
+    },
+    {
+      "id": "embriologia-10",
+      "topico": "primeira-semana",
+      "nivel": "analise",
+      "pergunta": "Durante a clivagem, o número de células aumenta mas o tamanho total do embrião praticamente não muda. Isso ocorre porque:",
+      "opcoes": [
+        "As células morrem logo após se dividir",
+        "As divisões são rápidas e sem fase de crescimento, e o embrião está contido na zona pelúcida",
+        "O zigoto absorve nutrientes do útero e cresce depressa",
+        "A clivagem ocorre só depois da implantação"
+      ],
+      "correta": 1,
+      "explicacao": "Cada divisão reparte o citoplasma do zigoto em blastômeros menores; o crescimento real só vem após a implantação."
+    },
+    {
+      "id": "embriologia-11",
+      "topico": "gastrulacao",
+      "nivel": "conceitual",
+      "pergunta": "O hormônio detectado nos testes de gravidez (hCG) é produzido pelo:",
+      "opcoes": [
+        "Hipoblasto",
+        "Notocorda",
+        "Sinciciotrofoblasto",
+        "Corpo lúteo do pai"
+      ],
+      "correta": 2,
+      "explicacao": "O sinciciotrofoblasto invade o endométrio e secreta hCG, que mantém o corpo lúteo produzindo progesterona."
+    },
+    {
+      "id": "embriologia-12",
+      "topico": "gastrulacao",
+      "nivel": "conceitual",
+      "pergunta": "A gastrulação é o processo que:",
+      "opcoes": [
+        "Separa o óvulo dos corpúsculos polares",
+        "Faz a implantação do blastocisto",
+        "Forma o cordão umbilical",
+        "Forma os três folhetos germinativos a partir do epiblasto"
+      ],
+      "correta": 3,
+      "explicacao": "Na terceira semana as células migram pela linha primitiva e originam ectoderma, mesoderma e endoderma."
+    },
+    {
+      "id": "embriologia-13",
+      "topico": "gastrulacao",
+      "nivel": "conceitual",
+      "pergunta": "A estrutura que induz a formação da placa neural no ectoderma é a:",
+      "opcoes": [
+        "Notocorda",
+        "Placenta",
+        "Alantoide",
+        "Zona pelúcida"
+      ],
+      "correta": 0,
+      "explicacao": "A notocorda, de origem mesodérmica, libera sinais que fazem o ectoderma acima dela se espessar e formar a placa neural."
+    },
+    {
+      "id": "embriologia-14",
+      "topico": "gastrulacao",
+      "nivel": "aplicacao",
+      "pergunta": "Uma gestante pergunta qual é a fase mais crítica para exposição a medicamentos que causam malformações. A resposta correta é:",
+      "opcoes": [
+        "Apenas no último mês de gestação",
+        "Entre a 3ª e a 8ª semana, durante a organogênese",
+        "Somente antes da fecundação",
+        "Qualquer fase tem exatamente o mesmo risco"
+      ],
+      "correta": 1,
+      "explicacao": "Nesse período os órgãos estão se formando; agressões tendem a causar defeitos estruturais maiores do que no período fetal."
+    },
+    {
+      "id": "embriologia-15",
+      "topico": "gastrulacao",
+      "nivel": "analise",
+      "pergunta": "Uma falha no fechamento do tubo neural na 4ª semana pode causar:",
+      "opcoes": [
+        "Fenda palatina apenas",
+        "Gravidez ectópica",
+        "Espinha bífida ou anencefalia",
+        "Síndrome de Down"
+      ],
+      "correta": 2,
+      "explicacao": "Se o tubo não fecha na região caudal surge a espinha bífida; na região cranial, a anencefalia. O ácido fólico reduz esse risco."
+    },
+    {
+      "id": "embriologia-16",
+      "topico": "folhetos",
+      "nivel": "conceitual",
+      "pergunta": "O sistema nervoso central origina-se do:",
+      "opcoes": [
+        "Mesoderma",
+        "Endoderma",
+        "Trofoblasto",
+        "Ectoderma"
+      ],
+      "correta": 3,
+      "explicacao": "O tubo neural, que dá origem a encéfalo e medula, se forma a partir do ectoderma dorsal induzido pela notocorda."
+    },
+    {
+      "id": "embriologia-17",
+      "topico": "folhetos",
+      "nivel": "conceitual",
+      "pergunta": "O coração, os vasos sanguíneos e o sangue derivam do:",
+      "opcoes": [
+        "Mesoderma",
+        "Ectoderma",
+        "Endoderma",
+        "Epiblasto que vira âmnio"
+      ],
+      "correta": 0,
+      "explicacao": "O mesoderma lateral forma os tubos cardíacos e as ilhotas sanguíneas, base do sistema cardiovascular."
+    },
+    {
+      "id": "embriologia-18",
+      "topico": "folhetos",
+      "nivel": "conceitual",
+      "pergunta": "O epitélio que reveste o intestino e os pulmões tem origem no:",
+      "opcoes": [
+        "Ectoderma",
+        "Endoderma",
+        "Mesoderma",
+        "Crista neural"
+      ],
+      "correta": 1,
+      "explicacao": "O endoderma forma o revestimento interno do tubo digestivo e das vias aéreas, além do fígado e do pâncreas."
+    },
+    {
+      "id": "embriologia-19",
+      "topico": "folhetos",
+      "nivel": "aplicacao",
+      "pergunta": "Uma pesquisadora estuda células que migram da crista neural. Ela deve esperar encontrar derivados como:",
+      "opcoes": [
+        "Epitélio do estômago",
+        "Fibras do músculo cardíaco",
+        "Melanócitos e gânglios do sistema nervoso periférico",
+        "Hepatócitos"
+      ],
+      "correta": 2,
+      "explicacao": "A crista neural é ectodérmica e migra pelo corpo, formando melanócitos, gânglios, medula da adrenal e ossos da face."
+    },
+    {
+      "id": "embriologia-20",
+      "topico": "folhetos",
+      "nivel": "analise",
+      "pergunta": "A pele tem epiderme e derme. Sobre sua origem, é correto afirmar que:",
+      "opcoes": [
+        "As duas vêm do endoderma",
+        "A epiderme vem do mesoderma e a derme do ectoderma",
+        "As duas vêm apenas da crista neural",
+        "A epiderme vem do ectoderma e a derme do mesoderma"
+      ],
+      "correta": 3,
+      "explicacao": "O órgão combina folhetos: o epitélio superficial é ectodérmico e o tecido conjuntivo de sustentação é mesodérmico."
+    },
+    {
+      "id": "embriologia-21",
+      "topico": "anexos",
+      "nivel": "conceitual",
+      "pergunta": "No cordão umbilical humano normal, encontram-se:",
+      "opcoes": [
+        "Duas artérias e uma veia",
+        "Uma artéria e duas veias",
+        "Duas artérias e duas veias",
+        "Apenas uma veia"
+      ],
+      "correta": 0,
+      "explicacao": "As artérias umbilicais levam o sangue do feto para a placenta e a veia umbilical devolve o sangue oxigenado ao feto."
+    },
+    {
+      "id": "embriologia-22",
+      "topico": "anexos",
+      "nivel": "conceitual",
+      "pergunta": "A principal função do líquido amniótico é:",
+      "opcoes": [
+        "Produzir hormônios da gestação",
+        "Proteger o embrião contra choques e permitir seus movimentos",
+        "Fornecer anticorpos IgA ao feto",
+        "Realizar as trocas gasosas"
+      ],
+      "correta": 1,
+      "explicacao": "O líquido amortece impactos, evita aderências, mantém a temperatura estável e permite que o feto se movimente."
+    },
+    {
+      "id": "embriologia-23",
+      "topico": "anexos",
+      "nivel": "conceitual",
+      "pergunta": "Sobre a placenta, é correto afirmar que:",
+      "opcoes": [
+        "Impede a passagem de qualquer substância tóxica",
+        "É formada apenas por tecido materno",
+        "O sangue materno e o fetal normalmente não se misturam",
+        "Não produz hormônios"
+      ],
+      "correta": 2,
+      "explicacao": "As trocas ocorrem através da membrana placentária, que separa as duas circulações e deixa passar gases e nutrientes."
+    },
+    {
+      "id": "embriologia-24",
+      "topico": "anexos",
+      "nivel": "aplicacao",
+      "pergunta": "Um recém-nascido tem anticorpos contra sarampo nas primeiras semanas, mesmo sem vacina. Isso se explica porque:",
+      "opcoes": [
+        "O saco vitelino produziu anticorpos",
+        "O líquido amniótico funcionou como vacina",
+        "O cordão umbilical tem três veias",
+        "Anticorpos IgG da mãe atravessaram a placenta"
+      ],
+      "correta": 3,
+      "explicacao": "A IgG é a única classe de anticorpo que cruza a placenta, garantindo imunidade passiva nos primeiros meses de vida."
+    },
+    {
+      "id": "embriologia-25",
+      "topico": "anexos",
+      "nivel": "analise",
+      "pergunta": "Uma gestante consome álcool alegando que \"a placenta filtra tudo\". A resposta correta é:",
+      "opcoes": [
+        "A placenta é barreira parcial; o álcool atravessa e pode causar a síndrome alcoólica fetal",
+        "Está correta, a placenta bloqueia o álcool",
+        "O álcool só faz mal depois do parto",
+        "O álcool fica retido no líquido amniótico sem atingir o feto"
+      ],
+      "correta": 0,
+      "explicacao": "Moléculas pequenas e lipossolúveis como o etanol passam facilmente; não há dose segura de álcool na gestação."
+    },
+    {
+      "id": "embriologia-26",
+      "topico": "fetal-malformacoes",
+      "nivel": "conceitual",
+      "pergunta": "A talidomida, usada nos anos 1950–60, ficou conhecida por causar:",
+      "opcoes": [
+        "Excesso de surfactante pulmonar",
+        "Malformações graves nos membros (focomelia)",
+        "Gêmeos monozigóticos",
+        "Aumento do líquido amniótico apenas"
+      ],
+      "correta": 1,
+      "explicacao": "Tomada no início da gestação, ela interferiu na formação dos membros, tornando-se o exemplo clássico de teratógeno."
+    },
+    {
+      "id": "embriologia-27",
+      "topico": "fetal-malformacoes",
+      "nivel": "conceitual",
+      "pergunta": "O ácido fólico é recomendado antes e no início da gestação para reduzir:",
+      "opcoes": [
+        "A produção de hCG",
+        "O tamanho da placenta",
+        "Defeitos do tubo neural",
+        "A quantidade de líquido amniótico"
+      ],
+      "correta": 2,
+      "explicacao": "Ele participa da síntese de DNA na fase de fechamento do tubo neural, reduzindo casos de espinha bífida e anencefalia."
+    },
+    {
+      "id": "embriologia-28",
+      "topico": "fetal-malformacoes",
+      "nivel": "conceitual",
+      "pergunta": "O período fetal caracteriza-se principalmente por:",
+      "opcoes": [
+        "Formação dos três folhetos germinativos",
+        "Implantação do blastocisto",
+        "Clivagem do zigoto",
+        "Crescimento e amadurecimento dos órgãos já formados"
+      ],
+      "correta": 3,
+      "explicacao": "A partir da 9ª semana o corpo cresce e os órgãos amadurecem; a maior parte das estruturas já surgiu na organogênese."
+    },
+    {
+      "id": "embriologia-29",
+      "topico": "fetal-malformacoes",
+      "nivel": "aplicacao",
+      "pergunta": "Um bebê nasceu com 30 semanas e apresenta dificuldade para respirar. A causa mais provável ligada ao desenvolvimento é:",
+      "opcoes": [
+        "Pouco surfactante nos pulmões ainda imaturos",
+        "Excesso de ácido fólico",
+        "Falha no fechamento do tubo neural",
+        "Presença de duas artérias umbilicais"
+      ],
+      "correta": 0,
+      "explicacao": "O surfactante reduz a tensão superficial dos alvéolos; antes do fim da gestação sua produção é insuficiente e os alvéolos colapsam."
+    },
+    {
+      "id": "embriologia-30",
+      "topico": "fetal-malformacoes",
+      "nivel": "analise",
+      "pergunta": "Duas gestantes tiveram rubéola, uma na 6ª e outra na 36ª semana. Qual tem maior risco de malformações estruturais no bebê?",
+      "opcoes": [
+        "A da 36ª semana, por estar mais perto do parto",
+        "A da 6ª semana, pois a infecção ocorreu durante a organogênese",
+        "As duas têm exatamente o mesmo risco",
+        "Nenhuma, pois a rubéola não atravessa a placenta"
+      ],
+      "correta": 1,
+      "explicacao": "O momento da exposição é decisivo: no período embrionário os órgãos estão se formando e defeitos como catarata e cardiopatia são mais prováveis."
+    }
+  ]
+}
