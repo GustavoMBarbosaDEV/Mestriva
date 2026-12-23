@@ -1,0 +1,465 @@
+{
+  "id": "forragicultura",
+  "nome": "Forragicultura e Pastagens",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "especies",
+      "nome": "Plantas forrageiras",
+      "resumo": "### Gramíneas e leguminosas\n- **Gramíneas tropicais** são quase todas de metabolismo **C4**: fotossíntese eficiente em **calor e luz forte**, alta produção, porém menos proteína que as leguminosas.\n- **Leguminosas** fazem **fixação biológica de nitrogênio** com bactérias (*rizóbios*) nos nódulos das raízes: melhoram a proteína da dieta e a fertilidade do solo.\n\n### Principais gramíneas no Brasil\n- **Braquiárias** (*Urochloa*/*Brachiaria*): **Marandu** (*brizantha*, a mais plantada), **decumbens** (solo pobre, mas sujeita a cigarrinha), **humidicola** (tolera solo **mal drenado**), Piatã, Xaraés.\n- **Panicum** (*Megathyrsus maximus*): **Mombaça**, **Tanzânia**, Zuri — **touceiras altas**, muito produtivas, **exigentes em fertilidade**; vão bem em pastejo **rotacionado**.\n- **Cynodon**: **Tifton 85**, coastcross, estrelas — porte baixo, ótimas para **feno**.\n- **Capim-elefante** (*Cenchrus purpureus*): capineira para corte, alta produção.\n- **Andropogon**: solos ácidos e arenosos.\n\n### Leguminosas forrageiras\n**Estilosantes** (Campo Grande), **amendoim forrageiro**, **leucena**, **guandu**, **alfafa** (clima ameno, solo corrigido), **calopogônio**.\n\n### Escolha da espécie\nConsiderar **fertilidade do solo**, **drenagem**, clima, **finalidade** (pastejo, corte, feno), nível tecnológico e espécie animal.",
+      "revisao": "**Lembre:** gramíneas tropicais são C4 e produzem muito; leguminosas fixam N; Panicum exige solo fértil; humidicola tolera encharcamento; Tifton é ótimo para feno; escolha conforme solo e uso."
+    },
+    {
+      "id": "manejo",
+      "nome": "Manejo do pastejo",
+      "resumo": "### Métodos de lotação\n- **Contínua**: os animais ficam no mesmo pasto o tempo todo; ajusta-se o número de animais para manter a **altura-alvo**. Combina com capins de porte baixo (braquiárias).\n- **Rotacionada (intermitente)**: o pasto é dividido em **piquetes**; cada um tem **período de ocupação** e **período de descanso**. Combina com capins de touceira (Panicum, capim-elefante).\n\n### Quando entrar e quando sair\n- Critério moderno: entrar quando o dossel intercepta cerca de **95% da luz** — ponto de máximo acúmulo de folhas antes de aumentar colmo e material morto.\n- Na prática, usa-se a **altura**: ex. Mombaça **entrada ~90 cm**, **saída ~45 cm**; Marandu em rotação **entrada ~25–30 cm**, **saída ~15 cm**.\n- Saída baixa demais retira as reservas e pontos de crescimento (**superpastejo**); alta demais acumula colmo e material morto (**subpastejo**).\n\n### Número de piquetes\n**Nº de piquetes = (período de descanso ÷ período de ocupação) + 1**.\n\n### Capacidade de suporte\nQuantidade de animais (UA/ha) que a pastagem mantém sem se degradar. Varia com a estação: menor na **seca**.",
+      "revisao": "**Lembre:** contínua para capins baixos, rotacionada para touceiras; entrar perto de 95% de interceptação de luz; respeitar a altura de saída; piquetes = descanso ÷ ocupação + 1."
+    },
+    {
+      "id": "formacao",
+      "nome": "Formação e adubação de pastagens",
+      "resumo": "### Antes de plantar\n- **Amostragem e análise de solo**: base para calagem e adubação.\n- **Calagem**: corrige a acidez e fornece Ca e Mg; calculada pela **saturação por bases** desejada (ex.: 40–50% para braquiárias, 60–70% para Panicum e Cynodon).\n- **Fósforo** na formação: essencial para o **enraizamento** e o perfilhamento; solos do Cerrado são muito pobres em P.\n\n### Sementes\n- **Valor cultural (VC) = pureza (%) × germinação (%) ÷ 100**.\n- A recomendação é dada em **pontos de VC** ou **sementes puras viáveis** por hectare: kg de semente = pontos de VC desejados ÷ VC do lote.\n\n### Plantio\nPreparo do solo, semeadura a lanço ou em linha, profundidade rasa (sementes pequenas), **pastejo de formação** leve quando o capim cobre o solo, para estimular perfilhamento.\n\n### Manutenção\n- **Nitrogênio** é o nutriente que mais aumenta a produção de gramíneas: resposta direta em massa e capacidade de suporte, desde que haja chuva.\n- Reposição periódica de **P e K**, conforme análise.\n- Sem reposição de nutrientes, a produção cai ano a ano e a pastagem degrada.",
+      "revisao": "**Lembre:** analise o solo; calagem pela saturação por bases; fósforo forma raiz; VC = pureza × germinação ÷ 100; nitrogênio é o grande motor da produção de capim."
+    },
+    {
+      "id": "degradacao",
+      "nome": "Degradação e recuperação",
+      "resumo": "### O que é\nPerda progressiva de **vigor**, **produtividade** e capacidade de **recuperação natural** da pastagem, até não sustentar a produção animal esperada.\n\n### Causas principais\n- **Manejo inadequado**: lotação acima da capacidade de suporte, falta de descanso.\n- **Falta de reposição de nutrientes** (sobretudo N e P).\n- Escolha errada da espécie, formação mal feita, pragas (**cigarrinha-das-pastagens**), cupins, fogo frequente.\n\n### Sinais\nSolo **descoberto**, **plantas invasoras**, **cupinzeiros**, **erosão** (sulcos), touceiras falhadas, queda no ganho de peso.\n\n### Como resolver\n- **Recuperação**: manter a mesma espécie, corrigindo manejo, adubando e controlando invasoras (degradação leve).\n- **Renovação**: trocar a espécie por outra mais adequada.\n- **Reforma**: refazer com preparo de solo — às vezes com uma **lavoura** antes.\n- **Integração Lavoura-Pecuária (ILP)** e **Lavoura-Pecuária-Floresta (ILPF)**: a lavoura paga parte da recuperação e o adubo residual beneficia o capim. Ex.: **sistema Santa Fé** — **milho consorciado com braquiária**; após a colheita, o pasto já está formado.",
+      "revisao": "**Lembre:** degradação vem de lotação acima da capacidade e de falta de adubo; sinais são solo descoberto, invasoras, cupins e erosão; recuperação mantém a espécie; ILP e Santa Fé usam a lavoura para pagar a reforma."
+    },
+    {
+      "id": "conservacao",
+      "nome": "Silagem e feno",
+      "resumo": "### Silagem\nForragem conservada por **fermentação anaeróbia**: bactérias **láticas** transformam açúcares em **ácido lático**, o **pH cai** (cerca de 3,8 a 4,2) e a massa se estabiliza.\n- **Milho**: colher com **30–35% de matéria seca**, grãos com a **linha do leite entre 1/2 e 2/3**.\n- Etapas: picar fino e por igual → **compactar** bem em camadas → **vedar** rápido com lona → abrir só após cerca de 30 dias.\n- Falhas: pouca compactação ou vedação ruim deixam **oxigênio** → mofo, aquecimento e perdas; MS baixa demais → **efluente** e fermentação butírica; MS alta → difícil compactar.\n- **Capins** têm pouco açúcar e muita água; precisam de murcha ou aditivos.\n\n### Feno\nForragem **desidratada** até cerca de **85–90% de MS** (10–15% de umidade) para não mofar.\n- Plantas de colmo fino e muita folha: **Tifton**, coastcross, **alfafa**.\n- Corte → secagem no campo com revolvimento → enleiramento → enfardamento → armazenagem coberta.\n\n### Pré-secado (haylage)\nForragem murcha até ~40–60% de MS e embalada em filme plástico: fermenta pouco e conserva-se sem ar.\n\n### Por que conservar\nPara guardar o excesso das águas e alimentar o rebanho na **seca**, quando o pasto produz pouco.",
+      "revisao": "**Lembre:** silagem é fermentação sem ar com ácido lático e pH ~4; milho com 30–35% de MS e linha do leite 1/2 a 2/3; compactar e vedar bem; feno precisa chegar a 85–90% de MS."
+    },
+    {
+      "id": "valor",
+      "nome": "Valor nutritivo e estacionalidade",
+      "resumo": "### Idade da planta\nCom a **maturidade**, a forrageira acumula **colmo**, **FDN** e **lignina**; caem a **proteína** e a **digestibilidade**. A **relação folha:colmo** é um bom indicador prático de qualidade.\n\n### Produção ao longo do ano\n- Nas **águas** (calor, chuva, luz): crescimento rápido, sobra de forragem.\n- Na **seca** (frio e falta de água): produção cai muito — **estacionalidade**. O gado pode **perder peso** se nada for feito.\n\n### Estratégias para a seca\n- **Vedação ou diferimento**: tirar os animais de um pasto no fim das águas para acumular forragem e usá-la na seca (qualidade menor, mas massa disponível).\n- **Silagem**, **feno**, **cana com ureia**, **capineira**.\n- **Suplementação**: sal mineral (sempre), **proteinado** na seca (corrige a falta de proteína e melhora o uso da fibra), ração em semiconfinamento.\n- Ajustar a **lotação** (vender ou confinar animais).\n\n### Animais\nO consumo depende de **massa disponível**, **estrutura do pasto** (altura, folhas acessíveis) e **qualidade**; o animal seleciona folhas sempre que pode.",
+      "revisao": "**Lembre:** planta velha tem mais fibra e lignina e menos proteína; nas águas sobra, na seca falta; vede pastos no fim das águas; proteinado corrige a falta de proteína na seca."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "forragicultura-1",
+      "topico": "especies",
+      "nivel": "conceitual",
+      "pergunta": "Qual a principal vantagem das leguminosas forrageiras em uma pastagem?",
+      "opcoes": [
+        "Fixam nitrogênio do ar em associação com rizóbios, melhorando a proteína e o solo",
+        "Produzem mais massa que qualquer gramínea C4",
+        "Não precisam de nenhum nutriente do solo",
+        "Resistem a qualquer pressão de pastejo"
+      ],
+      "correta": 0,
+      "explicacao": "Os rizóbios nos nódulos transformam N₂ do ar em formas que a planta usa, elevando a proteína da forragem e o N do solo."
+    },
+    {
+      "id": "forragicultura-2",
+      "topico": "especies",
+      "nivel": "conceitual",
+      "pergunta": "Os capins Mombaça e Tanzânia pertencem a qual grupo e qual é a sua principal exigência?",
+      "opcoes": [
+        "Braquiárias, adaptadas a solo muito pobre",
+        "Panicum (Megathyrsus maximus), exigentes em fertilidade do solo",
+        "Cynodon, de porte rasteiro para feno",
+        "Leguminosas, que dispensam adubação"
+      ],
+      "correta": 1,
+      "explicacao": "São capins de touceira alta, muito produtivos, mas que só expressam o potencial em solos corrigidos e adubados."
+    },
+    {
+      "id": "forragicultura-3",
+      "topico": "especies",
+      "nivel": "conceitual",
+      "pergunta": "Gramíneas tropicais como as braquiárias têm metabolismo C4. Isso significa que:",
+      "opcoes": [
+        "Crescem melhor em clima frio",
+        "Fixam nitrogênio do ar",
+        "São eficientes em fotossíntese sob calor e alta luminosidade",
+        "Não perdem qualidade com a idade"
+      ],
+      "correta": 2,
+      "explicacao": "A via C4 concentra CO₂ e evita perdas por fotorrespiração, dando alta produção em clima quente e ensolarado."
+    },
+    {
+      "id": "forragicultura-4",
+      "topico": "especies",
+      "nivel": "aplicacao",
+      "pergunta": "Um produtor vai formar pasto numa baixada que fica encharcada parte do ano. Qual gramínea é mais indicada?",
+      "opcoes": [
+        "Capim Mombaça",
+        "Alfafa",
+        "Tifton 85 em solo sem drenagem",
+        "Brachiaria humidicola"
+      ],
+      "correta": 3,
+      "explicacao": "A humidicola tolera solo mal drenado e encharcamento temporário, onde capins exigentes como o Mombaça falham."
+    },
+    {
+      "id": "forragicultura-5",
+      "topico": "especies",
+      "nivel": "analise",
+      "pergunta": "Para produzir feno de boa qualidade em clima tropical, a escolha mais comum de gramínea é:",
+      "opcoes": [
+        "Cynodon, como o Tifton 85, de colmos finos e secagem rápida",
+        "Capim-elefante de colmo grosso",
+        "Mombaça em touceiras altas",
+        "Brachiaria humidicola em solo encharcado"
+      ],
+      "correta": 0,
+      "explicacao": "Colmos finos e muitas folhas secam depressa e por igual no campo, o que é essencial para um feno com boa qualidade."
+    },
+    {
+      "id": "forragicultura-6",
+      "topico": "manejo",
+      "nivel": "conceitual",
+      "pergunta": "No pastejo rotacionado, o critério de entrada dos animais associado a cerca de 95% de interceptação de luz busca:",
+      "opcoes": [
+        "Esperar a planta florescer e produzir sementes",
+        "Colher o máximo de folhas antes que aumentem colmos e material morto",
+        "Deixar o capim o mais alto possível",
+        "Evitar qualquer rebrota do capim"
+      ],
+      "correta": 1,
+      "explicacao": "Nesse ponto o acúmulo de folhas é máximo; passar dele aumenta o colmo e a senescência, e a qualidade cai."
+    },
+    {
+      "id": "forragicultura-7",
+      "topico": "manejo",
+      "nivel": "conceitual",
+      "pergunta": "O superpastejo, com saída muito abaixo da altura recomendada, tende a causar:",
+      "opcoes": [
+        "Acúmulo de colmos e material morto",
+        "Aumento da cobertura do solo",
+        "Rebrota lenta, perda de reservas e caminho para a degradação",
+        "Excesso de forragem sobrando no piquete"
+      ],
+      "correta": 2,
+      "explicacao": "Remover folhas e pontos de crescimento demais deixa a planta sem área foliar e reservas para rebrotar, abrindo espaço para invasoras."
+    },
+    {
+      "id": "forragicultura-8",
+      "topico": "manejo",
+      "nivel": "conceitual",
+      "pergunta": "Qual método de lotação é mais indicado para capins de touceira alta, como o Mombaça?",
+      "opcoes": [
+        "Lotação contínua com qualquer número de animais",
+        "Pastejo apenas na seca",
+        "Nenhum pastejo, só corte para feno",
+        "Lotação rotacionada, com piquetes, ocupação e descanso"
+      ],
+      "correta": 3,
+      "explicacao": "Touceiras altas acumulam colmo rápido; o rotacionado controla altura de entrada e saída e o tempo de descanso."
+    },
+    {
+      "id": "forragicultura-9",
+      "topico": "manejo",
+      "nivel": "aplicacao",
+      "pergunta": "Um sistema rotacionado terá 30 dias de descanso e 3 dias de ocupação por piquete. Quantos piquetes são necessários?",
+      "opcoes": [
+        "11",
+        "10",
+        "33",
+        "90"
+      ],
+      "correta": 0,
+      "explicacao": "Nº de piquetes = descanso ÷ ocupação + 1 = 30 ÷ 3 + 1 = 11; assim, quando o lote volta ao primeiro, ele descansou 30 dias."
+    },
+    {
+      "id": "forragicultura-10",
+      "topico": "manejo",
+      "nivel": "analise",
+      "pergunta": "Num pasto de Mombaça manejado com saída a 70 cm, o produtor percebe muito colmo e folhas mortas. Isso indica:",
+      "opcoes": [
+        "Superpastejo; deve-se tirar os animais mais cedo",
+        "Subpastejo; a altura de saída deve baixar para perto de 45 cm",
+        "Falta de descanso; os piquetes devem ser menores",
+        "Pasto ideal, sem ajuste necessário"
+      ],
+      "correta": 1,
+      "explicacao": "Resíduo alto demais deixa colmos envelhecerem e sombrear a base; descer à altura de saída recomendada renova folhas."
+    },
+    {
+      "id": "forragicultura-11",
+      "topico": "formacao",
+      "nivel": "conceitual",
+      "pergunta": "Na formação de pastagens no Cerrado, o fósforo é especialmente importante porque:",
+      "opcoes": [
+        "Corrige a acidez do solo",
+        "Substitui a calagem",
+        "Estimula o enraizamento e o perfilhamento, e esses solos são muito pobres nele",
+        "Elimina a necessidade de sementes de qualidade"
+      ],
+      "correta": 2,
+      "explicacao": "Sem P a plântula enraíza mal e perfilha pouco; como os solos do Cerrado têm pouco P disponível, a adubação de formação é decisiva."
+    },
+    {
+      "id": "forragicultura-12",
+      "topico": "formacao",
+      "nivel": "conceitual",
+      "pergunta": "Em pastagens já formadas de gramíneas, qual nutriente costuma dar a maior resposta em produção de forragem?",
+      "opcoes": [
+        "Boro",
+        "Enxofre",
+        "Molibdênio",
+        "Nitrogênio"
+      ],
+      "correta": 3,
+      "explicacao": "O N acelera o crescimento de folhas e perfilhos; havendo água, cada kg aplicado vira mais forragem e mais animais por hectare."
+    },
+    {
+      "id": "forragicultura-13",
+      "topico": "formacao",
+      "nivel": "conceitual",
+      "pergunta": "Para que serve a calagem na formação de uma pastagem?",
+      "opcoes": [
+        "Corrigir a acidez e fornecer cálcio e magnésio",
+        "Fornecer nitrogênio para as gramíneas",
+        "Controlar plantas daninhas",
+        "Aumentar a matéria orgânica de imediato"
+      ],
+      "correta": 0,
+      "explicacao": "O calcário neutraliza o alumínio tóxico, eleva o pH e a saturação por bases e ainda supre Ca e Mg."
+    },
+    {
+      "id": "forragicultura-14",
+      "topico": "formacao",
+      "nivel": "aplicacao",
+      "pergunta": "Um lote de sementes tem 60% de pureza e 70% de germinação. Qual é o valor cultural?",
+      "opcoes": [
+        "130%",
+        "42%",
+        "10%",
+        "65%"
+      ],
+      "correta": 1,
+      "explicacao": "VC = pureza × germinação ÷ 100 = 60 × 70 ÷ 100 = 42%; só 42% do peso do lote são sementes puras capazes de germinar."
+    },
+    {
+      "id": "forragicultura-15",
+      "topico": "formacao",
+      "nivel": "analise",
+      "pergunta": "A recomendação é de 300 pontos de VC por hectare e o lote comprado tem VC de 50%. Quantos kg de semente usar por hectare?",
+      "opcoes": [
+        "15 kg",
+        "150 kg",
+        "6 kg",
+        "3 kg"
+      ],
+      "correta": 2,
+      "explicacao": "kg/ha = pontos de VC ÷ VC do lote = 300 ÷ 50 = 6 kg; lotes de VC menor exigem mais quilos para a mesma população."
+    },
+    {
+      "id": "forragicultura-16",
+      "topico": "degradacao",
+      "nivel": "conceitual",
+      "pergunta": "Quais são as duas causas mais comuns de degradação de pastagens no Brasil?",
+      "opcoes": [
+        "Excesso de chuva e uso de leguminosas",
+        "Adubação nitrogenada e pastejo rotacionado",
+        "Uso de sementes certificadas e calagem",
+        "Lotação acima da capacidade de suporte e falta de reposição de nutrientes"
+      ],
+      "correta": 3,
+      "explicacao": "Animais demais retiram folhas sem tempo de recuperação e o solo vai perdendo nutrientes que nunca são repostos."
+    },
+    {
+      "id": "forragicultura-17",
+      "topico": "degradacao",
+      "nivel": "conceitual",
+      "pergunta": "O sistema Santa Fé, usado na integração lavoura-pecuária, consiste em:",
+      "opcoes": [
+        "Cultivar milho consorciado com braquiária, deixando o pasto formado após a colheita",
+        "Queimar o pasto antes de plantar soja",
+        "Plantar eucalipto em área de pasto sem gado",
+        "Usar apenas leguminosas na pastagem"
+      ],
+      "correta": 0,
+      "explicacao": "O milho paga parte dos custos e a braquiária se estabelece junto, aproveitando o adubo residual da lavoura."
+    },
+    {
+      "id": "forragicultura-18",
+      "topico": "degradacao",
+      "nivel": "conceitual",
+      "pergunta": "Recuperar uma pastagem, em oposição a renová-la, significa:",
+      "opcoes": [
+        "Trocar a espécie por outra mais produtiva",
+        "Manter a mesma espécie forrageira, corrigindo manejo e fertilidade",
+        "Abandonar a área para regeneração natural",
+        "Converter a área em lavoura definitiva"
+      ],
+      "correta": 1,
+      "explicacao": "Na recuperação a forrageira ainda tem estande razoável; basta adubar, controlar invasoras e ajustar a lotação."
+    },
+    {
+      "id": "forragicultura-19",
+      "topico": "degradacao",
+      "nivel": "aplicacao",
+      "pergunta": "Um pasto de braquiária tem muitas invasoras, cupinzeiros e solo exposto em várias manchas. O primeiro passo técnico é:",
+      "opcoes": [
+        "Aumentar o número de animais para limpar a área",
+        "Queimar a área todo ano",
+        "Fazer análise de solo e ajustar a lotação à capacidade de suporte",
+        "Plantar mais capim sem corrigir nada"
+      ],
+      "correta": 2,
+      "explicacao": "Sem saber o que falta no solo e sem reduzir a pressão de pastejo, qualquer replantio volta a degradar."
+    },
+    {
+      "id": "forragicultura-20",
+      "topico": "degradacao",
+      "nivel": "analise",
+      "pergunta": "Por que a integração lavoura-pecuária costuma ser vantajosa para recuperar pastagens degradadas?",
+      "opcoes": [
+        "Porque dispensa totalmente a adubação",
+        "Porque elimina a necessidade de manejo do pastejo",
+        "Porque a lavoura impede o crescimento de qualquer planta",
+        "A receita da lavoura cobre parte dos custos e o adubo residual nutre o capim"
+      ],
+      "correta": 3,
+      "explicacao": "A correção do solo e a adubação feitas para a lavoura ficam disponíveis para o capim, e a venda dos grãos financia a reforma."
+    },
+    {
+      "id": "forragicultura-21",
+      "topico": "conservacao",
+      "nivel": "conceitual",
+      "pergunta": "O que garante a conservação de uma silagem bem feita?",
+      "opcoes": [
+        "Fermentação anaeróbia com produção de ácido lático e queda do pH",
+        "Secagem ao sol até 90% de matéria seca",
+        "Adição de sal em grande quantidade",
+        "Exposição ao ar para eliminar fungos"
+      ],
+      "correta": 0,
+      "explicacao": "Sem oxigênio, bactérias láticas acidificam a massa; com pH perto de 4, os microrganismos que estragariam a silagem param."
+    },
+    {
+      "id": "forragicultura-22",
+      "topico": "conservacao",
+      "nivel": "conceitual",
+      "pergunta": "Qual o ponto de colheita recomendado para silagem de milho?",
+      "opcoes": [
+        "Planta ainda sem espigas",
+        "Entre 30 e 35% de MS, com a linha do leite entre 1/2 e 2/3 do grão",
+        "Grão totalmente seco para colheita de grãos",
+        "Qualquer momento, desde que esteja verde"
+      ],
+      "correta": 1,
+      "explicacao": "Nesse ponto há bom teor de amido e umidade adequada para compactar e fermentar sem perder efluente."
+    },
+    {
+      "id": "forragicultura-23",
+      "topico": "conservacao",
+      "nivel": "conceitual",
+      "pergunta": "Para que o feno não mofe no armazenamento, a forragem deve ser desidratada até cerca de:",
+      "opcoes": [
+        "30 a 35% de matéria seca",
+        "50% de matéria seca",
+        "85 a 90% de matéria seca",
+        "100% de umidade"
+      ],
+      "correta": 2,
+      "explicacao": "Com 10 a 15% de umidade, fungos e bactérias não conseguem se multiplicar, e o feno se mantém estável."
+    },
+    {
+      "id": "forragicultura-24",
+      "topico": "conservacao",
+      "nivel": "aplicacao",
+      "pergunta": "Ao abrir o silo, o produtor encontra mofo e aquecimento nas camadas de cima. A causa mais provável é:",
+      "opcoes": [
+        "Excesso de ácido lático",
+        "Colheita do milho no ponto certo",
+        "Uso de lona nova",
+        "Compactação insuficiente ou vedação mal feita, permitindo entrada de ar"
+      ],
+      "correta": 3,
+      "explicacao": "O oxigênio permite que fungos e leveduras consumam a massa, gerando calor e mofo; compactar e vedar bem evita isso."
+    },
+    {
+      "id": "forragicultura-25",
+      "topico": "conservacao",
+      "nivel": "analise",
+      "pergunta": "Ensilar capim novo, muito úmido, sem murcha ou aditivo, tende a resultar em:",
+      "opcoes": [
+        "Perda de efluente e fermentação indesejável, por excesso de água e pouco açúcar",
+        "Silagem perfeita, igual à de milho",
+        "Feno de ótima qualidade",
+        "Pouca perda porque capim não fermenta"
+      ],
+      "correta": 0,
+      "explicacao": "Com pouca matéria seca e pouco açúcar, o pH demora a cair, escorre efluente e podem dominar clostrídios (fermentação butírica)."
+    },
+    {
+      "id": "forragicultura-26",
+      "topico": "valor",
+      "nivel": "conceitual",
+      "pergunta": "À medida que uma forrageira amadurece, o que acontece com seu valor nutritivo?",
+      "opcoes": [
+        "Aumentam proteína e digestibilidade",
+        "Aumentam fibra e lignina, e caem proteína e digestibilidade",
+        "Não há mudança no valor nutritivo",
+        "Diminuem fibra e lignina"
+      ],
+      "correta": 1,
+      "explicacao": "A planta investe em colmo e estruturas de sustentação lignificadas; por isso forragem velha é mais fibrosa e menos aproveitada."
+    },
+    {
+      "id": "forragicultura-27",
+      "topico": "valor",
+      "nivel": "conceitual",
+      "pergunta": "Vedação ou diferimento de pastagem consiste em:",
+      "opcoes": [
+        "Cercar o pasto para impedir a entrada de chuva",
+        "Queimar o pasto antes da seca",
+        "Retirar os animais de uma área no fim das águas para acumular forragem para a seca",
+        "Adubar o pasto na seca sem chuva"
+      ],
+      "correta": 2,
+      "explicacao": "A forragem acumulada no fim das águas fica em pé como reserva para os meses em que o pasto quase não cresce."
+    },
+    {
+      "id": "forragicultura-28",
+      "topico": "valor",
+      "nivel": "conceitual",
+      "pergunta": "Por que se fornece suplemento proteinado ao gado a pasto durante a seca?",
+      "opcoes": [
+        "Para substituir completamente o pasto",
+        "Para aumentar o teor de lignina",
+        "Para reduzir o consumo de água",
+        "Para corrigir a falta de proteína do pasto seco e melhorar o uso da fibra"
+      ],
+      "correta": 3,
+      "explicacao": "No pasto seco a proteína fica abaixo do mínimo para os micróbios do rúmen; o proteinado reativa a digestão da fibra."
+    },
+    {
+      "id": "forragicultura-29",
+      "topico": "valor",
+      "nivel": "aplicacao",
+      "pergunta": "Num rebanho que perde peso todo ano entre junho e setembro, qual medida ataca a causa?",
+      "opcoes": [
+        "Planejar volumoso para a seca (vedação, silagem ou feno) e suplementar",
+        "Aumentar a lotação nesse período",
+        "Suspender o sal mineral na seca",
+        "Vender todas as matrizes em julho"
+      ],
+      "correta": 0,
+      "explicacao": "A perda de peso vem da estacionalidade da produção do pasto; é preciso guardar ou produzir alimento para esses meses."
+    },
+    {
+      "id": "forragicultura-30",
+      "topico": "valor",
+      "nivel": "analise",
+      "pergunta": "Dois pastos têm a mesma massa total, mas um tem alta relação folha:colmo e o outro, baixa. O desempenho animal tende a ser:",
+      "opcoes": [
+        "Igual, pois só a massa total importa",
+        "Melhor no pasto com mais folhas, por ser mais digestível e fácil de colher",
+        "Melhor no pasto com mais colmos",
+        "Zero nos dois pastos"
+      ],
+      "correta": 1,
+      "explicacao": "Folhas têm mais proteína e menos fibra, e o animal as colhe com facilidade; pasto com muito colmo limita consumo e ganho."
+    }
+  ]
+}

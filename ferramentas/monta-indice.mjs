@@ -2216,6 +2216,60 @@ export const EXTRA = {
       "Inglês para Fins Acadêmicos",
       "Língua Estrangeira Instrumental - Inglês"
     ]
+  },
+  "zootecnia": {
+    "area": "Agrárias",
+    "apelidos": [
+      "Zootecnia",
+      "Zootecnia Geral",
+      "Introdução à Zootecnia",
+      "Zootecnia I",
+      "Produção Animal",
+      "Produção Animal I",
+      "Nutrição Animal",
+      "Nutrição de Ruminantes",
+      "Nutrição de Monogástricos",
+      "Alimentos e Alimentação Animal",
+      "Reprodução Animal",
+      "Biotecnologia da Reprodução Animal",
+      "Melhoramento Genético Animal",
+      "Melhoramento Animal",
+      "Bovinocultura",
+      "Bovinocultura de Corte",
+      "Bovinocultura de Leite",
+      "Avicultura",
+      "Suinocultura"
+    ]
+  },
+  "forragicultura": {
+    "area": "Agrárias",
+    "apelidos": [
+      "Forragicultura",
+      "Forragicultura e Pastagens",
+      "Forragicultura I",
+      "Pastagens",
+      "Manejo de Pastagens",
+      "Plantas Forrageiras",
+      "Forragicultura e Conservação de Forragens",
+      "Conservação de Forragens",
+      "Produção e Conservação de Forragens",
+      "Formação e Manejo de Pastagens"
+    ]
+  },
+  "melhoramento-plantas": {
+    "area": "Agrárias",
+    "apelidos": [
+      "Melhoramento de Plantas",
+      "Melhoramento Genético de Plantas",
+      "Melhoramento Genético Vegetal",
+      "Melhoramento Vegetal",
+      "Melhoramento de Plantas I",
+      "Melhoramento de Plantas II",
+      "Genética e Melhoramento de Plantas",
+      "Melhoramento de Plantas Cultivadas",
+      "Biotecnologia Vegetal",
+      "Recursos Genéticos Vegetais"
+    ]
   }
 };
 

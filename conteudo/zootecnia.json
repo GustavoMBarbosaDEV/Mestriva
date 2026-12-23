@@ -1,0 +1,465 @@
+{
+  "id": "zootecnia",
+  "nome": "Zootecnia",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "nutricao",
+      "nome": "Nutrição animal",
+      "resumo": "### Para que serve\nFornecer, ao menor custo, a **energia**, a **proteína**, os **minerais**, as **vitaminas** e a **água** de que o animal precisa para manter-se e produzir (carne, leite, ovos, lã, trabalho).\n\n### Medidas que aparecem em toda ração\n- **Matéria seca (MS)**: o que sobra tirando a água. Exigências e consumo são calculados em MS.\n- **Proteína bruta (PB)**: nitrogênio do alimento × **6,25** (a proteína tem, em média, 16% de N).\n- **NDT** (nutrientes digestíveis totais): medida de **energia** do alimento.\n- **FDN** (fibra em detergente neutro): parede celular; quanto maior, **menor o consumo** (enche o rúmen).\n- **FDA** (fibra em detergente ácido): parte menos digestível; quanto maior, **menor a digestibilidade**.\n\n### Alimentos\n- **Volumosos**: muita fibra (acima de ~18% de FB) — pasto, feno, silagem, capineira.\n- **Concentrados**: pouca fibra — **energéticos** (milho, sorgo, farelo de trigo) e **proteicos** (farelo de soja, farelo de algodão, acima de 20% de PB).\n- **Suplementos minerais e vitamínicos**, aditivos (ionóforos, enzimas, probióticos).\n\n### Monogástricos x ruminantes\nSuínos e aves dependem de **aminoácidos essenciais** prontos na ração: **lisina** é o primeiro limitante em suínos e **metionina** em aves, nas dietas de milho e soja. Ruminantes recebem proteína também dos micróbios do rúmen.\n\n### Conversão alimentar\n**CA = kg de alimento consumido ÷ kg de ganho de peso**. Quanto **menor**, melhor. Eficiência alimentar é o inverso.",
+      "revisao": "**Lembre:** PB = N × 6,25; FDN alto limita o consumo e FDA alto reduz a digestibilidade; volumoso tem muita fibra; conversão alimentar menor é melhor; lisina limita suínos e metionina limita aves."
+    },
+    {
+      "id": "ruminantes",
+      "nome": "Digestão dos ruminantes",
+      "resumo": "### O estômago de quatro compartimentos\n1. **Rúmen**: grande câmara de **fermentação** por bactérias, protozoários e fungos.\n2. **Retículo**: junto ao rúmen; retém corpos estranhos (arame → **reticulopericardite traumática**).\n3. **Omaso**: absorve água; folhas internas.\n4. **Abomaso**: o **estômago verdadeiro**, com ácido e enzimas, como o dos monogástricos.\n\n### O que a fermentação produz\n- **Ácidos graxos voláteis (AGV)**: **acético** (gordura do leite), **propiônico** (vira **glicose** no fígado) e **butírico**. São a principal fonte de energia do ruminante.\n- **Proteína microbiana**: os micróbios usam até **nitrogênio não proteico (ureia)** para crescer e depois são digeridos.\n- **Metano e CO₂**: eliminados pela eructação — perda de energia e gás de efeito estufa.\n\n### Ruminação\nO animal regurgita, remastiga e engole o alimento fibroso, reduzindo partículas e produzindo **saliva** com bicarbonato (tampão do pH).\n\n### Distúrbios\n- **Acidose ruminal**: excesso de concentrado rico em amido → muito ácido (lático) → pH baixo, diarreia, laminite. Prevenção: adaptação gradual, fibra efetiva.\n- **Timpanismo**: gás preso (leguminosas, espuma).\n- **Intoxicação por ureia**: dose alta ou sem adaptação.\n\n### Bezerro\nA **goteira esofágica** leva o leite direto ao abomaso; o rúmen se desenvolve com o consumo de concentrado e volumoso.",
+      "revisao": "**Lembre:** rúmen fermenta, abomaso é o estômago verdadeiro; AGV são a energia do ruminante e o propionato vira glicose; micróbios transformam ureia em proteína; acidose vem de amido demais sem adaptação."
+    },
+    {
+      "id": "reproducao",
+      "nome": "Reprodução animal",
+      "resumo": "### Ciclo estral\n- Duração média: **21 dias** em vacas, cabras e porcas; **17 dias** em ovelhas.\n- **Estro (cio)**: fase em que a fêmea aceita a monta. Na vaca dura cerca de **12 a 18 horas**, e a **ovulação ocorre depois do fim do cio** (cerca de 10 a 14 h).\n- **Hormônios**: FSH e LH (hipófise); **estradiol** (folículo, comportamento de cio); **progesterona** (corpo lúteo, mantém a gestação); **prostaglandina F2α** (útero, causa **luteólise** — destrói o corpo lúteo).\n\n### Inseminação artificial (IA)\n- Regra **manhã/tarde**: vaca vista em cio de manhã é inseminada à tarde; vista à tarde, na manhã seguinte.\n- Vantagens: uso de **touros melhoradores** (avaliados por DEP), controle de doenças, cruzamentos planejados.\n- **IATF**: inseminação em tempo fixo com protocolo hormonal (implante de progesterona, estradiol, PGF2α, eCG). Dispensa a observação de cio e permite inseminar muitas vacas no mesmo dia.\n\n### Gestação (médias)\n- Vaca: **~283 dias** (9 meses). Égua: **~340 dias**. Ovelha e cabra: **~150 dias**. Porca: **114 dias** (3 meses, 3 semanas e 3 dias).\n\n### Índices\n- **Intervalo entre partos** ideal na vaca: **12 meses** (um bezerro por ano).\n- **Taxa de prenhez**, **taxa de natalidade**, idade ao primeiro parto.\n- **Escore de condição corporal**: vacas magras demoram a voltar a ciclar.",
+      "revisao": "**Lembre:** ciclo de 21 dias; vaca ovula depois do fim do cio; progesterona mantém a gestação e PGF2α desfaz o corpo lúteo; IATF dispensa observar cio; porca gesta 114 dias e vaca ~283."
+    },
+    {
+      "id": "melhoramento",
+      "nome": "Melhoramento genético animal",
+      "resumo": "### Ideia básica\nO que se vê no animal (**fenótipo**, P) é a soma do **genótipo** (G) com o **ambiente** (A): **P = G + A**. Só a parte genética **aditiva** passa de forma previsível para os filhos.\n\n### Herdabilidade (h²)\nProporção da variação do fenótipo que se deve aos efeitos genéticos aditivos (0 a 1).\n- **Alta** (> 0,4): características de carcaça, altura, gordura no leite.\n- **Média** (0,2 a 0,4): ganho de peso, produção de leite.\n- **Baixa** (< 0,15): **fertilidade**, sobrevivência, intervalo entre partos.\n\n### Resposta à seleção\n**R = h² × S**, em que **S** (diferencial de seleção) é quanto os pais escolhidos superam a média do rebanho. O progresso **por ano** depende também do **intervalo de gerações**: gerações mais curtas → ganho anual maior.\n\n### DEP\n**Diferença esperada na progênie**: quanto se espera que os filhos de um reprodutor difiram da média, por herdarem **metade** dos genes dele. Usada em catálogos de touros.\n\n### Sistemas de acasalamento\n- **Seleção** dentro da raça: eficiente para características de h² média a alta.\n- **Cruzamento**: explora a **heterose** (vigor híbrido) — os mestiços superam a média dos pais, sobretudo em características de **baixa herdabilidade** (reprodução, sobrevivência). Ex.: cruzamento industrial Nelore × Angus.\n- **Endogamia** (parentes): aumenta a homozigose e pode causar **depressão endogâmica**.",
+      "revisao": "**Lembre:** P = G + A; h² alta responde bem à seleção, h² baixa (fertilidade) responde melhor ao cruzamento; R = h² × S; DEP é metade do valor genético do pai; endogamia traz depressão."
+    },
+    {
+      "id": "bovinos",
+      "nome": "Bovinocultura de corte e de leite",
+      "resumo": "### Raças\n- **Zebuínas** (*Bos indicus*): **Nelore**, Gir, Guzerá, Brahman. Adaptadas ao **calor**, mais resistentes a **carrapato** e parasitas; base do rebanho de corte brasileiro.\n- **Taurinas** (*Bos taurus*): **Angus**, Hereford (corte); **Holandês**, Jersey (leite). Precocidade e qualidade de carne, alta produção de leite, menos tolerantes ao calor.\n- **Cruzadas/compostas**: **Girolando** (Gir × Holandês), Brangus, Canchim.\n\n### Fases da pecuária de corte\n**Cria** (vaca + bezerro até a desmama, ~7 meses) → **recria** (desmama até o início da engorda) → **terminação/engorda** (a pasto, semiconfinamento ou **confinamento**).\n- **Unidade animal (UA)**: 450 kg de peso vivo. **Taxa de lotação**: UA por hectare.\n\n### Pecuária de leite\n- **Colostro** nas **primeiras horas** de vida: a placenta da vaca não passa anticorpos, então a imunidade do bezerro vem do colostro (imunidade passiva).\n- Lactação padrão de **305 dias** e período seco de ~60 dias antes do parto.\n- **Mastite**: inflamação do úbere. **CCS** (contagem de células somáticas) alta indica mastite; **CBT** (contagem bacteriana total) alta indica falha de higiene e refrigeração.\n- Ordenha: pré-dipping, teste da caneca de fundo escuro, pós-dipping.\n\n### Sanidade básica\nVacinação obrigatória contra **brucelose** (fêmeas de 3 a 8 meses), demais vacinas conforme o calendário oficial do estado, controle de carrapatos e verminoses.",
+      "revisao": "**Lembre:** zebu aguenta calor e carrapato, taurino produz mais em clima ameno; cria, recria e engorda; UA = 450 kg; colostro nas primeiras horas; CCS mede mastite e CBT mede higiene."
+    },
+    {
+      "id": "monogastricos",
+      "nome": "Avicultura e suinocultura",
+      "resumo": "### Avicultura de corte\n- Frango comercial abatido por volta de **42 dias**, com cerca de **2,5 a 3 kg** e conversão alimentar perto de **1,6 a 1,7**.\n- Sistema **integrado**: a empresa fornece pintinhos, ração e assistência; o produtor entra com galpão e mão de obra.\n- **Biosseguridade**: controle de acesso, **vazio sanitário** entre lotes, limpeza e desinfecção, cama tratada.\n- **Ambiência**: aquecimento nas primeiras semanas (pinto não regula bem a temperatura), ventilação e nebulização depois.\n\n### Postura\n- Poedeiras comerciais começam a pôr por volta de **18 a 20 semanas**.\n- O **fotoperíodo** (horas de luz) estimula a postura; diminuir a luz atrasa e aumentar a antecipa.\n\n### Suinocultura\n- Fases: **maternidade** (até a desmama, **21 a 28 dias**) → **creche** → **crescimento** → **terminação** (abate com ~110 a 130 kg).\n- Sistemas: **ciclo completo**, **UPL** (unidade produtora de leitões), unidade de terminação.\n- Leitões nascem com **pouca reserva de ferro** e o leite da porca é pobre em ferro → aplicação de **ferro** nos primeiros dias para prevenir anemia.\n- Suínos têm **poucas glândulas sudoríparas** e sofrem com o **calor**; usam lâmina d'água, nebulização e ventilação.\n\n### Dejetos\nEsterqueiras, **biodigestores** (biogás e biofertilizante) e uso agronômico planejado, para evitar poluir água e solo.",
+      "revisao": "**Lembre:** frango sai com ~42 dias e CA perto de 1,7; vazio sanitário entre lotes; luz estimula a postura; leitão precisa de ferro; suíno sofre com calor; desmama aos 21–28 dias."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "zootecnia-1",
+      "topico": "nutricao",
+      "nivel": "conceitual",
+      "pergunta": "Como se calcula a proteína bruta (PB) de um alimento na análise de rotina?",
+      "opcoes": [
+        "Multiplicando o teor de nitrogênio por 6,25",
+        "Somando gordura e fibra",
+        "Dividindo a matéria seca por 100",
+        "Subtraindo as cinzas da energia bruta"
+      ],
+      "correta": 0,
+      "explicacao": "A proteína tem em média 16% de nitrogênio, e 100 ÷ 16 = 6,25; por isso o N medido é multiplicado por esse fator."
+    },
+    {
+      "id": "zootecnia-2",
+      "topico": "nutricao",
+      "nivel": "conceitual",
+      "pergunta": "Qual é o principal efeito de um teor alto de FDN no volumoso oferecido a um ruminante?",
+      "opcoes": [
+        "Aumenta o teor de proteína",
+        "Reduz o consumo, porque a fibra ocupa espaço no rúmen",
+        "Eleva a energia do alimento",
+        "Elimina a necessidade de água"
+      ],
+      "correta": 1,
+      "explicacao": "A FDN representa a parede celular; por enchimento físico do rúmen, quanto mais FDN, menos alimento o animal consegue comer."
+    },
+    {
+      "id": "zootecnia-3",
+      "topico": "nutricao",
+      "nivel": "conceitual",
+      "pergunta": "Em dietas de milho e farelo de soja para suínos, o primeiro aminoácido limitante costuma ser a:",
+      "opcoes": [
+        "Glicina",
+        "Alanina",
+        "Lisina",
+        "Serina"
+      ],
+      "correta": 2,
+      "explicacao": "A lisina falta primeiro nessas dietas; por isso se usa lisina sintética para fechar a exigência sem excesso de proteína."
+    },
+    {
+      "id": "zootecnia-4",
+      "topico": "nutricao",
+      "nivel": "aplicacao",
+      "pergunta": "Um lote de frangos consumiu 4.200 kg de ração e ganhou 2.500 kg de peso. Qual a conversão alimentar?",
+      "opcoes": [
+        "0,60",
+        "2,50",
+        "6,70",
+        "1,68"
+      ],
+      "correta": 3,
+      "explicacao": "CA = alimento ÷ ganho = 4.200 ÷ 2.500 = 1,68 kg de ração por kg de ganho; quanto menor esse número, mais eficiente o lote."
+    },
+    {
+      "id": "zootecnia-5",
+      "topico": "nutricao",
+      "nivel": "analise",
+      "pergunta": "O farelo de soja e o milho grão são classificados, respectivamente, como:",
+      "opcoes": [
+        "Concentrado proteico e concentrado energético",
+        "Volumoso e concentrado proteico",
+        "Suplemento mineral e volumoso",
+        "Concentrado energético e volumoso"
+      ],
+      "correta": 0,
+      "explicacao": "Ambos têm pouca fibra (concentrados); o farelo de soja tem mais de 40% de PB e o milho é rico em amido, fonte de energia."
+    },
+    {
+      "id": "zootecnia-6",
+      "topico": "ruminantes",
+      "nivel": "conceitual",
+      "pergunta": "Qual compartimento é considerado o \"estômago verdadeiro\" do ruminante?",
+      "opcoes": [
+        "Rúmen",
+        "Abomaso",
+        "Retículo",
+        "Omaso"
+      ],
+      "correta": 1,
+      "explicacao": "O abomaso secreta ácido clorídrico e enzimas, fazendo a digestão química como o estômago dos animais monogástricos."
+    },
+    {
+      "id": "zootecnia-7",
+      "topico": "ruminantes",
+      "nivel": "conceitual",
+      "pergunta": "Qual é a principal fonte de energia absorvida pelo ruminante a partir da fermentação no rúmen?",
+      "opcoes": [
+        "Glicose absorvida no rúmen",
+        "Aminoácidos livres",
+        "Ácidos graxos voláteis (acético, propiônico e butírico)",
+        "Vitaminas do complexo B"
+      ],
+      "correta": 2,
+      "explicacao": "Os micróbios fermentam carboidratos em AGV, que são absorvidos pela parede do rúmen e suprem a maior parte da energia."
+    },
+    {
+      "id": "zootecnia-8",
+      "topico": "ruminantes",
+      "nivel": "conceitual",
+      "pergunta": "Por que ruminantes podem receber ureia na dieta como fonte de nitrogênio?",
+      "opcoes": [
+        "A ureia é absorvida já como proteína",
+        "A ureia fornece energia direta ao animal",
+        "O abomaso transforma ureia em gordura",
+        "Os micróbios do rúmen usam o nitrogênio da ureia para produzir proteína microbiana"
+      ],
+      "correta": 3,
+      "explicacao": "A ureia é nitrogênio não proteico; as bactérias o convertem em proteína própria, que depois é digerida no intestino."
+    },
+    {
+      "id": "zootecnia-9",
+      "topico": "ruminantes",
+      "nivel": "aplicacao",
+      "pergunta": "Novilhos passaram de pasto para dieta com 80% de milho em um dia e apresentaram diarreia, apatia e laminite. O problema mais provável é:",
+      "opcoes": [
+        "Acidose ruminal pela mudança brusca para dieta rica em amido",
+        "Falta de fibra no pasto anterior",
+        "Deficiência de vitamina A",
+        "Intoxicação por excesso de sal mineral"
+      ],
+      "correta": 0,
+      "explicacao": "O amido fermenta rápido e gera ácido lático; sem adaptação gradual, o pH do rúmen cai e surgem diarreia e laminite."
+    },
+    {
+      "id": "zootecnia-10",
+      "topico": "ruminantes",
+      "nivel": "analise",
+      "pergunta": "Do ponto de vista da eficiência e do ambiente, a produção de metano no rúmen representa:",
+      "opcoes": [
+        "Ganho de proteína para o animal",
+        "Perda de energia do alimento e emissão de gás de efeito estufa",
+        "Fonte principal de glicose",
+        "Forma de absorver minerais"
+      ],
+      "correta": 1,
+      "explicacao": "O metano sai pela eructação levando energia que poderia virar produto; reduzi-lo melhora a eficiência e o impacto climático."
+    },
+    {
+      "id": "zootecnia-11",
+      "topico": "reproducao",
+      "nivel": "conceitual",
+      "pergunta": "Qual hormônio, produzido pelo corpo lúteo, é responsável por manter a gestação?",
+      "opcoes": [
+        "Prostaglandina F2α",
+        "Ocitocina",
+        "Progesterona",
+        "Hormônio do crescimento"
+      ],
+      "correta": 2,
+      "explicacao": "A progesterona deixa o útero preparado e bloqueia novos cios; sem corpo lúteo funcional, a gestação inicial se perde."
+    },
+    {
+      "id": "zootecnia-12",
+      "topico": "reproducao",
+      "nivel": "conceitual",
+      "pergunta": "Em protocolos reprodutivos, a prostaglandina F2α é usada porque provoca:",
+      "opcoes": [
+        "Ovulação imediata do folículo",
+        "Aumento da produção de leite",
+        "Manutenção da gestação",
+        "Luteólise, isto é, a regressão do corpo lúteo"
+      ],
+      "correta": 3,
+      "explicacao": "Ao destruir o corpo lúteo, a PGF2α derruba a progesterona e permite que a fêmea volte ao cio de forma sincronizada."
+    },
+    {
+      "id": "zootecnia-13",
+      "topico": "reproducao",
+      "nivel": "conceitual",
+      "pergunta": "A principal vantagem da IATF em relação à inseminação convencional é:",
+      "opcoes": [
+        "Inseminar em hora marcada sem precisar observar o cio",
+        "Dispensar o uso de sêmen",
+        "Garantir 100% de prenhez",
+        "Eliminar a necessidade de manejo sanitário"
+      ],
+      "correta": 0,
+      "explicacao": "O protocolo hormonal sincroniza a ovulação; assim se insemina um lote inteiro no mesmo dia, sem depender de detectar cio."
+    },
+    {
+      "id": "zootecnia-14",
+      "topico": "reproducao",
+      "nivel": "aplicacao",
+      "pergunta": "Uma vaca foi vista em cio às 7 h da manhã. Pela regra manhã/tarde, quando ela deve ser inseminada?",
+      "opcoes": [
+        "Imediatamente, às 7 h",
+        "Na tarde do mesmo dia",
+        "Três dias depois",
+        "Na manhã do dia seguinte ao próximo cio"
+      ],
+      "correta": 1,
+      "explicacao": "Como a vaca ovula horas depois do fim do cio, inseminar cerca de 12 h após o início coloca o sêmen pronto na hora certa."
+    },
+    {
+      "id": "zootecnia-15",
+      "topico": "reproducao",
+      "nivel": "analise",
+      "pergunta": "Uma porca foi coberta em 1º de março. A data provável do parto, contando 114 dias, fica no fim de:",
+      "opcoes": [
+        "Abril",
+        "Setembro",
+        "Junho",
+        "Dezembro"
+      ],
+      "correta": 2,
+      "explicacao": "114 dias são cerca de 3 meses, 3 semanas e 3 dias; somados a 1º de março, o parto cai por volta de 23 de junho."
+    },
+    {
+      "id": "zootecnia-16",
+      "topico": "melhoramento",
+      "nivel": "conceitual",
+      "pergunta": "Herdabilidade (h²) de uma característica é:",
+      "opcoes": [
+        "A porcentagem de filhos iguais ao pai",
+        "O número de genes envolvidos na característica",
+        "A influência do clima sobre o animal",
+        "A proporção da variação fenotípica devida aos efeitos genéticos aditivos"
+      ],
+      "correta": 3,
+      "explicacao": "A h² vai de 0 a 1 e indica quanto da diferença entre animais é transmitida de forma previsível aos descendentes."
+    },
+    {
+      "id": "zootecnia-17",
+      "topico": "melhoramento",
+      "nivel": "conceitual",
+      "pergunta": "Heterose, ou vigor híbrido, é mais aproveitada em características de:",
+      "opcoes": [
+        "Baixa herdabilidade, como fertilidade e sobrevivência",
+        "Alta herdabilidade, como rendimento de carcaça",
+        "Nenhuma herdabilidade, como a cor da pelagem",
+        "Herdabilidade igual a 1"
+      ],
+      "correta": 0,
+      "explicacao": "Características reprodutivas respondem pouco à seleção, mas ganham bastante com o cruzamento entre raças diferentes."
+    },
+    {
+      "id": "zootecnia-18",
+      "topico": "melhoramento",
+      "nivel": "conceitual",
+      "pergunta": "A DEP de um touro para peso à desmama representa:",
+      "opcoes": [
+        "O peso que o próprio touro tinha à desmama",
+        "Quanto se espera que seus filhos difiram da média, por herdarem metade dos seus genes",
+        "O peso médio das vacas do rebanho",
+        "A diferença de preço entre bezerros machos e fêmeas"
+      ],
+      "correta": 1,
+      "explicacao": "A DEP equivale a metade do valor genético do reprodutor, pois cada filho recebe dele metade dos genes."
+    },
+    {
+      "id": "zootecnia-19",
+      "topico": "melhoramento",
+      "nivel": "aplicacao",
+      "pergunta": "Num rebanho com média de 200 kg à desmama, os pais escolhidos têm média de 240 kg e h² = 0,3. Qual a resposta esperada na próxima geração?",
+      "opcoes": [
+        "40 kg",
+        "72 kg",
+        "12 kg",
+        "0,3 kg"
+      ],
+      "correta": 2,
+      "explicacao": "S = 240 − 200 = 40 kg; R = h² × S = 0,3 × 40 = 12 kg a mais na média dos filhos."
+    },
+    {
+      "id": "zootecnia-20",
+      "topico": "melhoramento",
+      "nivel": "analise",
+      "pergunta": "Para aumentar o ganho genético por ano, além de selecionar com mais intensidade, o criador pode:",
+      "opcoes": [
+        "Usar sempre o mesmo touro por muitos anos",
+        "Acasalar parentes próximos",
+        "Escolher os reprodutores ao acaso",
+        "Reduzir o intervalo de gerações, usando reprodutores jovens bem avaliados"
+      ],
+      "correta": 3,
+      "explicacao": "O progresso anual é a resposta por geração dividida pelo intervalo de gerações; gerações mais curtas aceleram o ganho."
+    },
+    {
+      "id": "zootecnia-21",
+      "topico": "bovinos",
+      "nivel": "conceitual",
+      "pergunta": "Por que as raças zebuínas, como o Nelore, predominam no rebanho de corte brasileiro?",
+      "opcoes": [
+        "São mais adaptadas ao calor e mais resistentes a carrapatos",
+        "Produzem mais leite que o Holandês",
+        "Têm gestação mais curta que as demais",
+        "Não precisam de vacinação"
+      ],
+      "correta": 0,
+      "explicacao": "Bos indicus tolera bem as altas temperaturas e os parasitas dos trópicos, o que garante produção a pasto em clima quente."
+    },
+    {
+      "id": "zootecnia-22",
+      "topico": "bovinos",
+      "nivel": "conceitual",
+      "pergunta": "No controle de qualidade do leite, uma CCS (contagem de células somáticas) elevada indica principalmente:",
+      "opcoes": [
+        "Excesso de gordura no leite",
+        "Mastite no rebanho",
+        "Falha na refrigeração do tanque",
+        "Água adicionada ao leite"
+      ],
+      "correta": 1,
+      "explicacao": "As células somáticas são sobretudo células de defesa que migram para o úbere inflamado; CCS alta sinaliza mastite."
+    },
+    {
+      "id": "zootecnia-23",
+      "topico": "bovinos",
+      "nivel": "conceitual",
+      "pergunta": "Por que o bezerro precisa mamar colostro nas primeiras horas de vida?",
+      "opcoes": [
+        "Porque o colostro tem menos proteína que o leite",
+        "Para evitar o desenvolvimento do rúmen",
+        "Porque recebe por ele os anticorpos que a placenta bovina não transmite",
+        "Porque o colostro substitui a água"
+      ],
+      "correta": 2,
+      "explicacao": "A placenta da vaca impede a passagem de anticorpos; o intestino do recém-nascido só os absorve bem nas primeiras horas."
+    },
+    {
+      "id": "zootecnia-24",
+      "topico": "bovinos",
+      "nivel": "aplicacao",
+      "pergunta": "Uma fazenda tem 90 hectares de pasto e mantém 135 UA. Qual é a taxa de lotação?",
+      "opcoes": [
+        "0,67 UA/ha",
+        "45 UA/ha",
+        "225 UA/ha",
+        "1,5 UA/ha"
+      ],
+      "correta": 3,
+      "explicacao": "Taxa de lotação = UA ÷ área = 135 ÷ 90 = 1,5 unidade animal por hectare."
+    },
+    {
+      "id": "zootecnia-25",
+      "topico": "bovinos",
+      "nivel": "analise",
+      "pergunta": "Um produtor de leite em região quente quer mais produção que o Gir sem perder a rusticidade. Qual escolha combina os dois objetivos?",
+      "opcoes": [
+        "Usar animais Girolando, cruzamento de Gir com Holandês",
+        "Usar só Holandês puro a pasto sem sombra",
+        "Usar Nelore, raça especializada em leite",
+        "Usar Angus, raça leiteira tropical"
+      ],
+      "correta": 0,
+      "explicacao": "O Girolando une a produção do Holandês à adaptação ao calor do Gir, por isso é a base de muitos rebanhos leiteiros."
+    },
+    {
+      "id": "zootecnia-26",
+      "topico": "monogastricos",
+      "nivel": "conceitual",
+      "pergunta": "Por que se aplica ferro nos leitões nos primeiros dias de vida?",
+      "opcoes": [
+        "Para acelerar o desmame aos 5 dias",
+        "Porque nascem com pouca reserva de ferro e o leite da porca é pobre nesse mineral",
+        "Para substituir a vacinação",
+        "Porque o ferro aumenta a gordura da carcaça"
+      ],
+      "correta": 1,
+      "explicacao": "Sem a suplementação, o leitão desenvolve anemia ferropriva em poucas semanas, crescendo menos e adoecendo mais."
+    },
+    {
+      "id": "zootecnia-27",
+      "topico": "monogastricos",
+      "nivel": "conceitual",
+      "pergunta": "Na avicultura, o vazio sanitário é:",
+      "opcoes": [
+        "A retirada da ração antes da vacinação",
+        "O período sem luz durante a noite",
+        "O intervalo sem aves entre lotes, após limpeza e desinfecção do galpão",
+        "O tempo de jejum antes da postura"
+      ],
+      "correta": 2,
+      "explicacao": "Deixar o galpão vazio depois de limpo interrompe o ciclo de patógenos que passariam de um lote para o seguinte."
+    },
+    {
+      "id": "zootecnia-28",
+      "topico": "monogastricos",
+      "nivel": "conceitual",
+      "pergunta": "Qual fator de manejo é usado para estimular e controlar a postura em galinhas poedeiras?",
+      "opcoes": [
+        "A cor da casca do ovo",
+        "A quantidade de cama no galpão",
+        "A idade do galo do lote",
+        "O fotoperíodo, isto é, as horas de luz por dia"
+      ],
+      "correta": 3,
+      "explicacao": "Mais horas de luz estimulam hormônios da reprodução; por isso os programas de luz controlam o início e a persistência da postura."
+    },
+    {
+      "id": "zootecnia-29",
+      "topico": "monogastricos",
+      "nivel": "aplicacao",
+      "pergunta": "Em dia muito quente, suínos de terminação ficam ofegantes e comem pouco. Que medida ajuda mais?",
+      "opcoes": [
+        "Melhorar a ventilação e usar nebulização ou lâmina d'água",
+        "Aumentar a densidade de animais por baia",
+        "Cortar o fornecimento de água para reduzir urina",
+        "Fechar as cortinas para aquecer o ambiente"
+      ],
+      "correta": 0,
+      "explicacao": "O suíno quase não transpira; perder calor por água e ar em movimento é a forma de reduzir o estresse térmico."
+    },
+    {
+      "id": "zootecnia-30",
+      "topico": "monogastricos",
+      "nivel": "analise",
+      "pergunta": "Num sistema integrado de frango de corte, a divisão típica de responsabilidades é:",
+      "opcoes": [
+        "O produtor fornece tudo e vende para qualquer frigorífico",
+        "A empresa fornece pintinhos, ração e assistência; o produtor, galpão e mão de obra",
+        "A empresa só compra o frango pronto no mercado",
+        "O governo fornece ração e o produtor só abate"
+      ],
+      "correta": 1,
+      "explicacao": "A integração reduz o risco de preço para o produtor e garante à empresa padrão de lote, com remuneração por desempenho."
+    }
+  ]
+}

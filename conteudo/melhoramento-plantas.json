@@ -1,0 +1,465 @@
+{
+  "id": "melhoramento-plantas",
+  "nome": "Melhoramento de Plantas",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "bases",
+      "nome": "Bases do melhoramento",
+      "resumo": "### O que é\nCiência e arte de **alterar geneticamente** as plantas para atender às necessidades humanas: **produtividade**, **resistência** a doenças, pragas e estresses (seca, calor, alumínio), **qualidade** do produto, **adaptação** a regiões e ao manejo (porte, ciclo, colheita mecânica).\n\n### Matéria-prima: variabilidade genética\nSem diferenças genéticas entre plantas não há o que selecionar. Fontes:\n- **Germoplasma**: variedades antigas, crioulas, parentes silvestres, linhagens, guardados em **bancos de germoplasma**.\n- **Hibridação** (cruzamentos) para combinar características.\n- **Mutação** (natural ou induzida) e **biotecnologia**.\n\n### Centros de origem\n**Vavilov** propôs que cada espécie tem regiões de **maior diversidade** onde foi domesticada — lugar estratégico para buscar genes. Ex.: milho (México), batata (Andes), trigo (Crescente Fértil), mandioca e amendoim (América do Sul).\n\n### Domesticação\nSeleção, consciente ou não, de plantas com sementes que **não se dispersam** (não debulham), maior tamanho de fruto e grão, menos toxinas e germinação uniforme.\n\n### Etapas de um programa\nDefinir objetivos → reunir variabilidade → **selecionar** → **avaliar** em vários locais e anos → **registrar e lançar** a cultivar → produzir sementes.",
+      "revisao": "**Lembre:** melhorar exige variabilidade genética; germoplasma é o estoque de genes; centros de origem (Vavilov) concentram diversidade; o programa termina com avaliação em vários ambientes e lançamento da cultivar."
+    },
+    {
+      "id": "reproducao",
+      "nome": "Sistemas reprodutivos",
+      "resumo": "### Por que importa\nO modo de reprodução define a **estrutura genética** da população e, portanto, o **método de melhoramento** e o tipo de cultivar.\n\n### Autógamas (autofecundação)\n- Mais de ~95% de autofecundação. Ex.: **soja**, **trigo**, **arroz**, **feijão**, ervilha, tomate, café arábica.\n- Populações formadas por **linhas homozigotas**; a autofecundação reduz a heterozigose pela **metade a cada geração**.\n- Cultivares: **linhagens puras**.\n\n### Alógamas (fecundação cruzada)\n- Ex.: **milho** (monoico e protândrico: o pendão libera pólen antes de a espiga receber), girassol, centeio, cebola, mandioca, café canéfora, eucalipto.\n- Populações **heterozigotas**; sofrem **depressão por endogamia** quando autofecundadas.\n- Mecanismos que favorecem o cruzamento: **autoincompatibilidade**, **macho-esterilidade**, **dioicia**, protandria.\n- Cultivares: **populações** melhoradas e **híbridos**.\n\n### Propagação vegetativa\nEx.: **cana-de-açúcar**, **batata**, **mandioca**, banana, citros (enxertia), eucalipto clonal. O **clone fixa** o genótipo — mesmo heterozigoto — e a seleção de um indivíduo superior já é a cultivar.\n\n### Apomixia\nFormação de sementes **sem fecundação**, gerando cópias da planta-mãe. Ex.: muitas **braquiárias** e o Panicum.",
+      "revisao": "**Lembre:** autógamas viram linhas puras e perdem metade da heterozigose por geração; alógamas são heterozigotas e sofrem depressão endogâmica; clones e apomixia copiam o genótipo da mãe."
+    },
+    {
+      "id": "autogamas",
+      "nome": "Métodos em autógamas",
+      "resumo": "### Seleção em populações já existentes\n- **Introdução**: trazer cultivares de outro lugar e testar.\n- **Seleção massal**: escolher as melhores plantas e misturar suas sementes.\n- **Seleção de linhas puras** (Johannsen): selecionar plantas individuais e avaliar suas descendências; dentro de uma linha pura, a seleção não funciona (só há variação de ambiente).\n\n### Após hibridação (cruzamento entre dois pais)\nA F1 é uniforme; a **F2 segrega**. Conduz-se a população até a homozigose:\n- **Genealógico (pedigree)**: seleção individual a cada geração com registro de parentesco.\n- **Populacional (bulk)**: as plantas são colhidas em mistura por várias gerações e a seleção ocorre nas gerações avançadas.\n- **SSD** (descendente de semente única): uma semente por planta a cada geração, rápido e barato, ideal com várias gerações por ano.\n\n### Retrocruzamento\nTransferir **um ou poucos genes** (ex.: resistência) de um **doador** para uma **cultivar elite** (**pai recorrente**). Cruza-se repetidamente o descendente com o pai recorrente, selecionando o gene desejado.\n- Recuperação média do genoma recorrente: F1 50% → RC1 75% → RC2 87,5% → RC3 93,75%...\n\n### Resultado\nLinhagens homozigotas avaliadas em ensaios de **VCU** e lançadas como cultivares.",
+      "revisao": "**Lembre:** F2 é onde a segregação aparece; pedigree registra cada seleção, bulk colhe em mistura, SSD leva uma semente por planta; retrocruzamento põe um gene numa cultivar elite (75%, 87,5%, 93,75%)."
+    },
+    {
+      "id": "alogamas",
+      "nome": "Alógamas e híbridos",
+      "resumo": "### Populações\n- **Seleção massal** e **seleção recorrente**: ciclos de seleção e recombinação que aumentam a frequência de alelos favoráveis, mantendo a variabilidade.\n\n### Endogamia e heterose\n- Autofecundar uma alógama gera **linhagens endogâmicas**: mais homozigotas, uniformes, porém menos vigorosas (**depressão por endogamia**).\n- Cruzar duas linhagens divergentes recupera e supera o vigor: **heterose** (vigor híbrido).\n\n### Tipos de híbrido\n- **Simples**: linhagem A × linhagem B — **mais uniforme** e geralmente **mais produtivo**, mas semente mais **cara** (a mãe é uma linhagem pouco vigorosa).\n- **Triplo**: (A × B) × C.\n- **Duplo**: (A × B) × (C × D) — semente mais barata, menos uniforme.\n\n### Capacidade de combinação\n- **Geral (CGC)**: desempenho médio de uma linhagem em vários cruzamentos — ligada a efeitos **aditivos**.\n- **Específica (CEC)**: desempenho de um par particular acima do esperado — ligada à **dominância** e à heterose.\n\n### Semente salva de híbrido\nPlantar a semente colhida de um híbrido (geração F2) leva a **segregação** e perda de heterose: plantas desuniformes e menos produtivas. Por isso o produtor compra semente nova a cada safra.",
+      "revisao": "**Lembre:** endogamia derruba o vigor, cruzar linhagens divergentes traz heterose; híbrido simples é o mais uniforme e caro; CGC é aditiva e CEC é dominância; semente salva de híbrido segrega e produz menos."
+    },
+    {
+      "id": "avaliacao",
+      "nome": "Avaliação e registro de cultivares",
+      "resumo": "### Genética quantitativa aplicada\n- Fenótipo = genótipo + ambiente + **interação genótipo × ambiente (G×A)**.\n- **Herdabilidade** alta → seleção eficiente em poucas gerações. **Ganho de seleção**: **GS = h² × DS** (diferencial de seleção).\n- A **interação G×A** faz uma cultivar ser a melhor num local e não em outro; por isso os testes são feitos em **vários locais e anos**.\n\n### Experimentos\n- **Repetições** e **casualização** para separar efeito genético de efeito de ambiente.\n- Delineamento comum: **blocos casualizados**; testemunhas (cultivares padrão) para comparação.\n- Análise de **adaptabilidade e estabilidade**: a cultivar responde bem a ambientes bons e mantém o desempenho nos ruins?\n\n### No Brasil\n- **VCU** (valor de cultivo e uso): ensaios que mostram o desempenho agronômico; exigidos para o **registro** no **RNC** (Registro Nacional de Cultivares, MAPA), que permite produzir e vender sementes.\n- **Proteção de cultivares** (Lei 9.456/1997): dá direitos ao obtentor. Exige testes de **DHE** — **distinguibilidade**, **homogeneidade** e **estabilidade**.",
+      "revisao": "**Lembre:** G×A obriga a testar em vários locais e anos; GS = h² × DS; repetições e casualização separam genética de ambiente; VCU leva ao registro no RNC; proteção exige DHE."
+    },
+    {
+      "id": "biotecnologia",
+      "nome": "Biotecnologia no melhoramento",
+      "resumo": "### Cultura de tecidos\n- **Micropropagação**: produzir muitas mudas idênticas em laboratório (banana, eucalipto, cana).\n- **Cultura de meristemas** para obter plantas **livres de vírus** (batata, alho, morango).\n- **Duplo-haploides**: plantas homozigotas em uma só geração, a partir de gametas.\n\n### Marcadores moleculares\nTrechos de DNA (ex.: **SSR**/microssatélites, **SNP**) que diferem entre plantas.\n- **Seleção assistida por marcadores (SAM)**: selecionar pelo DNA, mesmo em plântulas, para genes de resistência difíceis de avaliar no campo.\n- **Seleção genômica**: usar milhares de marcadores para prever o valor genético.\n- Também servem para **identificar cultivares**, medir diversidade e confirmar cruzamentos.\n\n### Transgenia\nInserção de genes de outra espécie. Ex.: milho e algodão **Bt** (gene de *Bacillus thuringiensis*, toxina contra lagartas); soja tolerante ao **glifosato**.\n- No Brasil, OGMs são avaliados pela **CTNBio** (Lei de Biossegurança 11.105/2005).\n- Cultivos Bt exigem **área de refúgio** (plantas não Bt) para retardar a **resistência** das pragas.\n\n### Edição gênica\nFerramentas como **CRISPR/Cas9** alteram pontos específicos do DNA da própria planta; muitos produtos sem DNA externo não são tratados como transgênicos, conforme análise caso a caso.",
+      "revisao": "**Lembre:** meristema limpa vírus; duplo-haploide dá homozigose rápida; marcadores permitem selecionar pelo DNA; Bt mata lagartas e exige refúgio; CTNBio avalia OGMs; CRISPR edita o próprio genoma."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "melhoramento-plantas-1",
+      "topico": "bases",
+      "nivel": "conceitual",
+      "pergunta": "Qual é a condição indispensável para que a seleção produza ganho em um programa de melhoramento?",
+      "opcoes": [
+        "Existir variabilidade genética para a característica na população",
+        "Plantar sempre no mesmo local",
+        "Usar apenas uma planta como fonte de sementes",
+        "Aplicar mais fertilizante"
+      ],
+      "correta": 0,
+      "explicacao": "A seleção apenas escolhe entre o que existe; se todas as plantas têm o mesmo genótipo, as diferenças vistas são só de ambiente."
+    },
+    {
+      "id": "melhoramento-plantas-2",
+      "topico": "bases",
+      "nivel": "conceitual",
+      "pergunta": "Segundo Vavilov, os centros de origem das plantas cultivadas são importantes para o melhorista porque:",
+      "opcoes": [
+        "São os locais de maior produtividade atual",
+        "Concentram grande diversidade genética da espécie e de seus parentes silvestres",
+        "Têm clima igual em todo o mundo",
+        "Não possuem doenças nem pragas"
+      ],
+      "correta": 1,
+      "explicacao": "Nas regiões onde a espécie foi domesticada há mais variedades e formas silvestres, uma fonte rica de genes úteis."
+    },
+    {
+      "id": "melhoramento-plantas-3",
+      "topico": "bases",
+      "nivel": "conceitual",
+      "pergunta": "Um banco de germoplasma tem como função principal:",
+      "opcoes": [
+        "Vender sementes certificadas aos produtores",
+        "Produzir apenas cultivares transgênicas",
+        "Conservar a diversidade genética de uma espécie para uso futuro",
+        "Armazenar grãos para consumo"
+      ],
+      "correta": 2,
+      "explicacao": "Variedades antigas, crioulas e silvestres guardam genes de resistência e adaptação que podem ser usados em cruzamentos."
+    },
+    {
+      "id": "melhoramento-plantas-4",
+      "topico": "bases",
+      "nivel": "aplicacao",
+      "pergunta": "Um melhorista de mandioca busca resistência a uma nova doença e não encontra nas cultivares comerciais. Onde deve procurar primeiro?",
+      "opcoes": [
+        "Somente na cultivar mais plantada",
+        "Em plantas de outra família botânica sem relação",
+        "Em sementes de milho híbrido",
+        "Em acessos de bancos de germoplasma e parentes silvestres, inclusive do centro de diversidade"
+      ],
+      "correta": 3,
+      "explicacao": "A variabilidade que falta no material elite costuma estar em acessos antigos e silvestres, que podem então ser cruzados."
+    },
+    {
+      "id": "melhoramento-plantas-5",
+      "topico": "bases",
+      "nivel": "analise",
+      "pergunta": "Durante a domesticação dos cereais, uma característica selecionada foi a semente que não debulha sozinha. Por quê?",
+      "opcoes": [
+        "Ela permanece na planta até a colheita, permitindo que o agricultor a recolha",
+        "Ela germina dentro da espiga",
+        "Ela torna a planta resistente a pragas",
+        "Ela aumenta a dispersão natural da espécie"
+      ],
+      "correta": 0,
+      "explicacao": "Na natureza a debulha espalha sementes; para quem colhe, é perda. Plantas que seguram os grãos foram favorecidas."
+    },
+    {
+      "id": "melhoramento-plantas-6",
+      "topico": "reproducao",
+      "nivel": "conceitual",
+      "pergunta": "Soja, trigo, arroz e feijão são exemplos de espécies:",
+      "opcoes": [
+        "Alógamas obrigatórias",
+        "Autógamas, que se reproduzem principalmente por autofecundação",
+        "Dioicas, com plantas macho e fêmea",
+        "Exclusivamente de propagação vegetativa"
+      ],
+      "correta": 1,
+      "explicacao": "Nessas culturas a flor se autopoliniza quase sempre, por isso as cultivares são linhagens homozigotas."
+    },
+    {
+      "id": "melhoramento-plantas-7",
+      "topico": "reproducao",
+      "nivel": "conceitual",
+      "pergunta": "O milho é alógamo principalmente porque:",
+      "opcoes": [
+        "Tem flores hermafroditas que nunca se abrem",
+        "Produz sementes sem fecundação",
+        "É monoico e protândrico, com o pendão soltando pólen antes de a espiga estar receptiva",
+        "É propagado apenas por estacas"
+      ],
+      "correta": 2,
+      "explicacao": "Separação das flores e defasagem de maturação favorecem que o pólen de uma planta fecunde a espiga de outra."
+    },
+    {
+      "id": "melhoramento-plantas-8",
+      "topico": "reproducao",
+      "nivel": "conceitual",
+      "pergunta": "Na propagação vegetativa, como em cana-de-açúcar e batata, uma vantagem para o melhoramento é:",
+      "opcoes": [
+        "Os filhos segregam muito, aumentando a variabilidade",
+        "Não ocorre nenhuma doença",
+        "Dispensa avaliação em campo",
+        "O genótipo superior, mesmo heterozigoto, é mantido igual nos clones"
+      ],
+      "correta": 3,
+      "explicacao": "O clone reproduz o mesmo genótipo; ao achar uma planta excelente, basta multiplicá-la vegetativamente."
+    },
+    {
+      "id": "melhoramento-plantas-9",
+      "topico": "reproducao",
+      "nivel": "aplicacao",
+      "pergunta": "A partir de uma F1 de feijão (100% heterozigota em um loco), qual a heterozigose esperada na F4, só com autofecundação?",
+      "opcoes": [
+        "12,5%",
+        "50%",
+        "25%",
+        "0%"
+      ],
+      "correta": 0,
+      "explicacao": "A heterozigose cai à metade por geração: F2 50%, F3 25%, F4 12,5%; por isso autógamas tendem à homozigose."
+    },
+    {
+      "id": "melhoramento-plantas-10",
+      "topico": "reproducao",
+      "nivel": "analise",
+      "pergunta": "Por que a apomixia em braquiárias dificulta o melhoramento por cruzamento, mas facilita a multiplicação da cultivar?",
+      "opcoes": [
+        "Impede totalmente a produção de sementes",
+        "Gera sementes que são cópias da planta-mãe, sem recombinação, mas mantendo o genótipo fixo",
+        "Faz todas as plantas virarem autógamas",
+        "Torna as plantas dioicas"
+      ],
+      "correta": 1,
+      "explicacao": "Sem fecundação não há mistura de genes; por outro lado, uma planta superior se mantém idêntica pelas sementes."
+    },
+    {
+      "id": "melhoramento-plantas-11",
+      "topico": "autogamas",
+      "nivel": "conceitual",
+      "pergunta": "Qual é o objetivo principal do método de retrocruzamento?",
+      "opcoes": [
+        "Criar uma população com máxima variabilidade",
+        "Produzir híbridos simples de milho",
+        "Transferir um ou poucos genes de um doador para uma cultivar elite, mantendo as qualidades dela",
+        "Eliminar a autofecundação"
+      ],
+      "correta": 2,
+      "explicacao": "Cruzamentos sucessivos com o pai recorrente recuperam o genoma da cultivar elite, enquanto se seleciona o gene desejado."
+    },
+    {
+      "id": "melhoramento-plantas-12",
+      "topico": "autogamas",
+      "nivel": "conceitual",
+      "pergunta": "No método SSD (descendente de semente única), o melhorista:",
+      "opcoes": [
+        "Seleciona plantas apenas na F1",
+        "Mistura todas as sementes e seleciona só no fim, sem controle de linhagens",
+        "Retrocruza com o pai recorrente várias vezes",
+        "Avança cada planta com uma única semente por geração até a homozigose"
+      ],
+      "correta": 3,
+      "explicacao": "Uma semente por planta mantém a representação de todas as linhagens com pouco espaço e permite várias gerações por ano."
+    },
+    {
+      "id": "melhoramento-plantas-13",
+      "topico": "autogamas",
+      "nivel": "conceitual",
+      "pergunta": "Johannsen mostrou que a seleção dentro de uma linha pura não traz ganho porque:",
+      "opcoes": [
+        "Todas as plantas da linha têm o mesmo genótipo e as diferenças são só de ambiente",
+        "As linhas puras têm muita heterozigose",
+        "As plantas da linha são de espécies diferentes",
+        "A linha pura não produz sementes"
+      ],
+      "correta": 0,
+      "explicacao": "Se não há variação genética dentro da linha, escolher as plantas maiores não muda a média dos descendentes."
+    },
+    {
+      "id": "melhoramento-plantas-14",
+      "topico": "autogamas",
+      "nivel": "aplicacao",
+      "pergunta": "Após dois retrocruzamentos (RC2) com o pai recorrente, qual a porcentagem média esperada do genoma desse pai?",
+      "opcoes": [
+        "50%",
+        "87,5%",
+        "75%",
+        "100%"
+      ],
+      "correta": 1,
+      "explicacao": "F1 tem 50%; cada retrocruzamento recupera metade do que falta: RC1 75%, RC2 87,5%, RC3 93,75%."
+    },
+    {
+      "id": "melhoramento-plantas-15",
+      "topico": "autogamas",
+      "nivel": "analise",
+      "pergunta": "Um programa de soja pode avançar três gerações por ano em casa de vegetação e quer reduzir custos até a homozigose. Qual método se encaixa melhor?",
+      "opcoes": [
+        "Seleção massal sem cruzamentos",
+        "Genealógico com avaliação de campo em cada geração",
+        "SSD, que avança muitas linhagens com pouco espaço e várias gerações por ano",
+        "Introdução de cultivares estrangeiras apenas"
+      ],
+      "correta": 2,
+      "explicacao": "Como no SSD não se seleciona nas gerações iniciais, ele pode ser feito fora da época e do ambiente de campo, acelerando o programa."
+    },
+    {
+      "id": "melhoramento-plantas-16",
+      "topico": "alogamas",
+      "nivel": "conceitual",
+      "pergunta": "O que é depressão por endogamia em espécies alógamas?",
+      "opcoes": [
+        "Aumento da produção após autofecundação",
+        "Resistência obtida por retrocruzamento",
+        "Mudança do sistema reprodutivo para autógamo",
+        "Perda de vigor e produtividade quando a planta é autofecundada repetidamente"
+      ],
+      "correta": 3,
+      "explicacao": "Com a autofecundação, alelos recessivos desfavoráveis ficam em homozigose e se expressam, reduzindo o vigor."
+    },
+    {
+      "id": "melhoramento-plantas-17",
+      "topico": "alogamas",
+      "nivel": "conceitual",
+      "pergunta": "Por que o híbrido simples de milho costuma ser mais uniforme que o híbrido duplo?",
+      "opcoes": [
+        "Resulta do cruzamento de apenas duas linhagens homozigotas, então todas as plantas têm o mesmo genótipo",
+        "Usa quatro linhagens diferentes",
+        "É obtido por autofecundação da F2",
+        "É propagado por estacas"
+      ],
+      "correta": 0,
+      "explicacao": "A × B, com pais homozigotos, gera F1 geneticamente idêntica; no duplo, os pais já são híbridos e as plantas variam."
+    },
+    {
+      "id": "melhoramento-plantas-18",
+      "topico": "alogamas",
+      "nivel": "conceitual",
+      "pergunta": "A capacidade específica de combinação (CEC) está associada principalmente a efeitos genéticos:",
+      "opcoes": [
+        "Aditivos, médios em todos os cruzamentos",
+        "De dominância, responsáveis pela heterose de um cruzamento particular",
+        "Do ambiente apenas",
+        "Maternos exclusivos"
+      ],
+      "correta": 1,
+      "explicacao": "A CEC mede quanto um par de linhagens supera a soma das CGC; esse excedente vem da interação alélica, a dominância."
+    },
+    {
+      "id": "melhoramento-plantas-19",
+      "topico": "alogamas",
+      "nivel": "aplicacao",
+      "pergunta": "Um agricultor guardou grãos de um milho híbrido simples e os plantou na safra seguinte. O que ele deve esperar?",
+      "opcoes": [
+        "Produção igual à do híbrido original",
+        "Produção maior que a do híbrido original",
+        "Plantas desuniformes e queda de produção, pela segregação e perda de heterose",
+        "Todas as plantas iguais à linhagem A"
+      ],
+      "correta": 2,
+      "explicacao": "A semente colhida é uma F2: os genes se recombinam, a heterozigose cai e as plantas variam em porte, ciclo e produção."
+    },
+    {
+      "id": "melhoramento-plantas-20",
+      "topico": "alogamas",
+      "nivel": "analise",
+      "pergunta": "Para obter heterose alta, o melhorista deve cruzar linhagens:",
+      "opcoes": [
+        "Irmãs, da mesma família",
+        "Idênticas entre si",
+        "Que tenham depressão endogâmica nula por serem heterozigotas",
+        "Geneticamente divergentes, de grupos heteróticos diferentes"
+      ],
+      "correta": 3,
+      "explicacao": "A heterose cresce com a diferença de frequências alélicas entre os pais; por isso se trabalha com grupos heteróticos distintos."
+    },
+    {
+      "id": "melhoramento-plantas-21",
+      "topico": "avaliacao",
+      "nivel": "conceitual",
+      "pergunta": "Por que novas cultivares são avaliadas em vários locais e anos antes do lançamento?",
+      "opcoes": [
+        "Por causa da interação genótipo × ambiente, que muda a classificação das cultivares",
+        "Porque a legislação proíbe testar em um só local por motivos fiscais",
+        "Para aumentar a variabilidade genética da cultivar",
+        "Porque a cultivar muda de genótipo a cada ano"
+      ],
+      "correta": 0,
+      "explicacao": "Uma cultivar pode liderar num ambiente e cair em outro; testes amplos revelam adaptabilidade e estabilidade."
+    },
+    {
+      "id": "melhoramento-plantas-22",
+      "topico": "avaliacao",
+      "nivel": "conceitual",
+      "pergunta": "Os testes de DHE, exigidos para a proteção de uma cultivar, avaliam:",
+      "opcoes": [
+        "Densidade, herdabilidade e eficiência",
+        "Distinguibilidade, homogeneidade e estabilidade",
+        "Doenças, herbicidas e extrativismo",
+        "Dominância, heterose e epistasia"
+      ],
+      "correta": 1,
+      "explicacao": "A cultivar deve ser diferente das existentes, uniforme entre plantas e manter suas características ao longo das gerações."
+    },
+    {
+      "id": "melhoramento-plantas-23",
+      "topico": "avaliacao",
+      "nivel": "conceitual",
+      "pergunta": "Para que servem as repetições e a casualização nos experimentos de melhoramento?",
+      "opcoes": [
+        "Para aumentar a heterose das plantas",
+        "Para dispensar a análise estatística",
+        "Para estimar e controlar o efeito do ambiente e separá-lo do efeito genético",
+        "Para garantir que todas as parcelas tenham o mesmo resultado"
+      ],
+      "correta": 2,
+      "explicacao": "Variações de solo e manejo dentro da área afetam as parcelas; repetir e sortear evita confundi-las com diferenças genéticas."
+    },
+    {
+      "id": "melhoramento-plantas-24",
+      "topico": "avaliacao",
+      "nivel": "aplicacao",
+      "pergunta": "A média da população é 3.000 kg/ha, as plantas selecionadas têm 3.600 kg/ha e h² = 0,25. Qual o ganho de seleção esperado?",
+      "opcoes": [
+        "600 kg/ha",
+        "900 kg/ha",
+        "0,25 kg/ha",
+        "150 kg/ha"
+      ],
+      "correta": 3,
+      "explicacao": "DS = 3.600 − 3.000 = 600 kg/ha; GS = h² × DS = 0,25 × 600 = 150 kg/ha."
+    },
+    {
+      "id": "melhoramento-plantas-25",
+      "topico": "avaliacao",
+      "nivel": "analise",
+      "pergunta": "Uma cultivar ótima foi aprovada nos ensaios de VCU. Sem inscrição no RNC, o que acontece?",
+      "opcoes": [
+        "Suas sementes não podem ser produzidas e comercializadas legalmente",
+        "Ela pode ser vendida livremente",
+        "Ela vira automaticamente cultivar protegida",
+        "Ela passa a ser considerada transgênica"
+      ],
+      "correta": 0,
+      "explicacao": "O registro no RNC é que habilita a produção e o comércio de sementes; a proteção é um direito à parte do obtentor."
+    },
+    {
+      "id": "melhoramento-plantas-26",
+      "topico": "biotecnologia",
+      "nivel": "conceitual",
+      "pergunta": "A cultura de meristemas é usada em culturas como batata e alho principalmente para:",
+      "opcoes": [
+        "Criar plantas transgênicas",
+        "Obter mudas livres de vírus",
+        "Aumentar a heterozigose",
+        "Produzir híbridos simples"
+      ],
+      "correta": 1,
+      "explicacao": "O meristema apical cresce mais rápido que o avanço dos vírus; regenerar plantas a partir dele elimina muitas viroses."
+    },
+    {
+      "id": "melhoramento-plantas-27",
+      "topico": "biotecnologia",
+      "nivel": "conceitual",
+      "pergunta": "Na seleção assistida por marcadores, o melhorista:",
+      "opcoes": [
+        "Seleciona apenas pela aparência da planta adulta",
+        "Insere genes de bactérias na planta",
+        "Seleciona plantas pela presença de trechos de DNA ligados ao gene de interesse",
+        "Avalia só a produtividade em campo"
+      ],
+      "correta": 2,
+      "explicacao": "O marcador acompanha o gene desejado; testar o DNA de plântulas poupa tempo e dispensa inocular doenças em todas as plantas."
+    },
+    {
+      "id": "melhoramento-plantas-28",
+      "topico": "biotecnologia",
+      "nivel": "conceitual",
+      "pergunta": "O que torna o milho Bt resistente a lagartas?",
+      "opcoes": [
+        "Uma mutação que aumenta a lignina das folhas",
+        "A aplicação de inseticida na semente",
+        "A tolerância ao glifosato",
+        "Um gene de Bacillus thuringiensis que produz proteína tóxica às lagartas"
+      ],
+      "correta": 3,
+      "explicacao": "A proteína Cry age no intestino de lagartas específicas, sem efeito sobre mamíferos, que não têm os receptores dela."
+    },
+    {
+      "id": "melhoramento-plantas-29",
+      "topico": "biotecnologia",
+      "nivel": "aplicacao",
+      "pergunta": "Um produtor quer plantar toda a área com milho Bt, sem refúgio. Qual o risco técnico principal?",
+      "opcoes": [
+        "Acelerar a seleção de lagartas resistentes à proteína Bt",
+        "A planta deixar de produzir grãos",
+        "O milho virar autógamo",
+        "Contaminar a soja vizinha com a toxina"
+      ],
+      "correta": 0,
+      "explicacao": "O refúgio mantém lagartas suscetíveis que cruzam com as raras resistentes, diluindo os genes de resistência na população."
+    },
+    {
+      "id": "melhoramento-plantas-30",
+      "topico": "biotecnologia",
+      "nivel": "analise",
+      "pergunta": "Qual a principal vantagem dos duplo-haploides para um programa de autógamas ou de linhagens de milho?",
+      "opcoes": [
+        "Aumentar a heterose dentro da linhagem",
+        "Obter linhagens completamente homozigotas em uma geração, em vez de várias autofecundações",
+        "Eliminar a necessidade de cruzamentos iniciais",
+        "Tornar a planta resistente a todos os vírus"
+      ],
+      "correta": 1,
+      "explicacao": "Duplicar o genoma de um gameta gera homozigose total de imediato, economizando quatro a seis gerações de autofecundação."
+    }
+  ]
+}

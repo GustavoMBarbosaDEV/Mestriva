@@ -3120,6 +3120,48 @@
       ]
     },
     {
+      "id": "forragicultura",
+      "nome": "Forragicultura e Pastagens",
+      "apelidos": [
+        "Forragicultura",
+        "Forragicultura I",
+        "Pastagens",
+        "Manejo de Pastagens",
+        "Plantas Forrageiras",
+        "Forragicultura e Conservação de Forragens",
+        "Conservação de Forragens",
+        "Produção e Conservação de Forragens",
+        "Formação e Manejo de Pastagens"
+      ],
+      "area": "Agrárias",
+      "topicos": [
+        {
+          "id": "especies",
+          "nome": "Plantas forrageiras"
+        },
+        {
+          "id": "manejo",
+          "nome": "Manejo do pastejo"
+        },
+        {
+          "id": "formacao",
+          "nome": "Formação e adubação de pastagens"
+        },
+        {
+          "id": "degradacao",
+          "nome": "Degradação e recuperação"
+        },
+        {
+          "id": "conservacao",
+          "nome": "Silagem e feno"
+        },
+        {
+          "id": "valor",
+          "nome": "Valor nutritivo e estacionalidade"
+        }
+      ]
+    },
+    {
       "id": "fundamentos-design",
       "nome": "Fundamentos do Design",
       "apelidos": [
@@ -4269,6 +4311,48 @@
         {
           "id": "resistencia",
           "nome": "Resistência ao cisalhamento e aplicações"
+        }
+      ]
+    },
+    {
+      "id": "melhoramento-plantas",
+      "nome": "Melhoramento de Plantas",
+      "apelidos": [
+        "Melhoramento Genético de Plantas",
+        "Melhoramento Genético Vegetal",
+        "Melhoramento Vegetal",
+        "Melhoramento de Plantas I",
+        "Melhoramento de Plantas II",
+        "Genética e Melhoramento de Plantas",
+        "Melhoramento de Plantas Cultivadas",
+        "Biotecnologia Vegetal",
+        "Recursos Genéticos Vegetais"
+      ],
+      "area": "Agrárias",
+      "topicos": [
+        {
+          "id": "bases",
+          "nome": "Bases do melhoramento"
+        },
+        {
+          "id": "reproducao",
+          "nome": "Sistemas reprodutivos"
+        },
+        {
+          "id": "autogamas",
+          "nome": "Métodos em autógamas"
+        },
+        {
+          "id": "alogamas",
+          "nome": "Alógamas e híbridos"
+        },
+        {
+          "id": "avaliacao",
+          "nome": "Avaliação e registro de cultivares"
+        },
+        {
+          "id": "biotecnologia",
+          "nome": "Biotecnologia no melhoramento"
         }
       ]
     },
@@ -6250,6 +6334,57 @@
         {
           "id": "fisiologia-comparada",
           "nome": "Fisiologia comparada"
+        }
+      ]
+    },
+    {
+      "id": "zootecnia",
+      "nome": "Zootecnia",
+      "apelidos": [
+        "Zootecnia Geral",
+        "Introdução à Zootecnia",
+        "Zootecnia I",
+        "Produção Animal",
+        "Produção Animal I",
+        "Nutrição Animal",
+        "Nutrição de Ruminantes",
+        "Nutrição de Monogástricos",
+        "Alimentos e Alimentação Animal",
+        "Reprodução Animal",
+        "Biotecnologia da Reprodução Animal",
+        "Melhoramento Genético Animal",
+        "Melhoramento Animal",
+        "Bovinocultura",
+        "Bovinocultura de Corte",
+        "Bovinocultura de Leite",
+        "Avicultura",
+        "Suinocultura"
+      ],
+      "area": "Agrárias",
+      "topicos": [
+        {
+          "id": "nutricao",
+          "nome": "Nutrição animal"
+        },
+        {
+          "id": "ruminantes",
+          "nome": "Digestão dos ruminantes"
+        },
+        {
+          "id": "reproducao",
+          "nome": "Reprodução animal"
+        },
+        {
+          "id": "melhoramento",
+          "nome": "Melhoramento genético animal"
+        },
+        {
+          "id": "bovinos",
+          "nome": "Bovinocultura de corte e de leite"
+        },
+        {
+          "id": "monogastricos",
+          "nome": "Avicultura e suinocultura"
         }
       ]
     }
