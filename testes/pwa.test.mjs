@@ -78,5 +78,5 @@ test("CSP do index.html é a mesma do cabeçalho (o navegador aplica as duas)", 
   const b = partes(meta);
   for (const k of ["frame-ancestors", "upgrade-insecure-requests"]) delete a[k];
   assert.deepEqual(b, a);
-  assert.match(a["connect-src"], /googleapis\.com/);
+  assert.ok(a["connect-src"].split(" ").includes("https://*.googleapis.com"), "connect-src libera https://*.googleapis.com");
 });
