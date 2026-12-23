@@ -2332,6 +2332,47 @@
       ]
     },
     {
+      "id": "eletronica-potencia",
+      "nome": "Eletrônica de Potência",
+      "apelidos": [
+        "Eletrônica de Potência I",
+        "Eletrônica de Potência II",
+        "Eletrônica Industrial",
+        "Conversores Estáticos",
+        "Conversores Estáticos de Potência",
+        "Conversores de Potência",
+        "Eletrônica de Potência Aplicada",
+        "Fontes Chaveadas"
+      ],
+      "area": "Exatas",
+      "topicos": [
+        {
+          "id": "dispositivos",
+          "nome": "Dispositivos semicondutores de potência"
+        },
+        {
+          "id": "retificadores",
+          "nome": "Retificadores"
+        },
+        {
+          "id": "controladores-ca",
+          "nome": "Controladores de tensão CA (gradadores)"
+        },
+        {
+          "id": "cc-cc",
+          "nome": "Conversores CC-CC"
+        },
+        {
+          "id": "inversores",
+          "nome": "Inversores (CC-CA)"
+        },
+        {
+          "id": "qualidade",
+          "nome": "Qualidade de energia, harmônicos e projeto térmico"
+        }
+      ]
+    },
+    {
       "id": "empreendedorismo",
       "nome": "Empreendedorismo",
       "apelidos": [
@@ -4193,6 +4234,49 @@
       ]
     },
     {
+      "id": "maquinas-eletricas",
+      "nome": "Máquinas Elétricas",
+      "apelidos": [
+        "Máquinas Elétricas I",
+        "Máquinas Elétricas II",
+        "Máquinas Elétricas e Acionamentos",
+        "Conversão Eletromecânica de Energia",
+        "Conversão de Energia",
+        "Conversão Eletromecânica",
+        "Transformadores e Máquinas Elétricas",
+        "Acionamentos Elétricos",
+        "Motores Elétricos",
+        "Máquinas Elétricas Rotativas"
+      ],
+      "area": "Exatas",
+      "topicos": [
+        {
+          "id": "fundamentos",
+          "nome": "Fundamentos eletromagnéticos"
+        },
+        {
+          "id": "transformadores",
+          "nome": "Transformadores"
+        },
+        {
+          "id": "maquinas-cc",
+          "nome": "Máquinas de corrente contínua"
+        },
+        {
+          "id": "inducao",
+          "nome": "Motor de indução trifásico"
+        },
+        {
+          "id": "sincronas",
+          "nome": "Máquinas síncronas"
+        },
+        {
+          "id": "especiais",
+          "nome": "Motores monofásicos e especiais"
+        }
+      ]
+    },
+    {
       "id": "marketing",
       "nome": "Marketing",
       "apelidos": [
@@ -5458,6 +5542,48 @@
         {
           "id": "personalidade-outros",
           "nome": "Personalidade, alimentares, substâncias e neurodesenvolvimento"
+        }
+      ]
+    },
+    {
+      "id": "quimica-ambiental",
+      "nome": "Química Ambiental",
+      "apelidos": [
+        "Química Ambiental I",
+        "Química Ambiental II",
+        "Química do Meio Ambiente",
+        "Química Aplicada ao Meio Ambiente",
+        "Química Verde",
+        "Química e Meio Ambiente",
+        "Química da Água",
+        "Poluição Ambiental",
+        "Química Ambiental e Sustentabilidade"
+      ],
+      "area": "Exatas",
+      "topicos": [
+        {
+          "id": "atmosfera",
+          "nome": "Atmosfera, ozônio e efeito estufa"
+        },
+        {
+          "id": "poluicao-ar",
+          "nome": "Poluição do ar e chuva ácida"
+        },
+        {
+          "id": "agua",
+          "nome": "Química da água e indicadores de qualidade"
+        },
+        {
+          "id": "tratamento",
+          "nome": "Tratamento de água e de esgoto"
+        },
+        {
+          "id": "solo-residuos",
+          "nome": "Solo, metais pesados e resíduos sólidos"
+        },
+        {
+          "id": "quimica-verde",
+          "nome": "Química verde e sustentabilidade"
         }
       ]
     },

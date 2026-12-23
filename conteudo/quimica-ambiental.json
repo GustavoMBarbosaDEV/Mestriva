@@ -1,0 +1,465 @@
+{
+  "id": "quimica-ambiental",
+  "nome": "Química Ambiental",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "atmosfera",
+      "nome": "Atmosfera, ozônio e efeito estufa",
+      "resumo": "### Composição e camadas\n- Ar seco: cerca de **78% N₂**, **21% O₂**, 0,9% Ar e ~0,04% CO₂.\n- Camadas: **troposfera** (onde vivemos e ocorre o clima), **estratosfera** (camada de ozônio), mesosfera, termosfera.\n\n### Camada de ozônio\n- O **O₃ estratosférico** absorve a radiação **UV-B e UV-C**, protegendo a vida.\n- Os **CFCs** liberam **cloro** sob UV; um átomo de Cl destrói milhares de moléculas de O₃ (reação em cadeia).\n- **Protocolo de Montreal (1987)** baniu os CFCs; a camada está em recuperação lenta.\n\n### Efeito estufa\n- Fenômeno **natural**: gases retêm parte do **infravermelho** emitido pela Terra; sem ele a média seria cerca de −18 °C.\n- O problema é a **intensificação**: queima de combustíveis fósseis e desmatamento aumentam **CO₂**; agropecuária e aterros emitem **CH₄**; fertilizantes emitem **N₂O**.\n- O metano tem potencial de aquecimento muito maior que o CO₂ por molécula.\n- Não confundir: buraco na camada de ozônio ≠ aquecimento global.",
+      "revisao": "**Lembre:** O₃ na estratosfera filtra UV e é destruído pelo cloro dos CFCs (Montreal 1987); efeito estufa é natural, o problema é o excesso de CO₂, CH₄ e N₂O retendo infravermelho."
+    },
+    {
+      "id": "poluicao-ar",
+      "nome": "Poluição do ar e chuva ácida",
+      "resumo": "### Principais poluentes\n- **CO** (combustão incompleta): liga-se à hemoglobina e impede o transporte de O₂.\n- **SO₂**: queima de combustíveis com enxofre (carvão, diesel).\n- **NOₓ**: motores e queimas em alta temperatura.\n- **Material particulado** (MP10, MP2,5): penetra nos pulmões.\n- **COVs** (compostos orgânicos voláteis): solventes, combustíveis.\n\n### Chuva ácida\n- Chuva natural já é levemente ácida (**pH ≈ 5,6**) pelo CO₂ formando ácido carbônico.\n- **Chuva ácida**: pH abaixo de 5,6, causada por SO₂ → **H₂SO₄** e NOₓ → **HNO₃**.\n- Efeitos: corrosão de mármore e metais, acidificação de lagos e solos, danos a florestas.\n\n### Smog fotoquímico\n- NOₓ + COVs + **luz solar** formam **ozônio troposférico** e PAN — irritam olhos e pulmões.\n- O ozônio é bom no alto (estratosfera) e **ruim ao nível do solo**.\n\n### Inversão térmica\n- Camada de ar quente sobre ar frio impede a dispersão dos poluentes, comum em manhãs de inverno nas cidades.",
+      "revisao": "**Lembre:** chuva ácida vem de SO₂ e NOₓ (pH < 5,6); smog fotoquímico = NOₓ + COV + sol → O₃ ao nível do solo; CO tira o lugar do O₂ na hemoglobina; inversão térmica prende a poluição."
+    },
+    {
+      "id": "agua",
+      "nome": "Química da água e indicadores de qualidade",
+      "resumo": "### Parâmetros\n- **pH**: águas naturais ficam em torno de 6 a 9.\n- **Oxigênio dissolvido (OD)**: essencial para peixes; cai quando há muita matéria orgânica.\n- **DBO** (demanda bioquímica de oxigênio): O₂ que microrganismos consomem para degradar a matéria orgânica em 5 dias a 20 °C. Alta DBO = muita poluição orgânica.\n- **DQO** (demanda química de oxigênio): oxidação química forte; sempre **≥ DBO**.\n- **Turbidez**, cor, sólidos, condutividade.\n- **Coliformes termotolerantes / E. coli**: indicam contaminação fecal.\n- **Dureza**: Ca²⁺ e Mg²⁺; água dura forma incrustações e reduz espuma de sabão.\n\n### Eutrofização\n- Excesso de **nitrogênio e fósforo** (esgoto, fertilizantes, detergentes) → proliferação de algas.\n- Algas morrem, bactérias decompõem e consomem o O₂ → mortandade de peixes e mau cheiro.\n\n### Poluição térmica\n- Água aquecida (resfriamento industrial) dissolve **menos O₂**.",
+      "revisao": "**Lembre:** alta DBO = muita matéria orgânica e pouco OD; DQO ≥ DBO; coliformes indicam esgoto; N e P em excesso causam eutrofização; água quente segura menos oxigênio."
+    },
+    {
+      "id": "tratamento",
+      "nome": "Tratamento de água e de esgoto",
+      "resumo": "### Estação de tratamento de água (ETA)\n1. **Coagulação**: sulfato de alumínio ou cloreto férrico neutralizam as cargas das partículas.\n2. **Floculação**: agitação lenta junta as partículas em flocos.\n3. **Decantação**: os flocos pesados vão ao fundo.\n4. **Filtração**: areia, cascalho e antracito retêm o que sobrou.\n5. **Desinfecção**: **cloro** (ou ozônio/UV) elimina microrganismos; o cloro residual protege a rede.\n6. **Fluoretação** (prevenção de cáries) e correção de pH (cal).\n\n### Estação de tratamento de esgoto (ETE)\n- **Preliminar**: grades e caixa de areia retiram sólidos grosseiros.\n- **Primário**: decantação de sólidos sedimentáveis.\n- **Secundário**: **biológico** — microrganismos degradam a matéria orgânica (lodos ativados, filtros biológicos, lagoas, reatores anaeróbios UASB). Reduz a DBO.\n- **Terciário**: remove nutrientes (N, P), patógenos e compostos específicos.\n- O **lodo** gerado precisa ser tratado e destinado.",
+      "revisao": "**Lembre:** ETA = coagulação, floculação, decantação, filtração, desinfecção e fluoretação; ETE = preliminar (grades), primário (decantar), secundário (biológico, baixa a DBO), terciário (N, P, patógenos)."
+    },
+    {
+      "id": "solo-residuos",
+      "nome": "Solo, metais pesados e resíduos sólidos",
+      "resumo": "### Metais pesados\n- **Mercúrio** (garimpo, lâmpadas), **chumbo** (baterias, tintas antigas), **cádmio** (pilhas), cromo.\n- Não se degradam; sofrem **bioacumulação** (acumulam no organismo) e **biomagnificação** (concentração aumenta ao longo da cadeia alimentar).\n- Ex.: metilmercúrio em peixes predadores — doença de Minamata.\n\n### Resíduos sólidos (NBR 10004)\n- **Classe I – perigosos**: inflamáveis, corrosivos, reativos, tóxicos, patogênicos.\n- **Classe II A – não inertes**: biodegradáveis ou solúveis (restos de comida, papel).\n- **Classe II B – inertes**: não alteram a água (entulho limpo, vidro).\n\n### Destinação\n- **Lixão**: a céu aberto, sem controle — proibido.\n- **Aterro sanitário**: impermeabilização, drenagem e tratamento do **chorume**, captação de **biogás**, cobertura diária.\n- **Política Nacional de Resíduos Sólidos (Lei 12.305/2010)**: ordem de prioridade — não geração, redução, reutilização, reciclagem, tratamento e disposição final; **logística reversa** (pilhas, pneus, eletrônicos, embalagens de agrotóxicos).\n- Compostagem para orgânicos.",
+      "revisao": "**Lembre:** metais pesados bioacumulam e biomagnificam; NBR 10004: I perigoso, II A não inerte, II B inerte; aterro sanitário trata chorume e biogás; PNRS (12.305/2010) prioriza não gerar e cria logística reversa."
+    },
+    {
+      "id": "quimica-verde",
+      "nome": "Química verde e sustentabilidade",
+      "resumo": "### Doze princípios (Anastas e Warner)\n- Destaques: **prevenção** (melhor não gerar resíduo do que tratá-lo), **economia atômica**, sínteses menos perigosas, **solventes mais seguros** (água, CO₂ supercrítico), **eficiência energética** (temperatura e pressão ambientes), **matérias-primas renováveis**, **catálise** em vez de reagentes estequiométricos, produtos **degradáveis**, análise em tempo real e prevenção de acidentes.\n\n### Economia atômica\n- **EA = massa molar do produto desejado / soma das massas molares dos reagentes × 100%**.\n- Reações de **adição** costumam ter EA de 100%; substituições e eliminações geram subprodutos.\n\n### Energia e materiais\n- **Biocombustíveis** (etanol, biodiesel): renováveis; o CO₂ emitido foi absorvido pela planta.\n- **Análise de ciclo de vida**: impactos do berço ao túmulo (extração, produção, uso, descarte).\n- **Fator E**: kg de resíduo por kg de produto — quanto menor, melhor.",
+      "revisao": "**Lembre:** prevenir é melhor que tratar; economia atômica = produto/reagentes; catalisadores, solventes seguros e matérias-primas renováveis; ciclo de vida avalia do berço ao túmulo."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "quimica-ambiental-1",
+      "topico": "atmosfera",
+      "nivel": "conceitual",
+      "pergunta": "A camada de ozônio protege os seres vivos porque:",
+      "opcoes": [
+        "Absorve grande parte da radiação ultravioleta do Sol",
+        "Retém o calor da superfície durante a noite",
+        "Produz oxigênio para a respiração",
+        "Bloqueia a luz visível"
+      ],
+      "correta": 0,
+      "explicacao": "O O₃ estratosférico absorve UV-B e UV-C, radiações que causam câncer de pele, catarata e danos às plantas."
+    },
+    {
+      "id": "quimica-ambiental-2",
+      "topico": "atmosfera",
+      "nivel": "conceitual",
+      "pergunta": "Os CFCs destroem o ozônio porque, sob radiação UV, liberam:",
+      "opcoes": [
+        "Dióxido de carbono que reage com o O₃",
+        "Átomos de cloro que atuam em reação em cadeia",
+        "Vapor de água que dissolve o ozônio",
+        "Nitrogênio que neutraliza o ozônio"
+      ],
+      "correta": 1,
+      "explicacao": "O cloro reage com O₃ e é regenerado no ciclo, de modo que um só átomo consegue destruir milhares de moléculas de ozônio."
+    },
+    {
+      "id": "quimica-ambiental-3",
+      "topico": "atmosfera",
+      "nivel": "conceitual",
+      "pergunta": "Sobre o efeito estufa, é correto afirmar que:",
+      "opcoes": [
+        "É causado exclusivamente pelos CFCs",
+        "É o mesmo fenômeno que o buraco na camada de ozônio",
+        "É um fenômeno natural, mas sua intensificação por ação humana causa aquecimento",
+        "Resfria o planeta ao refletir a luz solar"
+      ],
+      "correta": 2,
+      "explicacao": "Sem o efeito estufa a Terra seria gelada; o excesso de gases emitidos pelas atividades humanas é que eleva a temperatura média."
+    },
+    {
+      "id": "quimica-ambiental-4",
+      "topico": "atmosfera",
+      "nivel": "aplicacao",
+      "pergunta": "Um aterro sanitário que capta e queima o biogás reduz o impacto climático porque:",
+      "opcoes": [
+        "Elimina todo o carbono do lixo",
+        "Produz ozônio na estratosfera",
+        "Impede a formação de chorume",
+        "Transforma metano, gás estufa mais potente, em CO₂"
+      ],
+      "correta": 3,
+      "explicacao": "A queima converte CH₄ em CO₂ e água; como o metano retém muito mais calor por molécula, o saldo climático melhora."
+    },
+    {
+      "id": "quimica-ambiental-5",
+      "topico": "atmosfera",
+      "nivel": "analise",
+      "pergunta": "Uma pessoa diz que \"o buraco na camada de ozônio é a causa do aquecimento global\". A crítica correta é:",
+      "opcoes": [
+        "São problemas distintos: um envolve UV e CFCs, o outro o infravermelho e gases estufa",
+        "Está certa, pois os dois são o mesmo fenômeno",
+        "Está certa, pois o ozônio é o principal gás estufa",
+        "O aquecimento global é causado apenas por vulcões"
+      ],
+      "correta": 0,
+      "explicacao": "O buraco deixa passar mais ultravioleta; o aquecimento vem da retenção de infravermelho por CO₂, CH₄ e N₂O, ligados a outras fontes."
+    },
+    {
+      "id": "quimica-ambiental-6",
+      "topico": "poluicao-ar",
+      "nivel": "conceitual",
+      "pergunta": "Os principais responsáveis pela chuva ácida são os óxidos de:",
+      "opcoes": [
+        "Carbono e hidrogênio",
+        "Enxofre e nitrogênio",
+        "Cálcio e magnésio",
+        "Sódio e potássio"
+      ],
+      "correta": 1,
+      "explicacao": "SO₂ e NOₓ reagem com água e oxigênio formando ácido sulfúrico e ácido nítrico, que baixam o pH da chuva abaixo de 5,6."
+    },
+    {
+      "id": "quimica-ambiental-7",
+      "topico": "poluicao-ar",
+      "nivel": "conceitual",
+      "pergunta": "O monóxido de carbono é perigoso porque:",
+      "opcoes": [
+        "Destrói a camada de ozônio",
+        "Causa diretamente a chuva ácida",
+        "Liga-se à hemoglobina e impede o transporte de oxigênio",
+        "É um gás estufa mais forte que o metano"
+      ],
+      "correta": 2,
+      "explicacao": "O CO tem afinidade muito maior que o O₂ pela hemoglobina, formando carboxi-hemoglobina e causando asfixia química."
+    },
+    {
+      "id": "quimica-ambiental-8",
+      "topico": "poluicao-ar",
+      "nivel": "conceitual",
+      "pergunta": "A inversão térmica agrava a poluição urbana porque:",
+      "opcoes": [
+        "Aumenta a produção de ozônio na estratosfera",
+        "Provoca chuvas fortes que espalham poluentes",
+        "Transforma CO₂ em CO",
+        "Uma camada de ar quente acima impede que o ar poluído suba e se disperse"
+      ],
+      "correta": 3,
+      "explicacao": "Normalmente o ar quente do solo sobe e leva os poluentes; com a inversão, o ar frio fica preso embaixo, junto com a poluição."
+    },
+    {
+      "id": "quimica-ambiental-9",
+      "topico": "poluicao-ar",
+      "nivel": "aplicacao",
+      "pergunta": "Numa tarde ensolarada de trânsito intenso, aumentam as queixas de ardor nos olhos. O poluente mais ligado a isso é:",
+      "opcoes": [
+        "Ozônio troposférico do smog fotoquímico",
+        "Ozônio estratosférico",
+        "Nitrogênio molecular (N₂)",
+        "Gás carbônico dissolvido na chuva"
+      ],
+      "correta": 0,
+      "explicacao": "Sol forte, NOₓ e COVs dos veículos formam O₃ e PAN ao nível do solo, oxidantes que irritam olhos e vias respiratórias."
+    },
+    {
+      "id": "quimica-ambiental-10",
+      "topico": "poluicao-ar",
+      "nivel": "analise",
+      "pergunta": "Estátuas de mármore (CaCO₃) se desgastam mais rápido em cidades industriais. A explicação química é:",
+      "opcoes": [
+        "O ozônio estratosférico aquece o mármore",
+        "Os ácidos da chuva ácida reagem com o carbonato de cálcio, dissolvendo-o",
+        "O nitrogênio do ar se deposita sobre a pedra",
+        "O CO₂ endurece o mármore e o faz rachar"
+      ],
+      "correta": 1,
+      "explicacao": "CaCO₃ + H₂SO₄ forma CaSO₄, CO₂ e água; o sulfato é mais solúvel e se desprende, corroendo os detalhes da peça."
+    },
+    {
+      "id": "quimica-ambiental-11",
+      "topico": "agua",
+      "nivel": "conceitual",
+      "pergunta": "Um valor alto de DBO numa amostra de rio indica:",
+      "opcoes": [
+        "Água muito rica em oxigênio e limpa",
+        "Presença apenas de metais pesados",
+        "Grande quantidade de matéria orgânica biodegradável",
+        "Baixa temperatura da água"
+      ],
+      "correta": 2,
+      "explicacao": "Quanto mais matéria orgânica, mais oxigênio os microrganismos consomem para degradá-la, o que retira O₂ dos peixes."
+    },
+    {
+      "id": "quimica-ambiental-12",
+      "topico": "agua",
+      "nivel": "conceitual",
+      "pergunta": "A eutrofização de lagos é provocada principalmente pelo excesso de:",
+      "opcoes": [
+        "Sódio e cloro",
+        "Oxigênio dissolvido",
+        "Gás nitrogênio do ar",
+        "Nitrogênio e fósforo"
+      ],
+      "correta": 3,
+      "explicacao": "Esses nutrientes vêm de esgoto e fertilizantes e estimulam a explosão de algas, cuja decomposição depois esgota o oxigênio."
+    },
+    {
+      "id": "quimica-ambiental-13",
+      "topico": "agua",
+      "nivel": "conceitual",
+      "pergunta": "A presença de coliformes termotolerantes (E. coli) na água indica:",
+      "opcoes": [
+        "Contaminação por fezes, com risco de patógenos",
+        "Excesso de cálcio e magnésio",
+        "Poluição por agrotóxicos",
+        "Água adequada para consumo"
+      ],
+      "correta": 0,
+      "explicacao": "Essas bactérias vivem no intestino de animais de sangue quente; achá-las mostra que houve contato com esgoto."
+    },
+    {
+      "id": "quimica-ambiental-14",
+      "topico": "agua",
+      "nivel": "aplicacao",
+      "pergunta": "Uma indústria lança água de resfriamento quente num rio. Mesmo sem produto químico, os peixes sofrem porque:",
+      "opcoes": [
+        "O calor aumenta a dureza da água",
+        "A água mais quente dissolve menos oxigênio",
+        "A temperatura transforma a água em ácido",
+        "O calor elimina o nitrogênio do rio"
+      ],
+      "correta": 1,
+      "explicacao": "A solubilidade dos gases cai com a temperatura; além disso, o metabolismo dos peixes acelera e eles precisam de mais O₂."
+    },
+    {
+      "id": "quimica-ambiental-15",
+      "topico": "agua",
+      "nivel": "analise",
+      "pergunta": "Num laudo, a DBO de um efluente é 300 mg/L e a DQO é 900 mg/L. A interpretação mais adequada é:",
+      "opcoes": [
+        "O laudo está errado, pois a DBO deve ser maior que a DQO",
+        "O efluente não tem matéria orgânica",
+        "Parte importante da matéria oxidável não é facilmente biodegradável",
+        "O efluente é ideal para tratamento só biológico"
+      ],
+      "correta": 2,
+      "explicacao": "A DQO oxida tudo quimicamente; uma relação DQO/DBO alta mostra fração resistente aos microrganismos, exigindo outro tratamento."
+    },
+    {
+      "id": "quimica-ambiental-16",
+      "topico": "tratamento",
+      "nivel": "conceitual",
+      "pergunta": "Na ETA, a etapa em que se adiciona sulfato de alumínio para desestabilizar as partículas é a:",
+      "opcoes": [
+        "Fluoretação",
+        "Desinfecção",
+        "Filtração",
+        "Coagulação"
+      ],
+      "correta": 3,
+      "explicacao": "O coagulante neutraliza as cargas das partículas finas, que então podem se unir em flocos na etapa seguinte."
+    },
+    {
+      "id": "quimica-ambiental-17",
+      "topico": "tratamento",
+      "nivel": "conceitual",
+      "pergunta": "O tratamento secundário do esgoto tem como objetivo principal:",
+      "opcoes": [
+        "Degradar a matéria orgânica com microrganismos, reduzindo a DBO",
+        "Retirar galhos e plásticos com grades",
+        "Adicionar flúor à água",
+        "Remover apenas a areia"
+      ],
+      "correta": 0,
+      "explicacao": "Lodos ativados, filtros biológicos e reatores anaeróbios usam bactérias que consomem a matéria orgânica dissolvida."
+    },
+    {
+      "id": "quimica-ambiental-18",
+      "topico": "tratamento",
+      "nivel": "conceitual",
+      "pergunta": "Por que se mantém cloro residual na água distribuída?",
+      "opcoes": [
+        "Para aumentar a dureza da água",
+        "Para proteger a água contra recontaminação ao longo da rede",
+        "Para dar cor à água",
+        "Para substituir a filtração"
+      ],
+      "correta": 1,
+      "explicacao": "Uma pequena sobra de cloro continua desinfetando caso entrem microrganismos por vazamentos ou caixas d'água."
+    },
+    {
+      "id": "quimica-ambiental-19",
+      "topico": "tratamento",
+      "nivel": "aplicacao",
+      "pergunta": "Uma cidade quer reduzir a eutrofização de uma represa que recebe seu esgoto já tratado no nível secundário. Ela deve:",
+      "opcoes": [
+        "Retirar as grades do tratamento preliminar",
+        "Aumentar só a fluoretação",
+        "Implantar tratamento terciário para remover nitrogênio e fósforo",
+        "Eliminar a decantação primária"
+      ],
+      "correta": 2,
+      "explicacao": "O secundário reduz a matéria orgânica, mas deixa boa parte dos nutrientes; o terciário remove N e P, que alimentam as algas."
+    },
+    {
+      "id": "quimica-ambiental-20",
+      "topico": "tratamento",
+      "nivel": "analise",
+      "pergunta": "Na ETA, se a floculação falhar, a consequência mais direta é:",
+      "opcoes": [
+        "A água fica mais rica em flúor",
+        "O cloro deixa de existir na água",
+        "A DBO do esgoto aumenta",
+        "Flocos pequenos não decantam e sobrecarregam os filtros, piorando a turbidez"
+      ],
+      "correta": 3,
+      "explicacao": "Sem flocos grandes e pesados, a decantação perde eficiência e as partículas chegam aos filtros, que entopem ou deixam passar turbidez."
+    },
+    {
+      "id": "quimica-ambiental-21",
+      "topico": "solo-residuos",
+      "nivel": "conceitual",
+      "pergunta": "O aumento da concentração de mercúrio nos níveis mais altos da cadeia alimentar chama-se:",
+      "opcoes": [
+        "Biomagnificação",
+        "Eutrofização",
+        "Lixiviação",
+        "Volatilização"
+      ],
+      "correta": 0,
+      "explicacao": "Cada predador come muitas presas contaminadas e não elimina o metal, então a concentração cresce a cada nível trófico."
+    },
+    {
+      "id": "quimica-ambiental-22",
+      "topico": "solo-residuos",
+      "nivel": "conceitual",
+      "pergunta": "Pela NBR 10004, pilhas e baterias com metais pesados são resíduos:",
+      "opcoes": [
+        "Classe II B – inertes",
+        "Classe I – perigosos",
+        "Classe II A – não inertes, sem risco",
+        "Isentos de classificação"
+      ],
+      "correta": 1,
+      "explicacao": "Elas contêm metais tóxicos que podem contaminar solo e água, por isso precisam de coleta e destinação especiais."
+    },
+    {
+      "id": "quimica-ambiental-23",
+      "topico": "solo-residuos",
+      "nivel": "conceitual",
+      "pergunta": "A principal diferença entre lixão e aterro sanitário é que o aterro:",
+      "opcoes": [
+        "Queima todo o lixo a céu aberto",
+        "Recebe apenas entulho",
+        "Impermeabiliza o solo e trata o chorume e o biogás",
+        "Dispensa qualquer controle técnico"
+      ],
+      "correta": 2,
+      "explicacao": "No aterro há manta impermeável, drenagem, tratamento do chorume, captação de gases e cobertura diária; no lixão nada disso existe."
+    },
+    {
+      "id": "quimica-ambiental-24",
+      "topico": "solo-residuos",
+      "nivel": "aplicacao",
+      "pergunta": "Uma loja de pneus passa a receber os pneus usados dos clientes e enviá-los ao fabricante. Isso é um exemplo de:",
+      "opcoes": [
+        "Disposição em lixão",
+        "Bioacumulação",
+        "Tratamento terciário",
+        "Logística reversa prevista na Política Nacional de Resíduos Sólidos"
+      ],
+      "correta": 3,
+      "explicacao": "A Lei 12.305/2010 obriga fabricantes, importadores e comerciantes de alguns produtos a recolhê-los após o uso."
+    },
+    {
+      "id": "quimica-ambiental-25",
+      "topico": "solo-residuos",
+      "nivel": "analise",
+      "pergunta": "Ribeirinhos de uma região de garimpo têm mercúrio no sangue mesmo sem contato direto com o metal. A explicação mais provável é:",
+      "opcoes": [
+        "O consumo de peixes que acumularam metilmercúrio pela cadeia alimentar",
+        "A respiração do oxigênio do rio",
+        "O uso de detergentes com fósforo",
+        "A chuva ácida dissolvendo o ozônio"
+      ],
+      "correta": 0,
+      "explicacao": "O mercúrio vira metilmercúrio na água, é absorvido pelos organismos e se concentra nos peixes predadores consumidos pela população."
+    },
+    {
+      "id": "quimica-ambiental-26",
+      "topico": "quimica-verde",
+      "nivel": "conceitual",
+      "pergunta": "O primeiro princípio da química verde, a prevenção, afirma que:",
+      "opcoes": [
+        "Todo resíduo deve ser incinerado",
+        "É melhor evitar a geração de resíduos do que tratá-los depois",
+        "Os solventes orgânicos devem ser preferidos à água",
+        "A reação deve sempre usar alta temperatura"
+      ],
+      "correta": 1,
+      "explicacao": "Evitar o resíduo na origem elimina custo e risco de tratamento e descarte, por isso é a prioridade máxima."
+    },
+    {
+      "id": "quimica-ambiental-27",
+      "topico": "quimica-verde",
+      "nivel": "conceitual",
+      "pergunta": "A economia atômica de uma reação mede:",
+      "opcoes": [
+        "A velocidade da reação",
+        "O preço dos reagentes",
+        "Quanto da massa dos reagentes é incorporada ao produto desejado",
+        "A quantidade de energia liberada"
+      ],
+      "correta": 2,
+      "explicacao": "Quanto maior a fração dos átomos dos reagentes que acaba no produto, menos subprodutos e resíduos a reação gera."
+    },
+    {
+      "id": "quimica-ambiental-28",
+      "topico": "quimica-verde",
+      "nivel": "conceitual",
+      "pergunta": "Por que a química verde prefere catalisadores a reagentes estequiométricos?",
+      "opcoes": [
+        "Porque catalisadores sempre são tóxicos",
+        "Porque aumentam a massa de resíduos",
+        "Porque dispensam qualquer controle de temperatura",
+        "Porque o catalisador é usado em pequena quantidade e não é consumido, gerando menos resíduo"
+      ],
+      "correta": 3,
+      "explicacao": "Reagentes estequiométricos acabam virando subproduto; o catalisador acelera a reação e pode ser reaproveitado."
+    },
+    {
+      "id": "quimica-ambiental-29",
+      "topico": "quimica-verde",
+      "nivel": "aplicacao",
+      "pergunta": "Na reação A + B → C, as massas molares são A = 60, B = 40 e C = 100 g/mol. A economia atômica é:",
+      "opcoes": [
+        "100%",
+        "60%",
+        "40%",
+        "50%"
+      ],
+      "correta": 0,
+      "explicacao": "EA = 100 / (60 + 40) × 100% = 100%: todos os átomos dos reagentes vão para o produto, típico de reações de adição."
+    },
+    {
+      "id": "quimica-ambiental-30",
+      "topico": "quimica-verde",
+      "nivel": "analise",
+      "pergunta": "Uma empresa troca um solvente clorado tóxico por CO₂ supercrítico na extração de cafeína. Isso atende principalmente ao princípio de:",
+      "opcoes": [
+        "Aumento de resíduos perigosos",
+        "Uso de solventes e auxiliares mais seguros",
+        "Uso de matérias-primas não renováveis",
+        "Substituição da catálise por reagentes estequiométricos"
+      ],
+      "correta": 1,
+      "explicacao": "O CO₂ supercrítico é atóxico, sai do produto ao despressurizar e pode ser recirculado, eliminando o resíduo clorado."
+    }
+  ]
+}

@@ -2359,6 +2359,51 @@ export const EXTRA = {
       "Eletrônica Aplicada",
       "Amplificadores Operacionais"
     ]
+  },
+  "maquinas-eletricas": {
+    "area": "Exatas",
+    "apelidos": [
+      "Máquinas Elétricas",
+      "Máquinas Elétricas I",
+      "Máquinas Elétricas II",
+      "Máquinas Elétricas e Acionamentos",
+      "Conversão Eletromecânica de Energia",
+      "Conversão de Energia",
+      "Conversão Eletromecânica",
+      "Transformadores e Máquinas Elétricas",
+      "Acionamentos Elétricos",
+      "Motores Elétricos",
+      "Máquinas Elétricas Rotativas"
+    ]
+  },
+  "quimica-ambiental": {
+    "area": "Exatas",
+    "apelidos": [
+      "Química Ambiental",
+      "Química Ambiental I",
+      "Química Ambiental II",
+      "Química do Meio Ambiente",
+      "Química Aplicada ao Meio Ambiente",
+      "Química Verde",
+      "Química e Meio Ambiente",
+      "Química da Água",
+      "Poluição Ambiental",
+      "Química Ambiental e Sustentabilidade"
+    ]
+  },
+  "eletronica-potencia": {
+    "area": "Exatas",
+    "apelidos": [
+      "Eletrônica de Potência",
+      "Eletrônica de Potência I",
+      "Eletrônica de Potência II",
+      "Eletrônica Industrial",
+      "Conversores Estáticos",
+      "Conversores Estáticos de Potência",
+      "Conversores de Potência",
+      "Eletrônica de Potência Aplicada",
+      "Fontes Chaveadas"
+    ]
   }
 };
 

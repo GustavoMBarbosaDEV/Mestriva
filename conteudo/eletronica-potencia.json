@@ -1,0 +1,465 @@
+{
+  "id": "eletronica-potencia",
+  "nome": "Eletrônica de Potência",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "dispositivos",
+      "nome": "Dispositivos semicondutores de potência",
+      "resumo": "### Chaves não controladas e semicontroladas\n- **Diodo de potência**: conduz quando polarizado diretamente; não tem controle.\n- **SCR (tiristor)**: liga com um pulso no **gatilho** com tensão direta; depois **permanece ligado** até a corrente cair abaixo da **corrente de manutenção** (não desliga pelo gatilho).\n- **TRIAC**: equivale a dois SCRs em antiparalelo; conduz nos dois sentidos — usado em CA (dimmers).\n- **GTO**: tiristor que também **desliga pelo gatilho**.\n\n### Chaves totalmente controladas\n- **MOSFET de potência**: comandado por **tensão** na porta; comutação muito rápida; ideal em baixa tensão e alta frequência (fontes chaveadas).\n- **IGBT**: junta o comando por tensão do MOSFET com a baixa queda de condução do transistor bipolar; padrão em **média/alta potência** (inversores de motor, trens, solar).\n\n### Operação como chave\n- Em eletrônica de potência o dispositivo trabalha **ligado ou desligado**, nunca na região linear, para reduzir perdas.\n- Perdas: **condução** (corrente × queda de tensão) e **comutação** (a cada liga/desliga, crescem com a frequência).",
+      "revisao": "**Lembre:** SCR liga pelo gatilho e só desliga quando a corrente cai abaixo da de manutenção; TRIAC conduz nos dois sentidos; MOSFET é rápido e de baixa tensão; IGBT domina a média/alta potência; chave trabalha ligada ou desligada."
+    },
+    {
+      "id": "retificadores",
+      "nome": "Retificadores",
+      "resumo": "### Não controlados (com diodos)\n- **Meia onda monofásico**: aproveita um semiciclo. **Vmed = Vm/π ≈ 0,318·Vm**.\n- **Onda completa** (ponte de 4 diodos ou center tap): **Vmed = 2Vm/π ≈ 0,637·Vm**.\n- **Trifásico em ponte (6 pulsos)**: Vmed ≈ 1,35·V_linha (eficaz); ondulação bem menor.\n- Capacitor de filtro reduz a ondulação (ripple), mas gera correntes de pico e harmônicos.\n\n### Controlados (com SCR)\n- O **ângulo de disparo α** atrasa a entrada em condução e controla a tensão média.\n- Ponte monofásica totalmente controlada (carga muito indutiva): **Vmed = (2Vm/π)·cos α**.\n- Com α > 90° e carga adequada, a tensão média fica negativa: **modo inversor** (devolve energia à rede).\n- Usos: acionamento de motores CC, carregadores de bateria, eletrólise, transmissão HVDC.\n\n### Grandezas\n- Fator de ondulação, fator de potência, conteúdo harmônico da corrente de entrada.",
+      "revisao": "**Lembre:** meia onda Vm/π, onda completa 2Vm/π; ponte trifásica tem 6 pulsos e menos ripple; no retificador controlado Vmed = (2Vm/π)cos α, e α > 90° pode inverter."
+    },
+    {
+      "id": "controladores-ca",
+      "nome": "Controladores de tensão CA (gradadores)",
+      "resumo": "### Controle por ângulo de fase\n- Um **TRIAC** (ou dois SCRs em antiparalelo) entra em condução num ângulo α de cada semiciclo.\n- Quanto maior α, menor a tensão eficaz na carga.\n- Usos: **dimmer** de lâmpadas incandescentes, controle de temperatura de resistências, velocidade de motores universais e ventiladores, **soft-starter** de motores de indução.\n- Desvantagem: gera **harmônicos** e interferência eletromagnética; o fator de potência piora.\n\n### Controle por ciclos inteiros (on-off)\n- Liga a carga por alguns ciclos completos e desliga por outros, sempre **na passagem por zero**.\n- Pouca interferência; adequado para cargas com grande inércia térmica (fornos, chuveiros eletrônicos).\n- Inadequado para lâmpadas (cintilação).\n\n### Soft-starter\n- Rampa de tensão na partida reduz corrente e choques mecânicos; ao final, um contator de bypass pode assumir.\n- Não varia a velocidade em regime — para isso usa-se inversor de frequência.",
+      "revisao": "**Lembre:** gradador com TRIAC corta parte do semiciclo (ângulo α) e reduz a tensão eficaz, mas gera harmônicos; ciclos inteiros chaveia no zero e serve para cargas térmicas; soft-starter só suaviza a partida."
+    },
+    {
+      "id": "cc-cc",
+      "nome": "Conversores CC-CC",
+      "resumo": "### Princípio\n- Uma chave (MOSFET/IGBT) liga e desliga em alta frequência; a **razão cíclica D** = tempo ligado / período controla a tensão de saída.\n- Indutor e capacitor filtram a saída; **PWM** (modulação por largura de pulso) ajusta D.\n\n### Topologias básicas (modo contínuo, ideais)\n- **Buck (abaixador)**: **Vo = D·Vi**.\n- **Boost (elevador)**: **Vo = Vi / (1 − D)**.\n- **Buck-boost**: |Vo| = Vi·D/(1 − D), com polaridade invertida; pode subir ou baixar.\n- Isolados: **flyback**, forward, ponte — usam transformador de alta frequência (carregadores de celular).\n\n### Por que chavear\n- Rendimento alto (85% a 98%), contra reguladores lineares que dissipam a diferença de tensão como calor.\n- Alta frequência permite **indutores e transformadores menores**.\n- Desvantagem: ruído (EMI) e projeto mais complexo.\n\n### Aplicações\n- Fontes de computador, carregadores, rastreamento de potência máxima (**MPPT**) em painéis solares, veículos elétricos, drivers de LED.",
+      "revisao": "**Lembre:** D = tempo ligado/período; buck Vo = D·Vi, boost Vo = Vi/(1−D), buck-boost inverte e pode subir ou descer; chavear dá alto rendimento e componentes menores."
+    },
+    {
+      "id": "inversores",
+      "nome": "Inversores (CC-CA)",
+      "resumo": "### Princípio\n- Convertem **corrente contínua em alternada** chaveando transistores em ponte.\n- **Meia ponte** (2 chaves) e **ponte completa** (4 chaves, monofásico); **trifásico** com 6 chaves.\n- Nunca ligar as duas chaves do mesmo braço juntas (curto): usa-se **tempo morto**.\n\n### Formas de onda\n- **Onda quadrada**: simples, mas cheia de harmônicos.\n- **PWM senoidal (SPWM)**: compara uma senoide de referência com uma portadora triangular; após filtragem, a saída fica próxima da senoide.\n- O **índice de modulação** ajusta a amplitude; a frequência da referência ajusta a frequência de saída.\n\n### Aplicações\n- **Inversor de frequência** para motor de indução: retificador → barramento CC → inversor; controle **V/f constante** ou vetorial.\n- **No-break (UPS)** e **inversores fotovoltaicos** ligados à rede (sincronizam com a rede e usam MPPT).\n- Veículos elétricos, aquecimento por indução.\n- Inversor de rede (grid-tie) desliga se a rede cair: proteção **anti-ilhamento**.",
+      "revisao": "**Lembre:** inversor transforma CC em CA com chaves em ponte e tempo morto; PWM senoidal reduz harmônicos; inversor de frequência = retificador + barramento CC + inversor com V/f constante; grid-tie tem anti-ilhamento."
+    },
+    {
+      "id": "qualidade",
+      "nome": "Qualidade de energia, harmônicos e projeto térmico",
+      "resumo": "### Harmônicos\n- Cargas **não lineares** (retificadores, fontes chaveadas, inversores) puxam corrente não senoidal.\n- A corrente se decompõe em componentes de frequência múltipla da fundamental (3ª = 180 Hz, 5ª = 300 Hz em 60 Hz…).\n- **THD** (distorção harmônica total) mede quanto a forma de onda se afasta da senoide.\n- Efeitos: aquecimento de transformadores e cabos, **sobrecarga do neutro** (3ª harmônica), falhas em equipamentos sensíveis.\n\n### Fator de potência\n- **FP = P/S**; com harmônicos, depende do deslocamento (cos φ) **e** da distorção.\n- **PFC** (correção ativa do fator de potência) com conversor boost na entrada das fontes.\n- **Filtros** passivos (LC sintonizados) ou ativos reduzem harmônicos.\n\n### Projeto térmico e proteção\n- Perdas viram calor: Tj = Ta + P·(Rθjc + Rθcs + Rθsa). A **temperatura de junção** máxima não pode ser ultrapassada.\n- **Dissipador** e pasta térmica reduzem a resistência térmica.\n- **Snubber** (RC/RCD) limita picos de tensão e dv/dt na comutação.\n- Fusíveis ultrarrápidos protegem semicondutores.",
+      "revisao": "**Lembre:** cargas não lineares geram harmônicos (THD), aquecem cabos e o neutro; FP real depende do deslocamento e da distorção; PFC e filtros corrigem; Tj = Ta + P·Rθ total e snubber protege a comutação."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "eletronica-potencia-1",
+      "topico": "dispositivos",
+      "nivel": "conceitual",
+      "pergunta": "Depois de disparado, um SCR deixa de conduzir quando:",
+      "opcoes": [
+        "A corrente que passa por ele cai abaixo da corrente de manutenção",
+        "O pulso de gatilho é retirado",
+        "A temperatura ambiente diminui",
+        "A tensão de gatilho fica negativa por um instante, sempre"
+      ],
+      "correta": 0,
+      "explicacao": "O SCR trava ligado após o disparo; o gatilho perde o controle e só a queda da corrente (ou inversão da tensão) o desliga."
+    },
+    {
+      "id": "eletronica-potencia-2",
+      "topico": "dispositivos",
+      "nivel": "conceitual",
+      "pergunta": "Qual dispositivo é o mais usado em inversores de frequência de média potência para motores?",
+      "opcoes": [
+        "Diodo comum",
+        "IGBT",
+        "TRIAC",
+        "Relé eletromecânico"
+      ],
+      "correta": 1,
+      "explicacao": "O IGBT combina comando simples por tensão com baixa perda de condução em correntes altas, ideal para inversores industriais."
+    },
+    {
+      "id": "eletronica-potencia-3",
+      "topico": "dispositivos",
+      "nivel": "conceitual",
+      "pergunta": "O TRIAC é indicado para controlar cargas em corrente alternada porque:",
+      "opcoes": [
+        "Só conduz em corrente contínua",
+        "Não precisa de sinal de gatilho",
+        "Conduz nos dois sentidos, como dois SCRs em antiparalelo",
+        "Funciona apenas como diodo retificador"
+      ],
+      "correta": 2,
+      "explicacao": "Por conduzir nos dois semiciclos, um único TRIAC controla a potência de lâmpadas, resistências e motores pequenos em CA."
+    },
+    {
+      "id": "eletronica-potencia-4",
+      "topico": "dispositivos",
+      "nivel": "aplicacao",
+      "pergunta": "Um projetista de fonte chaveada de 12 V operando a 200 kHz deve escolher, preferencialmente, um:",
+      "opcoes": [
+        "SCR",
+        "GTO",
+        "TRIAC",
+        "MOSFET de potência"
+      ],
+      "correta": 3,
+      "explicacao": "Em baixa tensão e alta frequência o MOSFET tem comutação muito rápida e perdas pequenas, coisa que tiristores não alcançam."
+    },
+    {
+      "id": "eletronica-potencia-5",
+      "topico": "dispositivos",
+      "nivel": "analise",
+      "pergunta": "Por que o transistor de um conversor de potência opera como chave e não na região linear?",
+      "opcoes": [
+        "Porque ligado ou desligado ele dissipa pouca potência, aumentando o rendimento",
+        "Porque a região linear produz mais tensão de saída",
+        "Porque assim dispensa dissipador e proteção em qualquer caso",
+        "Porque a região linear só existe em corrente alternada"
+      ],
+      "correta": 0,
+      "explicacao": "Desligado a corrente é nula; ligado a queda de tensão é pequena. Na região linear haveria tensão e corrente altas ao mesmo tempo."
+    },
+    {
+      "id": "eletronica-potencia-6",
+      "topico": "retificadores",
+      "nivel": "conceitual",
+      "pergunta": "Um retificador de onda completa, comparado ao de meia onda, fornece:",
+      "opcoes": [
+        "Metade da tensão média",
+        "O dobro da tensão média e menor ondulação",
+        "Tensão alternada na saída",
+        "A mesma tensão média, porém com mais ondulação"
+      ],
+      "correta": 1,
+      "explicacao": "Aproveitando os dois semiciclos, a média passa de Vm/π para 2Vm/π e a frequência da ondulação dobra, facilitando a filtragem."
+    },
+    {
+      "id": "eletronica-potencia-7",
+      "topico": "retificadores",
+      "nivel": "conceitual",
+      "pergunta": "Num retificador controlado com SCRs, a tensão média de saída é ajustada pelo:",
+      "opcoes": [
+        "Número de espiras do transformador apenas",
+        "Valor do capacitor de filtro",
+        "Ângulo de disparo dos tiristores",
+        "Sentido de rotação da carga"
+      ],
+      "correta": 2,
+      "explicacao": "Atrasar o disparo corta parte de cada semiciclo; quanto maior o ângulo α, menor a tensão média entregue."
+    },
+    {
+      "id": "eletronica-potencia-8",
+      "topico": "retificadores",
+      "nivel": "conceitual",
+      "pergunta": "A vantagem do retificador trifásico de 6 pulsos é:",
+      "opcoes": [
+        "Funcionar sem diodos",
+        "Entregar tensão alternada pura",
+        "Ter tensão média nula",
+        "Saída com ondulação muito menor e melhor aproveitamento do transformador"
+      ],
+      "correta": 3,
+      "explicacao": "Com seis pulsos por ciclo a tensão retificada quase não cai entre picos, o que reduz filtro e harmônicos de baixa ordem."
+    },
+    {
+      "id": "eletronica-potencia-9",
+      "topico": "retificadores",
+      "nivel": "aplicacao",
+      "pergunta": "Um retificador de meia onda recebe uma senoide de pico 311 V. A tensão média na carga resistiva é cerca de:",
+      "opcoes": [
+        "99 V",
+        "198 V",
+        "311 V",
+        "220 V"
+      ],
+      "correta": 0,
+      "explicacao": "Vmed = Vm/π = 311/3,14 ≈ 99 V; com ponte de onda completa seriam cerca de 198 V."
+    },
+    {
+      "id": "eletronica-potencia-10",
+      "topico": "retificadores",
+      "nivel": "analise",
+      "pergunta": "Numa ponte totalmente controlada alimentando um motor CC que está freando, o ângulo de disparo passou de 90°. O que isso permite?",
+      "opcoes": [
+        "O motor passa a receber tensão alternada",
+        "A tensão média fica negativa e a energia da carga volta para a rede",
+        "Os SCRs deixam de conduzir permanentemente",
+        "A tensão média dobra"
+      ],
+      "correta": 1,
+      "explicacao": "Com cos α negativo e a corrente mantida, o conversor opera como inversor não autônomo, regenerando energia para a rede CA."
+    },
+    {
+      "id": "eletronica-potencia-11",
+      "topico": "controladores-ca",
+      "nivel": "conceitual",
+      "pergunta": "Um dimmer comum de lâmpada incandescente controla o brilho:",
+      "opcoes": [
+        "Mudando a frequência da rede",
+        "Transformando CA em CC",
+        "Atrasando o ângulo de disparo de um TRIAC em cada semiciclo",
+        "Desligando a lâmpada por vários minutos"
+      ],
+      "correta": 2,
+      "explicacao": "Cortando o início de cada semiciclo, a tensão eficaz na lâmpada diminui e o brilho cai, sem resistor dissipando energia."
+    },
+    {
+      "id": "eletronica-potencia-12",
+      "topico": "controladores-ca",
+      "nivel": "conceitual",
+      "pergunta": "O controle por ciclos inteiros chaveia a carga na passagem por zero da tensão para:",
+      "opcoes": [
+        "Aumentar a tensão de pico",
+        "Permitir controlar o brilho de lâmpadas sem cintilação",
+        "Converter a tensão em contínua",
+        "Reduzir a interferência eletromagnética e os harmônicos de alta ordem"
+      ],
+      "correta": 3,
+      "explicacao": "Ligando e desligando no zero não há degraus bruscos de tensão; a técnica funciona bem em fornos e aquecedores."
+    },
+    {
+      "id": "eletronica-potencia-13",
+      "topico": "controladores-ca",
+      "nivel": "conceitual",
+      "pergunta": "Um soft-starter aplicado a um motor de indução serve para:",
+      "opcoes": [
+        "Reduzir a corrente e o tranco na partida, com rampa de tensão",
+        "Variar a velocidade em regime contínuo",
+        "Inverter o sentido de giro sem contatores",
+        "Corrigir totalmente o fator de potência"
+      ],
+      "correta": 0,
+      "explicacao": "Ele eleva a tensão aos poucos na partida; como não muda a frequência, não serve para controlar velocidade em regime."
+    },
+    {
+      "id": "eletronica-potencia-14",
+      "topico": "controladores-ca",
+      "nivel": "aplicacao",
+      "pergunta": "Para controlar a temperatura de um forno resistivo industrial com pouca interferência na rede, a melhor escolha é:",
+      "opcoes": [
+        "Controle por ângulo de fase com α elevado",
+        "Controle por ciclos inteiros com chaveamento no zero",
+        "Retificador de meia onda",
+        "Motor síncrono como carga"
+      ],
+      "correta": 1,
+      "explicacao": "A grande inércia térmica do forno disfarça o liga-desliga por ciclos, e o chaveamento no zero evita ruído e harmônicos."
+    },
+    {
+      "id": "eletronica-potencia-15",
+      "topico": "controladores-ca",
+      "nivel": "analise",
+      "pergunta": "Uma fábrica instalou muitos dimmers de controle de fase e notou distorção na tensão e aquecimento no neutro. A causa provável é:",
+      "opcoes": [
+        "O excesso de fator de potência unitário",
+        "A frequência da rede ter dobrado",
+        "As correntes não senoidais dos gradadores, ricas em harmônicos",
+        "A falta de cargas não lineares"
+      ],
+      "correta": 2,
+      "explicacao": "O corte da senoide gera harmônicos; os de 3ª ordem se somam no neutro em sistemas trifásicos, causando sobreaquecimento."
+    },
+    {
+      "id": "eletronica-potencia-16",
+      "topico": "cc-cc",
+      "nivel": "conceitual",
+      "pergunta": "Num conversor buck ideal, a tensão de saída é:",
+      "opcoes": [
+        "Sempre maior que a tensão de entrada",
+        "Independente da razão cíclica",
+        "A tensão de entrada dividida por (1 − D)",
+        "A tensão de entrada multiplicada pela razão cíclica"
+      ],
+      "correta": 3,
+      "explicacao": "Vo = D·Vi: com a chave ligada metade do tempo (D = 0,5), a saída média é metade da entrada."
+    },
+    {
+      "id": "eletronica-potencia-17",
+      "topico": "cc-cc",
+      "nivel": "conceitual",
+      "pergunta": "A principal vantagem de uma fonte chaveada sobre um regulador linear é:",
+      "opcoes": [
+        "Rendimento muito maior, com menos calor dissipado",
+        "Ausência total de ruído eletromagnético",
+        "Projeto mais simples, sem indutores",
+        "Funcionar apenas em corrente alternada"
+      ],
+      "correta": 0,
+      "explicacao": "O regulador linear queima a diferença de tensão como calor; a fonte chaveada transfere energia em pulsos com poucas perdas."
+    },
+    {
+      "id": "eletronica-potencia-18",
+      "topico": "cc-cc",
+      "nivel": "conceitual",
+      "pergunta": "Qual topologia isolada é muito usada em carregadores de celular de baixa potência?",
+      "opcoes": [
+        "Retificador de meia onda sem transformador",
+        "Flyback",
+        "Gradador com TRIAC",
+        "Ponte trifásica de SCRs"
+      ],
+      "correta": 1,
+      "explicacao": "O flyback usa um transformador de alta frequência que armazena e transfere energia, dando isolação com poucos componentes."
+    },
+    {
+      "id": "eletronica-potencia-19",
+      "topico": "cc-cc",
+      "nivel": "aplicacao",
+      "pergunta": "Um boost ideal recebe 12 V e opera com razão cíclica de 0,6. A tensão de saída é:",
+      "opcoes": [
+        "7,2 V",
+        "20 V",
+        "30 V",
+        "18 V"
+      ],
+      "correta": 2,
+      "explicacao": "Vo = Vi / (1 − D) = 12 / (1 − 0,6) = 12 / 0,4 = 30 V; quanto mais perto de 1 a razão cíclica, maior a elevação."
+    },
+    {
+      "id": "eletronica-potencia-20",
+      "topico": "cc-cc",
+      "nivel": "analise",
+      "pergunta": "Para alimentar um circuito de 3,3 V a partir de uma bateria de lítio que varia de 4,2 V a 3,0 V, a topologia mais adequada é:",
+      "opcoes": [
+        "Buck puro, que só abaixa a tensão",
+        "Retificador controlado a SCR",
+        "Gradador por ciclos inteiros",
+        "Buck-boost (ou equivalente), que eleva ou abaixa a tensão conforme a carga da bateria"
+      ],
+      "correta": 3,
+      "explicacao": "A bateria começa acima de 3,3 V e termina abaixo; é preciso abaixar no início e elevar no fim, o que o buck-boost faz."
+    },
+    {
+      "id": "eletronica-potencia-21",
+      "topico": "inversores",
+      "nivel": "conceitual",
+      "pergunta": "Um inversor é um conversor que transforma:",
+      "opcoes": [
+        "Corrente contínua em corrente alternada",
+        "Corrente alternada em contínua",
+        "Tensão CC em outra tensão CC",
+        "Corrente alternada em outra de mesma frequência"
+      ],
+      "correta": 0,
+      "explicacao": "É o contrário do retificador: chaves em ponte alternam a polaridade aplicada à carga, criando uma tensão alternada."
+    },
+    {
+      "id": "eletronica-potencia-22",
+      "topico": "inversores",
+      "nivel": "conceitual",
+      "pergunta": "Para que serve o tempo morto no comando de um braço de inversor?",
+      "opcoes": [
+        "Aumentar a frequência de saída",
+        "Evitar que as duas chaves do mesmo braço conduzam juntas e causem curto",
+        "Eliminar a necessidade de diodos",
+        "Dobrar a tensão do barramento CC"
+      ],
+      "correta": 1,
+      "explicacao": "Os transistores demoram a desligar; um pequeno intervalo com ambas desligadas impede o curto direto no barramento CC."
+    },
+    {
+      "id": "eletronica-potencia-23",
+      "topico": "inversores",
+      "nivel": "conceitual",
+      "pergunta": "A técnica PWM senoidal é usada em inversores para:",
+      "opcoes": [
+        "Gerar corrente contínua pura",
+        "Eliminar o barramento CC",
+        "Obter uma saída próxima da senoide, com menos harmônicos de baixa ordem",
+        "Manter a tensão de saída sempre quadrada"
+      ],
+      "correta": 2,
+      "explicacao": "Comparar a senoide com a portadora define larguras de pulso que, filtradas pela carga indutiva, reproduzem a senoide."
+    },
+    {
+      "id": "eletronica-potencia-24",
+      "topico": "inversores",
+      "nivel": "aplicacao",
+      "pergunta": "Num inversor de frequência com controle V/f, o motor trabalha a 60 Hz com 380 V. Para operar a 30 Hz, a tensão deve ser ajustada para cerca de:",
+      "opcoes": [
+        "380 V",
+        "760 V",
+        "95 V",
+        "190 V"
+      ],
+      "correta": 3,
+      "explicacao": "Mantendo V/f constante (380/60 ≈ 6,33 V/Hz), a 30 Hz a tensão fica em 190 V, preservando o fluxo e o torque do motor."
+    },
+    {
+      "id": "eletronica-potencia-25",
+      "topico": "inversores",
+      "nivel": "analise",
+      "pergunta": "Durante uma falta de energia, um inversor solar ligado à rede se desliga mesmo com sol forte. Isso ocorre porque:",
+      "opcoes": [
+        "A proteção anti-ilhamento evita energizar a rede enquanto técnicos trabalham nela",
+        "Os painéis deixam de gerar quando a rede cai",
+        "O inversor só funciona à noite",
+        "A ausência da rede transforma o painel em carga"
+      ],
+      "correta": 0,
+      "explicacao": "Sem a rede, o inversor grid-tie desliga para não manter linhas energizadas e pôr em risco a vida de quem faz o reparo."
+    },
+    {
+      "id": "eletronica-potencia-26",
+      "topico": "qualidade",
+      "nivel": "conceitual",
+      "pergunta": "Os harmônicos de corrente numa instalação são causados principalmente por:",
+      "opcoes": [
+        "Resistências puras de aquecimento",
+        "Cargas não lineares, como retificadores e fontes chaveadas",
+        "Lâmpadas incandescentes ligadas direto na rede",
+        "Cabos de cobre bem dimensionados"
+      ],
+      "correta": 1,
+      "explicacao": "Essas cargas puxam corrente em pulsos, não senoidal, que se decompõe em componentes de frequências múltiplas da fundamental."
+    },
+    {
+      "id": "eletronica-potencia-27",
+      "topico": "qualidade",
+      "nivel": "conceitual",
+      "pergunta": "A função de um circuito snubber num conversor é:",
+      "opcoes": [
+        "Aumentar a frequência de chaveamento",
+        "Substituir o dissipador de calor",
+        "Limitar picos de tensão e a taxa de variação durante a comutação",
+        "Gerar o sinal PWM"
+      ],
+      "correta": 2,
+      "explicacao": "Na comutação a indutância parasita gera sobretensões; o snubber absorve essa energia e protege o semicondutor."
+    },
+    {
+      "id": "eletronica-potencia-28",
+      "topico": "qualidade",
+      "nivel": "conceitual",
+      "pergunta": "O THD de uma corrente indica:",
+      "opcoes": [
+        "A temperatura do transformador",
+        "A frequência fundamental da rede",
+        "A potência ativa consumida",
+        "Quanto a forma de onda se afasta de uma senoide pura"
+      ],
+      "correta": 3,
+      "explicacao": "Ele compara o valor eficaz dos harmônicos com o da fundamental; quanto maior, mais distorcida a corrente."
+    },
+    {
+      "id": "eletronica-potencia-29",
+      "topico": "qualidade",
+      "nivel": "aplicacao",
+      "pergunta": "Um IGBT dissipa 20 W, a resistência térmica total junção-ambiente é 2 °C/W e o ambiente está a 40 °C. A temperatura de junção é:",
+      "opcoes": [
+        "80 °C",
+        "60 °C",
+        "42 °C",
+        "120 °C"
+      ],
+      "correta": 0,
+      "explicacao": "Tj = Ta + P·Rθ = 40 + 20 × 2 = 80 °C; se passar do limite do componente, é preciso um dissipador melhor."
+    },
+    {
+      "id": "eletronica-potencia-30",
+      "topico": "qualidade",
+      "nivel": "analise",
+      "pergunta": "Um prédio comercial cheio de computadores tem o condutor neutro aquecendo, embora as fases estejam equilibradas. A causa mais provável é:",
+      "opcoes": [
+        "Fator de potência perfeitamente unitário",
+        "Harmônicos de 3ª ordem das fontes chaveadas, que se somam no neutro",
+        "Excesso de cargas puramente resistivas",
+        "Frequência da rede abaixo de 60 Hz"
+      ],
+      "correta": 1,
+      "explicacao": "As harmônicas múltiplas de três estão em fase nas três fases e não se cancelam no neutro; somadas, podem superar a corrente de fase."
+    }
+  ]
+}

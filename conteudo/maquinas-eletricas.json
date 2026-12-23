@@ -1,0 +1,465 @@
+{
+  "id": "maquinas-eletricas",
+  "nome": "Máquinas Elétricas",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "fundamentos",
+      "nome": "Fundamentos eletromagnéticos",
+      "resumo": "### Leis que movem as máquinas\n- **Lei de Faraday**: variação de fluxo magnético induz tensão: e = −N·dΦ/dt.\n- **Lei de Lenz**: a tensão induzida se opõe à variação que a criou (o sinal negativo).\n- **Força em condutor**: F = B·I·L — corrente num campo magnético gera força (princípio do motor).\n- Condutor que se move num campo gera tensão e = B·L·v (princípio do gerador).\n\n### Circuito magnético\n- Analogia com circuito elétrico: **força magnetomotriz** (N·I) faz o papel da tensão, **relutância** o da resistência e o **fluxo** o da corrente.\n- Núcleos de **ferro-silício** têm alta permeabilidade e baixa relutância.\n- Entreferro (ar) aumenta muito a relutância.\n\n### Perdas no ferro\n- **Histerese**: energia gasta para reorientar os domínios a cada ciclo; reduzida com aço-silício.\n- **Correntes parasitas (Foucault)**: correntes induzidas no próprio núcleo; reduzidas com **chapas laminadas** isoladas.\n- Perdas no cobre: I²R nos enrolamentos.",
+      "revisao": "**Lembre:** Faraday induz tensão com fluxo variável, Lenz dá o sentido contrário; F = B·I·L é o motor; núcleo laminado de aço-silício reduz Foucault e histerese."
+    },
+    {
+      "id": "transformadores",
+      "nome": "Transformadores",
+      "resumo": "### Princípio\n- Dois enrolamentos acoplados por um núcleo; a tensão alternada no **primário** cria fluxo variável que induz tensão no **secundário**.\n- **Relação de transformação**: V1/V2 = N1/N2 = I2/I1 (transformador ideal).\n- Potência aparente se conserva no ideal: V1·I1 = V2·I2.\n- Só funciona em **corrente alternada**.\n\n### Ensaios\n- **A vazio** (secundário aberto, tensão nominal): mede as **perdas no ferro** e a corrente de magnetização.\n- **Curto-circuito** (secundário em curto, corrente nominal com tensão reduzida): mede as **perdas no cobre** e a impedância.\n\n### Desempenho\n- **Rendimento** = potência de saída / potência de entrada; costuma passar de 95% e é máximo quando perdas no cobre = perdas no ferro.\n- **Regulação de tensão**: quanto a tensão do secundário cai da vazio para a plena carga.\n- **Autotransformador**: um único enrolamento com derivação; mais barato, mas sem isolação entre os lados.\n- Trifásicos: ligações estrela (Y) e triângulo (Δ).",
+      "revisao": "**Lembre:** V1/V2 = N1/N2 = I2/I1; ensaio a vazio dá perdas no ferro, de curto dá perdas no cobre; rendimento máximo quando as duas perdas se igualam; autotransformador não isola."
+    },
+    {
+      "id": "maquinas-cc",
+      "nome": "Máquinas de corrente contínua",
+      "resumo": "### Construção\n- **Estator** com polos de campo (enrolamento de excitação ou ímã); **rotor (armadura)** com enrolamentos ligados ao **comutador**.\n- **Comutador e escovas** invertem a corrente na armadura para manter o torque num só sentido (ou retificar a tensão no gerador).\n\n### Equações\n- Força contraeletromotriz: **E = k·Φ·n** (proporcional ao fluxo e à velocidade).\n- Tensão no motor: V = E + Ra·Ia. Torque: **T = k·Φ·Ia**.\n- Velocidade: n = (V − Ra·Ia)/(k·Φ) — controla-se pela **tensão de armadura** ou pelo **fluxo de campo**.\n\n### Tipos de excitação\n- **Independente**: campo com fonte separada.\n- **Shunt (paralelo)**: velocidade quase constante com a carga.\n- **Série**: torque de partida muito alto (tração, guindastes); **não pode partir a vazio**, pois dispara.\n- **Composta**: série + paralelo.\n- Na partida E = 0, então a corrente é alta: usa-se resistência de partida ou fonte controlada.",
+      "revisao": "**Lembre:** comutador mantém o torque num sentido; E = kΦn e T = kΦIa; shunt tem velocidade quase constante, série tem grande torque de partida e dispara sem carga."
+    },
+    {
+      "id": "inducao",
+      "nome": "Motor de indução trifásico",
+      "resumo": "### Campo girante\n- Três enrolamentos defasados 120° alimentados por tensões trifásicas criam um **campo magnético girante**.\n- **Velocidade síncrona**: **ns = 120·f / p** (f em Hz, p = número de polos). Em 60 Hz: 2 polos → 3.600 rpm; 4 polos → 1.800 rpm.\n\n### Escorregamento\n- O rotor gira **abaixo** da velocidade síncrona — por isso é \"assíncrono\".\n- **s = (ns − n)/ns**; em plena carga costuma ficar entre 2% e 6%.\n- Se o rotor alcançasse ns, não haveria corrente induzida nem torque.\n\n### Rotor\n- **Gaiola de esquilo**: barras curto-circuitadas; robusto, barato, o mais usado.\n- **Rotor bobinado**: com anéis e resistências externas para melhorar a partida.\n\n### Partida e controle\n- **Partida direta**: corrente de 6 a 8 vezes a nominal.\n- **Estrela-triângulo**: reduz a corrente de partida a cerca de 1/3.\n- **Soft-starter**: rampa de tensão. **Inversor de frequência**: controla a velocidade variando f (mantendo V/f constante).\n- Inverter **duas fases** inverte o sentido de rotação.",
+      "revisao": "**Lembre:** ns = 120f/p; o rotor gira abaixo de ns (escorregamento de poucos %); gaiola é o rotor mais comum; estrela-triângulo reduz a partida a 1/3; inversor varia a velocidade pela frequência."
+    },
+    {
+      "id": "sincronas",
+      "nome": "Máquinas síncronas",
+      "resumo": "### Funcionamento\n- O rotor é excitado com **corrente contínua** (ou ímãs) e gira **exatamente na velocidade síncrona** ns = 120·f/p.\n- Como **gerador (alternador)**, produz quase toda a energia elétrica das usinas (hidrelétricas, térmicas).\n- Hidrelétricas usam rotores de **polos salientes** (muitos polos, baixa rotação); térmicas a vapor usam **rotor cilíndrico** (2 ou 4 polos, alta rotação).\n\n### Excitação e fator de potência\n- Variando a **corrente de campo**, controla-se a potência reativa:\n  - **Subexcitado**: absorve reativo (comportamento indutivo).\n  - **Sobre-excitado**: fornece reativo (comportamento capacitivo).\n- **Compensador síncrono**: motor síncrono a vazio sobre-excitado usado para corrigir o fator de potência.\n- Curva **V**: corrente de armadura em função da corrente de campo.\n\n### Partida e sincronismo\n- O motor síncrono **não parte sozinho**: usa enrolamento amortecedor (partida como indução) ou motor auxiliar.\n- Para ligar um gerador à rede (paralelismo): mesma **tensão, frequência, sequência e ângulo de fase**.",
+      "revisao": "**Lembre:** gira exatamente em ns; excitação CC no rotor; sobre-excitado fornece reativo (capacitivo); não parte sozinho; paralelismo exige mesma tensão, frequência, sequência e fase."
+    },
+    {
+      "id": "especiais",
+      "nome": "Motores monofásicos e especiais",
+      "resumo": "### Monofásicos de indução\n- Uma fase só gera campo **pulsante**, que não dá partida sozinho.\n- Solução: **enrolamento auxiliar** defasado. Tipos: fase dividida, **capacitor de partida** (alto torque, desligado por chave centrífuga), capacitor permanente, polos sombreados (ventiladores pequenos).\n\n### Motor universal\n- Motor série que funciona em **CA e CC**; alta rotação e bom torque; usa escovas.\n- Uso: furadeiras, liquidificadores, aspiradores.\n\n### Motores para controle\n- **Motor de passo**: gira em ângulos fixos a cada pulso; posicionamento sem sensor (impressoras 3D, CNC pequenas).\n- **Servomotor**: com realimentação (encoder) para controle preciso de posição e velocidade.\n- **Brushless (BLDC)**: ímãs no rotor e comutação eletrônica; sem escovas, alto rendimento (drones, ventiladores, veículos).\n\n### Placa do motor\n- Potência (cv ou kW), tensões, corrente, rpm, rendimento, fator de potência, grau de proteção (**IP**) e classe de isolamento.",
+      "revisao": "**Lembre:** monofásico precisa de enrolamento auxiliar (capacitor) para partir; universal funciona em CA e CC; passo gira por pulsos; servo tem realimentação; brushless troca escovas por eletrônica."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "maquinas-eletricas-1",
+      "topico": "fundamentos",
+      "nivel": "conceitual",
+      "pergunta": "A lei de Faraday afirma que uma tensão é induzida numa bobina quando:",
+      "opcoes": [
+        "O fluxo magnético que a atravessa varia no tempo",
+        "A corrente na bobina é constante",
+        "A bobina está aquecida",
+        "O fluxo magnético é nulo e constante"
+      ],
+      "correta": 0,
+      "explicacao": "É a variação do fluxo (dΦ/dt) que induz tensão; fluxo constante não induz nada, por isso transformador não funciona em CC."
+    },
+    {
+      "id": "maquinas-eletricas-2",
+      "topico": "fundamentos",
+      "nivel": "conceitual",
+      "pergunta": "Por que os núcleos de transformadores e motores são feitos de chapas laminadas?",
+      "opcoes": [
+        "Para aumentar a resistência do enrolamento de cobre",
+        "Para reduzir as perdas por correntes parasitas (Foucault)",
+        "Para deixar o núcleo mais pesado",
+        "Para eliminar a necessidade de isolamento"
+      ],
+      "correta": 1,
+      "explicacao": "As chapas finas e isoladas entre si cortam o caminho das correntes induzidas no ferro, reduzindo o aquecimento do núcleo."
+    },
+    {
+      "id": "maquinas-eletricas-3",
+      "topico": "fundamentos",
+      "nivel": "conceitual",
+      "pergunta": "Num circuito magnético, a grandeza análoga à resistência elétrica é a:",
+      "opcoes": [
+        "Força magnetomotriz",
+        "Indutância mútua",
+        "Relutância",
+        "Densidade de corrente"
+      ],
+      "correta": 2,
+      "explicacao": "A relutância se opõe ao fluxo como a resistência se opõe à corrente; a força magnetomotriz N·I faz o papel da tensão."
+    },
+    {
+      "id": "maquinas-eletricas-4",
+      "topico": "fundamentos",
+      "nivel": "aplicacao",
+      "pergunta": "Um condutor de 0,5 m percorrido por 10 A está perpendicular a um campo de 0,8 T. A força sobre ele vale:",
+      "opcoes": [
+        "16 N",
+        "0,4 N",
+        "40 N",
+        "4 N"
+      ],
+      "correta": 3,
+      "explicacao": "F = B·I·L = 0,8 × 10 × 0,5 = 4 N; é a mesma relação que gera o torque nos condutores do rotor de um motor."
+    },
+    {
+      "id": "maquinas-eletricas-5",
+      "topico": "fundamentos",
+      "nivel": "analise",
+      "pergunta": "Um projetista aumentou muito o entreferro de uma máquina. O efeito esperado é:",
+      "opcoes": [
+        "Maior relutância, exigindo mais corrente de magnetização para o mesmo fluxo",
+        "Menor relutância e menos corrente para magnetizar",
+        "Eliminação das perdas por histerese",
+        "Nenhuma alteração, pois o ar não participa do circuito magnético"
+      ],
+      "correta": 0,
+      "explicacao": "O ar tem permeabilidade muito menor que o ferro; mais entreferro aumenta a relutância e pede mais força magnetomotriz."
+    },
+    {
+      "id": "maquinas-eletricas-6",
+      "topico": "transformadores",
+      "nivel": "conceitual",
+      "pergunta": "Num transformador ideal, a relação entre tensões é igual à relação:",
+      "opcoes": [
+        "Inversa entre o número de espiras",
+        "Entre o número de espiras dos enrolamentos",
+        "Entre as resistências dos enrolamentos",
+        "Entre as frequências de entrada e saída"
+      ],
+      "correta": 1,
+      "explicacao": "V1/V2 = N1/N2: cada espira enxerga o mesmo fluxo, então a tensão é proporcional ao número de espiras de cada lado."
+    },
+    {
+      "id": "maquinas-eletricas-7",
+      "topico": "transformadores",
+      "nivel": "conceitual",
+      "pergunta": "O ensaio a vazio de um transformador serve principalmente para determinar:",
+      "opcoes": [
+        "As perdas no cobre à plena carga",
+        "A resistência de isolamento",
+        "As perdas no ferro (núcleo)",
+        "A relação de fases trifásicas"
+      ],
+      "correta": 2,
+      "explicacao": "Sem carga a corrente é pequena, então as perdas no cobre são desprezíveis e o wattímetro mede quase só as perdas do núcleo."
+    },
+    {
+      "id": "maquinas-eletricas-8",
+      "topico": "transformadores",
+      "nivel": "conceitual",
+      "pergunta": "Uma desvantagem do autotransformador em relação ao transformador comum é:",
+      "opcoes": [
+        "Ser mais caro e mais pesado",
+        "Ter rendimento sempre menor que 50%",
+        "Funcionar apenas em corrente contínua",
+        "Não ter isolação elétrica entre primário e secundário"
+      ],
+      "correta": 3,
+      "explicacao": "Como o enrolamento é compartilhado, os dois lados ficam ligados eletricamente; uma falha pode levar a tensão alta ao lado de baixa."
+    },
+    {
+      "id": "maquinas-eletricas-9",
+      "topico": "transformadores",
+      "nivel": "aplicacao",
+      "pergunta": "Um transformador tem 1.000 espiras no primário e 50 no secundário. Ligado a 220 V, a tensão no secundário é:",
+      "opcoes": [
+        "11 V",
+        "4.400 V",
+        "22 V",
+        "110 V"
+      ],
+      "correta": 0,
+      "explicacao": "V2 = V1 × N2/N1 = 220 × 50/1000 = 11 V; é um abaixador, e a corrente no secundário será 20 vezes a do primário."
+    },
+    {
+      "id": "maquinas-eletricas-10",
+      "topico": "transformadores",
+      "nivel": "analise",
+      "pergunta": "Alguém ligou um transformador de 220 V numa fonte de 220 V em corrente contínua. O que tende a ocorrer?",
+      "opcoes": [
+        "O secundário entrega a tensão normal",
+        "Não há tensão no secundário e o primário aquece muito, podendo queimar",
+        "A tensão do secundário dobra",
+        "O transformador funciona, mas com rendimento menor"
+      ],
+      "correta": 1,
+      "explicacao": "Em CC o fluxo não varia, nada é induzido e só a pequena resistência do cobre limita a corrente, que fica muito alta."
+    },
+    {
+      "id": "maquinas-eletricas-11",
+      "topico": "maquinas-cc",
+      "nivel": "conceitual",
+      "pergunta": "Em uma máquina de corrente contínua, a função do comutador é:",
+      "opcoes": [
+        "Aumentar a tensão da rede",
+        "Resfriar as escovas",
+        "Inverter a corrente nos enrolamentos da armadura no momento certo",
+        "Gerar o campo magnético do estator"
+      ],
+      "correta": 2,
+      "explicacao": "Ao girar, o comutador troca a ligação das bobinas com as escovas, mantendo o torque sempre no mesmo sentido."
+    },
+    {
+      "id": "maquinas-eletricas-12",
+      "topico": "maquinas-cc",
+      "nivel": "conceitual",
+      "pergunta": "O motor CC série é muito usado em tração porque:",
+      "opcoes": [
+        "Mantém a velocidade constante em qualquer carga",
+        "Pode funcionar a vazio com segurança",
+        "Não precisa de escovas",
+        "Tem torque de partida muito elevado"
+      ],
+      "correta": 3,
+      "explicacao": "No série o fluxo cresce com a corrente de armadura, e o torque cresce com o quadrado dela, ótimo para arrancar cargas pesadas."
+    },
+    {
+      "id": "maquinas-eletricas-13",
+      "topico": "maquinas-cc",
+      "nivel": "conceitual",
+      "pergunta": "A força contraeletromotriz de um motor CC é proporcional:",
+      "opcoes": [
+        "Ao fluxo de campo e à velocidade de rotação",
+        "Apenas à resistência da armadura",
+        "Ao quadrado da tensão aplicada",
+        "À temperatura das escovas"
+      ],
+      "correta": 0,
+      "explicacao": "E = k·Φ·n: ao girar, os condutores cortam o fluxo e geram tensão que se opõe à aplicada, limitando a corrente."
+    },
+    {
+      "id": "maquinas-eletricas-14",
+      "topico": "maquinas-cc",
+      "nivel": "aplicacao",
+      "pergunta": "Um motor CC recebe 220 V, tem Ra = 0,5 Ω e consome 20 A em regime. A força contraeletromotriz é:",
+      "opcoes": [
+        "230 V",
+        "210 V",
+        "220 V",
+        "10 V"
+      ],
+      "correta": 1,
+      "explicacao": "E = V − Ra·Ia = 220 − 0,5 × 20 = 210 V; a queda de 10 V na armadura é a diferença entre tensão aplicada e induzida."
+    },
+    {
+      "id": "maquinas-eletricas-15",
+      "topico": "maquinas-cc",
+      "nivel": "analise",
+      "pergunta": "Por que um motor CC série nunca deve partir sem carga acoplada?",
+      "opcoes": [
+        "Porque o torque de partida seria nulo",
+        "Porque o comutador inverte a rotação",
+        "Sem carga a corrente e o fluxo caem, e a velocidade sobe até valores perigosos",
+        "Porque a força contraeletromotriz ficaria negativa"
+      ],
+      "correta": 2,
+      "explicacao": "Como n ≈ V/(kΦ) e no série o fluxo depende da corrente, com pouca carga o fluxo diminui e o motor dispara."
+    },
+    {
+      "id": "maquinas-eletricas-16",
+      "topico": "inducao",
+      "nivel": "conceitual",
+      "pergunta": "O motor de indução é chamado de assíncrono porque:",
+      "opcoes": [
+        "Não precisa de corrente alternada",
+        "Gira exatamente na velocidade síncrona",
+        "Funciona sem campo magnético",
+        "O rotor gira um pouco abaixo da velocidade do campo girante"
+      ],
+      "correta": 3,
+      "explicacao": "É a diferença de velocidade (escorregamento) que faz o campo cortar as barras do rotor e induzir as correntes que geram torque."
+    },
+    {
+      "id": "maquinas-eletricas-17",
+      "topico": "inducao",
+      "nivel": "conceitual",
+      "pergunta": "Para inverter o sentido de rotação de um motor de indução trifásico, basta:",
+      "opcoes": [
+        "Trocar entre si duas das três fases de alimentação",
+        "Inverter a polaridade do neutro",
+        "Reduzir a frequência pela metade",
+        "Trocar as três fases ao mesmo tempo, de forma circular"
+      ],
+      "correta": 0,
+      "explicacao": "Trocar duas fases inverte a sequência de fases, e o campo girante passa a girar no sentido oposto."
+    },
+    {
+      "id": "maquinas-eletricas-18",
+      "topico": "inducao",
+      "nivel": "conceitual",
+      "pergunta": "A principal vantagem da partida estrela-triângulo é:",
+      "opcoes": [
+        "Aumentar o torque de partida",
+        "Reduzir a corrente de partida para cerca de um terço da partida direta",
+        "Eliminar a necessidade de proteção",
+        "Permitir variar a velocidade continuamente"
+      ],
+      "correta": 1,
+      "explicacao": "Na estrela cada enrolamento recebe a tensão dividida por √3, e a corrente de linha cai a 1/3; o torque também cai na mesma proporção."
+    },
+    {
+      "id": "maquinas-eletricas-19",
+      "topico": "inducao",
+      "nivel": "aplicacao",
+      "pergunta": "Um motor de 4 polos em 60 Hz gira a 1.746 rpm. O escorregamento é:",
+      "opcoes": [
+        "6%",
+        "1,5%",
+        "3%",
+        "0,3%"
+      ],
+      "correta": 2,
+      "explicacao": "ns = 120 × 60 / 4 = 1.800 rpm; s = (1.800 − 1.746)/1.800 = 54/1.800 = 0,03, ou seja, 3%."
+    },
+    {
+      "id": "maquinas-eletricas-20",
+      "topico": "inducao",
+      "nivel": "analise",
+      "pergunta": "Uma esteira precisa ter a velocidade ajustada ao longo do dia, com economia de energia. A melhor solução é:",
+      "opcoes": [
+        "Usar partida estrela-triângulo",
+        "Inverter duas fases periodicamente",
+        "Ligar um capacitor em série com o motor",
+        "Usar um inversor de frequência controlando o motor de indução"
+      ],
+      "correta": 3,
+      "explicacao": "O inversor varia a frequência e a tensão (V/f), mudando a velocidade síncrona com bom torque e consumo menor em cargas parciais."
+    },
+    {
+      "id": "maquinas-eletricas-21",
+      "topico": "sincronas",
+      "nivel": "conceitual",
+      "pergunta": "A velocidade de um motor síncrono em regime é:",
+      "opcoes": [
+        "Igual à velocidade síncrona, sem escorregamento",
+        "Sempre 5% menor que a síncrona",
+        "Variável conforme a carga, como no motor série",
+        "Nula, pois ele não gira"
+      ],
+      "correta": 0,
+      "explicacao": "O rotor magnetizado fica travado ao campo girante; se perder o sincronismo, para de produzir torque médio."
+    },
+    {
+      "id": "maquinas-eletricas-22",
+      "topico": "sincronas",
+      "nivel": "conceitual",
+      "pergunta": "Um motor síncrono sobre-excitado operando a vazio é usado como:",
+      "opcoes": [
+        "Retificador de corrente",
+        "Compensador síncrono, para corrigir o fator de potência",
+        "Transformador elevador",
+        "Freio dinâmico de esteiras"
+      ],
+      "correta": 1,
+      "explicacao": "Sobre-excitado, ele fornece potência reativa à rede como um banco de capacitores ajustável pela corrente de campo."
+    },
+    {
+      "id": "maquinas-eletricas-23",
+      "topico": "sincronas",
+      "nivel": "conceitual",
+      "pergunta": "Por que os geradores de hidrelétricas costumam ter muitos polos salientes?",
+      "opcoes": [
+        "Porque assim dispensam excitação",
+        "Porque produzem corrente contínua",
+        "Porque a turbina gira devagar e muitos polos mantêm a frequência de 60 Hz",
+        "Porque polos salientes giram mais rápido"
+      ],
+      "correta": 2,
+      "explicacao": "Com f = p·n/120, rotação baixa exige muitos polos; turbinas a vapor giram rápido e usam 2 ou 4 polos."
+    },
+    {
+      "id": "maquinas-eletricas-24",
+      "topico": "sincronas",
+      "nivel": "aplicacao",
+      "pergunta": "Um gerador síncrono de 60 Hz deve girar a 300 rpm. Quantos polos ele precisa ter?",
+      "opcoes": [
+        "12 polos",
+        "48 polos",
+        "6 polos",
+        "24 polos"
+      ],
+      "correta": 3,
+      "explicacao": "p = 120·f / n = 120 × 60 / 300 = 24 polos, número típico de geradores de turbinas hidráulicas lentas."
+    },
+    {
+      "id": "maquinas-eletricas-25",
+      "topico": "sincronas",
+      "nivel": "analise",
+      "pergunta": "Um operador fechou o disjuntor de um gerador fora de fase com a rede. A consequência provável é:",
+      "opcoes": [
+        "Correntes e esforços mecânicos muito altos, podendo danificar o eixo e os enrolamentos",
+        "Nada, pois a rede corrige a fase sozinha",
+        "O gerador passa a funcionar como transformador",
+        "Apenas uma leve queda de tensão sem riscos"
+      ],
+      "correta": 0,
+      "explicacao": "Fechar fora de fase cria grande diferença de tensão instantânea; surgem picos de corrente e torque que podem destruir a máquina."
+    },
+    {
+      "id": "maquinas-eletricas-26",
+      "topico": "especiais",
+      "nivel": "conceitual",
+      "pergunta": "Por que um motor de indução monofásico precisa de enrolamento auxiliar?",
+      "opcoes": [
+        "Porque o enrolamento principal não conduz corrente",
+        "Porque uma única fase gera campo pulsante, sem torque de partida",
+        "Para funcionar em corrente contínua",
+        "Para dobrar a velocidade síncrona"
+      ],
+      "correta": 1,
+      "explicacao": "O auxiliar defasado (com capacitor, por exemplo) cria um campo girante na partida; depois o motor segue com a fase principal."
+    },
+    {
+      "id": "maquinas-eletricas-27",
+      "topico": "especiais",
+      "nivel": "conceitual",
+      "pergunta": "Qual motor é indicado para posicionar uma peça em ângulos fixos a cada pulso, sem sensor?",
+      "opcoes": [
+        "Motor universal",
+        "Motor síncrono de polos salientes",
+        "Motor de passo",
+        "Motor CC série"
+      ],
+      "correta": 2,
+      "explicacao": "O motor de passo avança um ângulo definido por pulso de comando, então o controlador sabe a posição contando os pulsos."
+    },
+    {
+      "id": "maquinas-eletricas-28",
+      "topico": "especiais",
+      "nivel": "conceitual",
+      "pergunta": "O motor universal recebe esse nome porque:",
+      "opcoes": [
+        "Serve para qualquer potência industrial",
+        "Não tem escovas nem comutador",
+        "Gira sempre na velocidade síncrona",
+        "Funciona tanto em corrente alternada quanto em corrente contínua"
+      ],
+      "correta": 3,
+      "explicacao": "Sendo um motor série, campo e armadura invertem juntos com a CA, e o torque continua no mesmo sentido."
+    },
+    {
+      "id": "maquinas-eletricas-29",
+      "topico": "especiais",
+      "nivel": "aplicacao",
+      "pergunta": "Um ventilador de teto monofásico parou de partir sozinho, mas gira se empurrado com a mão. A causa mais provável é:",
+      "opcoes": [
+        "Capacitor ou enrolamento auxiliar com defeito",
+        "Excesso de tensão na rede",
+        "Rolamentos novos demais",
+        "Inversão das fases trifásicas"
+      ],
+      "correta": 0,
+      "explicacao": "Se o motor gira após o empurrão, o enrolamento principal está bom; faltou o campo de partida, papel do capacitor e do auxiliar."
+    },
+    {
+      "id": "maquinas-eletricas-30",
+      "topico": "especiais",
+      "nivel": "analise",
+      "pergunta": "Num drone, prefere-se motor brushless ao motor CC com escovas porque:",
+      "opcoes": [
+        "É mais simples de acionar, sem eletrônica",
+        "Tem maior rendimento, menos desgaste e melhor relação potência/peso",
+        "Funciona direto na tomada de CA",
+        "Tem torque nulo em baixa rotação, o que facilita o controle"
+      ],
+      "correta": 1,
+      "explicacao": "Sem escovas não há atrito nem faíscas; a comutação eletrônica permite controle fino e aproveita melhor a bateria."
+    }
+  ]
+}
