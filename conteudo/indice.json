@@ -3799,6 +3799,50 @@
       ]
     },
     {
+      "id": "lingua-espanhola",
+      "nome": "Língua Espanhola",
+      "apelidos": [
+        "Língua Espanhola I",
+        "Língua Espanhola II",
+        "Espanhol",
+        "Espanhol I",
+        "Espanhol II",
+        "Espanhol Instrumental",
+        "Espanhol Básico",
+        "Língua Espanhola Instrumental",
+        "Língua Estrangeira - Espanhol",
+        "Língua Estrangeira Moderna - Espanhol",
+        "Leitura em Língua Espanhola"
+      ],
+      "area": "Letras",
+      "topicos": [
+        {
+          "id": "pronuncia",
+          "nome": "Alfabeto, pronúncia e acentuação"
+        },
+        {
+          "id": "vocabulario",
+          "nome": "Artigos, gênero e falsos amigos"
+        },
+        {
+          "id": "pronomes",
+          "nome": "Pronomes"
+        },
+        {
+          "id": "passado",
+          "nome": "Presente e tempos do passado"
+        },
+        {
+          "id": "futuro",
+          "nome": "Futuro, condicional, subjuntivo e imperativo"
+        },
+        {
+          "id": "leitura",
+          "nome": "Leitura e interpretação de textos"
+        }
+      ]
+    },
+    {
       "id": "lingua-inglesa",
       "nome": "Língua Inglesa (Inglês Instrumental)",
       "apelidos": [
@@ -4477,6 +4521,55 @@
         {
           "id": "falhas",
           "nome": "Falhas de mercado"
+        }
+      ]
+    },
+    {
+      "id": "morfologia-sintaxe",
+      "nome": "Morfologia e Sintaxe da Língua Portuguesa",
+      "apelidos": [
+        "Morfologia e Sintaxe",
+        "Morfossintaxe",
+        "Morfossintaxe da Língua Portuguesa",
+        "Morfologia da Língua Portuguesa",
+        "Sintaxe da Língua Portuguesa",
+        "Morfologia do Português",
+        "Sintaxe do Português",
+        "Gramática da Língua Portuguesa",
+        "Gramática",
+        "Gramática Normativa",
+        "Estudos Gramaticais",
+        "Língua Portuguesa II",
+        "Língua Portuguesa III",
+        "Língua Portuguesa IV",
+        "Sintaxe",
+        "Sintaxe I"
+      ],
+      "area": "Letras",
+      "topicos": [
+        {
+          "id": "estrutura",
+          "nome": "Estrutura e formação de palavras"
+        },
+        {
+          "id": "classes",
+          "nome": "Classes de palavras"
+        },
+        {
+          "id": "verbos",
+          "nome": "Verbo: flexões, modos e vozes"
+        },
+        {
+          "id": "termos",
+          "nome": "Termos da oração"
+        },
+        {
+          "id": "coordenacao",
+          "nome": "Período composto por coordenação"
+        },
+        {
+          "id": "subordinacao",
+          "nome": "Período composto por subordinação"
         }
       ]
     },

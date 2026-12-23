@@ -2270,6 +2270,45 @@ export const EXTRA = {
       "Biotecnologia Vegetal",
       "Recursos Genéticos Vegetais"
     ]
+  },
+  "morfologia-sintaxe": {
+    "area": "Letras",
+    "apelidos": [
+      "Morfologia e Sintaxe",
+      "Morfologia e Sintaxe da Língua Portuguesa",
+      "Morfossintaxe",
+      "Morfossintaxe da Língua Portuguesa",
+      "Morfologia da Língua Portuguesa",
+      "Sintaxe da Língua Portuguesa",
+      "Morfologia do Português",
+      "Sintaxe do Português",
+      "Gramática da Língua Portuguesa",
+      "Gramática",
+      "Gramática Normativa",
+      "Estudos Gramaticais",
+      "Língua Portuguesa II",
+      "Língua Portuguesa III",
+      "Língua Portuguesa IV",
+      "Sintaxe",
+      "Sintaxe I"
+    ]
+  },
+  "lingua-espanhola": {
+    "area": "Letras",
+    "apelidos": [
+      "Língua Espanhola",
+      "Língua Espanhola I",
+      "Língua Espanhola II",
+      "Espanhol",
+      "Espanhol I",
+      "Espanhol II",
+      "Espanhol Instrumental",
+      "Espanhol Básico",
+      "Língua Espanhola Instrumental",
+      "Língua Estrangeira - Espanhol",
+      "Língua Estrangeira Moderna - Espanhol",
+      "Leitura em Língua Espanhola"
+    ]
   }
 };
 

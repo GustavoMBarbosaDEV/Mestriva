@@ -1,0 +1,465 @@
+{
+  "id": "morfologia-sintaxe",
+  "nome": "Morfologia e Sintaxe da Língua Portuguesa",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "estrutura",
+      "nome": "Estrutura e formação de palavras",
+      "resumo": "### Elementos mórficos\n- **Morfema**: menor unidade com significado ou função gramatical.\n- **Radical**: parte comum de uma família de palavras (**terr**-a, **terr**-eno, a**terr**-ar).\n- **Desinências**: indicam flexão. **Nominais**: gênero e número (menin-**a**-**s**). **Verbais**: **modo-temporal** (canta-**va**) e **número-pessoal** (cantáva-**mos**).\n- **Vogal temática**: liga o radical às desinências e define a conjugação nos verbos (cant-**a**-r, vend-**e**-r, part-**i**-r).\n- **Afixos**: **prefixos** (antes do radical) e **sufixos** (depois).\n\n### Processos de formação\n- **Derivação prefixal**: **in**feliz. **Sufixal**: feliz**mente**. **Prefixal e sufixal**: **in**feliz**mente** (existe com só um dos afixos).\n- **Parassintética**: prefixo e sufixo **ao mesmo tempo** — **en**tard**ecer** (não existe \"entarde\" nem \"tardecer\").\n- **Regressiva**: reduz a palavra, formando substantivos de verbos — o **combate** (de combater), a **pesca**.\n- **Imprópria (conversão)**: muda a classe sem mudar a forma — **o jantar**, **um não**.\n- **Composição**: **justaposição** (girassol, guarda-chuva — sem perda de sons) e **aglutinação** (planalto = plano + alto, embora = em boa hora — com perda).\n- Outros: **hibridismo** (auto**móvel**: grego + latim), **onomatopeia** (tique-taque), **abreviação** (moto, foto), **sigla** (ONU).",
+      "revisao": "**Lembre:** radical é o núcleo comum; desinências marcam flexão; parassíntese põe prefixo e sufixo juntos e obrigatórios; regressiva encurta o verbo em substantivo; justaposição não perde sons, aglutinação perde."
+    },
+    {
+      "id": "classes",
+      "nome": "Classes de palavras",
+      "resumo": "### As dez classes\n- **Variáveis** (flexionam): **substantivo**, **adjetivo**, **artigo**, **numeral**, **pronome**, **verbo**.\n- **Invariáveis**: **advérbio**, **preposição**, **conjunção**, **interjeição**.\n\n### Critérios\n- **Morfológico**: que flexões a palavra admite.\n- **Sintático**: que função exerce (núcleo, modificador, conector).\n- **Semântico**: o que significa (ser, qualidade, circunstância...).\n\n### Pontos que mais caem\n- **Adjetivo** modifica substantivo (casa **velha**); **advérbio** modifica verbo, adjetivo ou outro advérbio (fala **bem**, **muito** cedo) e não varia.\n- \"**Meio**\" como advérbio não varia: ela estava **meio** cansada. Como numeral concorda: **meia** hora.\n- **Pronome relativo** (que, o qual, cujo, onde) retoma um termo anterior e introduz oração. **Cujo** indica posse e concorda com o possuído: o autor **cujas obras** li.\n- **Preposição** liga termos, subordinando um ao outro (de, para, com, em). **Conjunção** liga orações ou termos de mesma função.\n- Uma mesma palavra muda de classe conforme o uso: \"**que**\" pode ser pronome relativo, conjunção, advérbio de intensidade (**que** lindo!) e até substantivo (um **quê** de mistério).",
+      "revisao": "**Lembre:** seis classes variam e quatro não; advérbio não concorda; \"meio\" advérbio é invariável; cujo concorda com o possuído; a classe depende do uso na frase."
+    },
+    {
+      "id": "verbos",
+      "nome": "Verbo: flexões, modos e vozes",
+      "resumo": "### Flexões\n**Pessoa** (1ª, 2ª, 3ª), **número** (singular, plural), **tempo** (presente, pretérito, futuro), **modo** e **voz**.\n\n### Modos\n- **Indicativo**: fato tido como certo (eu **estudo**, eu **estudei**).\n- **Subjuntivo**: dúvida, hipótese, desejo (talvez eu **estude**; se eu **estudasse**; quando eu **estudar**).\n- **Imperativo**: ordem, pedido, conselho (**estude**!).\n\n### Formas nominais\n**Infinitivo** (estudar), **gerúndio** (estudando), **particípio** (estudado). O **infinitivo pessoal** flexiona: para **estudarmos**.\n\n### Vozes\n- **Ativa**: o sujeito pratica a ação — O juiz **anulou** o jogo.\n- **Passiva analítica**: ser + particípio — O jogo **foi anulado** pelo juiz (pelo juiz = **agente da passiva**).\n- **Passiva sintética**: verbo transitivo direto + **se** (partícula apassivadora) — **Vendem-se** casas (= casas são vendidas; o verbo concorda com \"casas\").\n- **Reflexiva**: o sujeito pratica e sofre — Ele **se feriu**.\n\n### Locução verbal\n**Auxiliar + forma nominal** (vou estudar, tenho estudado, estou estudando). O auxiliar é que flexiona.",
+      "revisao": "**Lembre:** indicativo é certeza, subjuntivo é hipótese; passiva analítica usa ser + particípio; \"vendem-se casas\" é passiva sintética e o verbo concorda; na locução, o auxiliar flexiona."
+    },
+    {
+      "id": "termos",
+      "nome": "Termos da oração",
+      "resumo": "### Termos essenciais\n- **Sujeito**: **simples**, **composto**, **oculto** (desinencial: \"Saímos cedo\"), **indeterminado** (verbo na 3ª do plural sem referente, ou verbo + **se** com VTI/VI: \"Vive-se bem aqui\").\n- **Oração sem sujeito**: **haver** no sentido de **existir** ou de tempo decorrido (**Havia** muitos alunos — fica no singular), **fazer** indicando tempo (**Faz** dois anos), **fenômenos da natureza** (Choveu).\n- **Predicado**: **verbal** (núcleo é verbo de ação), **nominal** (verbo de ligação + **predicativo do sujeito**: Ela **está** cansada), **verbo-nominal** (verbo de ação + predicativo: Ela chegou **cansada**).\n\n### Termos integrantes\n- **Objeto direto** (sem preposição obrigatória) e **objeto indireto** (com preposição exigida pelo verbo).\n- **Complemento nominal**: completa um **nome** (substantivo, adjetivo, advérbio) com preposição — confiança **em você**, útil **à sociedade**.\n- **Agente da passiva**.\n\n### Termos acessórios\n- **Adjunto adnominal**: modifica o substantivo (**o** livro **novo** **de Ana**).\n- **Adjunto adverbial**: circunstância (tempo, lugar, modo...).\n- **Aposto**: explica um termo (Machado, **o escritor**, ...).\n\n### Termo independente\n**Vocativo**: chamamento (**Pedro**, venha cá).",
+      "revisao": "**Lembre:** haver = existir não tem sujeito e fica no singular; predicativo dá estado ou qualidade ao sujeito; complemento nominal completa nome; aposto explica, vocativo chama."
+    },
+    {
+      "id": "coordenacao",
+      "nome": "Período composto por coordenação",
+      "resumo": "### Orações coordenadas\nSão **independentes** sintaticamente: uma não é termo da outra.\n- **Assindéticas**: sem conjunção (Cheguei, vi, venci).\n- **Sindéticas**: com conjunção.\n\n### Tipos de sindéticas\n- **Aditivas**: soma — **e**, **nem**, **não só... mas também**.\n- **Adversativas**: oposição — **mas**, **porém**, **contudo**, **todavia**, **entretanto**, **no entanto**.\n- **Alternativas**: alternância — **ou... ou**, **ora... ora**, **quer... quer**.\n- **Conclusivas**: conclusão — **logo**, **portanto**, **por isso**, **assim**, **pois** (**depois** do verbo).\n- **Explicativas**: justificativa — **porque**, **que**, **pois** (**antes** do verbo).\n\n### O caso do \"pois\"\n- Explicativo: Vá dormir, **pois** está tarde.\n- Conclusivo (entre vírgulas, depois do verbo): Estudou muito; passará, **pois**, no exame.\n\n### Pontuação\nAntes de **mas** e das demais adversativas usa-se **vírgula**. Com **e** entre orações de sujeitos diferentes, a vírgula é comum: Ele estudou, **e** a irmã dormiu.",
+      "revisao": "**Lembre:** coordenadas são independentes; mas, porém e contudo opõem; logo e portanto concluem; porque e pois (antes do verbo) explicam; pois depois do verbo conclui."
+    },
+    {
+      "id": "subordinacao",
+      "nome": "Período composto por subordinação",
+      "resumo": "### Ideia\nA oração subordinada exerce **função sintática** dentro da principal.\n\n### Substantivas (função de substantivo; conjunção integrante \"que\" ou \"se\")\n- **Subjetiva**: É importante **que você venha**.\n- **Objetiva direta**: Espero **que você venha**.\n- **Objetiva indireta**: Preciso **de que você venha**.\n- **Completiva nominal**: Tenho certeza **de que virá**.\n- **Predicativa**: O problema é **que ninguém veio**.\n- **Apositiva**: Só quero isto: **que você venha**.\n\n### Adjetivas (função de adjunto adnominal; pronome relativo)\n- **Restritiva**: sem vírgulas, limita o sentido — Os alunos **que estudaram** passaram (só esses).\n- **Explicativa**: entre vírgulas, generaliza — Os alunos, **que estudaram**, passaram (todos estudaram).\n\n### Adverbiais (função de adjunto adverbial)\n**Causal** (porque, já que, como), **consecutiva** (tão... que), **concessiva** (embora, ainda que, mesmo que), **condicional** (se, caso), **conformativa** (conforme, segundo), **comparativa** (como, mais... do que), **final** (para que, a fim de que), **temporal** (quando, assim que), **proporcional** (à medida que, à proporção que).\n\n### Reduzidas\nSem conjunção, com verbo no **infinitivo**, **gerúndio** ou **particípio**: **Ao chegar**, liguei (= quando cheguei).",
+      "revisao": "**Lembre:** substantivas viram \"isso\"; adjetivas restritivas não têm vírgula e explicativas têm; embora é concessiva, para que é final, à medida que é proporcional; reduzidas não têm conjunção."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "morfologia-sintaxe-1",
+      "topico": "estrutura",
+      "nivel": "conceitual",
+      "pergunta": "Na forma verbal \"cantávamos\", o elemento \"-va-\" é:",
+      "opcoes": [
+        "Desinência modo-temporal",
+        "Desinência número-pessoal",
+        "Radical",
+        "Vogal temática"
+      ],
+      "correta": 0,
+      "explicacao": "O \"-va-\" marca o pretérito imperfeito do indicativo; já o \"-mos\" indica a primeira pessoa do plural."
+    },
+    {
+      "id": "morfologia-sintaxe-2",
+      "topico": "estrutura",
+      "nivel": "conceitual",
+      "pergunta": "A palavra \"entardecer\" é formada por:",
+      "opcoes": [
+        "Composição por justaposição",
+        "Derivação parassintética",
+        "Derivação regressiva",
+        "Derivação imprópria"
+      ],
+      "correta": 1,
+      "explicacao": "O prefixo en- e o sufixo -ecer entram ao mesmo tempo: não existem \"entarde\" nem \"tardecer\" na língua."
+    },
+    {
+      "id": "morfologia-sintaxe-3",
+      "topico": "estrutura",
+      "nivel": "conceitual",
+      "pergunta": "\"Planalto\" (plano + alto) é exemplo de composição por aglutinação porque:",
+      "opcoes": [
+        "Os radicais ficam separados por hífen",
+        "Há um prefixo e um sufixo",
+        "Os radicais se fundem com perda de som",
+        "A palavra muda de classe gramatical"
+      ],
+      "correta": 2,
+      "explicacao": "Na aglutinação os elementos se unem e um deles perde parte da forma; em girassol (justaposição) nada se perde."
+    },
+    {
+      "id": "morfologia-sintaxe-4",
+      "topico": "estrutura",
+      "nivel": "aplicacao",
+      "pergunta": "Em \"O combate começou cedo\", o substantivo \"combate\" foi formado por:",
+      "opcoes": [
+        "Derivação sufixal",
+        "Composição por aglutinação",
+        "Hibridismo",
+        "Derivação regressiva, a partir do verbo combater"
+      ],
+      "correta": 3,
+      "explicacao": "A derivação regressiva retira a terminação do verbo para formar um substantivo de ação, como pesca, ataque e debate."
+    },
+    {
+      "id": "morfologia-sintaxe-5",
+      "topico": "estrutura",
+      "nivel": "analise",
+      "pergunta": "Em \"O jantar estava ótimo\" e \"Vamos jantar cedo\", a palavra \"jantar\" mostra que:",
+      "opcoes": [
+        "Uma palavra pode mudar de classe sem mudar de forma, por derivação imprópria",
+        "Todo verbo é também adjetivo",
+        "Há dois radicais diferentes na mesma palavra",
+        "O artigo transforma o verbo em advérbio"
+      ],
+      "correta": 0,
+      "explicacao": "Precedido de artigo, o infinitivo vira substantivo; a forma é a mesma, mas a classe muda pelo uso na frase."
+    },
+    {
+      "id": "morfologia-sintaxe-6",
+      "topico": "classes",
+      "nivel": "conceitual",
+      "pergunta": "Quais classes de palavras são invariáveis em português?",
+      "opcoes": [
+        "Substantivo, adjetivo, artigo e numeral",
+        "Advérbio, preposição, conjunção e interjeição",
+        "Pronome, verbo, advérbio e artigo",
+        "Conjunção, verbo, adjetivo e numeral"
+      ],
+      "correta": 1,
+      "explicacao": "Essas quatro classes não flexionam em gênero, número, pessoa ou tempo; as outras seis admitem flexão."
+    },
+    {
+      "id": "morfologia-sintaxe-7",
+      "topico": "classes",
+      "nivel": "conceitual",
+      "pergunta": "Em \"Ela ficou meio preocupada\", a palavra \"meio\" é:",
+      "opcoes": [
+        "Numeral, e deveria ser \"meia\"",
+        "Adjetivo concordando com \"ela\"",
+        "Advérbio, e por isso não varia",
+        "Substantivo"
+      ],
+      "correta": 2,
+      "explicacao": "Com sentido de \"um pouco\", meio modifica o adjetivo preocupada e, como advérbio, permanece invariável."
+    },
+    {
+      "id": "morfologia-sintaxe-8",
+      "topico": "classes",
+      "nivel": "conceitual",
+      "pergunta": "O pronome relativo \"cujo\" indica posse e concorda:",
+      "opcoes": [
+        "Com o possuidor, que vem antes dele",
+        "Sempre no masculino singular",
+        "Com o sujeito da oração principal",
+        "Com o termo possuído, que vem depois dele"
+      ],
+      "correta": 3,
+      "explicacao": "Em \"o autor cujas obras li\", cujas concorda com obras (o possuído), e não com autor."
+    },
+    {
+      "id": "morfologia-sintaxe-9",
+      "topico": "classes",
+      "nivel": "aplicacao",
+      "pergunta": "Em \"Que bonito está o dia!\", a palavra \"que\" exerce papel de:",
+      "opcoes": [
+        "Advérbio de intensidade",
+        "Pronome relativo",
+        "Conjunção integrante",
+        "Preposição"
+      ],
+      "correta": 0,
+      "explicacao": "Ali o que intensifica o adjetivo bonito, equivalendo a \"como\" ou \"muito\"; não retoma nem introduz oração."
+    },
+    {
+      "id": "morfologia-sintaxe-10",
+      "topico": "classes",
+      "nivel": "analise",
+      "pergunta": "Em \"Os alunos falaram alto\" e \"Os alunos altos chegaram\", a palavra \"alto(s)\" é, respectivamente:",
+      "opcoes": [
+        "Adjetivo e advérbio",
+        "Advérbio e adjetivo",
+        "Adjetivo nas duas frases",
+        "Advérbio nas duas frases"
+      ],
+      "correta": 1,
+      "explicacao": "Na primeira, alto modifica o verbo falar e fica invariável; na segunda, caracteriza o substantivo alunos e concorda com ele."
+    },
+    {
+      "id": "morfologia-sintaxe-11",
+      "topico": "verbos",
+      "nivel": "conceitual",
+      "pergunta": "Em \"Se eu tivesse tempo, viajaria\", a forma \"tivesse\" está no:",
+      "opcoes": [
+        "Pretérito perfeito do indicativo",
+        "Futuro do presente do indicativo",
+        "Pretérito imperfeito do subjuntivo",
+        "Presente do subjuntivo"
+      ],
+      "correta": 2,
+      "explicacao": "O subjuntivo expressa hipótese; com \"se\" e a ideia de condição irreal no presente, usa-se o pretérito imperfeito do subjuntivo."
+    },
+    {
+      "id": "morfologia-sintaxe-12",
+      "topico": "verbos",
+      "nivel": "conceitual",
+      "pergunta": "Qual frase está na voz passiva analítica?",
+      "opcoes": [
+        "O diretor assinou o contrato",
+        "Assinou-se o contrato ontem",
+        "O diretor se assinou no contrato",
+        "O contrato foi assinado pelo diretor"
+      ],
+      "correta": 3,
+      "explicacao": "A passiva analítica é formada por ser + particípio, e quem pratica a ação aparece como agente da passiva (pelo diretor)."
+    },
+    {
+      "id": "morfologia-sintaxe-13",
+      "topico": "verbos",
+      "nivel": "conceitual",
+      "pergunta": "Em \"Alugam-se apartamentos\", o \"se\" é:",
+      "opcoes": [
+        "Partícula apassivadora, e o verbo concorda com \"apartamentos\"",
+        "Índice de indeterminação do sujeito, com verbo no singular obrigatório",
+        "Pronome reflexivo",
+        "Conjunção condicional"
+      ],
+      "correta": 0,
+      "explicacao": "Com verbo transitivo direto, a frase equivale a \"apartamentos são alugados\"; apartamentos é sujeito, por isso alugam no plural."
+    },
+    {
+      "id": "morfologia-sintaxe-14",
+      "topico": "verbos",
+      "nivel": "aplicacao",
+      "pergunta": "Qual opção completa corretamente: \"______ -se casas na praia.\"",
+      "opcoes": [
+        "Vende",
+        "Vendem",
+        "Vendeu",
+        "Vendesse"
+      ],
+      "correta": 1,
+      "explicacao": "Na passiva sintética o termo \"casas\" é sujeito; o verbo deve ir para o plural: vendem-se casas."
+    },
+    {
+      "id": "morfologia-sintaxe-15",
+      "topico": "verbos",
+      "nivel": "analise",
+      "pergunta": "Em \"Precisa-se de funcionários\", o verbo fica no singular porque:",
+      "opcoes": [
+        "Funcionários é o sujeito no singular",
+        "O \"se\" é partícula apassivadora",
+        "O verbo é transitivo indireto e o \"se\" indetermina o sujeito",
+        "Há erro: o certo seria \"precisam-se\""
+      ],
+      "correta": 2,
+      "explicacao": "Com preposição (precisar de), não há passiva; o se é índice de indeterminação do sujeito e o verbo fica na 3ª do singular."
+    },
+    {
+      "id": "morfologia-sintaxe-16",
+      "topico": "termos",
+      "nivel": "conceitual",
+      "pergunta": "Qual frase apresenta oração sem sujeito?",
+      "opcoes": [
+        "As pessoas haviam saído",
+        "Elas chegaram tarde",
+        "Vendemos a casa",
+        "Havia muitas pessoas na fila"
+      ],
+      "correta": 3,
+      "explicacao": "Haver com sentido de existir é impessoal: não tem sujeito e fica na 3ª pessoa do singular, mesmo com \"pessoas\" no plural."
+    },
+    {
+      "id": "morfologia-sintaxe-17",
+      "topico": "termos",
+      "nivel": "conceitual",
+      "pergunta": "Em \"Os alunos estavam ansiosos\", o termo \"ansiosos\" é:",
+      "opcoes": [
+        "Predicativo do sujeito",
+        "Objeto direto",
+        "Adjunto adverbial",
+        "Complemento nominal"
+      ],
+      "correta": 0,
+      "explicacao": "Estar é verbo de ligação; ansiosos atribui um estado ao sujeito os alunos, formando um predicado nominal."
+    },
+    {
+      "id": "morfologia-sintaxe-18",
+      "topico": "termos",
+      "nivel": "conceitual",
+      "pergunta": "Em \"Tenho confiança em você\", o termo \"em você\" é:",
+      "opcoes": [
+        "Objeto indireto do verbo ter",
+        "Complemento nominal do substantivo confiança",
+        "Adjunto adverbial de lugar",
+        "Agente da passiva"
+      ],
+      "correta": 1,
+      "explicacao": "O termo preposicionado completa o sentido do nome confiança, e não do verbo; por isso é complemento nominal."
+    },
+    {
+      "id": "morfologia-sintaxe-19",
+      "topico": "termos",
+      "nivel": "aplicacao",
+      "pergunta": "Qual é a forma correta, segundo a norma-padrão?",
+      "opcoes": [
+        "Faziam dez anos que não o via",
+        "Haviam muitos problemas na obra",
+        "Fazia dez anos que não o via",
+        "Houveram vários acidentes ontem"
+      ],
+      "correta": 2,
+      "explicacao": "Fazer indicando tempo e haver com sentido de existir são impessoais: ficam no singular, sem sujeito com quem concordar."
+    },
+    {
+      "id": "morfologia-sintaxe-20",
+      "topico": "termos",
+      "nivel": "analise",
+      "pergunta": "Em \"Os torcedores saíram do estádio felizes\", o predicado é:",
+      "opcoes": [
+        "Nominal, com verbo de ligação",
+        "Verbal, sem predicativo",
+        "Inexistente, pois a oração não tem sujeito",
+        "Verbo-nominal, pois traz ação e um estado do sujeito"
+      ],
+      "correta": 3,
+      "explicacao": "Saíram é verbo de ação e felizes indica estado dos torcedores; a soma de ação e predicativo forma o predicado verbo-nominal."
+    },
+    {
+      "id": "morfologia-sintaxe-21",
+      "topico": "coordenacao",
+      "nivel": "conceitual",
+      "pergunta": "A conjunção \"contudo\" introduz oração coordenada:",
+      "opcoes": [
+        "Adversativa",
+        "Conclusiva",
+        "Aditiva",
+        "Explicativa"
+      ],
+      "correta": 0,
+      "explicacao": "Contudo, porém, todavia e entretanto expressam oposição ou ressalva em relação à oração anterior, como mas."
+    },
+    {
+      "id": "morfologia-sintaxe-22",
+      "topico": "coordenacao",
+      "nivel": "conceitual",
+      "pergunta": "Em \"Choveu muito; a estrada, portanto, ficou interditada\", a segunda oração é:",
+      "opcoes": [
+        "Coordenada sindética adversativa",
+        "Coordenada sindética conclusiva",
+        "Subordinada adverbial causal",
+        "Coordenada assindética"
+      ],
+      "correta": 1,
+      "explicacao": "Portanto introduz consequência lógica do que foi dito antes, característica da coordenada conclusiva."
+    },
+    {
+      "id": "morfologia-sintaxe-23",
+      "topico": "coordenacao",
+      "nivel": "conceitual",
+      "pergunta": "O que caracteriza as orações coordenadas?",
+      "opcoes": [
+        "Uma sempre funciona como sujeito da outra",
+        "Só podem ser ligadas pela conjunção \"que\"",
+        "São sintaticamente independentes, sem uma ser termo da outra",
+        "Exigem verbo no subjuntivo"
+      ],
+      "correta": 2,
+      "explicacao": "Cada coordenada tem estrutura completa; a conjunção apenas estabelece relação de sentido entre elas."
+    },
+    {
+      "id": "morfologia-sintaxe-24",
+      "topico": "coordenacao",
+      "nivel": "aplicacao",
+      "pergunta": "Em \"Leve o casaco, pois vai esfriar\", a oração introduzida por \"pois\" é:",
+      "opcoes": [
+        "Coordenada conclusiva",
+        "Coordenada alternativa",
+        "Coordenada aditiva",
+        "Coordenada explicativa"
+      ],
+      "correta": 3,
+      "explicacao": "O pois vem antes do verbo e justifica a ordem dada; quando vem depois do verbo, entre vírgulas, tem valor conclusivo."
+    },
+    {
+      "id": "morfologia-sintaxe-25",
+      "topico": "coordenacao",
+      "nivel": "analise",
+      "pergunta": "Reescrevendo \"Ele treinou muito, mas perdeu a prova\" sem mudar o sentido, a melhor opção é:",
+      "opcoes": [
+        "Ele treinou muito; no entanto, perdeu a prova",
+        "Ele treinou muito; portanto, perdeu a prova",
+        "Ele treinou muito, pois perdeu a prova",
+        "Ele treinou muito e por isso perdeu a prova"
+      ],
+      "correta": 0,
+      "explicacao": "No entanto mantém a oposição de mas; portanto e por isso criariam relação de conclusão, mudando o sentido."
+    },
+    {
+      "id": "morfologia-sintaxe-26",
+      "topico": "subordinacao",
+      "nivel": "conceitual",
+      "pergunta": "Em \"É fundamental que todos participem\", a oração destacada \"que todos participem\" é:",
+      "opcoes": [
+        "Subordinada substantiva objetiva direta",
+        "Subordinada substantiva subjetiva",
+        "Subordinada adjetiva restritiva",
+        "Subordinada adverbial final"
+      ],
+      "correta": 1,
+      "explicacao": "A oração funciona como sujeito de \"é fundamental\": isso é fundamental. Por isso é substantiva subjetiva."
+    },
+    {
+      "id": "morfologia-sintaxe-27",
+      "topico": "subordinacao",
+      "nivel": "conceitual",
+      "pergunta": "A conjunção \"embora\" introduz oração subordinada adverbial:",
+      "opcoes": [
+        "Causal",
+        "Condicional",
+        "Concessiva",
+        "Consecutiva"
+      ],
+      "correta": 2,
+      "explicacao": "Embora, ainda que e mesmo que admitem um fato contrário que não impede o da principal: valor concessivo."
+    },
+    {
+      "id": "morfologia-sintaxe-28",
+      "topico": "subordinacao",
+      "nivel": "conceitual",
+      "pergunta": "Qual a diferença entre oração adjetiva restritiva e explicativa?",
+      "opcoes": [
+        "A restritiva usa \"embora\" e a explicativa usa \"porque\"",
+        "A explicativa nunca tem pronome relativo",
+        "Não há diferença de sentido, só de pontuação opcional",
+        "A restritiva limita o sentido e vem sem vírgulas; a explicativa generaliza e vem entre vírgulas"
+      ],
+      "correta": 3,
+      "explicacao": "Sem vírgulas, o relativo seleciona parte do grupo; com vírgulas, apenas acrescenta informação sobre todo o grupo."
+    },
+    {
+      "id": "morfologia-sintaxe-29",
+      "topico": "subordinacao",
+      "nivel": "aplicacao",
+      "pergunta": "Em \"Os funcionários, que receberam treinamento, foram promovidos\", entende-se que:",
+      "opcoes": [
+        "Todos os funcionários receberam treinamento e foram promovidos",
+        "Só os funcionários treinados foram promovidos, e houve outros não promovidos",
+        "Nenhum funcionário foi treinado",
+        "A frase está errada por ter vírgulas"
+      ],
+      "correta": 0,
+      "explicacao": "Entre vírgulas, a adjetiva é explicativa e se refere a todo o conjunto; sem vírgulas, ela restringiria aos treinados."
+    },
+    {
+      "id": "morfologia-sintaxe-30",
+      "topico": "subordinacao",
+      "nivel": "analise",
+      "pergunta": "Em \"À medida que estudava, entendia melhor a matéria\", a oração destacada exprime:",
+      "opcoes": [
+        "Concessão",
+        "Proporção",
+        "Finalidade",
+        "Conformidade"
+      ],
+      "correta": 1,
+      "explicacao": "À medida que indica que um fato aumenta junto com o outro, característica da subordinada adverbial proporcional."
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "id": "lingua-espanhola",
+  "nome": "Língua Espanhola",
+  "versao": 1,
+  "topicos": [
+    {
+      "id": "pronuncia",
+      "nome": "Alfabeto, pronúncia e acentuação",
+      "resumo": "### Letras e sons que diferem do português\n- **ñ**: som de \"nh\" (**niño**, **España**).\n- **ll** e **y**: na maioria das regiões, som parecido com \"i\" forte ou \"dj\"/\"j\" (**llamar**, **yo**).\n- **h** é sempre **muda** (**hola**, **hacer**).\n- **j** e **g** antes de **e/i**: som aspirado, como um \"rr\" carioca (**jamón**, **gente**).\n- **z** e **c** antes de e/i: \"th\" na Espanha (ceceo/distinção) e \"s\" na América (**seseo**).\n- **v** e **b** têm o mesmo som. Não existe \"ç\" nem til em vogais (ã, õ).\n\n### Regras de acentuação (tilde)\nToda palavra tem uma sílaba tônica; o acento gráfico segue estas regras:\n- **Agudas** (tônica na última): têm tilde se terminam em **vogal, n ou s** — can**ción**, ca**fé**, com**pás**. (re**loj** não tem.)\n- **Llanas ou graves** (penúltima): têm tilde se **não** terminam em vogal, n ou s — **ár**bol, **lá**piz, **fá**cil. (e**xa**men não tem.)\n- **Esdrújulas** (antepenúltima): **sempre** têm tilde — **mú**sica, **rá**pido, e**xá**menes.\n\n### Tilde diacrítica\nDiferencia palavras de mesma forma: **tú** (pronome) / **tu** (possessivo); **él** / **el**; **sí** (afirmação) / **si** (condição); **más** (quantidade) / **mas** (mas, raro); **té** (bebida) / **te** (pronome).",
+      "revisao": "**Lembre:** ñ = nh, h é mudo, j soa aspirado; agudas levam tilde em vogal, n ou s; llanas levam quando não terminam assim; esdrújulas sempre; tilde diacrítica separa tú/tu, él/el, sí/si."
+    },
+    {
+      "id": "vocabulario",
+      "nome": "Artigos, gênero e falsos amigos",
+      "resumo": "### Artigos\n- Definidos: **el, la, los, las**. Indefinidos: **un, una, unos, unas**.\n- **Lo** é artigo **neutro**: substantiva adjetivos e expressões — **lo bueno** (o que é bom), **lo importante**.\n- Contrações: **al** (a + el) e **del** (de + el). Não se contrai com outros artigos.\n- Femininos que começam com **a tônica** usam **el** no singular para evitar o choque de sons: **el agua fría**, **el águila**, mas **las aguas**.\n\n### Heterogenéricos (gênero diferente do português)\n**el** viaje, **el** puente, **el** árbol, **el** color, **el** dolor, **el** origen, **el** equipo — **la** leche, **la** nariz, **la** sangre, **la** sal, **la** miel, **la** costumbre.\n\n### Heterossemânticos (falsos amigos)\n| Espanhol | Significa |\n|---|---|\n| **exquisito** | delicioso |\n| **embarazada** | grávida |\n| **oficina** | escritório |\n| **rato** | momento, instante |\n| **polvo** | pó |\n| **apellido** | sobrenome |\n| **cena** | jantar |\n| **largo** | comprido |\n| **todavía** | ainda |\n| **pronto** | logo, em breve |\n| **taller** | oficina (mecânica) |\n| **postre** | sobremesa |\n| **zurdo** | canhoto |\n| **borrar** | apagar |",
+      "revisao": "**Lembre:** lo é neutro (lo bueno); el agua por causa do a tônico; el viaje, el puente, la leche, la nariz; oficina é escritório, rato é momento, embarazada é grávida, todavía é ainda."
+    },
+    {
+      "id": "pronomes",
+      "nome": "Pronomes",
+      "resumo": "### Pronomes sujeito\n**yo, tú (vos), él/ella/usted, nosotros/as, vosotros/as, ellos/ellas/ustedes**.\n- **Usted** e **ustedes** são formas de **tratamento formal** e o verbo vai na **3ª pessoa**: ¿Usted **habla** español?\n- **Vosotros** é usado na **Espanha**; na América usa-se **ustedes** também como plural informal.\n- **Vos** substitui tú em parte da América (Argentina, Uruguai...): vos **tenés**.\n\n### Complementos\n- **Direto**: **me, te, lo/la, nos, os, los/las** — ¿El libro? **Lo** compré.\n- **Indireto**: **me, te, le, nos, os, les** — **Le** di el libro a Ana.\n- Quando **le/les** vem antes de **lo/la/los/las**, vira **se**: Le di el libro → **Se lo** di.\n- Com **infinitivo, gerúndio e imperativo afirmativo**, o pronome vai **depois e junto**: dí**melo**, comprándo**lo**, quiero ver**te**.\n\n### Possessivos\n- **Átonos** (antes do substantivo): **mi, tu, su, nuestro, vuestro** — mi casa, sus libros.\n- **Tônicos** (depois ou sozinhos): **mío, tuyo, suyo** — la casa es **mía**.\n- **Su** pode ser de él, ella, usted, ellos ou ustedes: o contexto define.\n\n### Demonstrativos\n**este** (perto de quem fala), **ese** (perto de quem ouve), **aquel** (longe dos dois). **Esto, eso, aquello** são neutros.",
+      "revisao": "**Lembre:** usted pede verbo na 3ª pessoa; vosotros é da Espanha; le + lo vira se lo; pronome se cola no infinitivo, gerúndio e imperativo afirmativo; mi antes, mío depois."
+    },
+    {
+      "id": "passado",
+      "nome": "Presente e tempos do passado",
+      "resumo": "### Presente\n- Regulares: habl**o**, com**o**, viv**o**.\n- **Irregulares de raiz**: **e → ie** (quiero, pienso), **o → ue** (puedo, duermo), **e → i** (pido, sirvo). Não mudam em **nosotros** e **vosotros** (queremos, podemos).\n- **Irregular só no \"yo\"**: **tengo**, **hago**, **salgo**, **pongo**, **conozco**, **sé**, **doy**.\n\n### Ser, estar, haber\n- **Ser**: identidade, origem, profissão, características (Soy brasileño).\n- **Estar**: estado, localização (Estoy cansado; Madrid está en España).\n- **Hay** (de haber): existência — **Hay** dos libros (não se usa \"tiene\" com esse sentido).\n\n### Gustar\nConcorda com a **coisa** de que se gosta: **Me gusta** el café; **Me gustan** los libros. A pessoa vai como pronome indireto.\n\n### Passado\n- **Pretérito perfecto compuesto** (he comido): passado ligado ao presente — **hoy**, **esta semana**, **este año**, **ya**, **nunca**.\n- **Pretérito indefinido / perfecto simple** (comí): ação concluída num tempo encerrado — **ayer**, **el año pasado**, **en 2010**.\n- **Pretérito imperfecto** (comía): hábitos e descrições no passado — **De niño, jugaba** en la calle.\n- Indefinidos irregulares frequentes: **fui** (ser e ir), **tuve**, **hice**, **estuve**, **dije**.",
+      "revisao": "**Lembre:** quiero, puedo, pido mudam a raiz mas não em nosotros; tengo e hago são irregulares no yo; hay indica existência; me gustan + plural; hoy pede he comido, ayer pede comí, hábito pede comía."
+    },
+    {
+      "id": "futuro",
+      "nome": "Futuro, condicional, subjuntivo e imperativo",
+      "resumo": "### Futuro\n- **Futuro simple**: infinitivo + -é, -ás, -á, -emos, -éis, -án — habl**aré**, com**erás**. Irregulares: **tendré**, **haré**, **diré**, **podré**, **saldré**.\n- **Ir a + infinitivo**: futuro próximo ou planejado — **Voy a estudiar** mañana.\n\n### Condicional\nInfinitivo + -ía, -ías... — habl**aría**. Usado para hipóteses e pedidos educados: ¿**Podría** ayudarme?\n\n### Presente de subjuntivo\n- Formação: troca de vogal — -ar → **-e** (hable), -er/-ir → **-a** (coma, viva).\n- Usos: desejo, dúvida, ordem indireta, emoção — **Quiero que vengas**; **Ojalá llueva**; **Es posible que esté**.\n- **Cuando** + subjuntivo para **futuro**: **Cuando llegues**, llámame (nunca \"cuando llegarás\").\n\n### Imperativo\n- Afirmativo **tú**: igual à 3ª pessoa do presente — **habla**, **come**. Irregulares: **ten**, **haz**, **di**, **ven**, **pon**, **sal**, **sé**, **ve**.\n- **Usted**: forma do subjuntivo — **hable**, **coma**.\n- **Negativo**: sempre com **subjuntivo** — **no hables**, **no comas**.",
+      "revisao": "**Lembre:** voy a + infinitivo é o futuro do dia a dia; condicional pede com educação; quiero que, ojalá e cuando (futuro) pedem subjuntivo; imperativo negativo usa subjuntivo: no hables."
+    },
+    {
+      "id": "leitura",
+      "nome": "Leitura e interpretação de textos",
+      "resumo": "### Estratégias\n- **Cognatos**: palavras parecidas e de mesmo sentido (problema, información) ajudam muito.\n- Cuidado com os **falsos amigos**: confirme pelo contexto.\n- Leia **título**, **fonte** e **primeiro parágrafo** para prever o tema; depois, busque informações específicas.\n\n### Conectores que mudam o sentido\n| Espanhol | Português |\n|---|---|\n| **sin embargo** | no entanto |\n| **aunque** | embora, ainda que |\n| **además** | além disso |\n| **por lo tanto / por eso** | portanto / por isso |\n| **es decir** | ou seja |\n| **mientras** | enquanto |\n| **ya que / puesto que** | já que |\n| **todavía / aún** | ainda |\n| **ya** | já |\n| **en cambio** | por outro lado |\n\n### Muy e mucho\n- **Muy** + adjetivo ou advérbio: **muy** bueno, **muy** lejos.\n- **Mucho** + substantivo (concorda), depois de verbo, e antes de **más, menos, mejor, peor, mayor, menor**: **muchos** libros; trabaja **mucho**; **mucho mejor**.\n\n### Apócope\nPalavras que encurtam antes de substantivo masculino singular: **buen** día, **mal** tiempo, **primer** piso, **tercer** lugar, **algún**, **ningún**; **gran** antes de qualquer substantivo singular (gran casa).",
+      "revisao": "**Lembre:** sin embargo é no entanto, aunque é embora, todavía é ainda; muy vai com adjetivo e advérbio, mucho com substantivo, verbo e mejor/peor; buen, primer e gran são formas curtas."
+    }
+  ],
+  "questoes": [
+    {
+      "id": "lingua-espanhola-1",
+      "topico": "pronuncia",
+      "nivel": "conceitual",
+      "pergunta": "Em espanhol, a letra \"h\" em palavras como \"hola\" e \"hacer\" é:",
+      "opcoes": [
+        "Muda, não é pronunciada",
+        "Pronunciada como \"r\" forte",
+        "Pronunciada como \"nh\"",
+        "Pronunciada como \"lh\""
+      ],
+      "correta": 0,
+      "explicacao": "Como no português, o h inicial não tem som; quem soa aspirado é o j e o g antes de e/i."
+    },
+    {
+      "id": "lingua-espanhola-2",
+      "topico": "pronuncia",
+      "nivel": "conceitual",
+      "pergunta": "Pela regra de acentuação, as palavras esdrújulas:",
+      "opcoes": [
+        "Nunca levam tilde",
+        "Sempre levam tilde",
+        "Só levam tilde se terminarem em n ou s",
+        "Só levam tilde se terminarem em consoante diferente de n ou s"
+      ],
+      "correta": 1,
+      "explicacao": "Palavras com tônica na antepenúltima sílaba, como música e rápido, são acentuadas sem exceção."
+    },
+    {
+      "id": "lingua-espanhola-3",
+      "topico": "pronuncia",
+      "nivel": "conceitual",
+      "pergunta": "Por que \"árbol\" leva tilde e \"examen\" não?",
+      "opcoes": [
+        "Árbol é aguda e examen é esdrújula",
+        "Árbol é esdrújula e examen é aguda",
+        "Ambas são llanas; árbol termina em l, e examen termina em n",
+        "Por tilde diacrítica nas duas"
+      ],
+      "correta": 2,
+      "explicacao": "As llanas só recebem tilde quando não terminam em vogal, n ou s; árbol termina em l, examen em n."
+    },
+    {
+      "id": "lingua-espanhola-4",
+      "topico": "pronuncia",
+      "nivel": "aplicacao",
+      "pergunta": "Na frase \"Si quieres, yo te ayudo\", por que \"si\" não leva tilde?",
+      "opcoes": [
+        "Porque toda palavra de uma sílaba é proibida de ter tilde",
+        "Porque está no começo da frase",
+        "Porque é um verbo",
+        "Porque é conjunção condicional; \"sí\" com tilde é afirmação ou pronome"
+      ],
+      "correta": 3,
+      "explicacao": "A tilde diacrítica separa si (condição: se) de sí (sim ou pronome reflexivo), que têm a mesma forma."
+    },
+    {
+      "id": "lingua-espanhola-5",
+      "topico": "pronuncia",
+      "nivel": "analise",
+      "pergunta": "Qual palavra está acentuada corretamente segundo as regras?",
+      "opcoes": [
+        "Canción",
+        "Rapido",
+        "Examén",
+        "Lapiz"
+      ],
+      "correta": 0,
+      "explicacao": "Canción é aguda terminada em n, então leva tilde; rápido (esdrújula) e lápiz (llana em z) pedem tilde, e examen não leva."
+    },
+    {
+      "id": "lingua-espanhola-6",
+      "topico": "vocabulario",
+      "nivel": "conceitual",
+      "pergunta": "Em espanhol, \"Estoy embarazada\" significa:",
+      "opcoes": [
+        "Estou envergonhada",
+        "Estou grávida",
+        "Estou atrasada",
+        "Estou embaraçada com a situação"
+      ],
+      "correta": 1,
+      "explicacao": "Embarazada é falso amigo: significa grávida; para vergonha, usa-se avergonzado ou tener vergüenza."
+    },
+    {
+      "id": "lingua-espanhola-7",
+      "topico": "vocabulario",
+      "nivel": "conceitual",
+      "pergunta": "Qual é a forma correta em espanhol?",
+      "opcoes": [
+        "La agua está fría",
+        "Lo agua está fría",
+        "El agua está fría",
+        "El agua está frío"
+      ],
+      "correta": 2,
+      "explicacao": "Agua é feminina, mas começa com a tônica e usa el no singular; o adjetivo continua no feminino: fría."
+    },
+    {
+      "id": "lingua-espanhola-8",
+      "topico": "vocabulario",
+      "nivel": "conceitual",
+      "pergunta": "O artigo neutro \"lo\" é usado em:",
+      "opcoes": [
+        "Lo libro es nuevo",
+        "Lo chico come pan",
+        "Lo casa es grande",
+        "Lo importante es estudiar"
+      ],
+      "correta": 3,
+      "explicacao": "Lo não acompanha substantivos; ele substantiva adjetivos e expressões, como em lo importante (o que é importante)."
+    },
+    {
+      "id": "lingua-espanhola-9",
+      "topico": "vocabulario",
+      "nivel": "aplicacao",
+      "pergunta": "Um colega espanhol diz: \"Espérame un rato, estoy en la oficina\". Ele quis dizer:",
+      "opcoes": [
+        "Espere um momento, estou no escritório",
+        "Espere o rato, estou na oficina mecânica",
+        "Espere muito tempo, estou na escola",
+        "Espere amanhã, estou no consultório"
+      ],
+      "correta": 0,
+      "explicacao": "Rato significa momento e oficina significa escritório; oficina mecânica, em espanhol, é taller."
+    },
+    {
+      "id": "lingua-espanhola-10",
+      "topico": "vocabulario",
+      "nivel": "analise",
+      "pergunta": "Qual alternativa traz apenas substantivos masculinos em espanhol?",
+      "opcoes": [
+        "Leche, nariz, sangre",
+        "Viaje, puente, árbol",
+        "Viaje, leche, sal",
+        "Costumbre, miel, color"
+      ],
+      "correta": 1,
+      "explicacao": "Viaje, puente e árbol são masculinos em espanhol, ao contrário do português; leche, nariz, sangre, sal e miel são femininos."
+    },
+    {
+      "id": "lingua-espanhola-11",
+      "topico": "pronomes",
+      "nivel": "conceitual",
+      "pergunta": "Ao tratar alguém com \"usted\", o verbo deve ir para:",
+      "opcoes": [
+        "A 2ª pessoa do singular",
+        "A 1ª pessoa do plural",
+        "A 3ª pessoa do singular",
+        "A 2ª pessoa do plural"
+      ],
+      "correta": 2,
+      "explicacao": "Usted é tratamento formal equivalente a o senhor/a senhora e concorda com o verbo na 3ª pessoa: usted habla."
+    },
+    {
+      "id": "lingua-espanhola-12",
+      "topico": "pronomes",
+      "nivel": "conceitual",
+      "pergunta": "Ao substituir \"le\" + \"lo\" em \"Le di el regalo a María\", a forma correta é:",
+      "opcoes": [
+        "Le lo di",
+        "Lo le di",
+        "La lo di",
+        "Se lo di"
+      ],
+      "correta": 3,
+      "explicacao": "Le e les viram se quando aparecem antes de lo, la, los, las, evitando a sequência \"le lo\"."
+    },
+    {
+      "id": "lingua-espanhola-13",
+      "topico": "pronomes",
+      "nivel": "conceitual",
+      "pergunta": "Em que regiões o pronome \"vosotros\" é usado normalmente?",
+      "opcoes": [
+        "Na Espanha",
+        "Em toda a América Latina",
+        "Só na Argentina",
+        "Só em textos jurídicos"
+      ],
+      "correta": 0,
+      "explicacao": "Na América hispânica, o plural de tú é ustedes; vosotros é próprio do espanhol peninsular."
+    },
+    {
+      "id": "lingua-espanhola-14",
+      "topico": "pronomes",
+      "nivel": "aplicacao",
+      "pergunta": "Qual frase está correta, colocando o pronome junto ao imperativo afirmativo?",
+      "opcoes": [
+        "Me lo di ahora",
+        "Dímelo ahora",
+        "Di me lo ahora",
+        "Lo me di ahora"
+      ],
+      "correta": 1,
+      "explicacao": "No imperativo afirmativo os pronomes vêm depois e unidos ao verbo: dí + me + lo; no negativo, vêm antes: no me lo digas."
+    },
+    {
+      "id": "lingua-espanhola-15",
+      "topico": "pronomes",
+      "nivel": "analise",
+      "pergunta": "Em \"Ana y Pedro trajeron su coche\", o possessivo \"su\" indica que o carro é:",
+      "opcoes": [
+        "Obrigatoriamente de quem fala",
+        "Obrigatoriamente do ouvinte (tú)",
+        "Deles (de Ana e Pedro), pelo contexto",
+        "De nós"
+      ],
+      "correta": 2,
+      "explicacao": "Su serve a él, ella, usted, ellos e ustedes; o contexto indica o dono. Para evitar dúvida, usa-se el coche de ellos."
+    },
+    {
+      "id": "lingua-espanhola-16",
+      "topico": "passado",
+      "nivel": "conceitual",
+      "pergunta": "Qual frase usa corretamente o verbo \"gustar\"?",
+      "opcoes": [
+        "Yo gusto las películas de acción",
+        "Me gusta las películas de acción",
+        "Yo me gusto de películas",
+        "Me gustan las películas de acción"
+      ],
+      "correta": 3,
+      "explicacao": "Gustar concorda com o que agrada: as películas são o sujeito no plural, então gustan; a pessoa vai como me, te, le."
+    },
+    {
+      "id": "lingua-espanhola-17",
+      "topico": "passado",
+      "nivel": "conceitual",
+      "pergunta": "Para indicar existência, como em \"Tem dois livros na mesa\", o espanhol usa:",
+      "opcoes": [
+        "Hay dos libros en la mesa",
+        "Tiene dos libros en la mesa",
+        "Están dos libros en la mesa",
+        "Son dos libros en la mesa"
+      ],
+      "correta": 0,
+      "explicacao": "O impessoal hay, do verbo haber, expressa existência; tener indica posse de alguém."
+    },
+    {
+      "id": "lingua-espanhola-18",
+      "topico": "passado",
+      "nivel": "conceitual",
+      "pergunta": "Com marcadores como \"ayer\" e \"el año pasado\", o tempo mais adequado é:",
+      "opcoes": [
+        "Pretérito perfecto compuesto, como \"he comido\"",
+        "Pretérito indefinido (perfecto simple), como \"comí\"",
+        "Futuro simple, como \"comeré\"",
+        "Presente de subjuntivo, como \"coma\""
+      ],
+      "correta": 1,
+      "explicacao": "O indefinido marca ação concluída num período que já terminou; com hoy ou esta semana, prefere-se he comido."
+    },
+    {
+      "id": "lingua-espanhola-19",
+      "topico": "passado",
+      "nivel": "aplicacao",
+      "pergunta": "Complete: \"Cuando era niño, ______ al fútbol todos los días.\"",
+      "opcoes": [
+        "jugué",
+        "he jugado",
+        "jugaba",
+        "jugaré"
+      ],
+      "correta": 2,
+      "explicacao": "Hábito repetido no passado é expresso pelo pretérito imperfecto: jugaba. Jugué indicaria uma vez concluída."
+    },
+    {
+      "id": "lingua-espanhola-20",
+      "topico": "passado",
+      "nivel": "analise",
+      "pergunta": "Em \"Nosotros ______ ir al cine\", qual forma de \"querer\" é correta?",
+      "opcoes": [
+        "quieremos",
+        "quiermos",
+        "quiéremos",
+        "queremos"
+      ],
+      "correta": 3,
+      "explicacao": "A ditongação e → ie ocorre nas formas tônicas na raiz; em nosotros a tônica está na terminação, então fica queremos."
+    },
+    {
+      "id": "lingua-espanhola-21",
+      "topico": "futuro",
+      "nivel": "conceitual",
+      "pergunta": "Qual frase usa corretamente o subjuntivo depois de \"cuando\" com sentido de futuro?",
+      "opcoes": [
+        "Cuando llegues a casa, llámame",
+        "Cuando llegarás a casa, llámame",
+        "Cuando llegas a casa mañana, llámame",
+        "Cuando llegaste a casa, llámame mañana"
+      ],
+      "correta": 0,
+      "explicacao": "Em espanhol, cuando seguido de ação futura usa presente de subjuntivo; o futuro simple não aparece nessa posição."
+    },
+    {
+      "id": "lingua-espanhola-22",
+      "topico": "futuro",
+      "nivel": "conceitual",
+      "pergunta": "A forma negativa do imperativo de \"hablar\" para tú é:",
+      "opcoes": [
+        "No habla",
+        "No hables",
+        "No hablas",
+        "No hablar"
+      ],
+      "correta": 1,
+      "explicacao": "O imperativo negativo se forma com o presente de subjuntivo: no hables, no comas, no vivas."
+    },
+    {
+      "id": "lingua-espanhola-23",
+      "topico": "futuro",
+      "nivel": "conceitual",
+      "pergunta": "\"Voy a viajar en julio\" expressa:",
+      "opcoes": [
+        "Um passado recente",
+        "Uma ordem",
+        "Um futuro planejado, com ir a + infinitivo",
+        "Uma hipótese irreal"
+      ],
+      "correta": 2,
+      "explicacao": "A perífrase ir a + infinitivo é a forma mais usada na fala para planos e intenções futuras."
+    },
+    {
+      "id": "lingua-espanhola-24",
+      "topico": "futuro",
+      "nivel": "aplicacao",
+      "pergunta": "Num restaurante, a forma mais educada de pedir ajuda é:",
+      "opcoes": [
+        "¡Ayúdame ya!",
+        "¿Puedes ayudarme o no?",
+        "Ayudar me",
+        "¿Podría ayudarme, por favor?"
+      ],
+      "correta": 3,
+      "explicacao": "O condicional (podría) suaviza o pedido; com usted, ainda marca formalidade e cortesia."
+    },
+    {
+      "id": "lingua-espanhola-25",
+      "topico": "futuro",
+      "nivel": "analise",
+      "pergunta": "Em \"Ojalá que mañana ______ sol\", a forma correta de \"hacer\" é:",
+      "opcoes": [
+        "haga",
+        "hace",
+        "hará",
+        "hizo"
+      ],
+      "correta": 0,
+      "explicacao": "Ojalá expressa desejo e exige subjuntivo; o presente de subjuntivo de hacer é haga."
+    },
+    {
+      "id": "lingua-espanhola-26",
+      "topico": "leitura",
+      "nivel": "conceitual",
+      "pergunta": "Em um texto, o conector \"sin embargo\" indica:",
+      "opcoes": [
+        "Conclusão, como \"portanto\"",
+        "Oposição, como \"no entanto\"",
+        "Adição, como \"além disso\"",
+        "Explicação, como \"ou seja\""
+      ],
+      "correta": 1,
+      "explicacao": "Sin embargo introduz uma ideia que contrasta com a anterior, equivalendo a no entanto ou contudo."
+    },
+    {
+      "id": "lingua-espanhola-27",
+      "topico": "leitura",
+      "nivel": "conceitual",
+      "pergunta": "Qual frase usa corretamente \"muy\" ou \"mucho\"?",
+      "opcoes": [
+        "Este libro es muy mejor que el otro",
+        "Tengo muy amigos aquí",
+        "Este libro es mucho mejor que el otro",
+        "Ella trabaja muy"
+      ],
+      "correta": 2,
+      "explicacao": "Antes de mejor, peor, más e menos usa-se mucho; muy acompanha adjetivos e advérbios comuns."
+    },
+    {
+      "id": "lingua-espanhola-28",
+      "topico": "leitura",
+      "nivel": "conceitual",
+      "pergunta": "A forma correta, com apócope, é:",
+      "opcoes": [
+        "Es un bueno profesor",
+        "Es el tercero piso",
+        "Es un grande hombre",
+        "Es un buen profesor"
+      ],
+      "correta": 3,
+      "explicacao": "Bueno vira buen antes de substantivo masculino singular; o mesmo ocorre com tercero (tercer) e grande (gran)."
+    },
+    {
+      "id": "lingua-espanhola-29",
+      "topico": "leitura",
+      "nivel": "aplicacao",
+      "pergunta": "No texto \"Aunque llovía, salimos a caminar\", entende-se que:",
+      "opcoes": [
+        "Eles saíram para caminhar apesar da chuva",
+        "Eles não saíram por causa da chuva",
+        "Eles saíram porque chovia",
+        "Eles caminharam antes de chover"
+      ],
+      "correta": 0,
+      "explicacao": "Aunque equivale a embora: a chuva era um obstáculo, mas não impediu a caminhada (relação de concessão)."
+    },
+    {
+      "id": "lingua-espanhola-30",
+      "topico": "leitura",
+      "nivel": "analise",
+      "pergunta": "Em \"Todavía no he terminado el informe\", o falante quer dizer que:",
+      "opcoes": [
+        "Já terminou o relatório",
+        "Ainda não terminou o relatório",
+        "Nunca vai terminar o relatório",
+        "Terminou o relatório todos os dias"
+      ],
+      "correta": 1,
+      "explicacao": "Todavía é falso amigo: significa ainda. A frase indica uma tarefa em andamento, não concluída até agora."
+    }
+  ]
+}
